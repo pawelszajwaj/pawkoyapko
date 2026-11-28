@@ -34,7 +34,7 @@ LOKALE = [
     (12, "Bistro Praska", "lemoniada / kawa / herbata + 10% zniżki", ["Jana Pietrusińskiego 2"]),
     (13, "Konfederacka Resto Bar", "lemoniada / kawa / herbata + 10% zniżki", ["Konfederacka 4"]),
     (14, "Cielo Resto", "espresso + 10% zniżki", ["Podgórska 34"]),
-    (15, "Bistro Rajski Ogród", "IPA / kompot (nieczytelne na ulotce)", ["Rajska 8"]),
+    (15, "Bistro Rajski Ogród", "zupa + kompot", ["Rajska 8"]),
     (16, "Dzikie Wino", "kieliszek wina / lemoniada", ["Rynek Główny 27", "Rynek Kleparski 20"]),
     (17, "Coffee Rain", "dowolna kawa", ["Orzechowa 4B"]),
     (18, "Yana Sushi", "hosomaki z łososiem / hosomaki oshinko", ["Lwowska 1", "Zwierzyniecka 12", "Chmieleniec 2B", "Galicyjska 1"]),
