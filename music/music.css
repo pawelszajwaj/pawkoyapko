@@ -1,0 +1,66 @@
+/* Strona /music. Wspólny pasek i kolory są w /css/base.css. */
+main{padding:calc(var(--bar-h) + 2rem) clamp(1.25rem,6vw,6rem) 4rem;min-height:100vh}
+h1{margin:0 0 1rem;font-size:clamp(3rem,9vw,8rem);line-height:.9;letter-spacing:-.045em;font-weight:900}
+h2{margin:0 0 1rem;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.03em;font-weight:900}
+p{font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.55}
+[hidden]{display:none !important}
+
+.btn{font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;border:2px solid var(--ink);
+  background:var(--ink);color:#ffe066;padding:.85rem 1.5rem;border-radius:999px;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:none}
+.btn-ghost{background:transparent;color:var(--ink)}
+.msg{background:#fff1a8;border-left:4px solid var(--ink);padding:.75rem 1rem;border-radius:6px;max-width:44ch}
+
+/* ---------- przed zalogowaniem: płyta z jabłkiem ---------- */
+.hero{min-height:calc(100vh - var(--bar-h) - 6rem);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}
+.hero-text p{max-width:36ch;margin:0 0 1.75rem}
+.vinyl{position:relative;justify-self:center;width:min(38vw,440px);aspect-ratio:1}
+.disc{position:absolute;inset:0;border-radius:50%;
+  background:repeating-radial-gradient(circle,#2b1d0e 0 2px,#3a2a17 2px 5px);
+  box-shadow:0 30px 60px rgba(80,50,0,.3);animation:spin 6s linear infinite}
+.disc::after{content:"";position:absolute;inset:32%;border-radius:50%;background:#ffbf1f}
+.vinyl img{position:absolute;inset:30%;width:40%;mix-blend-mode:multiply;animation:spin 6s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+
+/* ---------- po zalogowaniu ---------- */
+.me-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.now{display:flex;align-items:center;gap:.75rem;margin:0;font-weight:600}
+.now img{width:48px;height:48px;border-radius:6px}
+.now .eq{display:inline-flex;gap:2px;align-items:flex-end;height:16px}
+.now .eq i{width:3px;background:var(--ink);animation:eq .9s ease-in-out infinite}
+.now .eq i:nth-child(2){animation-delay:-.3s}.now .eq i:nth-child(3){animation-delay:-.6s}
+@keyframes eq{0%,100%{height:4px}50%{height:16px}}
+
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:2rem 0 2.5rem}
+.tabs button{font:inherit;font-weight:600;cursor:pointer;border:2px solid var(--ink);background:transparent;color:var(--ink);
+  padding:.5rem 1rem;border-radius:999px}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#ffe066}
+
+.cols{display:grid;grid-template-columns:3fr 2fr;gap:clamp(2rem,5vw,5rem)}
+ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.tracks li{counter-increment:n;display:grid;grid-template-columns:2.2rem 56px 1fr;align-items:center;gap:1rem;
+  padding:.6rem .75rem;border-radius:12px;transition:background .2s}
+.tracks li:hover{background:rgba(255,241,168,.7)}
+.tracks li::before{content:counter(n);font-weight:900;font-size:1.3rem;opacity:.5;text-align:right}
+.tracks img{width:56px;height:56px;border-radius:8px;object-fit:cover;box-shadow:0 4px 12px rgba(80,50,0,.2)}
+.tracks a,.artists a{color:inherit;text-decoration:none}
+.tracks .title{font-weight:700;display:block}
+.tracks .sub{opacity:.7;font-size:.95rem}
+
+.artists{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:1.5rem 1rem}
+.artists li{text-align:center}
+.artists img{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 8px 20px rgba(80,50,0,.25);transition:transform .2s}
+.artists a:hover img{transform:scale(1.05) rotate(-3deg)}
+.artists .name{display:block;margin-top:.6rem;font-weight:700}
+.empty{opacity:.7}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  .hero-text p{margin-inline:auto}
+  .vinyl{order:-1;width:min(70vw,300px)}
+  .cols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .disc,.vinyl img,.now .eq i{animation:none}
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>music – pawkoyapko</title>
+<link rel="icon" href="/img/jablko.jpg">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/music/music.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko.jpg" alt="">pawkoyapko</a>
+  <nav class="nav"><a href="/music/" aria-current="page">music</a></nav>
+</header>
+
+<main>
+  <p class="msg" id="msg" role="alert" hidden></p>
+  <!-- przed zalogowaniem -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1>music.</h1>
+      <p>Zaloguj się Spotify i zobacz, czego słuchasz najczęściej. Nic nie jest zapisywane: dane zostają w Twojej przeglądarce i znikają po zamknięciu karty.</p>
+      <button class="btn" id="login">Zaloguj przez Spotify</button>
+    </div>
+    <div class="vinyl" aria-hidden="true">
+      <div class="disc"></div>
+      <img src="/img/jablko.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- po zalogowaniu -->
+  <section class="me" id="me" hidden>
+    <div class="me-head">
+      <div>
+        <h1 id="hello">cześć.</h1>
+        <p class="now" id="now" hidden></p>
+      </div>
+      <button class="btn btn-ghost" id="logout">Wyloguj</button>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Okres">
+      <button role="tab" data-range="short_term" aria-selected="true">ostatnie 4 tygodnie</button>
+      <button role="tab" data-range="medium_term" aria-selected="false">6 miesięcy</button>
+      <button role="tab" data-range="long_term" aria-selected="false">cały czas</button>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h2>utwory</h2>
+        <ol class="tracks" id="tracks"></ol>
+      </div>
+      <div>
+        <h2>artyści</h2>
+        <ol class="artists" id="artists"></ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/music/music.js"></script>
+</body>
+</html>
