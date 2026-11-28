@@ -1,14 +1,21 @@
-"""Pobiera moje dane ze Spotify i zapisuje je do music/me.json.
+"""Pobiera dane ze Spotify dla kilku osób i zapisuje je do music/people.json.
 
 Uruchamiane przez GitHub Actions (.github/workflows/spotify.yml).
-Potrzebuje zmiennych środowiskowych (sekrety repozytorium):
-    SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN
+Sekrety repozytorium (zmienne środowiskowe):
+    SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET
+    SPOTIFY_REFRESH_TOKENS  — jedna osoba na linijkę, w kolejności wyświetlania:
+                                  pawko=AQD...
+                                  kumpel=AQC...
+                              Imię przed "=" pokazuje się na stronie. Linijki z # są pomijane.
+    SPOTIFY_REFRESH_TOKEN   — stary format (jedna osoba); używany, gdy brak SPOTIFY_REFRESH_TOKENS.
 
-Plik jest nadpisywany tylko wtedy, gdy dane się zmieniły (pole updated_at się nie liczy),
-żeby workflow nie robił pustych commitów.
+Dane osoby zmieniają się w pliku tylko wtedy, gdy naprawdę się zmieniły, żeby workflow
+nie robił pustych commitów. Jeśli dla kogoś pobranie się nie uda, zostają jego poprzednie dane.
 """
 import base64
 import datetime
+import re
+import unicodedata
 import json
 import os
 import pathlib
@@ -20,7 +27,9 @@ import urllib.request
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # polskie znaki także w konsoli Windows
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "music" / "me.json"
+MUSIC = pathlib.Path(__file__).resolve().parent.parent / "music"
+OUT = MUSIC / "people.json"
+OLD_OUT = MUSIC / "me.json"  # poprzedni format (jedna osoba), usuwany
 RANGES = ("short_term", "medium_term", "long_term")
 
 
@@ -39,6 +48,10 @@ class SpotifyDown(Exception):
     """Spotify chwilowo nie odpowiada (429 / 5xx) mimo kilku prób."""
 
 
+class SpotifyError(Exception):
+    """Spotify odrzucił zapytanie (4xx), np. zły lub cofnięty token."""
+
+
 def request(req, what):
     """Wysyła zapytanie; przy 429 i 5xx ponawia z rosnącymi odstępami."""
     req.add_header("User-Agent", USER_AGENT)
@@ -48,7 +61,7 @@ def request(req, what):
         except urllib.error.HTTPError as e:
             body = e.read().decode(errors="replace")[:300]
             if e.code != 429 and e.code < 500:
-                raise SystemExit(f"{what} → {e.code}: {body}")
+                raise SpotifyError(f"{what} → {e.code}: {body}")
             if attempt == len(WAITS):
                 raise SpotifyDown(f"{what} → {e.code}: {body}")
             wait = int(e.headers.get("Retry-After") or 0) or WAITS[attempt]
@@ -61,11 +74,11 @@ def request(req, what):
             time.sleep(WAITS[attempt])
 
 
-def access_token():
+def access_token(refresh_token):
     basic = base64.b64encode(f"{env('SPOTIFY_CLIENT_ID')}:{env('SPOTIFY_CLIENT_SECRET')}".encode()).decode()
     req = urllib.request.Request(
         "https://accounts.spotify.com/api/token",
-        data=urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": env("SPOTIFY_REFRESH_TOKEN")}).encode(),
+        data=urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": refresh_token}).encode(),
         headers={"Authorization": "Basic " + basic},
     )
     return request(req, "Odświeżenie tokena")["access_token"]
@@ -97,11 +110,34 @@ def artist(a):
     return {"name": a["name"], "image": image(a.get("images"), 160), "url": a["external_urls"].get("spotify")}
 
 
-def main():
-    token = access_token()
+def slug(name):
+    ascii_name = unicodedata.normalize("NFKD", name.replace("ł", "l").replace("Ł", "L")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", ascii_name.lower()).strip("-") or "osoba"
+
+
+def people_from_env():
+    """Lista (imię albo None, refresh token) w kolejności z sekretu."""
+    raw = os.environ.get("SPOTIFY_REFRESH_TOKENS", "").strip()
+    if not raw:
+        return [(None, env("SPOTIFY_REFRESH_TOKEN"))]
+    people = []
+    for n, line in enumerate(raw.splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        name, sep, token = line.partition("=")
+        if not sep or not name.strip() or not token.strip():
+            raise SystemExit(f"SPOTIFY_REFRESH_TOKENS, linijka {n}: oczekiwano imię=token.")
+        people.append((name.strip(), token.strip()))
+    if not people:
+        raise SystemExit("SPOTIFY_REFRESH_TOKENS jest pusty.")
+    return people
+
+
+def fetch_person(refresh_token):
+    token = access_token(refresh_token)
     me = api(token, "/me")
-    data = {
-        "name": me.get("display_name") or me["id"],
+    return me.get("display_name") or me["id"], {
         "recent": [
             {**track(item["track"]), "played_at": item["played_at"]}
             for item in api(token, "/me/player/recently-played?limit=10")["items"]
@@ -115,22 +151,51 @@ def main():
         },
     }
 
-    if OUT.exists():
-        old = json.loads(OUT.read_text(encoding="utf-8"))
-        old.pop("updated_at", None)
-        if old == data:
-            print("Bez zmian.")
-            return
 
-    data = {"updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), **data}
-    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"Zapisano {OUT.name}: {len(data['recent'])} ostatnich, top dla {len(RANGES)} okresów.")
+def main():
+    env("SPOTIFY_CLIENT_ID"), env("SPOTIFY_CLIENT_SECRET")  # sprawdź od razu, zanim cokolwiek pobierzemy
+    old = {p["id"]: p for p in json.loads(OUT.read_text(encoding="utf-8"))["people"]} if OUT.exists() else {}
+    now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+
+    people = people_from_env()
+    result, failed, hard_fail = [], [], 0
+    for name, refresh_token in people:
+        label = name or "?"
+        try:
+            spotify_name, data = fetch_person(refresh_token)
+        except (SpotifyDown, SpotifyError) as e:
+            failed.append(label)
+            hard_fail += isinstance(e, SpotifyError)
+            print(f"::warning::{label}: nie udało się pobrać danych, zostają poprzednie. {e}")
+            if name and slug(name) in old:
+                result.append(old[slug(name)])
+            continue
+        name = name or spotify_name
+        person = {"id": slug(name), "name": name, **data}
+        prev = old.get(person["id"])
+        unchanged = prev and {k: v for k, v in prev.items() if k != "updated_at"} == person
+        person["updated_at"] = prev["updated_at"] if unchanged else now
+        result.append(person)
+        print(f"{name}: {'bez zmian' if unchanged else 'nowe dane'}.")
+
+    content = json.dumps({"people": result}, ensure_ascii=False, indent=1) + "\n"
+    if not result:
+        print("Nikogo nie udało się pobrać, zostawiam plik bez zmian.")
+    elif not OUT.exists() or OUT.read_text(encoding="utf-8") != content:
+        OUT.write_text(content, encoding="utf-8")
+        print(f"Zapisano {OUT.name}: {len(result)} os.")
+    else:
+        print("Plik bez zmian.")
+    if result and OLD_OUT.exists():
+        OLD_OUT.unlink()
+        print(f"Usunięto stary {OLD_OUT.name}.")
+
+    if hard_fail == len(people):
+        # Wszystkim odmówiono: to raczej zły Client ID / Secret niż czyjś token, więc niech workflow będzie czerwony.
+        raise SystemExit("Spotify odrzucił wszystkie osoby. Sprawdź SPOTIFY_CLIENT_ID i SPOTIFY_CLIENT_SECRET.")
 
 
+# Błędy pojedynczych osób kończą się ostrzeżeniem (::warning::), a nie błędem, żeby chwilowa
+# awaria Spotify nie wysyłała maili co pół godziny. Czerwony workflow tylko wtedy, gdy odrzucono wszystkich.
 if __name__ == "__main__":
-    try:
-        main()
-    except SpotifyDown as e:
-        # Chwilowa awaria po stronie Spotify: ostrzeżenie zamiast błędu, żeby nie było maili co pół godziny.
-        # Następne uruchomienie po prostu spróbuje znowu.
-        print(f"::warning::Spotify chwilowo niedostępny, pomijam to uruchomienie. {e}")
+    main()

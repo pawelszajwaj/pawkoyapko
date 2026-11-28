@@ -82,13 +82,13 @@ async function api(path){
 
 function logout(){
   ['access_token', 'refresh_token', 'expires_at'].forEach(k => store.removeItem(k));
-  showOwner();
+  showPeople();
 }
 
 // ---------- widok ----------
-// Dwa tryby: 'owner' = moje dane z /music/me.json (aktualizuje je GitHub Action),
-//            'me'    = dane zalogowanego gościa, prosto z API Spotify.
-let mode = null, owner = null;
+// Dwa tryby: 'people' = nasze dane z /music/people.json (aktualizuje je GitHub Action),
+//            'me'     = dane zalogowanego gościa, prosto z API Spotify.
+let mode = null, people = [], person = null, range = 'short_term';
 
 const smallest = (imgs, min = 64) => (imgs || []).slice().reverse().find(i => (i.width || 0) >= min)?.url || imgs?.[0]?.url;
 // Ten sam kształt, który zapisuje tools/spotify_fetch.py
@@ -108,16 +108,17 @@ function renderLists(tracks, artists){
       <span class="name">${esc(a.name)}</span></a></li>`).join('') : '<li class="empty">Brak danych.</li>';
 }
 
-async function selectRange(range){
-  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.range === range));
+async function selectRange(r){
+  range = r;
+  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.range === r));
   if (mode === 'me') {
     const [t, a] = await Promise.all([
-      api(`/me/top/tracks?limit=10&time_range=${range}`),
-      api(`/me/top/artists?limit=9&time_range=${range}`),
+      api(`/me/top/tracks?limit=10&time_range=${r}`),
+      api(`/me/top/artists?limit=9&time_range=${r}`),
     ]);
     renderLists(t.items.map(normTrack), a.items.map(normArtist));
   } else {
-    const top = owner.top[range] || {tracks:[], artists:[]};
+    const top = person.top[r] || {tracks:[], artists:[]};
     renderLists(top.tracks, top.artists);
   }
 }
@@ -137,33 +138,49 @@ const ago = iso => {
   return new Date(iso).toLocaleDateString('pl-PL');
 };
 
-async function loadOwner(){
+async function getJSON(url){
   try {
-    const r = await fetch('/music/me.json', {cache:'no-cache'});
+    const r = await fetch(url, {cache:'no-cache'});
     return r.ok ? await r.json() : null;
   } catch { return null; }
 }
 
-function showOwner(){
-  mode = 'owner';
+async function loadPeople(){
+  const data = await getJSON('/music/people.json');
+  if (data?.people?.length) return data.people;
+  const me = await getJSON('/music/me.json'); // stary format, zanim workflow zapisze people.json
+  return me ? [{id:'me', ...me}] : [];
+}
+
+function selectPerson(id){
+  person = people.find(p => p.id === id) || people[0];
+  document.querySelectorAll('#people button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === person.id));
+  nowLine(person.recent?.[0], 'ostatnio grało', false);
+  $('updated').textContent = 'aktualizacja: ' + ago(person.updated_at);
+  selectRange(range);
+}
+
+function showPeople(){
+  mode = 'people';
   $('hero').hidden = false;
   $('logout').hidden = true;
-  $('intro-owner').hidden = !owner;
-  $('intro-guest').hidden = !!owner;
-  if (!owner) { $('me').hidden = true; return; }
+  $('intro-owner').hidden = !people.length;
+  $('intro-guest').hidden = !!people.length;
+  if (!people.length) { $('me').hidden = true; return; }
   $('me').hidden = false;
-  $('hello').textContent = 'czego słucham.';
-  nowLine(owner.recent?.[0], 'ostatnio grało', false);
+  $('hello').textContent = people.length > 1 ? 'czego słuchamy.' : 'czego słucham.';
   $('updated').hidden = false;
-  $('updated').textContent = 'aktualizacja: ' + ago(owner.updated_at);
-  selectRange('short_term');
+  $('people').hidden = people.length < 2;
+  $('people').innerHTML = people.map(p =>
+    `<button role="tab" data-id="${esc(p.id)}" aria-selected="false">${esc(p.name)}</button>`).join('');
+  selectPerson(decodeURIComponent(location.hash.slice(1)));
 }
 
 async function showMe(){
   const me = await api('/me');
   mode = 'me';
   $('hello').textContent = `cześć, ${me.display_name || me.id}.`;
-  $('hero').hidden = true; $('me').hidden = false; $('logout').hidden = false; $('updated').hidden = true;
+  $('hero').hidden = true; $('me').hidden = false; $('logout').hidden = false; $('updated').hidden = true; $('people').hidden = true;
   const [, now] = await Promise.all([selectRange('short_term'), api('/me/player/currently-playing').catch(() => null)]);
   nowLine(now?.is_playing && now.item ? normTrack(now.item) : null, 'teraz', true);
   scrollTo(0, 0);
@@ -172,13 +189,19 @@ async function showMe(){
 // ---------- start ----------
 $('login').addEventListener('click', login);
 $('logout').addEventListener('click', logout);
+$('people').addEventListener('click', e => {
+  const b = e.target.closest('button[data-id]');
+  if (!b) return;
+  history.replaceState(null, '', '#' + b.dataset.id); // link do konkretnej osoby: /music/#imie
+  selectPerson(b.dataset.id);
+});
 document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('button[data-range]');
   if (b) selectRange(b.dataset.range).catch(err => showMsg(err.message));
 });
 
 (async () => {
-  owner = await loadOwner();
+  people = await loadPeople();
   try {
     await handleRedirect();
     if (store.getItem('access_token')) { await showMe(); return; }
@@ -186,5 +209,5 @@ document.querySelector('.tabs').addEventListener('click', e => {
     ['access_token', 'refresh_token', 'expires_at'].forEach(k => store.removeItem(k));
     showMsg(err.message);
   }
-  showOwner();
+  showPeople();
 })();
