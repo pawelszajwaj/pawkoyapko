@@ -3,11 +3,11 @@
 Uruchamiane przez GitHub Actions (.github/workflows/spotify.yml).
 Sekrety repozytorium (zmienne środowiskowe):
     SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET
-    SPOTIFY_REFRESH_TOKENS  — jedna osoba na linijkę, w kolejności wyświetlania:
-                                  pawko=AQD...
+    SPOTIFY_REFRESH_TOKEN   — mój token; jestem zawsze pierwszy, z nazwą ze Spotify (display name).
+    SPOTIFY_REFRESH_TOKENS  — znajomi, opcjonalnie; jedna osoba na linijkę, w kolejności wyświetlania:
                                   kumpel=AQC...
+                                  ziomek=AQB...
                               Imię przed "=" pokazuje się na stronie. Linijki z # są pomijane.
-    SPOTIFY_REFRESH_TOKEN   — stary format (jedna osoba); używany, gdy brak SPOTIFY_REFRESH_TOKENS.
 
 Dane osoby zmieniają się w pliku tylko wtedy, gdy naprawdę się zmieniły, żeby workflow
 nie robił pustych commitów. Jeśli dla kogoś pobranie się nie uda, zostają jego poprzednie dane.
@@ -116,11 +116,11 @@ def slug(name):
 
 
 def people_from_env():
-    """Lista (imię albo None, refresh token) w kolejności z sekretu."""
-    raw = os.environ.get("SPOTIFY_REFRESH_TOKENS", "").strip()
-    if not raw:
-        return [(None, env("SPOTIFY_REFRESH_TOKEN"))]
+    """Lista (imię, refresh token): najpierw ja (imię None = weź nazwę ze Spotify), potem znajomi."""
     people = []
+    if os.environ.get("SPOTIFY_REFRESH_TOKEN", "").strip():
+        people.append((None, env("SPOTIFY_REFRESH_TOKEN")))
+    raw = os.environ.get("SPOTIFY_REFRESH_TOKENS", "").strip()
     for n, line in enumerate(raw.splitlines(), 1):
         line = line.strip()
         if not line or line.startswith("#"):
@@ -130,7 +130,7 @@ def people_from_env():
             raise SystemExit(f"SPOTIFY_REFRESH_TOKENS, linijka {n}: oczekiwano imię=token.")
         people.append((name.strip(), token.strip()))
     if not people:
-        raise SystemExit("SPOTIFY_REFRESH_TOKENS jest pusty.")
+        raise SystemExit("Brak tokenów: ustaw SPOTIFY_REFRESH_TOKEN (i opcjonalnie SPOTIFY_REFRESH_TOKENS).")
     return people
 
 
@@ -160,23 +160,23 @@ def main():
     people = people_from_env()
     result, failed, hard_fail = [], [], 0
     for name, refresh_token in people:
-        label = name or "?"
+        label = name or "ja (SPOTIFY_REFRESH_TOKEN)"
         try:
             spotify_name, data = fetch_person(refresh_token)
         except (SpotifyDown, SpotifyError) as e:
             failed.append(label)
             hard_fail += isinstance(e, SpotifyError)
             print(f"::warning::{label}: nie udało się pobrać danych, zostają poprzednie. {e}")
-            if name and slug(name) in old:
-                result.append(old[slug(name)])
+            prev = old.get(slug(name)) if name else next((p for p in old.values() if p.get("owner")), None)
+            if prev:
+                result.append(prev)
             continue
-        name = name or spotify_name
-        person = {"id": slug(name), "name": name, **data}
+        person = {"id": slug(name or spotify_name), "name": name or spotify_name, **({} if name else {"owner": True}), **data}
         prev = old.get(person["id"])
         unchanged = prev and {k: v for k, v in prev.items() if k != "updated_at"} == person
         person["updated_at"] = prev["updated_at"] if unchanged else now
         result.append(person)
-        print(f"{name}: {'bez zmian' if unchanged else 'nowe dane'}.")
+        print(f"{person['name']}: {'bez zmian' if unchanged else 'nowe dane'}.")
 
     content = json.dumps({"people": result}, ensure_ascii=False, indent=1) + "\n"
     if not result:

@@ -1,6 +1,8 @@
 # Co ~30 minut pobiera nasze dane ze Spotify do music/people.json i publikuje stronę.
 # Sekrety: Settings → Secrets and variables → Actions
-#   SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKENS (imię=token, osoba na linijkę)
+#   SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET
+#   SPOTIFY_REFRESH_TOKEN  — mój token
+#   SPOTIFY_REFRESH_TOKENS — znajomi: imię=token, osoba na linijkę (opcjonalnie)
 name: Spotify – moje dane
 
 on:
@@ -27,8 +29,8 @@ jobs:
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-          SPOTIFY_REFRESH_TOKENS: ${{ secrets.SPOTIFY_REFRESH_TOKENS }}
-          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}   # stary format, zapasowo
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}     # mój
+          SPOTIFY_REFRESH_TOKENS: ${{ secrets.SPOTIFY_REFRESH_TOKENS }}   # znajomi
 
       - name: Commit, jeśli coś się zmieniło
         id: commit
