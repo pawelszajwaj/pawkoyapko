@@ -1,0 +1,558 @@
+[
+ {
+  "nr": 1,
+  "nazwa": "Nalej Se",
+  "oferta": "taco / piwo 0% / kawa",
+  "adresy": [
+   {
+    "adres": "Podgórska 34",
+    "lat": 50.053494,
+    "lon": 19.956044
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "nazwa": "Poranki",
+  "oferta": "kawa / lemoniada / gofr z cukrem pudrem",
+  "adresy": [
+   {
+    "adres": "plac Bawół 4",
+    "lat": 50.050757,
+    "lon": 19.948965
+   },
+   {
+    "adres": "Legionów Piłsudskiego 17",
+    "lat": 50.043641,
+    "lon": 19.947661
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "nazwa": "Vilu Patisserie",
+  "oferta": "croissant / kawa",
+  "adresy": [
+   {
+    "adres": "Królowej Jadwigi 219",
+    "lat": 50.065941,
+    "lon": 19.875937
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "nazwa": "T.E.A. TIME Brewpub",
+  "oferta": "piwo / piwo 0% / napój bezalkoholowy",
+  "adresy": [
+   {
+    "adres": "Dietla 1",
+    "lat": 50.050084,
+    "lon": 19.936631
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "nazwa": "Cybermachina Kraków",
+  "oferta": "piwo / piwo 0% / taca shotów + przekąska",
+  "adresy": [
+   {
+    "adres": "Stolarska 13",
+    "lat": 50.059674,
+    "lon": 19.938727
+   }
+  ]
+ },
+ {
+  "nr": 6,
+  "nazwa": "Pistachio Box",
+  "oferta": "baklava",
+  "adresy": [
+   {
+    "adres": "Stary Kleparz",
+    "lat": 50.067384,
+    "lon": 19.941086
+   }
+  ]
+ },
+ {
+  "nr": 7,
+  "nazwa": "BaWietka",
+  "oferta": "combo 1: bawietka + napój 0% / combo 2: małe pho + napój 0%",
+  "adresy": [
+   {
+    "adres": "Mostowa 6",
+    "lat": 50.048083,
+    "lon": 19.945878
+   }
+  ]
+ },
+ {
+  "nr": 8,
+  "nazwa": "Smakołyki",
+  "oferta": "dowolne pierogi z menu",
+  "adresy": [
+   {
+    "adres": "Straszewskiego 28",
+    "lat": 50.061527,
+    "lon": 19.931716
+   }
+  ]
+ },
+ {
+  "nr": 9,
+  "nazwa": "Ciao Bella",
+  "oferta": "małe piwo / małe piwo 0%",
+  "adresy": [
+   {
+    "adres": "Dąbrowskiego 5",
+    "lat": 50.044792,
+    "lon": 19.958403
+   }
+  ]
+ },
+ {
+  "nr": 10,
+  "nazwa": "Mezzalians",
+  "oferta": "lemoniada sezonowa / cold brew / napój sezonowy",
+  "adresy": [
+   {
+    "adres": "Kalwaryjska 66",
+    "lat": 50.03962,
+    "lon": 19.941893
+   }
+  ]
+ },
+ {
+  "nr": 11,
+  "nazwa": "Miyama Sushi",
+  "oferta": "hosomaki z kampyo lub z ogórkiem",
+  "adresy": [
+   {
+    "adres": "Zarzecze 2",
+    "lat": 50.072579,
+    "lon": 19.899418
+   }
+  ]
+ },
+ {
+  "nr": 12,
+  "nazwa": "Bistro Praska",
+  "oferta": "lemoniada / kawa / herbata + 10% zniżki",
+  "adresy": [
+   {
+    "adres": "Jana Pietrusińskiego 2",
+    "lat": 50.0453,
+    "lon": 19.9108
+   }
+  ]
+ },
+ {
+  "nr": 13,
+  "nazwa": "Konfederacka Resto Bar",
+  "oferta": "lemoniada / kawa / herbata + 10% zniżki",
+  "adresy": [
+   {
+    "adres": "Konfederacka 4",
+    "lat": 50.04996,
+    "lon": 19.926578
+   }
+  ]
+ },
+ {
+  "nr": 14,
+  "nazwa": "Cielo Resto",
+  "oferta": "espresso + 10% zniżki",
+  "adresy": [
+   {
+    "adres": "Podgórska 34",
+    "lat": 50.053494,
+    "lon": 19.956044
+   }
+  ]
+ },
+ {
+  "nr": 15,
+  "nazwa": "Bistro Rajski Ogród",
+  "oferta": "IPA / kompot (nieczytelne na ulotce)",
+  "adresy": [
+   {
+    "adres": "Rajska 8",
+    "lat": 50.064771,
+    "lon": 19.930415
+   }
+  ]
+ },
+ {
+  "nr": 16,
+  "nazwa": "Dzikie Wino",
+  "oferta": "kieliszek wina / lemoniada",
+  "adresy": [
+   {
+    "adres": "Rynek Główny 27",
+    "lat": 50.061602,
+    "lon": 19.935398
+   },
+   {
+    "adres": "Rynek Kleparski 20",
+    "lat": 50.067384,
+    "lon": 19.941086
+   }
+  ]
+ },
+ {
+  "nr": 17,
+  "nazwa": "Coffee Rain",
+  "oferta": "dowolna kawa",
+  "adresy": [
+   {
+    "adres": "Orzechowa 4B",
+    "lat": 50.011799,
+    "lon": 19.925127
+   }
+  ]
+ },
+ {
+  "nr": 18,
+  "nazwa": "Yana Sushi",
+  "oferta": "hosomaki z łososiem / hosomaki oshinko",
+  "adresy": [
+   {
+    "adres": "Lwowska 1",
+    "lat": 50.045724,
+    "lon": 19.956101
+   },
+   {
+    "adres": "Zwierzyniecka 12",
+    "lat": 50.057877,
+    "lon": 19.931533
+   },
+   {
+    "adres": "Chmieleniec 2B",
+    "lat": 50.018976,
+    "lon": 19.897092
+   },
+   {
+    "adres": "Galicyjska 1",
+    "lat": 50.062984,
+    "lon": 20.007815
+   }
+  ]
+ },
+ {
+  "nr": 19,
+  "nazwa": "Forum Fun and Food",
+  "oferta": "voucher na 1 grę w kręgle",
+  "adresy": [
+   {
+    "adres": "Marii Konopnickiej 28",
+    "lat": 50.045033,
+    "lon": 19.936158
+   }
+  ]
+ },
+ {
+  "nr": 20,
+  "nazwa": "Zielna Bar Kawowy",
+  "oferta": "kawa + ciasto",
+  "adresy": [
+   {
+    "adres": "Monte Cassino 18",
+    "lat": 50.046568,
+    "lon": 19.926006
+   }
+  ]
+ },
+ {
+  "nr": 21,
+  "nazwa": "Cafe Zakrzówek",
+  "oferta": "kawa + wypiek",
+  "adresy": [
+   {
+    "adres": "Wyłom 22",
+    "lat": 50.035037,
+    "lon": 19.91302
+   }
+  ]
+ },
+ {
+  "nr": 22,
+  "nazwa": "Boogie Bistro",
+  "oferta": "lemoniada sezonowa",
+  "adresy": [
+   {
+    "adres": "Focha 27",
+    "lat": 50.05788,
+    "lon": 19.916395
+   }
+  ]
+ },
+ {
+  "nr": 23,
+  "nazwa": "Urban Ceramics",
+  "oferta": "dowolny deser",
+  "adresy": [
+   {
+    "adres": "Dolnych Młynów 5",
+    "lat": 50.064033,
+    "lon": 19.927848
+   },
+   {
+    "adres": "Kalwaryjska 96",
+    "lat": 50.037326,
+    "lon": 19.940521
+   }
+  ]
+ },
+ {
+  "nr": 24,
+  "nazwa": "Urban Coffee",
+  "oferta": "dowolny deser",
+  "adresy": [
+   {
+    "adres": "Kalwaryjska 96",
+    "lat": 50.037326,
+    "lon": 19.940521
+   },
+   {
+    "adres": "plac Wolnica 12A",
+    "lat": 50.048363,
+    "lon": 19.944464
+   },
+   {
+    "adres": "Łobzowska 52",
+    "lat": 50.071267,
+    "lon": 19.926846
+   }
+  ]
+ },
+ {
+  "nr": 25,
+  "nazwa": "HAUST",
+  "oferta": "kopytka z makiem, serem, żurawiną i pomarańczą",
+  "adresy": [
+   {
+    "adres": "Berka Joselewicza 18",
+    "lat": 50.054609,
+    "lon": 19.946467
+   }
+  ]
+ },
+ {
+  "nr": 26,
+  "nazwa": "Wesoła coffee & co.",
+  "oferta": "dowolna kawa",
+  "adresy": [
+   {
+    "adres": "Rakowicka 17",
+    "lat": 50.066785,
+    "lon": 19.952148
+   }
+  ]
+ },
+ {
+  "nr": 27,
+  "nazwa": "Kawa Romanowicza",
+  "oferta": "dowolna kawa",
+  "adresy": [
+   {
+    "adres": "Romanowicza 4",
+    "lat": 50.048191,
+    "lon": 19.964332
+   }
+  ]
+ },
+ {
+  "nr": 28,
+  "nazwa": "Yamato Sushi & Ramen",
+  "oferta": "pierożki gyoza 6 szt. (kurczak / wege / jabłko)",
+  "adresy": [
+   {
+    "adres": "Radzikowskiego 3",
+    "lat": 50.082765,
+    "lon": 19.909982
+   }
+  ]
+ },
+ {
+  "nr": 29,
+  "nazwa": "Fidygałki",
+  "oferta": "kawa + ciasteczko",
+  "adresy": [
+   {
+    "adres": "Urzędnicza 47",
+    "lat": 50.071565,
+    "lon": 19.919599
+   }
+  ]
+ },
+ {
+  "nr": 30,
+  "nazwa": "Ayko Matcha Bar",
+  "oferta": "dowolny napój",
+  "adresy": [
+   {
+    "adres": "Węgierska 12",
+    "lat": 50.044722,
+    "lon": 19.950845
+   }
+  ]
+ },
+ {
+  "nr": 31,
+  "nazwa": "Boby Specialty Coffee",
+  "oferta": "dowolna kawa",
+  "adresy": [
+   {
+    "adres": "Konfederacka 27",
+    "lat": 50.048217,
+    "lon": 19.928537
+   }
+  ]
+ },
+ {
+  "nr": 32,
+  "nazwa": "Frostini",
+  "oferta": "porcja lodów / soft serve / granita",
+  "adresy": [
+   {
+    "adres": "Słowiańska 2",
+    "lat": 50.069153,
+    "lon": 19.936849
+   }
+  ]
+ },
+ {
+  "nr": 33,
+  "nazwa": "Tartelette",
+  "oferta": "kawa / lemoniada + mini babeczka",
+  "adresy": [
+   {
+    "adres": "Stradomska 15",
+    "lat": 50.052787,
+    "lon": 19.939946
+   }
+  ]
+ },
+ {
+  "nr": 34,
+  "nazwa": "Dolce Far Niente",
+  "oferta": "lemoniada / kawa",
+  "adresy": [
+   {
+    "adres": "Czysta 8",
+    "lat": 50.063768,
+    "lon": 19.926118
+   }
+  ]
+ },
+ {
+  "nr": 35,
+  "nazwa": "Piekarnia Poranna",
+  "oferta": "rurki z kremem",
+  "adresy": [
+   {
+    "adres": "Ojcowska 27",
+    "lat": 50.09454,
+    "lon": 19.88221
+   }
+  ]
+ },
+ {
+  "nr": 36,
+  "nazwa": "Nakielny Kawa i Wypieki",
+  "oferta": "kawa klasyczna / herbata / czekolada / lemoniada",
+  "adresy": [
+   {
+    "adres": "Podgórska 34",
+    "lat": 50.053494,
+    "lon": 19.956044
+   }
+  ]
+ },
+ {
+  "nr": 37,
+  "nazwa": "Luktung",
+  "oferta": "deser",
+  "adresy": [
+   {
+    "adres": "Rynek Podgórski 11",
+    "lat": 50.044637,
+    "lon": 19.948428
+   }
+  ]
+ },
+ {
+  "nr": 38,
+  "nazwa": "Taj Kraków Kazimierz",
+  "oferta": "deser / kieliszek wina 125 ml",
+  "adresy": [
+   {
+    "adres": "Miodowa 19",
+    "lat": 50.052495,
+    "lon": 19.944265
+   }
+  ]
+ },
+ {
+  "nr": 39,
+  "nazwa": "Taj Kraków Stare Miasto",
+  "oferta": "deser / kieliszek wina 125 ml",
+  "adresy": [
+   {
+    "adres": "Szpitalna 9",
+    "lat": 50.06237,
+    "lon": 19.941119
+   }
+  ]
+ },
+ {
+  "nr": 40,
+  "nazwa": "Dajwór Kawy",
+  "oferta": "napój / deser",
+  "adresy": [
+   {
+    "adres": "Dajwór 3",
+    "lat": 50.052236,
+    "lon": 19.948968
+   }
+  ]
+ },
+ {
+  "nr": 41,
+  "nazwa": "Miski",
+  "oferta": "smoothie / lemoniada",
+  "adresy": [
+   {
+    "adres": "Juliusza Lea 17B",
+    "lat": 50.070325,
+    "lon": 19.919566
+   }
+  ]
+ },
+ {
+  "nr": 42,
+  "nazwa": "Wesoła Immersive",
+  "oferta": "mały przelew",
+  "adresy": [
+   {
+    "adres": "Mikołaja Kopernika 17A",
+    "lat": 50.062322,
+    "lon": 19.950967
+   }
+  ]
+ },
+ {
+  "nr": 43,
+  "nazwa": "Oklahoma Burgers",
+  "oferta": "frytki",
+  "adresy": [
+   {
+    "adres": "Nowy Kleparz",
+    "lat": 50.074894,
+    "lon": 19.936286
+   }
+  ]
+ }
+]

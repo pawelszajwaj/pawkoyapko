@@ -1,0 +1,51 @@
+/* Strona /rckik. Wspólny pasek i kolory są w /css/base.css. */
+:root{--red:#d63b3b;--done:#9a8a6a}
+main{padding:calc(var(--bar-h) + 2rem) clamp(1rem,5vw,5rem) 4rem}
+[hidden]{display:none !important}
+
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:1.5rem}
+h1{margin:0 0 .75rem;font-size:clamp(2.4rem,7vw,6rem);line-height:.92;letter-spacing:-.045em;font-weight:900}
+.sub{margin:0;max-width:46ch;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.5}
+
+.score{min-width:200px}
+.score-num{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:900;letter-spacing:-.04em;line-height:1}
+.score-num b{color:var(--red)}
+.score-label{font-weight:700;opacity:.65;margin:.2rem 0 .6rem}
+.progress{height:10px;border-radius:99px;background:rgba(43,29,14,.12);overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--red);border-radius:inherit;transition:width .8s cubic-bezier(.65,0,.25,1)}
+
+.map{height:min(65vh,620px);border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(80,50,0,.2);background:#fff1a8}
+.status{margin:.75rem 0 0;opacity:.7}
+
+/* pinezki: kółko z numerem; kilka lokali pod jednym adresem = kilka numerów */
+.pin{display:flex;align-items:center;justify-content:center;gap:2px;height:30px;min-width:30px;padding:0 7px;border-radius:99px;
+  background:var(--red);color:#fff;font:800 13px/1 system-ui,sans-serif;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.35);
+  transform:translate(-50%,-50%);white-space:nowrap;transition:transform .15s}
+.pin:hover{transform:translate(-50%,-50%) scale(1.15)}
+.pin.done{background:var(--done);opacity:.85}
+.pin s{opacity:.8}
+.leaflet-div-icon{background:none;border:none}
+.leaflet-popup-content{font:14px/1.45 system-ui,sans-serif;margin:12px 14px}
+.pop + .pop{margin-top:.7rem;padding-top:.7rem;border-top:1px solid #eee}
+.pop b{font-size:15px}
+.pop .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--red);color:#fff;margin-left:4px}
+.pop .tag.done{background:var(--done)}
+
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin:2rem 0 1.25rem}
+.filters button{font:inherit;font-weight:700;cursor:pointer;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:.5rem 1rem;border-radius:999px}
+.filters button[aria-selected="true"]{background:var(--ink);color:#ffe066}
+
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.card{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;padding:1rem 1.1rem;border-radius:16px;background:rgba(255,241,168,.75);
+  cursor:pointer;transition:transform .15s,box-shadow .15s;border:2px solid transparent}
+.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(80,50,0,.15);outline:none;border-color:var(--ink)}
+.card .nr{grid-row:span 3;font-size:1.6rem;font-weight:900;color:var(--red);min-width:2.2ch;text-align:right;line-height:1.2}
+.card .name{font-weight:800;font-size:1.1rem}
+.card .offer{font-size:.95rem}
+.card .addr{font-size:.85rem;opacity:.7}
+.card .addr a{color:inherit}
+.card.done{background:rgba(43,29,14,.06)}
+.card.done .nr{color:var(--done)}
+.card.done .name{text-decoration:line-through;text-decoration-thickness:2px}
+.card .when{font-size:.8rem;font-weight:700;color:var(--done)}
+.empty{opacity:.7}

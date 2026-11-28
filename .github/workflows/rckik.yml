@@ -1,0 +1,73 @@
+# Oznacza lokale z pawkoyapko.com/rckik jako odebrane.
+# Actions → „RCKiK – odebrane” → Run workflow → wpisz numer(y) z ulotki.
+# Działa też z aplikacji GitHub na telefonie.
+name: RCKiK – odebrane
+
+on:
+  workflow_dispatch:
+    inputs:
+      numery:
+        description: "Numer(y) lokalu z ulotki, np. 7 albo 7, 12"
+        required: true
+        type: string
+      akcja:
+        description: "Co zrobić"
+        type: choice
+        options: [odebrane, cofnij]
+        default: odebrane
+      data:
+        description: "Data odbioru RRRR-MM-DD (puste = dziś)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: rckik
+  cancel-in-progress: false
+
+jobs:
+  mark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Pola formularza idą przez zmienne środowiskowe, nie wklejane w polecenie,
+      # więc nic, co ktoś wpisze, nie wykona się jako komenda.
+      - name: Zaktualizuj rckik/odebrane.json
+        env:
+          AKCJA: ${{ inputs.akcja }}
+          NUMERY: ${{ inputs.numery }}
+          DATA: ${{ inputs.data }}
+        run: |
+          if [ -n "$DATA" ]; then
+            python3 tools/rckik_odbierz.py "$AKCJA" "$NUMERY" --data "$DATA" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            python3 tools/rckik_odbierz.py "$AKCJA" "$NUMERY" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit i push
+        id: commit
+        env:
+          AKCJA: ${{ inputs.akcja }}
+          NUMERY: ${{ inputs.numery }}
+        run: |
+          git add rckik/odebrane.json
+          if git diff --cached --quiet; then
+            echo "Bez zmian."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "RCKiK: $AKCJA $NUMERY"
+          git pull --rebase
+          git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Przebuduj GitHub Pages
+        if: steps.commit.outputs.pushed == '1'
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Nie udało się poprosić o build Pages."
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oddaj krew, odwiedź gastro – pawkoyapko</title>
+<link rel="icon" href="/img/jablko.jpg">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/rckik/rckik.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko.jpg" alt="">pawkoyapko</a>
+  <nav class="nav"><a href="/music/">music</a><a href="/rckik/" aria-current="page">rckik</a></nav>
+</header>
+
+<main>
+  <section class="head">
+    <div>
+      <h1>oddaj krew,<br>odwiedź gastro.</h1>
+      <p class="sub">Lokale z kuponu RCKiK Kraków, edycja 2026. Kupon ważny do końca roku, jedna wizyta = jeden kupon.</p>
+    </div>
+    <div class="score">
+      <div class="score-num"><b id="done">0</b>/<span id="total">0</span></div>
+      <div class="score-label">odebrane</div>
+      <div class="progress"><i id="progress"></i></div>
+    </div>
+  </section>
+
+  <div id="map" class="map" role="region" aria-label="Mapa lokali"></div>
+  <p class="status" id="status" hidden></p>
+
+  <div class="filters" role="tablist" aria-label="Filtr">
+    <button role="tab" data-f="todo" aria-selected="true">do odebrania</button>
+    <button role="tab" data-f="done" aria-selected="false">odebrane</button>
+    <button role="tab" data-f="all" aria-selected="false">wszystkie</button>
+  </div>
+  <ol class="list" id="list"></ol>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/rckik/rckik.js"></script>
+</body>
+</html>
