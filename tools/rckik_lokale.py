@@ -72,6 +72,67 @@ RECZNE = {
     "Nowy Kleparz": [50.074894, 19.936286],        # targowisko; lokal przy ul. Długiej
 }
 
+# Godziny otwarcia w formacie OpenStreetMap (czyta je rckik/godziny.js).
+# Źródło: Google (panel firmy), stan na 2026-11-28. Klucz: (nr, adres). Brak wpisu = brak danych.
+GODZINY = {
+    (1, "Podgórska 34"): "Mo-We 12:00-24:00; Th 12:00-01:00; Fr-Sa 12:00-02:00; Su 12:00-22:00",
+    (2, "plac Bawół 4"): "Mo-Fr 07:30-16:30; Sa-Su 08:00-16:30",
+    (2, "Legionów Piłsudskiego 17"): "Mo-Fr 07:30-16:30; Sa-Su 08:00-16:30",  # wg Instagrama Poranków
+    (3, "Królowej Jadwigi 219"): "Mo-Fr 08:00-19:00; Sa-Su 09:00-19:00",
+    (4, "Dietla 1"): "Mo-Th 16:00-24:00; Fr 16:00-02:00; Sa 12:00-02:00; Su 12:00-24:00",
+    (5, "Stolarska 13"): "Mo-Tu 17:00-24:00; We-Th 17:00-01:00; Fr-Sa 15:00-03:00; Su 15:00-24:00",
+    (6, "Stary Kleparz"): "Mo 09:00-18:00; Tu 08:00-16:00; We 09:00-18:00; Th 08:00-18:00; Fr 09:00-18:00; Sa 08:30-18:00; Su 10:00-18:00",  # sobota: Google podaje 00:30, pewnie literówka
+    (7, "Mostowa 6"): "Mo-Su 13:00-22:00",
+    (8, "Straszewskiego 28"): "Mo-Su 08:00-21:45",
+    (9, "Dąbrowskiego 5"): "Mo-Sa 12:00-22:00; Su 12:00-21:00",
+    (10, "Kalwaryjska 66"): "Mo-Tu 14:00-21:00; We-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00",
+    (11, "Zarzecze 2"): "Mo-Th 12:00-21:30; Fr 12:00-22:00; Sa 13:00-22:00; Su 13:00-21:00",
+    (12, "Jana Pietrusińskiego 2"): "Mo-Su 12:00-20:00",
+    (13, "Konfederacka 4"): "Mo-We 12:00-20:00; Th-Sa 12:00-21:00; Su 12:00-20:00",
+    (14, "Podgórska 34"): "Mo off; Tu-Th 11:00-20:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-20:00",
+    (15, "Rajska 8"): "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00",
+    (16, "Rynek Główny 27"): "Mo-Th 12:00-24:00; Fr-Sa 12:00-01:00; Su 12:00-24:00",
+    (16, "Rynek Kleparski 20"): "Mo-Fr 10:00-17:00; Sa 09:00-17:00; Su off",
+    (17, "Orzechowa 4B"): "Mo-Tu off; We-Fr 08:00-17:00; Sa 08:00-16:00; Su 10:00-16:00",
+    (18, "Lwowska 1"): "Mo-Su 11:00-22:00",
+    (18, "Zwierzyniecka 12"): "Mo-Su 11:00-22:00",
+    (18, "Chmieleniec 2B"): "Mo-Su 11:00-22:00",
+    (18, "Galicyjska 1"): "Mo-Su 11:00-22:00",
+    (19, "Marii Konopnickiej 28"): "Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 10:00-24:00",
+    (20, "Monte Cassino 18"): "Mo-Fr 08:00-18:00; Sa-Su 09:00-18:00",
+    (21, "Wyłom 22"): "Mo-Su 09:00-18:00",
+    (22, "Focha 27"): "Mo off; Tu-Th 09:00-21:30; Fr-Sa 09:00-22:00; Su 09:00-21:30",  # godziny TAO Garden
+    (23, "Dolnych Młynów 5"): "Mo-Su 10:00-21:00",
+    (23, "Kalwaryjska 96"): "Mo-Fr 12:00-21:00; Sa-Su 10:00-21:00",
+    (24, "Kalwaryjska 96"): "Mo-Fr 07:30-19:00; Sa-Su 09:00-19:00",
+    (24, "plac Wolnica 12A"): "Mo-Su 08:00-19:00",
+    (24, "Łobzowska 52"): "Mo-Sa 08:00-20:00; Su 09:00-20:00",
+    (25, "Berka Joselewicza 18"): "Mo 17:00-22:00; Tu off; We-Fr 17:00-22:00; Sa 13:00-22:00; Su 13:00-21:00",
+    (26, "Rakowicka 17"): "Mo-Su 07:00-18:30",
+    (27, "Romanowicza 4"): "Mo-Su 07:00-19:00",
+    (28, "Radzikowskiego 3"): "Mo-Sa 12:00-22:00; Su 12:00-21:00",
+    (29, "Urzędnicza 47"): "Mo-Fr 09:00-19:00; Sa-Su 10:00-19:00",
+    (30, "Węgierska 12"): "Mo off; Tu 14:00-19:00; We-Su 11:00-18:00",
+    (31, "Konfederacka 27"): "Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00",
+    (33, "Stradomska 15"): "Mo-Th 09:00-19:00; Fr-Sa 09:00-21:00; Su 09:00-19:00",
+    (34, "Czysta 8"): "Mo-Fr 11:00-20:00; Sa-Su 10:00-20:00",
+    (35, "Ojcowska 27"): "Mo off; Tu-Fr 07:00-17:00; Sa 07:00-12:00; Su off",
+    (36, "Podgórska 34"): "Mo-Sa 10:00-21:00; Su off",
+    (37, "Rynek Podgórski 11"): "Mo-Th 16:00-22:00; Fr 16:00-23:00; Sa 13:00-23:00; Su 13:00-21:00",
+    (38, "Miodowa 19"): "Mo-Tu 12:00-22:00; We-Sa 12:00-23:00; Su 12:00-22:00",
+    (39, "Szpitalna 9"): "Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 12:00-22:00",
+    (40, "Dajwór 3"): "Mo 08:00-16:00; Tu-We 08:00-14:00; Th 08:00-16:00; Fr-Su 08:00-17:00",
+    (41, "Juliusza Lea 17B"): "Mo-Th 11:00-20:00; Fr-Sa 11:00-21:00; Su 11:00-20:00",
+    (42, "Mikołaja Kopernika 17A"): "Mo off; Tu-We 10:00-22:00; Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 10:00-22:00",
+    (43, "Nowy Kleparz"): "Mo-Fr 12:00-18:00; Sa-Su off",
+}
+
+# Ostrzeżenia pokazywane przy lokalu
+UWAGI = {
+    22: "Boogie Bistro zostało zamknięte (sierpień 2026); pod adresem działa teraz TAO Garden. Kupon może nie obowiązywać.",
+    32: "Brak godzin w Google: lodziarnia może być zamknięta poza sezonem.",
+}
+
 
 def norm(s):
     return unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower().strip()
@@ -117,8 +178,12 @@ def main():
             ll = znane[adres]
             if ll is None:
                 brak.append(f"{nr}. {nazwa} – {adres}")
-            lista.append({"adres": adres, "lat": ll[0] if ll else None, "lon": ll[1] if ll else None})
-        wynik.append({"nr": nr, "nazwa": nazwa, "oferta": oferta, "adresy": lista})
+            lista.append({"adres": adres, "lat": ll[0] if ll else None, "lon": ll[1] if ll else None,
+                          "godziny": GODZINY.get((nr, adres))})
+        wpis = {"nr": nr, "nazwa": nazwa, "oferta": oferta, "adresy": lista}
+        if nr in UWAGI:
+            wpis["uwaga"] = UWAGI[nr]
+        wynik.append(wpis)
 
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(wynik, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

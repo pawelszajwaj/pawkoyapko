@@ -21,7 +21,7 @@
   <section class="head">
     <div>
       <h1>oddaj krew,<br>odwiedź gastro.</h1>
-      <p class="sub">Lokale z kuponu RCKiK Kraków, edycja 2026. Kupon ważny do końca roku, jedna wizyta = jeden kupon.</p>
+      <p class="sub">Lokale z kuponu RCKiK Kraków, edycja 2026. Kupon ważny do końca roku, jedna wizyta = jeden kupon. Godziny otwarcia z Google (stan na 28.11.2026), mogą się zmienić.</p>
     </div>
     <div class="score">
       <div class="score-num"><b id="done">0</b>/<span id="total">0</span></div>
@@ -35,6 +35,7 @@
 
   <div class="filters" role="tablist" aria-label="Filtr">
     <button role="tab" data-f="todo" aria-selected="true">do odebrania</button>
+    <button role="tab" data-f="open" aria-selected="false">otwarte teraz (<span id="open-count">0</span>)</button>
     <button role="tab" data-f="done" aria-selected="false">odebrane</button>
     <button role="tab" data-f="all" aria-selected="false">wszystkie</button>
   </div>
@@ -43,6 +44,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/rckik/godziny.js"></script>
 <script src="/rckik/rckik.js"></script>
 </body>
 </html>

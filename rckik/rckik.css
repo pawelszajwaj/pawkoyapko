@@ -23,6 +23,7 @@ h1{margin:0 0 .75rem;font-size:clamp(2.4rem,7vw,6rem);line-height:.92;letter-spa
   transform:translate(-50%,-50%);white-space:nowrap;transition:transform .15s}
 .pin:hover{transform:translate(-50%,-50%) scale(1.15)}
 .pin.done{background:var(--done);opacity:.85}
+.pin.closed{background:#e8a0a0;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2)}
 .pin s{opacity:.8}
 .leaflet-div-icon{background:none;border:none}
 .leaflet-popup-content{font:14px/1.45 system-ui,sans-serif;margin:12px 14px}
@@ -36,16 +37,35 @@ h1{margin:0 0 .75rem;font-size:clamp(2.4rem,7vw,6rem);line-height:.92;letter-spa
 .filters button[aria-selected="true"]{background:var(--ink);color:#ffe066}
 
 .list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
-.card{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;padding:1rem 1.1rem;border-radius:16px;background:rgba(255,241,168,.75);
+.card{display:grid;grid-template-columns:auto 1fr;align-content:start;gap:.25rem 1rem;padding:1rem 1.1rem;border-radius:16px;background:rgba(255,241,168,.75);
   cursor:pointer;transition:transform .15s,box-shadow .15s;border:2px solid transparent}
 .card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(80,50,0,.15);outline:none;border-color:var(--ink)}
-.card .nr{grid-row:span 3;font-size:1.6rem;font-weight:900;color:var(--red);min-width:2.2ch;text-align:right;line-height:1.2}
+.card .nr{grid-row:span 6;font-size:1.6rem;font-weight:900;color:var(--red);min-width:2.2ch;text-align:right;line-height:1.2}
 .card .name{font-weight:800;font-size:1.1rem}
 .card .offer{font-size:.95rem}
-.card .addr{font-size:.85rem;opacity:.7}
-.card .addr a{color:inherit}
+.card .addrs{display:flex;flex-direction:column;gap:.3rem;margin-top:.2rem}
+.card .addr{font-size:.85rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.card .addr a{color:inherit;opacity:.75}
 .card.done{background:rgba(43,29,14,.06)}
 .card.done .nr{color:var(--done)}
 .card.done .name{text-decoration:line-through;text-decoration-thickness:2px}
-.card .when{font-size:.8rem;font-weight:700;color:var(--done)}
+.card .when{font-size:.75rem;font-weight:700;color:var(--done);margin-left:.5rem;text-decoration:none;display:inline-block}
+.card .warn,.pop .warn{font-size:.82rem;font-weight:600;color:#9a3412;background:#ffedd5;border-radius:8px;padding:.3rem .5rem;margin:.25rem 0}
+.card > :not(.nr){grid-column:2}
+
+/* plakietki godzin */
+.badge{display:inline-block;font-size:.75rem;font-weight:800;padding:.12rem .55rem;border-radius:99px;white-space:nowrap}
+.badge.open{background:#c9f2d0;color:#14532d}
+.badge.soon{background:#fde68a;color:#78350f}
+.badge.closed{background:rgba(43,29,14,.1);color:rgba(43,29,14,.75)}
+.badge.unknown{background:transparent;color:rgba(43,29,14,.5);border:1px dashed rgba(43,29,14,.3)}
+.hours{margin-top:.35rem;font-size:.85rem}
+.hours summary{cursor:pointer;font-weight:700;opacity:.75;width:fit-content}
+.hours-addr{font-weight:700;margin:.5rem 0 .1rem;font-size:.8rem;opacity:.7}
+.week{border-collapse:collapse;margin-top:.3rem;font-size:.82rem}
+.week th{text-align:left;font-weight:600;padding:.1rem .8rem .1rem 0;opacity:.7}
+.week td{padding:.1rem 0}
+.week tr.today th,.week tr.today td{font-weight:900;opacity:1}
+.pop .week{font-size:12px;margin:.3rem 0}
+.pop-hours{margin:.3rem 0 0}
 .empty{opacity:.7}
