@@ -21,7 +21,8 @@
   <section class="hero" id="hero">
     <div class="hero-text">
       <h1>music.</h1>
-      <p>Zaloguj się Spotify i zobacz, czego słuchasz najczęściej. Nic nie jest zapisywane: dane zostają w Twojej przeglądarce i znikają po zamknięciu karty.</p>
+      <p id="intro-owner" hidden>Niżej: czego słucham ja. Chcesz zobaczyć swoje? Zaloguj się Spotify. Nic nie jest zapisywane: dane zostają w Twojej przeglądarce i znikają po zamknięciu karty.</p>
+      <p id="intro-guest">Zaloguj się Spotify i zobacz, czego słuchasz najczęściej. Nic nie jest zapisywane: dane zostają w Twojej przeglądarce i znikają po zamknięciu karty.</p>
       <button class="btn" id="login">Zaloguj przez Spotify</button>
     </div>
     <div class="vinyl" aria-hidden="true">
@@ -30,14 +31,15 @@
     </div>
   </section>
 
-  <!-- po zalogowaniu -->
+  <!-- statystyki: moje (z music/me.json) albo zalogowanego gościa (prosto ze Spotify) -->
   <section class="me" id="me" hidden>
     <div class="me-head">
       <div>
         <h1 id="hello">cześć.</h1>
         <p class="now" id="now" hidden></p>
+        <p class="updated" id="updated" hidden></p>
       </div>
-      <button class="btn btn-ghost" id="logout">Wyloguj</button>
+      <button class="btn btn-ghost" id="logout" hidden>Wyloguj</button>
     </div>
 
     <div class="tabs" role="tablist" aria-label="Okres">

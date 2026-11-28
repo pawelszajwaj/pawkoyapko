@@ -1,0 +1,53 @@
+# Co ~30 minut pobiera moje dane ze Spotify do music/me.json i publikuje stronę.
+# Sekrety: Settings → Secrets and variables → Actions
+#   SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN
+name: Spotify – moje dane
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"   # nie o pełnej godzinie: wtedy GitHub ma największe kolejki
+  workflow_dispatch:           # przycisk "Run workflow" w zakładce Actions
+
+permissions:
+  contents: write   # commit music/me.json
+  pages: write      # ręczne odpalenie przebudowy GitHub Pages
+
+concurrency:
+  group: spotify
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pobierz dane ze Spotify
+        run: python3 tools/spotify_fetch.py
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+
+      - name: Commit, jeśli coś się zmieniło
+        id: commit
+        run: |
+          git add music/me.json
+          if git diff --cached --quiet; then
+            echo "Bez zmian, nic nie commituję."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Spotify: aktualizacja music/me.json"
+          git pull --rebase   # gdyby w międzyczasie ktoś wypchnął coś na main
+          git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+
+      # Push zrobiony tokenem GITHUB_TOKEN może nie uruchomić budowania Pages,
+      # więc prosimy o nie wprost.
+      - name: Przebuduj GitHub Pages
+        if: steps.commit.outputs.pushed == '1'
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Nie udało się poprosić o build Pages (strona zaktualizuje się przy następnym pushu)."
+        env:
+          GH_TOKEN: ${{ github.token }}

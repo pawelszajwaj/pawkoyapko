@@ -82,44 +82,91 @@ async function api(path){
 
 function logout(){
   ['access_token', 'refresh_token', 'expires_at'].forEach(k => store.removeItem(k));
-  $('me').hidden = true; $('hero').hidden = false;
+  showOwner();
 }
 
 // ---------- widok ----------
-const smallest = (imgs, min = 64) => (imgs || []).slice().reverse().find(i => (i.width || 0) >= min)?.url || imgs?.[0]?.url || '/img/jablko.jpg';
+// Dwa tryby: 'owner' = moje dane z /music/me.json (aktualizuje je GitHub Action),
+//            'me'    = dane zalogowanego gościa, prosto z API Spotify.
+let mode = null, owner = null;
 
-async function loadTop(range){
-  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.range === range));
-  const [tracks, artists] = await Promise.all([
-    api(`/me/top/tracks?limit=10&time_range=${range}`),
-    api(`/me/top/artists?limit=9&time_range=${range}`),
-  ]);
-  $('tracks').innerHTML = tracks.items.length ? tracks.items.map(t => `
-    <li><img src="${esc(smallest(t.album.images))}" alt="" loading="lazy">
-      <a href="${esc(t.external_urls.spotify)}" target="_blank" rel="noopener">
+const smallest = (imgs, min = 64) => (imgs || []).slice().reverse().find(i => (i.width || 0) >= min)?.url || imgs?.[0]?.url;
+// Ten sam kształt, który zapisuje tools/spotify_fetch.py
+const normTrack = t => ({name:t.name, artists:t.artists.map(a => a.name).join(', '), image:smallest(t.album?.images), url:t.external_urls.spotify});
+const normArtist = a => ({name:a.name, image:smallest(a.images, 160), url:a.external_urls.spotify});
+
+function renderLists(tracks, artists){
+  $('tracks').innerHTML = tracks.length ? tracks.map(t => `
+    <li><img src="${esc(t.image || '/img/jablko.jpg')}" alt="" loading="lazy">
+      <a href="${esc(t.url)}" target="_blank" rel="noopener">
         <span class="title">${esc(t.name)}</span>
-        <span class="sub">${esc(t.artists.map(a => a.name).join(', '))}</span>
+        <span class="sub">${esc(t.artists)}</span>
       </a></li>`).join('') : '<li class="empty">Za mało słuchania w tym okresie.</li>';
-  $('artists').innerHTML = artists.items.length ? artists.items.map(a => `
-    <li><a href="${esc(a.external_urls.spotify)}" target="_blank" rel="noopener">
-      <img src="${esc(smallest(a.images, 160))}" alt="" loading="lazy">
+  $('artists').innerHTML = artists.length ? artists.map(a => `
+    <li><a href="${esc(a.url)}" target="_blank" rel="noopener">
+      <img src="${esc(a.image || '/img/jablko.jpg')}" alt="" loading="lazy">
       <span class="name">${esc(a.name)}</span></a></li>`).join('') : '<li class="empty">Brak danych.</li>';
 }
 
-async function loadNow(){
-  const now = await api('/me/player/currently-playing').catch(() => null);
-  const item = now?.is_playing && now.item;
-  $('now').hidden = !item;
-  if (item) $('now').innerHTML = `<span class="eq"><i></i><i></i><i></i></span>
-    <img src="${esc(smallest(item.album?.images))}" alt="">
-    <span>teraz: <b>${esc(item.name)}</b> — ${esc((item.artists || []).map(a => a.name).join(', '))}</span>`;
+async function selectRange(range){
+  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.range === range));
+  if (mode === 'me') {
+    const [t, a] = await Promise.all([
+      api(`/me/top/tracks?limit=10&time_range=${range}`),
+      api(`/me/top/artists?limit=9&time_range=${range}`),
+    ]);
+    renderLists(t.items.map(normTrack), a.items.map(normArtist));
+  } else {
+    const top = owner.top[range] || {tracks:[], artists:[]};
+    renderLists(top.tracks, top.artists);
+  }
+}
+
+function nowLine(t, label, live){
+  $('now').hidden = !t;
+  if (t) $('now').innerHTML = `${live ? '<span class="eq"><i></i><i></i><i></i></span>' : ''}
+    <img src="${esc(t.image || '/img/jablko.jpg')}" alt="">
+    <span>${label}: <b>${esc(t.name)}</b> — ${esc(t.artists)}</span>`;
+}
+
+const ago = iso => {
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (min < 1) return 'przed chwilą';
+  if (min < 60) return `${min} min temu`;
+  if (min < 48 * 60) return `${Math.round(min / 60)} godz. temu`;
+  return new Date(iso).toLocaleDateString('pl-PL');
+};
+
+async function loadOwner(){
+  try {
+    const r = await fetch('/music/me.json', {cache:'no-cache'});
+    return r.ok ? await r.json() : null;
+  } catch { return null; }
+}
+
+function showOwner(){
+  mode = 'owner';
+  $('hero').hidden = false;
+  $('logout').hidden = true;
+  $('intro-owner').hidden = !owner;
+  $('intro-guest').hidden = !!owner;
+  if (!owner) { $('me').hidden = true; return; }
+  $('me').hidden = false;
+  $('hello').textContent = 'czego słucham.';
+  nowLine(owner.recent?.[0], 'ostatnio grało', false);
+  $('updated').hidden = false;
+  $('updated').textContent = 'aktualizacja: ' + ago(owner.updated_at);
+  selectRange('short_term');
 }
 
 async function showMe(){
   const me = await api('/me');
+  mode = 'me';
   $('hello').textContent = `cześć, ${me.display_name || me.id}.`;
-  $('hero').hidden = true; $('me').hidden = false;
-  await Promise.all([loadTop('short_term'), loadNow()]);
+  $('hero').hidden = true; $('me').hidden = false; $('logout').hidden = false; $('updated').hidden = true;
+  const [, now] = await Promise.all([selectRange('short_term'), api('/me/player/currently-playing').catch(() => null)]);
+  nowLine(now?.is_playing && now.item ? normTrack(now.item) : null, 'teraz', true);
+  scrollTo(0, 0);
 }
 
 // ---------- start ----------
@@ -127,15 +174,17 @@ $('login').addEventListener('click', login);
 $('logout').addEventListener('click', logout);
 document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('button[data-range]');
-  if (b) loadTop(b.dataset.range).catch(err => showMsg(err.message));
+  if (b) selectRange(b.dataset.range).catch(err => showMsg(err.message));
 });
 
 (async () => {
+  owner = await loadOwner();
   try {
     await handleRedirect();
-    if (store.getItem('access_token')) await showMe();
+    if (store.getItem('access_token')) { await showMe(); return; }
   } catch (err) {
-    logout();
+    ['access_token', 'refresh_token', 'expires_at'].forEach(k => store.removeItem(k));
     showMsg(err.message);
   }
+  showOwner();
 })();
