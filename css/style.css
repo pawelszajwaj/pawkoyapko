@@ -1,0 +1,60 @@
+:root{
+  --ink:#2b1d0e;
+  --bar-h:64px;
+  --dur:1s;                              /* długość przejścia między scenami */
+  --ease:cubic-bezier(.65,0,.25,1);
+}
+*{box-sizing:border-box}
+html{scroll-snap-type:y mandatory}
+html,body{margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#ffe066}
+
+/* ---------- pasek na górze ---------- */
+.bar{position:fixed;inset:0 0 auto 0;z-index:100;height:var(--bar-h);display:flex;align-items:center;
+  padding:0 clamp(1rem,4vw,3rem);background:rgba(255,236,150,.55);
+  backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid rgba(43,29,14,.08)}
+.logo{display:flex;align-items:center;gap:.6rem;color:inherit;text-decoration:none;font-weight:800;font-size:1.25rem;letter-spacing:-.02em}
+.logo img{width:30px;height:30px;object-fit:contain;mix-blend-mode:multiply}
+
+/* ---------- przystanki przewijania: każdy to jedna scena ---------- */
+.stop{height:100vh;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always}
+
+/* ---------- scena: jedna, nieruchoma, zmienia się w niej wszystko ---------- */
+.scene{position:fixed;inset:0;overflow:hidden;background:var(--bg,#ffe066);transition:background-color var(--dur) var(--ease)}
+
+/* jabłko = 3 warstwy, każda robi jedną rzecz:
+   .a-pos przesuwa i skaluje, .a-spin obraca, img podskakuje */
+.a-pos{position:absolute;left:50%;top:50%;width:min(36vw,460px);
+  transform:translate(-50%,-50%) translate(var(--x,22vw),var(--y,0)) scale(var(--s,1));
+  transition:transform var(--dur) var(--ease);
+  mix-blend-mode:multiply}
+.a-spin{transform:rotate(var(--r,0deg));transition:transform var(--dur) var(--ease)}
+.a-spin img{display:block;width:100%;height:auto}
+.a-spin img.hop{animation:hop var(--dur) var(--ease)}
+@keyframes hop{50%{translate:0 -9vh}}
+
+/* teksty scen */
+.tpos{position:absolute;top:50%;translate:0 -50%;width:42vw}
+.tpos.tl{left:6vw}
+.tpos.tr{right:6vw}
+.tpos.tb{left:50%;top:auto;bottom:10vh;translate:-50% 0;width:auto;text-align:center}
+.t{opacity:0;transform:translateY(60px);pointer-events:none;
+  transition:opacity calc(var(--dur) * .5) ease,transform calc(var(--dur) * .7) var(--ease)}
+.t.past{transform:translateY(-60px)}
+.t.in{opacity:1;transform:none;pointer-events:auto;transition-delay:calc(var(--dur) * .35)}
+h1,h2{margin:0 0 1rem;font-size:clamp(2.8rem,7.5vw,7rem);line-height:.95;letter-spacing:-.04em;font-weight:900}
+.t p{font-size:clamp(1.05rem,1.6vw,1.35rem);line-height:1.5;margin:0}
+
+/* kropki po prawej: gdzie jesteś, klik = skok do sceny */
+.dots{position:fixed;right:clamp(.75rem,2vw,1.5rem);top:50%;translate:0 -50%;z-index:50;display:flex;flex-direction:column;gap:.7rem}
+.dots a{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);opacity:.45;transition:all .3s}
+.dots a.on{background:var(--ink);opacity:1;transform:scale(1.2)}
+
+@media (max-width:760px){
+  .a-pos{width:min(70vw,300px)}
+  .tpos,.tpos.tl,.tpos.tr,.tpos.tb{left:6vw;right:6vw;width:auto;top:auto;bottom:12vh;translate:none;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  :root{--dur:.01s}
+}

@@ -3,44 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pawkoyapko.com</title>
-<style>
-:root{color-scheme:dark}
-body{margin:0;font-family:system-ui,sans-serif;background:#12141a;color:#e8e8ee;display:flex;justify-content:center;padding:2rem}
-main{max-width:640px;width:100%}
-h1{margin-bottom:.2rem}
-p.sub{color:#9aa0b4;margin-top:0}
-.card{background:#1c1f29;border:1px solid #2c3040;border-radius:12px;padding:1.2rem;margin-top:1.2rem}
-input[type=file]{margin:.6rem 0}
-pre{background:#0d0f14;padding:.8rem;border-radius:8px;overflow:auto;font-size:.85rem}
-footer{margin-top:2rem;color:#6b7186;font-size:.85rem}
-</style>
+<title>pawkoyapko</title>
+<link rel="icon" href="img/jablko.jpg">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<main>
-<h1>pawkoyapko.com</h1>
-<p class="sub">Strona w budowie. Wkrótce: statystyki z savów Elden Ring Nightreign.</p>
 
-<div class="card">
-<h2>Wgraj save (wersja testowa)</h2>
-<p>Plik <code>NR0000.sl2</code> jest czytany tylko w Twojej przeglądarce i nie jest nigdzie wysyłany.</p>
-<input type="file" id="file" accept=".sl2">
-<pre id="out">Nie wybrano pliku.</pre>
+<header class="bar">
+  <a class="logo" href="index.html"><img src="img/jablko.jpg" alt="">pawkoyapko</a>
+</header>
+
+<div class="scene" aria-live="polite">
+  <div class="a-pos"><div class="a-spin"><img src="img/jablko.jpg" alt="Czerwone jabłko z listkiem"></div></div>
 </div>
 
-<footer>&copy; <span id="y"></span> pawkoyapko.com</footer>
-</main>
-<script>
-document.getElementById('y').textContent = new Date().getFullYear();
-document.getElementById('file').addEventListener('change', async (e) => {
-  const f = e.target.files[0];
-  const out = document.getElementById('out');
-  if (!f) { out.textContent = 'Nie wybrano pliku.'; return; }
-  const buf = new Uint8Array(await f.arrayBuffer());
-  const head = Array.from(buf.slice(0, 16)).map(b => b.toString(16).padStart(2, '0')).join(' ');
-  out.textContent = 'Nazwa: ' + f.name + '\nRozmiar: ' + f.size + ' B\nPierwsze 16 bajtów: ' + head +
-    '\n\nTu w przyszłości pojawi się parser i statystyki.';
-});
-</script>
+<main></main>
+<nav class="dots" aria-label="Sceny"></nav>
+
+<script src="js/scena.js"></script>
 </body>
 </html>

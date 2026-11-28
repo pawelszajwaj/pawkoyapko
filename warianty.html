@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pawkoyapko – warianty</title>
+<link rel="icon" href="img/jablko.jpg">
+<style>
+:root{--ink:#2b1d0e;--bar-h:64px}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#ffe066}
+
+/* ---------- pasek na górze ---------- */
+.bar{position:fixed;inset:0 0 auto 0;z-index:100;height:var(--bar-h);display:flex;align-items:center;
+  padding:0 clamp(1rem,4vw,3rem);background:rgba(255,236,150,.6);
+  backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid rgba(43,29,14,.08)}
+.logo{display:flex;align-items:center;gap:.6rem;color:inherit;text-decoration:none;font-weight:800;font-size:1.25rem;letter-spacing:-.02em}
+.logo img{width:30px;height:30px;object-fit:contain;mix-blend-mode:multiply}
+
+/* ---------- przełącznik wariantów ---------- */
+.picker{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:200;display:flex;align-items:center;gap:.25rem;
+  padding:.35rem .5rem;border-radius:999px;background:rgba(43,29,14,.88);color:#ffe066;font-size:.9rem;
+  box-shadow:0 8px 30px rgba(0,0,0,.25);white-space:nowrap}
+.picker a{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;color:inherit;text-decoration:none;font-weight:700}
+.picker a:hover{background:rgba(255,224,102,.15)}
+.picker a.on{background:#ffe066;color:var(--ink)}
+.picker .name{padding:0 .7rem 0 .5rem;font-weight:600;min-width:10ch}
+
+/* ---------- wspólna sekcja: pełna szerokość ---------- */
+.sec{position:relative;width:100%;height:100vh;height:100dvh;overflow:hidden;background:var(--bg);
+  display:grid;grid-template-columns:1fr 1fr;align-items:center;
+  padding:var(--bar-h) clamp(1.5rem,6vw,6rem) 0}
+.sec.left .apple{order:-1}
+.sec.big{grid-template-columns:1fr;justify-items:center;text-align:center;align-content:center;gap:1rem}
+.sec.big .apple{order:-1}
+.sec.big .apple img{width:min(48vh,60vw)}
+h2{margin:0 0 1rem;font-size:clamp(2.8rem,7.5vw,7rem);line-height:.95;letter-spacing:-.04em;font-weight:900}
+.text p,.t p{font-size:clamp(1.05rem,1.6vw,1.35rem);line-height:1.5;margin:0}
+/* multiply na wrapperze: gdy wrapper jest przesuwany (transform), robi własną warstwę
+   i obrazek w środku nie widziałby już żółtego tła sekcji */
+.apple{display:flex;justify-content:center;mix-blend-mode:multiply}
+.apple img{width:min(100%,460px);height:auto}
+@media (max-width:760px){
+  .sec{grid-template-columns:1fr;align-content:center;text-align:center;gap:1rem}
+  .sec .apple{order:-1}
+  .apple img{width:min(70vw,300px)}
+}
+
+/* tryb "stos": wszystkie sekcje leżą w tym samym miejscu */
+body.stack .sec{position:fixed;inset:0}
+
+/* v1, v6: sekcje przyklejają się i nachodzą na siebie */
+body.sticky .sec{position:sticky;top:0}
+body.v1 .sec::after{content:"";position:absolute;inset:0;background:#3a2600;opacity:var(--shade,0);pointer-events:none}
+body.v1 .sec+.sec{box-shadow:0 -20px 50px rgba(80,50,0,.25)}
+body.v6 .sec{overflow:visible}
+body.v6 .sec:not(:first-child)::before{content:"";position:absolute;left:0;right:0;top:-79px;height:80px;background:var(--bg);
+  -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='80'><path d='M0 50 Q150 0 300 50 T600 50 V80 H0Z'/></svg>") repeat-x;
+  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='80'><path d='M0 50 Q150 0 300 50 T600 50 V80 H0Z'/></svg>") repeat-x;
+  -webkit-mask-size:600px 80px;mask-size:600px 80px;
+  -webkit-mask-position:var(--wx,0) 0;mask-position:var(--wx,0) 0}
+
+/* v3, v8: jedna scena, elementy w niej się zmieniają */
+.scene{position:fixed;inset:0;overflow:hidden;background:#ffe066}
+.scene img{position:absolute;left:50%;top:50%;width:min(36vw,460px);mix-blend-mode:multiply;will-change:transform}
+.tpos{position:absolute;top:50%;translate:0 -50%;width:42vw}
+.tpos.tl{left:6vw}.tpos.tr{right:6vw}
+.tpos.tb{left:50%;top:auto;bottom:9vh;translate:-50% 0;width:auto;text-align:center}
+.t{will-change:transform,opacity}
+.v8 h2{overflow:hidden;padding-bottom:.08em}
+.w{display:inline-block;white-space:nowrap}
+.ch{display:inline-block;will-change:transform}
+@media (max-width:760px){
+  .scene img{width:min(70vw,300px)}
+  .tpos,.tpos.tl,.tpos.tr,.tpos.tb{left:6vw;right:6vw;width:auto;top:auto;bottom:12vh;translate:none;text-align:center}
+}
+
+/* v5: zwykłe przewijanie, kolory płynnie przechodzą */
+body.v5 .sec{height:130vh}
+
+/* v10: przyciąganie do sekcji + animacje wejścia */
+html.v10{scroll-snap-type:y mandatory}
+body.v10 .sec{scroll-snap-align:start}
+body.v10 h2,body.v10 .text p{opacity:0;transform:translateY(50px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+body.v10 .text p{transition-delay:.15s}
+body.v10 .apple img{opacity:0;transform:scale(.6) rotate(-25deg);transition:opacity .8s ease .1s,transform 1s cubic-bezier(.2,1.4,.3,1) .1s}
+body.v10 .sec.in h2,body.v10 .sec.in .text p{opacity:1;transform:none}
+body.v10 .sec.in .apple img{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="index.html"><img src="img/jablko.jpg" alt="">pawkoyapko</a>
+</header>
+
+<main></main>
+
+<nav class="picker" aria-label="Warianty"></nav>
+
+<script>
+const S = [
+  {h:'jabłko.',          p:'czerwone, trochę żółte, z listkiem.', side:'right', bg:'#ffe066'},
+  {h:'wciąż jabłko.',    p:'przewiń dalej.',                      side:'right', bg:'#ffd23f'},
+  {h:'jabłko po lewej.', p:'dla odmiany.',                        side:'left',  bg:'#ffbf1f'},
+  {h:'to tyle.',         p:'jabłko się kończy.',                  side:'big',   bg:'#fff1a8'},
+];
+const N = S.length;
+const IMG = 'img/jablko.jpg';
+const main = document.querySelector('main');
+
+// ---------- narzędzia ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = x => x * x * (3 - 2 * x);
+const lerp = (a, b, t) => a + (b - a) * t;
+const rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, n >> 8 & 255, n & 255]; };
+const mix = (a, b, t) => { const A = rgb(a), B = rgb(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], t))).join(',')})`; };
+const narrow = () => innerWidth < 760;
+
+// Pozycja w trybie "stos": który panel (i0) i jak daleko przejście do następnego (e: 0..1).
+function stackPos(hold = .2){
+  const t = Math.max(0, scrollY / innerHeight);
+  const i0 = Math.min(N - 1, Math.floor(t));
+  const e = i0 < N - 1 ? smooth(clamp((t - i0 - hold) / (1 - hold))) : 0;
+  return {i0, e, t};
+}
+
+let secs = [];
+function renderSections(){
+  main.innerHTML = S.map(s => `
+    <section class="sec ${s.side}" style="--bg:${s.bg}">
+      <div class="text"><h2>${s.h}</h2><p>${s.p}</p></div>
+      <div class="apple"><img src="${IMG}" alt=""></div>
+    </section>`).join('');
+  secs = [...main.querySelectorAll('.sec')];
+}
+const parts = s => [s.querySelector('.text'), s.querySelector('.apple')];
+const img = s => s.querySelector('.apple img');
+
+function stack(){
+  document.body.classList.add('stack');
+  const h = () => main.style.height = N * innerHeight + 'px';
+  h(); addEventListener('resize', h);
+}
+// w stosie widoczne są tylko dwa panele: obecny i następny
+function stackVis(i0){ secs.forEach((s, i) => { s.style.visibility = (i === i0 || i === i0 + 1) ? 'visible' : 'hidden'; s.style.zIndex = i; }); }
+
+// ---------- jedna scena (v3, v8) ----------
+const textPos = s => s.side === 'left' ? 'tr' : s.side === 'big' ? 'tb' : 'tl';
+function pose(s){
+  const n = narrow();
+  if (s.side === 'big')  return {x:0, y:n ? -14 : -9, s:1.3, r:0};
+  if (s.side === 'left') return {x:n ? 0 : -22, y:n ? -14 : 0, s:1, r:-10};
+  return {x:n ? 0 : 22, y:n ? -14 : 0, s:1, r:0};
+}
+const appleT = (x, y, r, sc) => `translate(-50%,-50%) translate(${x}vw,${y}vh) rotate(${r}deg) scale(${sc})`;
+function scene(inner){
+  main.innerHTML = `<div class="scene">${inner}</div>`;
+  const h = () => main.style.height = N * innerHeight + 'px';
+  h(); addEventListener('resize', h);
+  return main.querySelector('.scene');
+}
+
+// ================= WARIANTY =================
+const V = {
+
+1: {name:'Przykrywanie', init(){ renderSections(); document.body.classList.add('sticky'); },
+  update(){
+    secs.forEach((s, i) => {
+      const nx = secs[i + 1];
+      const p = nx ? clamp(1 - nx.getBoundingClientRect().top / innerHeight) : 0;
+      parts(s).forEach(el => el.style.transform = `translateY(${-p * 25}vh) scale(${1 - p * .08})`);
+      s.style.setProperty('--shade', (p * .4).toFixed(3));
+    });
+  }},
+
+2: {name:'Koło z jabłka', init(){ renderSections(); stack(); },
+  update(){
+    const {i0, e} = stackPos(); stackVis(i0);
+    secs.forEach((s, i) => {
+      const at = S[i].side === 'left' ? '25% 55%' : S[i].side === 'big' ? '50% 45%' : '75% 55%';
+      s.style.clipPath = i <= i0 ? 'none' : `circle(${i === i0 + 1 ? e * 150 : 0}vmax at ${at})`;
+      img(s).style.transform = i === i0 ? `scale(${1 + e * .4}) rotate(${e * 25}deg)`
+                             : i === i0 + 1 ? `scale(${.6 + .4 * e}) rotate(${(1 - e) * -25}deg)` : '';
+    });
+  }},
+
+3: {name:'Jedna scena', init(){
+    const sc = scene(`<img class="one" src="${IMG}" alt="">` +
+      S.map(s => `<div class="tpos ${textPos(s)}"><div class="t"><h2>${s.h}</h2><p>${s.p}</p></div></div>`).join(''));
+    this.sc = sc; this.apple = sc.querySelector('.one'); this.ts = [...sc.querySelectorAll('.t')];
+  },
+  update(){
+    const {i0, e} = stackPos(.25);
+    const nx = Math.min(N - 1, i0 + 1);
+    this.sc.style.background = mix(S[i0].bg, S[nx].bg, e);
+    const a = pose(S[i0]), b = pose(S[nx]);
+    const hop = -Math.sin(e * Math.PI) * 10;
+    this.apple.style.transform = appleT(lerp(a.x, b.x, e), lerp(a.y, b.y, e) + hop, lerp(a.r, b.r, e) + e * 360, lerp(a.s, b.s, e));
+    this.ts.forEach((t, i) => {
+      let o = 0, y = 40;
+      if (i === i0) { o = 1 - clamp(e * 2); y = -e * 60; }
+      else if (i === nx && i !== i0) { o = clamp(e * 2 - 1); y = (1 - e) * 60; }
+      t.style.opacity = o; t.style.transform = `translateY(${y}px)`;
+    });
+  }},
+
+4: {name:'Kurtyna', init(){ renderSections(); stack(); },
+  update(){
+    const {i0, e} = stackPos(); stackVis(i0);
+    secs.forEach((s, i) => {
+      s.style.clipPath = i <= i0 ? 'none' : `inset(${i === i0 + 1 ? (1 - e) * 100 : 100}% 0 0 0)`;
+      const y = i === i0 ? -e * 15 : i === i0 + 1 ? (1 - e) * 20 : 0;
+      parts(s).forEach(el => el.style.transform = `translateY(${y}vh)`);
+    });
+  }},
+
+5: {name:'Płynne kolory', init(){
+    renderSections(); document.body.classList.add('v5');
+    secs.forEach((s, i) => {
+      const next = S[i + 1] ? S[i + 1].bg : S[i].bg;
+      s.style.background = `linear-gradient(to bottom, ${S[i].bg} 0%, ${S[i].bg} 55%, ${next} 100%)`;
+    });
+  },
+  update(){
+    const vh = innerHeight;
+    secs.forEach(s => {
+      const r = s.getBoundingClientRect();
+      if (r.bottom < -vh || r.top > 2 * vh) return;
+      const q = (r.top + r.height / 2 - vh / 2) / vh; // 0 = sekcja na środku ekranu
+      img(s).style.transform = `translateY(${q * 35}vh) rotate(${q * 30}deg)`;
+      const t = s.querySelector('.text');
+      t.style.transform = `translateY(${q * -15}vh)`;
+      t.style.opacity = clamp(1 - Math.abs(q) * 1.4);
+    });
+  }},
+
+6: {name:'Fala', init(){ renderSections(); document.body.classList.add('sticky'); },
+  update(){
+    secs.forEach((s, i) => {
+      const nx = secs[i + 1];
+      const p = nx ? clamp(1 - nx.getBoundingClientRect().top / innerHeight) : 0;
+      parts(s).forEach(el => el.style.transform = `translateY(${-p * 30}vh)`);
+      s.style.setProperty('--wx', (scrollY * .6 * (i % 2 ? -1 : 1)) + 'px');
+    });
+  }},
+
+7: {name:'W głąb jabłka', init(){ renderSections(); stack(); secs.forEach(s => img(s).style.transformOrigin = '50% 55%'); },
+  update(){
+    const {i0, e} = stackPos(); stackVis(i0);
+    secs.forEach((s, i) => {
+      const [t, ap] = parts(s), im = img(s);
+      if (i === i0) {
+        s.style.zIndex = 2;
+        im.style.transform = `scale(${1 + e * e * 16})`;
+        t.style.opacity = clamp(1 - e * 2.5); t.style.transform = `translateX(${-e * 10}vw)`;
+        s.style.opacity = 1 - smooth(clamp((e - .7) / .3));
+      } else if (i === i0 + 1) {
+        s.style.zIndex = 1; s.style.opacity = 1;
+        const k = smooth(clamp((e - .6) / .4));
+        t.style.opacity = k; t.style.transform = `translateY(${(1 - k) * 40}px)`;
+        im.style.transform = `scale(${.7 + .3 * k})`; ap.style.opacity = k;
+      } else {
+        s.style.opacity = 1; t.style.opacity = 1; t.style.transform = ''; ap.style.opacity = 1; im.style.transform = '';
+      }
+    });
+  }},
+
+8: {name:'Litery', init(){
+    document.body.classList.add('v8');
+    const sc = scene(S.map((s, i) => `<img class="sa" src="${IMG}" alt="">
+      <div class="tpos ${textPos(s)}"><div class="t"><h2>${s.h.split(' ').map(w => `<span class="w">${[...w].map(c => `<span class="ch">${c}</span>`).join('')}</span>`).join(' ')}</h2><p>${s.p}</p></div></div>`).join(''));
+    this.sc = sc; this.apples = [...sc.querySelectorAll('.sa')]; this.ts = [...sc.querySelectorAll('.t')];
+  },
+  update(){
+    const {i0, e} = stackPos(.25);
+    const nx = Math.min(N - 1, i0 + 1);
+    this.sc.style.background = mix(S[i0].bg, S[nx].bg, e);
+    const letters = (t, k, out) => {
+      const ch = [...t.querySelectorAll('.ch')], n = ch.length;
+      ch.forEach((c, j) => {
+        const l = smooth(clamp(k * 1.6 - j / n * .6));
+        c.style.transform = out ? `translateY(${-l * 110}%) rotate(${-l * 12}deg)` : `translateY(${(1 - l) * 110}%) rotate(${(1 - l) * 12}deg)`;
+      });
+      t.querySelector('p').style.opacity = out ? 1 - clamp(k * 2) : clamp(k * 2 - 1);
+    };
+    S.forEach((s, i) => {
+      const ap = this.apples[i], t = this.ts[i], p = pose(s), dir = s.side === 'left' ? -1 : 1;
+      if (i === i0) {
+        ap.style.visibility = t.style.visibility = 'visible';
+        ap.style.transform = appleT(p.x + dir * e * 25, p.y - e * 90, p.r + e * 120, p.s);
+        letters(t, e, true);
+      } else if (i === nx) {
+        ap.style.visibility = t.style.visibility = 'visible';
+        const k = 1 - e;
+        ap.style.transform = appleT(p.x - dir * k * 25, p.y + k * 90, p.r - k * 120, p.s);
+        letters(t, e, false);
+      } else {
+        ap.style.visibility = t.style.visibility = 'hidden';
+      }
+    });
+  }},
+
+9: {name:'Ukośne cięcie', init(){ renderSections(); stack(); },
+  update(){
+    const {i0, e} = stackPos(); stackVis(i0);
+    secs.forEach((s, i) => {
+      if (i <= i0) s.style.clipPath = 'none';
+      else {
+        const k = i === i0 + 1 ? e : 0;
+        s.style.clipPath = `polygon(0 ${130 - k * 130}%, 100% ${100 - k * 130}%, 100% 100%, 0 100%)`;
+      }
+      const x = i === i0 ? -e * 12 : i === i0 + 1 ? (1 - e) * 12 : 0;
+      parts(s).forEach(el => el.style.transform = `translateX(${x}vw)`);
+    });
+  }},
+
+10: {name:'Zatrzaskiwanie', init(){
+    renderSections(); document.body.classList.add('v10'); document.documentElement.classList.add('v10');
+    const io = new IntersectionObserver(es => es.forEach(en => en.target.classList.toggle('in', en.isIntersecting)), {threshold:.55});
+    secs.forEach(s => io.observe(s));
+  },
+  update(){}},
+};
+
+// ---------- start ----------
+const ids = Object.keys(V).map(Number);
+let cur = Number(new URLSearchParams(location.search).get('v'));
+if (!V[cur]) cur = 1;
+history.scrollRestoration = 'manual';
+scrollTo(0, 0);
+document.body.classList.add('v' + cur);
+
+const picker = document.querySelector('.picker');
+picker.innerHTML = ids.map(i => `<a href="?v=${i}" class="${i === cur ? 'on' : ''}" title="${V[i].name}">${i}</a>`).join('') +
+  `<span class="name">${V[cur].name}</span>`;
+addEventListener('keydown', ev => {
+  if (ev.key === 'ArrowRight') location.search = '?v=' + (cur % ids.length + 1);
+  if (ev.key === 'ArrowLeft')  location.search = '?v=' + ((cur + ids.length - 2) % ids.length + 1);
+});
+
+const v = V[cur];
+v.init();
+let ticking = false;
+const tick = () => { v.update(); ticking = false; };
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(tick); } }, {passive:true});
+addEventListener('resize', () => v.update());
+v.update();
+</script>
+</body>
+</html>
