@@ -13,6 +13,7 @@ import json
 import os
 import pathlib
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -30,6 +31,36 @@ def env(name):
     return value
 
 
+USER_AGENT = "pawkoyapko-spotify-fetch/1.0 (+https://pawkoyapko.com/music/)"
+WAITS = (10, 30, 60)  # sekundy między kolejnymi próbami
+
+
+class SpotifyDown(Exception):
+    """Spotify chwilowo nie odpowiada (429 / 5xx) mimo kilku prób."""
+
+
+def request(req, what):
+    """Wysyła zapytanie; przy 429 i 5xx ponawia z rosnącymi odstępami."""
+    req.add_header("User-Agent", USER_AGENT)
+    for attempt in range(len(WAITS) + 1):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=30))
+        except urllib.error.HTTPError as e:
+            body = e.read().decode(errors="replace")[:300]
+            if e.code != 429 and e.code < 500:
+                raise SystemExit(f"{what} → {e.code}: {body}")
+            if attempt == len(WAITS):
+                raise SpotifyDown(f"{what} → {e.code}: {body}")
+            wait = int(e.headers.get("Retry-After") or 0) or WAITS[attempt]
+            print(f"{what} → {e.code}, ponawiam za {wait} s…")
+            time.sleep(min(wait, 120))
+        except urllib.error.URLError as e:
+            if attempt == len(WAITS):
+                raise SpotifyDown(f"{what}: {e.reason}")
+            print(f"{what}: {e.reason}, ponawiam za {WAITS[attempt]} s…")
+            time.sleep(WAITS[attempt])
+
+
 def access_token():
     basic = base64.b64encode(f"{env('SPOTIFY_CLIENT_ID')}:{env('SPOTIFY_CLIENT_SECRET')}".encode()).decode()
     req = urllib.request.Request(
@@ -37,18 +68,12 @@ def access_token():
         data=urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": env("SPOTIFY_REFRESH_TOKEN")}).encode(),
         headers={"Authorization": "Basic " + basic},
     )
-    try:
-        return json.load(urllib.request.urlopen(req))["access_token"]
-    except urllib.error.HTTPError as e:
-        raise SystemExit(f"Odświeżenie tokena nie udało się ({e.code}): {e.read().decode()}")
+    return request(req, "Odświeżenie tokena")["access_token"]
 
 
 def api(token, path):
     req = urllib.request.Request("https://api.spotify.com/v1" + path, headers={"Authorization": "Bearer " + token})
-    try:
-        return json.load(urllib.request.urlopen(req))
-    except urllib.error.HTTPError as e:
-        raise SystemExit(f"Spotify API {path} → {e.code}: {e.read().decode()}")
+    return request(req, "Spotify API " + path)
 
 
 def image(images, min_width):
@@ -103,4 +128,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except SpotifyDown as e:
+        # Chwilowa awaria po stronie Spotify: ostrzeżenie zamiast błędu, żeby nie było maili co pół godziny.
+        # Następne uruchomienie po prostu spróbuje znowu.
+        print(f"::warning::Spotify chwilowo niedostępny, pomijam to uruchomienie. {e}")
