@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Bennie And The Jets - Remastered 2014",
+     "artists": "Elton John",
+     "image": "https://i.scdn.co/image/ab67616d00004851f72f1e38e9bd48f18a17ed9b",
+     "url": "https://open.spotify.com/track/5Wj1rJnCLpMHdLaxsFtJLs",
+     "played_at": "2026-11-28T22:59:04.881Z"
+    },
+    {
+     "name": "Upside Down",
+     "artists": "Jack Johnson",
+     "image": "https://i.scdn.co/image/ab67616d00004851f89364988f55d7154f015ffd",
+     "url": "https://open.spotify.com/track/3YOigAKOgFTQuLjF9MBmd3",
+     "played_at": "2026-11-28T22:53:41.945Z"
+    },
+    {
+     "name": "Mr. Blue Sky",
+     "artists": "Electric Light Orchestra",
+     "image": "https://i.scdn.co/image/ab67616d00004851c18c4e6c2978fb6cbdef85e2",
+     "url": "https://open.spotify.com/track/2RlgNHKcydI9sayD2Df2xp",
+     "played_at": "2026-11-28T22:48:51.523Z"
+    },
+    {
+     "name": "Dancing Queen",
+     "artists": "ABBA",
+     "image": "https://i.scdn.co/image/ab67616d0000485170f7a1b35d5165c85b95a0e0",
+     "url": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr",
+     "played_at": "2026-11-28T17:41:36.942Z"
+    },
+    {
      "name": "Beautiful Boy (Darling Boy) - Remastered 2010",
      "artists": "John Lennon",
      "image": "https://i.scdn.co/image/ab67616d000048510488a5c4e21edc24526652ae",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048511e0dc5baaabda304b0ad1815",
      "url": "https://open.spotify.com/track/2MLHyLy5z5l5YRp7momlgw",
      "played_at": "2026-11-28T16:27:38.259Z"
-    },
-    {
-     "name": "Ocean Man",
-     "artists": "Ween",
-     "image": "https://i.scdn.co/image/ab67616d0000485172d99df21eb858e23d6f1ee9",
-     "url": "https://open.spotify.com/track/6M14BiCN00nOsba4JaYsHW",
-     "played_at": "2026-11-28T16:24:17.438Z"
-    },
-    {
-     "name": "Dog Days Are Over",
-     "artists": "Florence + The Machine",
-     "image": "https://i.scdn.co/image/ab67616d00004851003f81b1f4246362638e682d",
-     "url": "https://open.spotify.com/track/456WNXWhDwYOSf5SpTuqxd",
-     "played_at": "2026-11-28T15:30:05.771Z"
-    },
-    {
-     "name": "Jolene",
-     "artists": "Dolly Parton",
-     "image": "https://i.scdn.co/image/ab67616d00004851220f3b1f40e3276662155f16",
-     "url": "https://open.spotify.com/track/2SpEHTbUuebeLkgs9QB7Ue",
-     "played_at": "2026-11-28T14:38:06.166Z"
-    },
-    {
-     "name": "Zero To Hero",
-     "artists": "Chorus - Hercules, Lillias White, Cheryl Freeman, LaChanze, Roz Ryan, Vaneese Thomas, Tawatha Agee, Disney",
-     "image": "https://i.scdn.co/image/ab67616d00004851f6a713be4f418307ab7ffaf4",
-     "url": "https://open.spotify.com/track/4zDfgax6Ihb0UWdour1ZEs",
-     "played_at": "2026-11-28T14:35:22.303Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-11-28T18:58:47+00:00"
+   "updated_at": "2026-11-29T00:41:40+00:00"
   }
  ]
 }
