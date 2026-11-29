@@ -1,43 +1,87 @@
-/* Strona /mfds. Wspólny pasek i kolory są w /css/base.css. */
-:root{--space:#14122b;--star:#c9c3ff;--same:#9be7a8;--diff:#ffb38a}
-main{padding:calc(var(--bar-h) + 2rem) clamp(1rem,4vw,4rem) 4rem}
+/* Strona /mfds w klimacie gry: ciemne laboratorium, monitor kineskopowy, fosfor. */
+@font-face{font-family:"VT323";src:url("/mfds/fonts/vt323-latin.woff2") format("woff2");font-display:swap;
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"VT323";src:url("/mfds/fonts/vt323-latin-ext.woff2") format("woff2");font-display:swap;
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --ph:#7dff9a;           /* kolor fosforu (zielony) */
+  --ph-dim:#2f8f4a;
+  --ph-glow:rgba(125,255,154,.55);
+  --ph-bg:#06140b;
+  --term:"VT323",ui-monospace,"Consolas",monospace;
+}
+body.niebieski{--ph:#9fd2ff;--ph-dim:#3f6fa8;--ph-glow:rgba(159,210,255,.55);--ph-bg:#06101d}
+html,body{background:#0b0b0d}
+/* wspólny pasek strony, ale przyciemniony do klimatu laboratorium */
+.bar{background:rgba(20,18,15,.85);border-bottom-color:rgba(255,255,255,.06);color:#e9e2cf}
 [hidden]{display:none !important}
 
-h1{margin:0 0 .75rem;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;letter-spacing:-.045em;font-weight:900}
-.sub{margin:0;max-width:60ch;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.5}
-#meta{opacity:.6}
+.lab{min-height:100vh;padding:calc(var(--bar-h) + 1.5rem) clamp(.75rem,4vw,4rem) 4rem;
+  background:radial-gradient(900px 500px at 50% 20%,#1d1a16 0%,#0b0b0d 70%);color:var(--ph);font-family:var(--term)}
 
-.controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.5rem 0 .5rem}
-.btn{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:#ffe066;padding:.55rem 1.1rem;border-radius:999px}
-.btn.ghost{background:transparent;color:var(--ink)}
-.btn:hover{transform:translateY(-1px)}
-.file{position:relative;overflow:hidden}
-.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
-.seg{display:inline-flex;flex-wrap:wrap;padding:4px;border-radius:999px;background:rgba(43,29,14,.1)}
-.seg button{font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;border:none;background:transparent;color:var(--ink);padding:.45rem .9rem;border-radius:999px}
-.seg button[aria-selected="true"]{background:var(--ink);color:#ffe066}
-.note{margin:.3rem 0 1.25rem;font-size:.9rem;opacity:.7}
-.score{margin:0 0 1rem;font-weight:800;font-size:1.1rem}
+/* ---------- górny panel ---------- */
+.panel{display:flex;gap:1rem;align-items:stretch;justify-content:center;margin:0 auto 1.25rem;max-width:1100px;flex-wrap:wrap}
+.scope{position:relative;flex:1 1 380px;max-width:620px;height:86px;border-radius:8px;background:#030803;
+  border:3px solid #2a2722;box-shadow:inset 0 0 18px rgba(0,0,0,.9),0 0 0 2px #121110}
+.scope svg{position:absolute;inset:8px 8px 22px;width:calc(100% - 16px);height:calc(100% - 30px)}
+.scope path{fill:none;stroke:var(--ph);stroke-width:2;filter:drop-shadow(0 0 4px var(--ph-glow))}
+.scope::before{content:"";position:absolute;inset:0;border-radius:6px;
+  background:linear-gradient(transparent 49.5%,rgba(125,255,154,.12) 50%,transparent 50.5%),
+             repeating-linear-gradient(90deg,transparent 0 39px,rgba(125,255,154,.07) 39px 40px)}
+.freq{position:absolute;left:10px;bottom:4px;font-size:1rem;letter-spacing:.08em;color:var(--ph);opacity:.85;text-shadow:0 0 6px var(--ph-glow)}
+.counter{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.4rem 1.2rem;border-radius:8px;
+  background:#101a14;border:3px solid #2a2722;box-shadow:inset 0 0 16px rgba(0,0,0,.9)}
+.digits{font-family:var(--term);font-size:3.2rem;line-height:1;letter-spacing:.18em;color:var(--ph);text-shadow:0 0 10px var(--ph-glow)}
+.counter-label{font-size:.9rem;letter-spacing:.3em;opacity:.6}
 
-/* ---------- słownik: kosmiczne kafelki ---------- */
-.slownik{list-style:none;margin:0;padding:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.6rem;
-  border-radius:18px;background:radial-gradient(1200px 600px at 20% 0%,#2a2560,var(--space));box-shadow:0 20px 50px rgba(20,18,43,.35)}
-.slowo{display:grid;grid-template-columns:auto 1fr;gap:.1rem .7rem;align-items:baseline;padding:.6rem .8rem;border-radius:10px;
-  background:rgba(255,255,255,.06);border:1px solid rgba(201,195,255,.15);color:#fff}
-.slowo .nr{grid-row:span 3;font:700 .8rem/1.6 ui-monospace,Consolas,monospace;color:var(--star);opacity:.75}
-.slowo .ja,.slowo .on{font:700 1rem/1.3 ui-monospace,Consolas,monospace;letter-spacing:.02em;word-break:break-word;transition:filter .3s}
-.slowo .on{color:var(--star);font-size:.92rem}
-.slowo .on::before{content:"kumpel: ";font:600 .7rem system-ui,sans-serif;opacity:.6}
-.slowo .notka{font-size:.78rem;opacity:.65;font-style:italic;transition:filter .3s}
-.slowo.same{border-color:var(--same);box-shadow:inset 3px 0 0 var(--same)}
-.slowo.diff{border-color:var(--diff);box-shadow:inset 3px 0 0 var(--diff)}
-.slowo.mine,.slowo.his{border-style:dashed}
-.slowo .brak{opacity:.45;font-style:italic;font-weight:400}
+/* ---------- monitor kineskopowy ---------- */
+.crt{max-width:1100px;margin:0 auto;padding:clamp(14px,2.5vw,34px);border-radius:34px;
+  background:linear-gradient(160deg,#3a352d,#1f1c18 60%,#141210);box-shadow:0 30px 70px rgba(0,0,0,.7),inset 0 2px 0 rgba(255,255,255,.08)}
+.screen{position:relative;border-radius:26px / 22px;overflow:hidden;background:var(--ph-bg);
+  box-shadow:inset 0 0 60px rgba(0,0,0,.95),inset 0 0 140px rgba(0,0,0,.6);animation:flicker 6s infinite steps(1)}
+/* linie obrazu i winieta kineskopu */
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px),
+             radial-gradient(120% 100% at 50% 50%,transparent 60%,rgba(0,0,0,.55) 100%)}
+@keyframes flicker{0%,100%{filter:none}47%{filter:brightness(1.06)}48%{filter:brightness(.94)}}
 
-/* ochrona przed spoilerami: rozmycie, dopóki nie klikniesz „pokaż słowa” */
-body.ukryte .slowo .ja,body.ukryte .slowo .on,body.ukryte .slowo .notka{filter:blur(6px);user-select:none}
+.window{margin:clamp(10px,2vw,22px);border:2px solid var(--ph);border-radius:10px 10px 4px 4px;box-shadow:0 0 12px var(--ph-glow)}
+.titlebar{display:flex;justify-content:space-between;align-items:center;padding:.1rem .6rem;background:var(--ph);color:var(--ph-bg);
+  font-size:1.35rem;letter-spacing:.12em;border-radius:7px 7px 0 0}
+.tb-btns{display:flex;gap:.35rem}
+.tb-btns button,.tb-btns .x{font:inherit;font-size:1.05rem;line-height:1;width:1.5em;height:1.3em;display:grid;place-items:center;
+  border:2px solid var(--ph-bg);border-radius:3px;background:transparent;color:var(--ph-bg);cursor:pointer;padding:0}
+.tb-btns .x{cursor:default;opacity:.7}
+.window-body{padding:.8rem clamp(.6rem,2vw,1.4rem) 1.2rem;text-shadow:0 0 6px var(--ph-glow)}
 
-.howto{margin-top:2rem;max-width:70ch}
-.howto summary{cursor:pointer;font-weight:800}
-.howto pre{background:rgba(43,29,14,.08);padding:.7rem 1rem;border-radius:8px;overflow:auto;font-size:.85rem}
-.howto code{font-size:.9em}
+.prompt{margin:0 0 .25rem;font-size:1.35rem;letter-spacing:.04em;text-transform:uppercase}
+.prompt.dim{opacity:.6}
+#meta{opacity:.65}
+.cursor{animation:blink 1s steps(1) infinite;margin-left:.15em}
+@keyframes blink{50%{opacity:0}}
+.term-btn{font:inherit;font-size:1.35rem;letter-spacing:.08em;color:var(--ph);background:transparent;border:none;padding:.1rem .2rem;cursor:pointer;text-shadow:inherit}
+.term-btn:hover,.term-btn:focus-visible{background:var(--ph);color:var(--ph-bg);outline:none;text-shadow:none}
+
+/* ---------- słownik jako linie terminala ---------- */
+.slownik{list-style:none;margin:1rem 0 0;padding:0;columns:3 280px;column-gap:2.2rem}
+.slowo{break-inside:avoid;padding:.12rem 0 .3rem;font-size:1.3rem;line-height:1.15}
+.slowo .wiersz{display:flex;align-items:baseline;gap:.4rem}
+.slowo .nr{white-space:nowrap;opacity:.7}
+.slowo .kropki{flex:1;border-bottom:2px dotted var(--ph-dim);transform:translateY(-.25em);min-width:1rem}
+.slowo .ja{text-transform:uppercase;letter-spacing:.04em;text-align:right;word-break:break-word;transition:filter .35s}
+.slowo .notka{display:block;padding-left:1.2rem;font-size:1.1rem;opacity:.6;text-transform:none;transition:filter .35s}
+.slowo .notka::before{content:"└ "}
+.slowo:hover{background:rgba(125,255,154,.08)}
+body.niebieski .slowo:hover{background:rgba(159,210,255,.08)}
+
+/* zakodowane: rozmyte, dopóki nie klikniesz „odszyfruj” */
+body.ukryte .slowo .ja,body.ukryte .slowo .notka{filter:blur(5px);user-select:none}
+
+@media (prefers-reduced-motion:reduce){
+  .screen,.cursor{animation:none}
+}
+@media (max-width:640px){
+  .prompt,.term-btn,.slowo{font-size:1.15rem}
+  .digits{font-size:2.4rem}
+}
