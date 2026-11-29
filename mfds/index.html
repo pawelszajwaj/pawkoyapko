@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="/img/jablko-180.png">
 <link rel="preload" href="/mfds/fonts/vt323-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/base.css?v=874ce140">
-<link rel="stylesheet" href="/mfds/mfds.css?v=fde6b5f0">
+<link rel="stylesheet" href="/mfds/mfds.css?v=9a6bca3b">
 </head>
 <body class="ukryte">
 
@@ -41,14 +41,32 @@
         <div class="window-body">
           <p class="prompt">&gt; THE MESSAGE FROM DEEP SPACE — SŁOWNIK GRACZA <span id="meta"></span><span class="cursor">█</span></p>
           <p class="prompt dim">&gt; NAZWY NADANE PRZEZ MNIE. ZAKODOWANE, ŻEBY NIKOMU NIE ZEPSUĆ GRY.</p>
-          <p class="prompt"><button class="term-btn" id="pokaz" aria-pressed="false">[ ODSZYFRUJ ]</button></p>
+          <p class="prompt actions">
+            <button class="term-btn" id="pokaz" aria-pressed="false">[ ODSZYFRUJ ]</button>
+            <label class="term-btn file">[ WCZYTAJ SŁOWNIK INNEGO GRACZA ]<input type="file" id="plik" accept=".save,.json"></label>
+            <button class="term-btn" id="zamknij" hidden>[ ZAMKNIJ PORÓWNANIE ]</button>
+          </p>
+          <p class="prompt dim" id="info" hidden></p>
+          <p class="prompt filtry" id="filtry" hidden role="tablist" aria-label="Filtr">
+            <button class="term-btn" role="tab" data-f="all" aria-selected="true">WSZYSTKIE</button>
+            <button class="term-btn" role="tab" data-f="same" aria-selected="false">ZGODNE</button>
+            <button class="term-btn" role="tab" data-f="diff" aria-selected="false">RÓŻNE</button>
+            <button class="term-btn" role="tab" data-f="mine" aria-selected="false">TYLKO U MNIE</button>
+            <button class="term-btn" role="tab" data-f="his" aria-selected="false">TYLKO W WCZYTANYM</button>
+          </p>
           <ol class="slownik" id="lista"></ol>
+          <details class="howto">
+            <summary>&gt; GDZIE JEST PLIK SŁOWNIKA?</summary>
+            <p>Skopiuj (nie przenoś!) plik <b>DICTIONARY-1.save</b> z folderu:</p>
+            <p class="path">%USERPROFILE%\AppData\LocalLow\Applesinmypants\The Message From Deep Space</p>
+            <p>Ścieżkę można wkleić do paska adresu Eksploratora Windows. Plik jest czytany tylko w przeglądarce i nigdzie nie wysyłany.</p>
+          </details>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<script src="/mfds/mfds.js?v=e2d43896"></script>
+<script src="/mfds/mfds.js?v=c74b8ea3"></script>
 </body>
 </html>
