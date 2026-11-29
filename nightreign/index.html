@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nightreign – pawkoyapko</title>
+<link rel="icon" type="image/png" href="/img/jablko-64.png">
+<link rel="apple-touch-icon" href="/img/jablko-180.png">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/nightreign/nightreign.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko-64.png" alt="">pawkoyapko</a>
+  <nav class="nav"><a href="/music/">music</a><a href="/rckik/">rckik</a><a href="/nightreign/" aria-current="page">nightreign</a></nav>
+</header>
+
+<main>
+  <section class="head">
+    <h1>nightreign.</h1>
+    <p class="sub">Bossowie z mapy i z evergaoli: <b>od jakiego poziomu postaci da się ich pokonać</b>.
+      Każdy ma zwykłą wersję i <span class="red-word">czerwoną</span>, mocniejszą.</p>
+  </section>
+
+  <div class="controls">
+    <div class="seg" role="tablist" aria-label="Wersja bossów">
+      <button role="tab" data-mode="zwykly" aria-selected="true">zwykli</button>
+      <button role="tab" data-mode="czerwony" aria-selected="false" class="red">czerwoni</button>
+      <button role="tab" data-mode="porownanie" aria-selected="false">porównanie</button>
+    </div>
+    <label class="search">
+      <span class="sr">Szukaj bossa</span>
+      <input type="search" id="q" placeholder="szukaj bossa…" autocomplete="off">
+    </label>
+  </div>
+  <p class="hint" id="hint"></p>
+
+  <div class="tiers" id="tiers"></div>
+
+  <p class="credits">Obrazki: Elden Ring Nightreign Wiki i Elden Ring Wiki (Fextralife). Gra i grafiki © FromSoftware / Bandai Namco. Prywatna, niekomercyjna strona fanowska.</p>
+</main>
+
+<script src="/nightreign/nightreign.js"></script>
+</body>
+</html>

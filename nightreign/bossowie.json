@@ -1,0 +1,49 @@
+{
+ "zrodlo_obrazkow": "Elden Ring Nightreign Wiki i Elden Ring Wiki (Fextralife); Loretta i Red Wolf of Radagon z wiki podstawowej gry",
+ "opis": "Poziom postaci, przy którym da się pokonać bossa. Bossowie z mapy i evergaoli w Elden Ring Nightreign. Wersja zwykła i czerwona (mocniejsza).",
+ "tiery": ["2", "3", "4", "5–7", "8–11", "12+"],
+ "bossowie": [
+  {"id": "omen", "nazwa": "Omen", "zwykly": "2", "czerwony": "3"},
+  {"id": "grave-warden-duelist", "nazwa": "Grave Warden Duelist", "zwykly": "2", "czerwony": "2"},
+  {"id": "bloodhound-knight", "nazwa": "Bloodhound Knight", "zwykly": "2", "czerwony": "4"},
+  {"id": "elder-lion", "nazwa": "Elder Lion", "zwykly": "2", "czerwony": "3"},
+  {"id": "golden-hippopotamus", "nazwa": "Golden Hippopotamus", "zwykly": "2", "czerwony": "3"},
+  {"id": "demi-human-queen", "nazwa": "Demi-Human Queen", "zwykly": "2", "czerwony": "3"},
+  {"id": "miranda-blossom", "nazwa": "Miranda Blossom", "zwykly": "2", "czerwony": "2"},
+
+  {"id": "crystallians", "nazwa": "Crystallians", "zwykly": "3", "czerwony": "5–7"},
+  {"id": "godskin-noble", "nazwa": "Godskin Noble", "zwykly": "3", "czerwony": "5–7"},
+  {"id": "godskin-apostle", "nazwa": "Godskin Apostle", "zwykly": "3", "czerwony": "5–7"},
+  {"id": "dragonkin-soldier", "nazwa": "Dragonkin Soldier", "zwykly": "3", "czerwony": "5–7"},
+  {"id": "crucible-knight-1", "nazwa": "Crucible Knight (włócznia)", "zwykly": "3", "czerwony": "4"},
+  {"id": "crucible-knight-2", "nazwa": "Crucible Knight (miecz)", "zwykly": "3", "czerwony": "4"},
+  {"id": "black-knife-assassin", "nazwa": "Black Knife Assassin", "zwykly": "3", "czerwony": "5–7"},
+  {"id": "ancient-hero-of-zamor", "nazwa": "Ancient Hero of Zamor", "zwykly": "3", "czerwony": "5–7"},
+
+  {"id": "stoneskin-lords", "nazwa": "Stoneskin Lords", "zwykly": "4", "czerwony": "5–7"},
+  {"id": "nox-warriors", "nazwa": "Nox Warriors", "zwykly": "4", "czerwony": "5–7"},
+  {"id": "beastly-brigade", "nazwa": "Beastly Brigade", "zwykly": "4", "czerwony": "8–11"},
+  {"id": "beastmen-of-farum-azula", "nazwa": "Beastmen of Farum Azula", "zwykly": "4", "czerwony": "8–11"},
+  {"id": "banished-knights", "nazwa": "Banished Knights", "zwykly": "4", "czerwony": "8–11"},
+  {"id": "ancient-dragon", "nazwa": "Ancient Dragon", "zwykly": "4", "czerwony": "8–11"},
+  {"id": "leonine-misbegotten", "nazwa": "Leonine Misbegotten", "zwykly": "4", "czerwony": "5–7"},
+
+  {"id": "godskin-duo", "nazwa": "Godskin Duo", "zwykly": "5–7", "czerwony": "8–11"},
+  {"id": "grafted-scion", "nazwa": "Grafted Scion", "zwykly": "5–7", "czerwony": "8–11"},
+  {"id": "royal-revenant", "nazwa": "Royal Revenant", "zwykly": "5–7", "czerwony": "8–11"},
+  {"id": "ulcerated-tree-spirit", "nazwa": "Ulcerated Tree Spirit", "zwykly": "5–7", "czerwony": "8–11"},
+  {"id": "erdtree-avatar", "nazwa": "Erdtree Avatar", "zwykly": "5–7", "czerwony": "5–7"},
+
+  {"id": "death-rite-bird", "nazwa": "Death Rite Bird", "zwykly": "8–11", "czerwony": "12+"},
+  {"id": "red-wolf-of-radagon", "nazwa": "Red Wolf of Radagon", "zwykly": "8–11", "czerwony": "12+"},
+  {"id": "nights-cavalry", "nazwa": "Night's Cavalry", "zwykly": "8–11", "czerwony": "12+"},
+  {"id": "flying-dragon-of-the-hills", "nazwa": "Flying Dragon of the Hills", "zwykly": "8–11", "czerwony": "12+"},
+  {"id": "bell-bearing-hunter", "nazwa": "Bell Bearing Hunter", "zwykly": "8–11", "czerwony": "12+"},
+  {"id": "ancestor-spirit", "nazwa": "Ancestor Spirit", "zwykly": "8–11", "czerwony": "8–11"},
+  {"id": "tree-sentinel", "nazwa": "Tree Sentinel", "zwykly": "8–11", "czerwony": "8–11"},
+  {"id": "draconic-tree-sentinel", "nazwa": "Draconic Tree Sentinel", "zwykly": "8–11", "czerwony": "12+"},
+  {"id": "magma-wyrm", "nazwa": "Magma Wyrm", "zwykly": "8–11", "czerwony": "8–11"},
+  {"id": "loretta", "nazwa": "Loretta", "zwykly": "8–11", "czerwony": "8–11"},
+  {"id": "black-blade-kindred", "nazwa": "Black Blade Kindred", "zwykly": "8–11", "czerwony": "12+"}
+ ]
+}
