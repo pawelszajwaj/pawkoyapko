@@ -97,14 +97,14 @@ const normArtist = a => ({name:a.name, image:smallest(a.images, 160), url:a.exte
 
 function renderLists(tracks, artists){
   $('tracks').innerHTML = tracks.length ? tracks.map(t => `
-    <li><img src="${esc(t.image || '/img/jablko.jpg')}" alt="" loading="lazy">
+    <li><img src="${esc(t.image || '/img/jablko-180.png')}" alt="" loading="lazy">
       <a href="${esc(t.url)}" target="_blank" rel="noopener">
         <span class="title">${esc(t.name)}</span>
         <span class="sub">${esc(t.artists)}</span>
       </a></li>`).join('') : '<li class="empty">Za mało słuchania w tym okresie.</li>';
   $('artists').innerHTML = artists.length ? artists.map(a => `
     <li><a href="${esc(a.url)}" target="_blank" rel="noopener">
-      <img src="${esc(a.image || '/img/jablko.jpg')}" alt="" loading="lazy">
+      <img src="${esc(a.image || '/img/jablko-180.png')}" alt="" loading="lazy">
       <span class="name">${esc(a.name)}</span></a></li>`).join('') : '<li class="empty">Brak danych.</li>';
 }
 
@@ -126,7 +126,7 @@ async function selectRange(r){
 function nowLine(t, label, live){
   $('now').hidden = !t;
   if (t) $('now').innerHTML = `${live ? '<span class="eq"><i></i><i></i><i></i></span>' : ''}
-    <img src="${esc(t.image || '/img/jablko.jpg')}" alt="">
+    <img src="${esc(t.image || '/img/jablko-180.png')}" alt="">
     <span>${label}: <b>${esc(t.name)}</b> — ${esc(t.artists)}</span>`;
 }
 

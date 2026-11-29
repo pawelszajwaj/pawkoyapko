@@ -20,7 +20,7 @@ p{font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.55}
   background:repeating-radial-gradient(circle,#2b1d0e 0 2px,#3a2a17 2px 5px);
   box-shadow:0 30px 60px rgba(80,50,0,.3);animation:spin 6s linear infinite}
 .disc::after{content:"";position:absolute;inset:32%;border-radius:50%;background:#ffbf1f}
-.vinyl img{position:absolute;inset:30%;width:40%;mix-blend-mode:multiply;animation:spin 6s linear infinite}
+.vinyl img{position:absolute;inset:35%;width:30%;height:30%;object-fit:contain;animation:spin 6s linear infinite}
 @keyframes spin{to{rotate:360deg}}
 
 /* ---------- po zalogowaniu ---------- */

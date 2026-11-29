@@ -15,8 +15,7 @@ html{scroll-snap-type:y mandatory}
    .a-pos przesuwa i skaluje, .a-spin obraca, img podskakuje */
 .a-pos{position:absolute;left:50%;top:50%;width:min(36vw,460px);
   transform:translate(-50%,-50%) translate(var(--x,22vw),var(--y,0)) scale(var(--s,1));
-  transition:transform var(--dur) var(--ease);
-  mix-blend-mode:multiply}
+  transition:transform var(--dur) var(--ease)}
 .a-spin{transform:rotate(var(--r,0deg));transition:transform var(--dur) var(--ease)}
 .a-spin img{display:block;width:100%;height:auto}
 .a-spin img.hop{animation:hop var(--dur) var(--ease)}

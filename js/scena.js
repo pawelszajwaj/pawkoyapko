@@ -25,7 +25,7 @@ const dotEls = [...dots.children];
 
 function pose(s){
   const narrow = innerWidth < 760;
-  if (s.side === 'big')  return {x:'0vw', y: narrow ? '-14vh' : '-9vh', s:1.3};
+  if (s.side === 'big')  return {x:'0vw', y: narrow ? '-14vh' : '-7vh', s:1.15};
   if (s.side === 'left') return {x: narrow ? '0vw' : '-22vw', y: narrow ? '-14vh' : '0vh', s:1};
   return {x: narrow ? '0vw' : '22vw', y: narrow ? '-14vh' : '0vh', s:1};
 }
@@ -50,7 +50,8 @@ function go(i, animate = true){
   dotEls.forEach((d, k) => d.classList.toggle('on', k === i));
 }
 
-const current = () => Math.max(0, Math.min(S.length - 1, Math.round(scrollY / innerHeight)));
+// innerHeight bywa 0 (np. ukryta karta), wtedy dzielenie daje NaN, a NaN || 0 = pierwsza scena
+const current = () => Math.max(0, Math.min(S.length - 1, Math.round(scrollY / innerHeight) || 0));
 addEventListener('scroll', () => go(current()), {passive:true});
 addEventListener('resize', () => { const i = cur; cur = -1; go(i, false); });
 go(current(), false);
