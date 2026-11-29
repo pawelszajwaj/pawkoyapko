@@ -1,0 +1,43 @@
+/* Strona /mfds. Wspólny pasek i kolory są w /css/base.css. */
+:root{--space:#14122b;--star:#c9c3ff;--same:#9be7a8;--diff:#ffb38a}
+main{padding:calc(var(--bar-h) + 2rem) clamp(1rem,4vw,4rem) 4rem}
+[hidden]{display:none !important}
+
+h1{margin:0 0 .75rem;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;letter-spacing:-.045em;font-weight:900}
+.sub{margin:0;max-width:60ch;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.5}
+#meta{opacity:.6}
+
+.controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.5rem 0 .5rem}
+.btn{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:#ffe066;padding:.55rem 1.1rem;border-radius:999px}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.file{position:relative;overflow:hidden}
+.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.seg{display:inline-flex;flex-wrap:wrap;padding:4px;border-radius:999px;background:rgba(43,29,14,.1)}
+.seg button{font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;border:none;background:transparent;color:var(--ink);padding:.45rem .9rem;border-radius:999px}
+.seg button[aria-selected="true"]{background:var(--ink);color:#ffe066}
+.note{margin:.3rem 0 1.25rem;font-size:.9rem;opacity:.7}
+.score{margin:0 0 1rem;font-weight:800;font-size:1.1rem}
+
+/* ---------- słownik: kosmiczne kafelki ---------- */
+.slownik{list-style:none;margin:0;padding:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.6rem;
+  border-radius:18px;background:radial-gradient(1200px 600px at 20% 0%,#2a2560,var(--space));box-shadow:0 20px 50px rgba(20,18,43,.35)}
+.slowo{display:grid;grid-template-columns:auto 1fr;gap:.1rem .7rem;align-items:baseline;padding:.6rem .8rem;border-radius:10px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(201,195,255,.15);color:#fff}
+.slowo .nr{grid-row:span 3;font:700 .8rem/1.6 ui-monospace,Consolas,monospace;color:var(--star);opacity:.75}
+.slowo .ja,.slowo .on{font:700 1rem/1.3 ui-monospace,Consolas,monospace;letter-spacing:.02em;word-break:break-word;transition:filter .3s}
+.slowo .on{color:var(--star);font-size:.92rem}
+.slowo .on::before{content:"kumpel: ";font:600 .7rem system-ui,sans-serif;opacity:.6}
+.slowo .notka{font-size:.78rem;opacity:.65;font-style:italic;transition:filter .3s}
+.slowo.same{border-color:var(--same);box-shadow:inset 3px 0 0 var(--same)}
+.slowo.diff{border-color:var(--diff);box-shadow:inset 3px 0 0 var(--diff)}
+.slowo.mine,.slowo.his{border-style:dashed}
+.slowo .brak{opacity:.45;font-style:italic;font-weight:400}
+
+/* ochrona przed spoilerami: rozmycie, dopóki nie klikniesz „pokaż słowa” */
+body.ukryte .slowo .ja,body.ukryte .slowo .on,body.ukryte .slowo .notka{filter:blur(6px);user-select:none}
+
+.howto{margin-top:2rem;max-width:70ch}
+.howto summary{cursor:pointer;font-weight:800}
+.howto pre{background:rgba(43,29,14,.08);padding:.7rem 1rem;border-radius:8px;overflow:auto;font-size:.85rem}
+.howto code{font-size:.9em}

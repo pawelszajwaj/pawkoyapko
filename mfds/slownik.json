@@ -1,0 +1,914 @@
+{
+ "zapis_z": "2026-11-29T19:53",
+ "slowa": [
+  {
+   "id": -1,
+   "nazwa": "-"
+  },
+  {
+   "id": -2,
+   "nazwa": "GAP"
+  },
+  {
+   "id": -3,
+   "nazwa": ","
+  },
+  {
+   "id": -4,
+   "nazwa": "EQ"
+  },
+  {
+   "id": -5,
+   "nazwa": "SUM"
+  },
+  {
+   "id": -6,
+   "nazwa": "MULTIPLY"
+  },
+  {
+   "id": -7,
+   "nazwa": "SUBSTRACT"
+  },
+  {
+   "id": -8,
+   "nazwa": "DIVIDE"
+  },
+  {
+   "id": -9,
+   "nazwa": "POWER"
+  },
+  {
+   "id": -10,
+   "nazwa": "."
+  },
+  {
+   "id": -11,
+   "nazwa": "VAR_"
+  },
+  {
+   "id": -12,
+   "nazwa": "RETURN_VAL"
+  },
+  {
+   "id": -13,
+   "nazwa": "FUNC"
+  },
+  {
+   "id": -14,
+   "nazwa": "(",
+   "notatka": "maybe this is array?"
+  },
+  {
+   "id": -15,
+   "nazwa": ")",
+   "notatka": "coordinates?"
+  },
+  {
+   "id": -16,
+   "nazwa": "POINT",
+   "notatka": "point?"
+  },
+  {
+   "id": -17,
+   "nazwa": "LINE"
+  },
+  {
+   "id": -18,
+   "nazwa": "FIGURE"
+  },
+  {
+   "id": -19,
+   "nazwa": "STRUCT"
+  },
+  {
+   "id": -20,
+   "nazwa": "DISTANCE"
+  },
+  {
+   "id": -21,
+   "nazwa": "PERIMITER"
+  },
+  {
+   "id": -22,
+   "nazwa": "AREA"
+  },
+  {
+   "id": -23,
+   "nazwa": "AMOUNT"
+  },
+  {
+   "id": -24,
+   "nazwa": "ROUND"
+  },
+  {
+   "id": -25,
+   "nazwa": "ETC"
+  },
+  {
+   "id": -26,
+   "nazwa": "STATEMENT"
+  },
+  {
+   "id": -27,
+   "nazwa": "TRUE"
+  },
+  {
+   "id": -28,
+   "nazwa": "FALSE"
+  },
+  {
+   "id": -29,
+   "nazwa": "NEGATE"
+  },
+  {
+   "id": -30,
+   "nazwa": "AND"
+  },
+  {
+   "id": -31,
+   "nazwa": "OR"
+  },
+  {
+   "id": -32,
+   "nazwa": "LARGER"
+  },
+  {
+   "id": -33,
+   "nazwa": "SMALLER"
+  },
+  {
+   "id": -34,
+   "nazwa": "LARGER_AREA"
+  },
+  {
+   "id": -35,
+   "nazwa": "SMALLER_AREA"
+  },
+  {
+   "id": -36,
+   "nazwa": "SO"
+  },
+  {
+   "id": -37,
+   "nazwa": "IF"
+  },
+  {
+   "id": -38,
+   "nazwa": "CREATE"
+  },
+  {
+   "id": -39,
+   "nazwa": "MOVE"
+  },
+  {
+   "id": -40,
+   "nazwa": "FROM"
+  },
+  {
+   "id": -41,
+   "nazwa": "TO"
+  },
+  {
+   "id": -42,
+   "nazwa": "SYMBOL"
+  },
+  {
+   "id": -43,
+   "nazwa": "MESSAGE"
+  },
+  {
+   "id": -44,
+   "nazwa": "METEOR"
+  },
+  {
+   "id": -45,
+   "nazwa": "METEOR_SENDER"
+  },
+  {
+   "id": -46,
+   "nazwa": "METEOR_RECIVER",
+   "notatka": "in this case this is human"
+  },
+  {
+   "id": -47,
+   "nazwa": "CIRCLE"
+  },
+  {
+   "id": -48,
+   "nazwa": "SPHERE"
+  },
+  {
+   "id": -49,
+   "nazwa": "X"
+  },
+  {
+   "id": -50,
+   "nazwa": "Y"
+  },
+  {
+   "id": -51,
+   "nazwa": "Z"
+  },
+  {
+   "id": -52,
+   "nazwa": "ORB"
+  },
+  {
+   "id": -53,
+   "nazwa": "IMAGE"
+  },
+  {
+   "id": -54,
+   "nazwa": "COLOR"
+  },
+  {
+   "id": -55,
+   "nazwa": "ELEMENT"
+  },
+  {
+   "id": -56,
+   "nazwa": "ATOM"
+  },
+  {
+   "id": -57,
+   "nazwa": "MOLECULE"
+  },
+  {
+   "id": -58,
+   "nazwa": "MAKE_REACTION"
+  },
+  {
+   "id": -59,
+   "nazwa": "REACTION"
+  },
+  {
+   "id": -60,
+   "nazwa": "PROTON"
+  },
+  {
+   "id": -61,
+   "nazwa": "NEUTRON"
+  },
+  {
+   "id": -62,
+   "nazwa": "ELECTRON"
+  },
+  {
+   "id": -63,
+   "nazwa": "NUCLEUS"
+  },
+  {
+   "id": -64,
+   "nazwa": "RADIOACTIVEDECAY"
+  },
+  {
+   "id": -65,
+   "nazwa": "TIME"
+  },
+  {
+   "id": -66,
+   "nazwa": "VELOCITY"
+  },
+  {
+   "id": -67,
+   "nazwa": "LIGHT_SPEED",
+   "notatka": "speed of light"
+  },
+  {
+   "id": -68,
+   "nazwa": "UNIT"
+  },
+  {
+   "id": -69,
+   "nazwa": "A_SECOND",
+   "notatka": "0.807523784824122 s"
+  },
+  {
+   "id": -70,
+   "nazwa": "A_YEAR"
+  },
+  {
+   "id": -71,
+   "nazwa": "A_DAY"
+  },
+  {
+   "id": -72,
+   "nazwa": "A_KILOMETER",
+   "notatka": "distance travelled by light in 1 second (I guess in a vacum)"
+  },
+  {
+   "id": -73,
+   "nazwa": "A_METER",
+   "notatka": "1.80952380952381 m"
+  },
+  {
+   "id": -74,
+   "nazwa": "MASS"
+  },
+  {
+   "id": -75,
+   "nazwa": "A_GRAM",
+   "notatka": "mass of neclues of iron"
+  },
+  {
+   "id": -76,
+   "nazwa": "A_KGRAM",
+   "notatka": "this is a mass of alient planet"
+  },
+  {
+   "id": -77,
+   "nazwa": "OR_OPTION"
+  },
+  {
+   "id": -78,
+   "nazwa": "WORD"
+  },
+  {
+   "id": -79,
+   "nazwa": "NOUN",
+   "notatka": "if not operation then this"
+  },
+  {
+   "id": -80,
+   "nazwa": "VERB"
+  },
+  {
+   "id": -81,
+   "nazwa": "ADJECTIVE"
+  },
+  {
+   "id": -82,
+   "nazwa": "PREPOSITION"
+  },
+  {
+   "id": -83,
+   "nazwa": "SUBJECT",
+   "notatka": "in operation 6 - 3\nit means 3\n\nbut in 317 it looks different?"
+  },
+  {
+   "id": -84,
+   "nazwa": "OBJECT",
+   "notatka": "in operation 6 - 3\nit means 6\n\nbut in 317 it looks a bit different?"
+  },
+  {
+   "id": -85,
+   "nazwa": "DO"
+  },
+  {
+   "id": -86,
+   "nazwa": "AT"
+  },
+  {
+   "id": -87,
+   "nazwa": "OPPOSITE"
+  },
+  {
+   "id": -88,
+   "nazwa": "BREAK"
+  },
+  {
+   "id": -89,
+   "nazwa": "FUSION"
+  },
+  {
+   "id": -90,
+   "nazwa": "STAR"
+  },
+  {
+   "id": -91,
+   "nazwa": "MOVEMENT"
+  },
+  {
+   "id": -92,
+   "nazwa": "ROTATE"
+  },
+  {
+   "id": -93,
+   "nazwa": "PLANET"
+  },
+  {
+   "id": -94,
+   "nazwa": "MOON"
+  },
+  {
+   "id": -95,
+   "nazwa": "WHITE_DWARF"
+  },
+  {
+   "id": -96,
+   "nazwa": "NEUTRON_STAR"
+  },
+  {
+   "id": -97,
+   "nazwa": "BLACK_HOLE"
+  },
+  {
+   "id": -98,
+   "nazwa": "GALAXY"
+  },
+  {
+   "id": -99,
+   "nazwa": "IS_MEMBER_OF"
+  },
+  {
+   "id": -100,
+   "nazwa": "IS"
+  },
+  {
+   "id": -101,
+   "nazwa": "LIFE"
+  },
+  {
+   "id": -102,
+   "nazwa": "CARBONIC"
+  },
+  {
+   "id": -103,
+   "nazwa": "HYDROGENIC"
+  },
+  {
+   "id": -104,
+   "nazwa": "ABSTRACT",
+   "notatka": "abstract?"
+  },
+  {
+   "id": -105,
+   "nazwa": "CONCRETE"
+  },
+  {
+   "id": -106,
+   "nazwa": "MOST"
+  },
+  {
+   "id": -107,
+   "nazwa": "VERY"
+  },
+  {
+   "id": -108,
+   "nazwa": "BIG",
+   "notatka": "large"
+  },
+  {
+   "id": -109,
+   "nazwa": "SMALL"
+  },
+  {
+   "id": -110,
+   "nazwa": "ALL"
+  },
+  {
+   "id": -111,
+   "nazwa": "NOTHING"
+  },
+  {
+   "id": -112,
+   "nazwa": "THE_SMALLEST"
+  },
+  {
+   "id": -113,
+   "nazwa": "THE_LARGEST"
+  },
+  {
+   "id": -114,
+   "nazwa": "MEAN"
+  },
+  {
+   "id": -115,
+   "nazwa": "MOST_COMMON"
+  },
+  {
+   "id": -116,
+   "nazwa": "LEAST_COMMON"
+  },
+  {
+   "id": -117,
+   "nazwa": "SIMILAR",
+   "notatka": "also: about"
+  },
+  {
+   "id": -118,
+   "nazwa": "PAST"
+  },
+  {
+   "id": -119,
+   "nazwa": "CURRENT"
+  },
+  {
+   "id": -120,
+   "nazwa": "FUTURE"
+  },
+  {
+   "id": -121,
+   "nazwa": "WHEN",
+   "notatka": "date?"
+  },
+  {
+   "id": -122,
+   "nazwa": "THEN",
+   "notatka": "next"
+  },
+  {
+   "id": -123,
+   "nazwa": "KNOWN"
+  },
+  {
+   "id": -124,
+   "nazwa": "UNKNOWN"
+  },
+  {
+   "id": -125,
+   "nazwa": "UNIVERSE"
+  },
+  {
+   "id": -126,
+   "nazwa": "INFINITY"
+  },
+  {
+   "id": -127,
+   "nazwa": "COEXIST"
+  },
+  {
+   "id": -128,
+   "nazwa": "INDIVIDUAL"
+  },
+  {
+   "id": -129,
+   "nazwa": "ALIEN"
+  },
+  {
+   "id": -130,
+   "nazwa": "HUMAN"
+  },
+  {
+   "id": -131,
+   "nazwa": "SPECIES"
+  },
+  {
+   "id": -132,
+   "nazwa": "BORN"
+  },
+  {
+   "id": -133,
+   "nazwa": "DIE"
+  },
+  {
+   "id": -134,
+   "nazwa": "LIVE"
+  },
+  {
+   "id": -135,
+   "nazwa": "LIFESPAN"
+  },
+  {
+   "id": -136,
+   "nazwa": "ALAN"
+  },
+  {
+   "id": -137,
+   "nazwa": "ALICE",
+   "notatka": "alan's girlfriend"
+  },
+  {
+   "id": -138,
+   "nazwa": "US_FOUR"
+  },
+  {
+   "id": -139,
+   "nazwa": "EARTH"
+  },
+  {
+   "id": -140,
+   "nazwa": "ALIEN_PLANET"
+  },
+  {
+   "id": -141,
+   "nazwa": "ALIEN_SUN"
+  },
+  {
+   "id": -142,
+   "nazwa": "CHILD"
+  },
+  {
+   "id": -143,
+   "nazwa": "PARENT"
+  },
+  {
+   "id": -144,
+   "nazwa": "REPRODUCE"
+  },
+  {
+   "id": -145,
+   "nazwa": "CAN"
+  },
+  {
+   "id": -146,
+   "nazwa": "SMALL_ALIEN"
+  },
+  {
+   "id": -147,
+   "nazwa": "LARGE_ALIEN"
+  },
+  {
+   "id": -148,
+   "nazwa": "EAT"
+  },
+  {
+   "id": -149,
+   "nazwa": "YOUNG"
+  },
+  {
+   "id": -150,
+   "nazwa": "ADULT"
+  },
+  {
+   "id": -151,
+   "nazwa": "OLD"
+  },
+  {
+   "id": -152,
+   "nazwa": "FEEL_EMOTION"
+  },
+  {
+   "id": -153,
+   "nazwa": "LOVE"
+  },
+  {
+   "id": -154,
+   "nazwa": "GOOD"
+  },
+  {
+   "id": -155,
+   "nazwa": "BAD"
+  },
+  {
+   "id": -156,
+   "nazwa": "HAPPY"
+  },
+  {
+   "id": -157,
+   "nazwa": "SAD"
+  },
+  {
+   "id": -158,
+   "nazwa": "PART"
+  },
+  {
+   "id": -159,
+   "nazwa": "WHOLE"
+  },
+  {
+   "id": -160,
+   "nazwa": "BODY_PART",
+   "notatka": "sight?"
+  },
+  {
+   "id": -161,
+   "nazwa": "PHOTON"
+  },
+  {
+   "id": -162,
+   "nazwa": "EYE"
+  },
+  {
+   "id": -163,
+   "nazwa": "OBSERVE"
+  },
+  {
+   "id": -164,
+   "nazwa": "STATE_OF_MATTER"
+  },
+  {
+   "id": -165,
+   "nazwa": "SOLID"
+  },
+  {
+   "id": -166,
+   "nazwa": "LIQUID"
+  },
+  {
+   "id": -167,
+   "nazwa": "GAS"
+  },
+  {
+   "id": -168,
+   "nazwa": "ANCIENT"
+  },
+  {
+   "id": -169,
+   "nazwa": "IN"
+  },
+  {
+   "id": -170,
+   "nazwa": "OUT"
+  },
+  {
+   "id": -171,
+   "nazwa": "SIDE"
+  },
+  {
+   "id": -172,
+   "nazwa": "ATMOSPHERE"
+  },
+  {
+   "id": -173,
+   "nazwa": "WATER"
+  },
+  {
+   "id": -174,
+   "nazwa": "CHANGE"
+  },
+  {
+   "id": -175,
+   "nazwa": "CLOSE_TO"
+  },
+  {
+   "id": -176,
+   "nazwa": "DAY_SIDE"
+  },
+  {
+   "id": -177,
+   "nazwa": "NIGHT_SIDE"
+  },
+  {
+   "id": -178,
+   "nazwa": "EVOLVE"
+  },
+  {
+   "id": -179,
+   "nazwa": "ANIMAL"
+  },
+  {
+   "id": -180,
+   "nazwa": "PLANT"
+  },
+  {
+   "id": -181,
+   "nazwa": "CARNIVORE"
+  },
+  {
+   "id": -182,
+   "nazwa": "HERBIVORE"
+  },
+  {
+   "id": -183,
+   "nazwa": "WATER_ANIMAL"
+  },
+  {
+   "id": -184,
+   "nazwa": "LAND_ANIMAL"
+  },
+  {
+   "id": -185,
+   "nazwa": "WATER_PLANT"
+  },
+  {
+   "id": -186,
+   "nazwa": "VARIATION_OF"
+  },
+  {
+   "id": -187,
+   "nazwa": "POSITIVE_CHARGE"
+  },
+  {
+   "id": -188,
+   "nazwa": "NEGATIVE_CHARGE"
+  },
+  {
+   "id": -189,
+   "nazwa": "ATTRACT"
+  },
+  {
+   "id": -190,
+   "nazwa": "REPEL"
+  },
+  {
+   "id": -191,
+   "nazwa": "ELECTRICITY"
+  },
+  {
+   "id": -192,
+   "nazwa": "ELECTROCEPTER"
+  },
+  {
+   "id": -193,
+   "nazwa": "BRAIN"
+  },
+  {
+   "id": -194,
+   "nazwa": "INTELLIGENT"
+  },
+  {
+   "id": -195,
+   "nazwa": "LANGUAGE"
+  },
+  {
+   "id": -196,
+   "nazwa": "TALK"
+  },
+  {
+   "id": -197,
+   "nazwa": "KNOWLEDGE"
+  },
+  {
+   "id": -198,
+   "nazwa": "COOPERATE"
+  },
+  {
+   "id": -199,
+   "nazwa": "COOPERATION"
+  },
+  {
+   "id": -200,
+   "nazwa": "FACT"
+  },
+  {
+   "id": -201,
+   "nazwa": "BELIEF"
+  },
+  {
+   "id": -202,
+   "nazwa": "BELIVE"
+  },
+  {
+   "id": -203,
+   "nazwa": "CULTURE",
+   "notatka": "religion?"
+  },
+  {
+   "id": -204,
+   "nazwa": "AXIOM"
+  },
+  {
+   "id": -205,
+   "nazwa": "AX_LIFE"
+  },
+  {
+   "id": -206,
+   "nazwa": "AX_CHILDREN"
+  },
+  {
+   "id": -207,
+   "nazwa": "AX_CREATE"
+  },
+  {
+   "id": -208,
+   "nazwa": "AX_SCIENCE"
+  },
+  {
+   "id": -209,
+   "nazwa": "AX_TALK"
+  },
+  {
+   "id": -210,
+   "nazwa": "PHILOSOPHY"
+  },
+  {
+   "id": -211,
+   "nazwa": "PHILOSOPHY_TWO"
+  },
+  {
+   "id": -212,
+   "nazwa": "PHILOSOPHY_ONE"
+  },
+  {
+   "id": -213,
+   "nazwa": "HAPPY_INDIVIDUAL"
+  },
+  {
+   "id": -214,
+   "nazwa": "SOCIALIZE"
+  },
+  {
+   "id": -215,
+   "nazwa": "FRIEND"
+  },
+  {
+   "id": -216,
+   "nazwa": "CAPABLE"
+  },
+  {
+   "id": -217,
+   "nazwa": "ELECTRO_TALK"
+  },
+  {
+   "id": -218,
+   "nazwa": "MOVMENT_TALK"
+  },
+  {
+   "id": -219,
+   "nazwa": "WALK"
+  },
+  {
+   "id": -220,
+   "nazwa": "SWIM"
+  },
+  {
+   "id": -221,
+   "nazwa": "FLY"
+  },
+  {
+   "id": -222,
+   "nazwa": "MOVEMENT_CAP"
+  }
+ ]
+}

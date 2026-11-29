@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mfds – pawkoyapko</title>
+<link rel="icon" type="image/png" href="/img/jablko-64.png">
+<link rel="apple-touch-icon" href="/img/jablko-180.png">
+<link rel="stylesheet" href="/css/base.css?v=874ce140">
+<link rel="stylesheet" href="/mfds/mfds.css?v=00f896db">
+</head>
+<body class="ukryte">
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko-64.png" alt="">pawkoyapko</a>
+  <nav class="nav"><a href="/music/">music</a><a href="/rckik/">rckik</a><a href="/nightreign/">nightreign</a><a href="/mfds/" aria-current="page">mfds</a></nav>
+</header>
+
+<main>
+  <section class="head">
+    <h1>mfds.</h1>
+    <p class="sub">Mój słownik z <i>The Message from Deep Space</i>: nazwy, które sam nadałem sygnałom. <span id="meta"></span></p>
+  </section>
+
+  <div class="controls">
+    <button class="btn" id="pokaz" aria-pressed="false">pokaż słowa</button>
+    <label class="btn ghost file">
+      wczytaj słownik kumpla
+      <input type="file" id="plik" accept=".save,.json">
+    </label>
+    <div class="seg" id="filtry" hidden role="tablist" aria-label="Filtr">
+      <button role="tab" data-f="all" aria-selected="true">wszystkie</button>
+      <button role="tab" data-f="same" aria-selected="false">takie same</button>
+      <button role="tab" data-f="diff" aria-selected="false">różne</button>
+      <button role="tab" data-f="mine" aria-selected="false">tylko u mnie</button>
+      <button role="tab" data-f="his" aria-selected="false">tylko u kumpla</button>
+    </div>
+  </div>
+
+  <p class="note" id="note">Słowa są rozmyte, żeby nikomu nie zepsuć gry. Plik kumpla jest czytany tylko w przeglądarce i nigdzie nie wysyłany.</p>
+  <p class="score" id="score" hidden></p>
+
+  <ol class="slownik" id="lista"></ol>
+
+  <details class="howto">
+    <summary>Skąd kumpel ma wziąć swój plik?</summary>
+    <p>Niech skopiuje (nie przenosi!) plik <code>DICTIONARY-1.save</code> z folderu:</p>
+    <pre>%USERPROFILE%\AppData\LocalLow\Applesinmypants\The Message From Deep Space</pre>
+    <p>Ścieżkę można wkleić do paska adresu Eksploratora Windows. Potem wystarczy kliknąć „wczytaj słownik kumpla” i wybrać tę kopię.</p>
+  </details>
+</main>
+
+<script src="/mfds/mfds.js?v=d648fe05"></script>
+</body>
+</html>
