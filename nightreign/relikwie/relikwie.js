@@ -333,7 +333,7 @@ $('z-gry').addEventListener('click', e => {
 
 // ---------- start ----------
 (async () => {
-  D = await (await fetch('/nightreign/relikwie/dane.json')).json();
+  D = await (await fetch('/nightreign/relikwie/dane.json', {cache:'no-cache'})).json();
   EF.init(D);
   const zapisana = localStorage.getItem(LS_KOLEKCJA);
   if (zapisana) { try { K = JSON.parse(zapisana); start(); } catch { localStorage.removeItem(LS_KOLEKCJA); } }
