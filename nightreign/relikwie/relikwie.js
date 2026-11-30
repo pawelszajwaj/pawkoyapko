@@ -12,7 +12,7 @@ let byH = new Map(); // handle → relikwia
 const F = {klatwy:'', sort:'', szukaj:''}; // kolor, typ i rozmiar są w panelu filtrów (EF.S.attr)
 const ROZMIARY = ['Grand', 'Polished', 'Delicate', 'Unique'];
 let pokazane = 120;
-const B = {hero:0, g:null, slots:Array(6).fill(null)}; // build: postać (0-9), naczynie (ID z AntiqueStandParam), 3 zwykłe + 3 głębokie
+const B = {hero:0, g:null, slots:Array(6).fill(null), aktywne:null}; // build: postać (0-9), naczynie (ID z AntiqueStandParam), 3 zwykłe + 3 głębokie
 
 // ---------- pomocnicze ----------
 const relInfo = r => D.relics[r.id];                 // [nazwa, kolor, głęboka]
@@ -69,8 +69,10 @@ function start(){
 function filtruj(){
   const q = F.szukaj.trim().toLowerCase();
   const out = [];
+  const g = wybraneGniazdo(), zajete = new Set(B.slots.filter(h => h != null));
   for (const r of K.relics) {
     const [nazwa, kolor, gl] = relInfo(r);
+    if (g && (gl !== g.gleboka || !(g.kolor === GNIAZDO_DOWOLNE || kolor === g.kolor) || zajete.has(r.h))) continue;
     const A = EF.S.attr;
     if (A.kolor.size && !A.kolor.has(String(kolor))) continue;
     if (A.typ.size && !A.typ.has(String(gl))) continue;
@@ -90,6 +92,10 @@ function filtruj(){
     nazwa:(a, b) => relInfo(a.r)[0].localeCompare(relInfo(b.r)[0]),
   }[F.sort];
   if (cmp) out.sort(cmp);
+  else if (g) { // przy wybranym gnieździe najpierw relikwie z efektami dla tej postaci
+    const dla = r => r.eff.filter(e => tylkoDla(e)?.includes(D.heroes[B.hero])).length;
+    out.sort((a, b) => dla(b.r) - dla(a.r));
+  }
   return out.map(x => x.r);
 }
 
@@ -135,7 +141,8 @@ function rysujBuild(){
   const gniazdo = (kolor, i) => {
     const h = B.slots[i], r = h != null ? byH.get(h) : null;
     const label = kolor === GNIAZDO_DOWOLNE ? 'dowolny kolor' : ['czerwone', 'niebieskie', 'żółte', 'zielone'][kolor];
-    return `<button class="socket s${kolor}${i >= 3 ? ' deep' : ''}${r ? ' full' : ''}" data-i="${i}">
+    return `<button class="socket s${kolor}${i >= 3 ? ' deep' : ''}${r ? ' full' : ''}${B.aktywne === i ? ' active' : ''}" data-i="${i}"
+      title="${r ? 'Kliknij, żeby wyjąć relikwię' : 'Kliknij, a potem wybierz relikwię z kolekcji poniżej'}">
       ${r ? `<b>${esc(relInfo(r)[0])}</b><ul class="effs">${r.eff.map(e => `<li class="${dlaPostaci(e, B.hero) ? '' : 'nie-dziala'}">${esc(effText(e))}</li>`).join('')}${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul>`
           : `<span class="empty">+ ${label}${i >= 3 ? ', głęboka' : ''}</span>`}
     </button>`;
@@ -162,39 +169,16 @@ function rysujPodsumowanie(){
   $('s-klatwy-h').hidden = !klatwy.size;
 }
 
-// wybór relikwii do gniazda i
-let gniazdoI = null;
-function otworzPicker(i){
-  const v = naczynie(), kolor = i < 3 ? v.s[i] : v.d[i - 3], gleboka = i >= 3 ? 1 : 0;
-  gniazdoI = i;
-  $('p-tytul').textContent = `${kolor === GNIAZDO_DOWOLNE ? 'dowolny kolor' : KOLORY[kolor].n}, ${gleboka ? 'głęboka' : 'zwykła'}`;
-  $('p-szukaj').value = '';
-  $('p-usun').hidden = B.slots[i] == null;
-  rysujPicker();
-  $('picker').showModal();
-  $('p-szukaj').focus();
+// wybrane (podświetlone) gniazdo: {i, kolor, gleboka} albo null
+function wybraneGniazdo(){
+  const v = naczynie(), i = B.aktywne;
+  if (!v || i == null) return null;
+  return {i, kolor:i < 3 ? v.s[i] : v.d[i - 3], gleboka:i >= 3 ? 1 : 0};
 }
-function rysujPicker(){
-  const i = gniazdoI, v = naczynie(), kolor = i < 3 ? v.s[i] : v.d[i - 3], gleboka = i >= 3 ? 1 : 0;
-  const zajete = new Set(B.slots.filter((h, j) => h != null && j !== i));
-  const q = $('p-szukaj').value.trim().toLowerCase();
-  const fx = $('p-fx').checked && EF.S.groups.size > 0;
-  $('p-fx-ile').textContent = EF.S.groups.size ? `(${EF.S.groups.size})` : '(brak zaznaczonych)';
-  const hits = new Map();
-  const pasuje = K.relics.filter(r => {
-    const [, k, gl] = relInfo(r);
-    if (gl !== gleboka || !(kolor === GNIAZDO_DOWOLNE || k === kolor) || zajete.has(r.h) || (q && !tekstRel(r).includes(q))) return false;
-    if (!fx) return true;
-    const h = EF.trafia(r);
-    hits.set(r.h, h);
-    return h >= 0;
-  });
-  // najpierw najwięcej trafionych efektów, potem relikwie z efektami dla wybranej postaci
-  const wynik = r => r.eff.filter(e => tylkoDla(e)?.includes(D.heroes[B.hero])).length;
-  pasuje.sort((a, b) => ((hits.get(b.h) || 0) - (hits.get(a.h) || 0)) || (wynik(b) - wynik(a)));
-  $('p-lista').innerHTML = pasuje.slice(0, 150).map(r => kartaRel(r, {hero:B.hero, cls:B.slots[i] === r.h ? 'chosen' : ''})).join('')
-    + (pasuje.length > 150 ? `<li class="more-info">…i ${pasuje.length - 150} więcej, zawęź wyszukiwanie</li>` : '')
-    + (pasuje.length ? '' : '<li class="more-info">Brak pasujących relikwii.</li>');
+function wybierzGniazdo(i){
+  B.aktywne = i;
+  rysujBuild(); pokazane = 120; rysujKolekcje();
+  if (i != null) $('kolekcja').scrollIntoView({behavior:'smooth', block:'start'});
 }
 
 // ---------- zapisane buildy ----------
@@ -222,21 +206,20 @@ $('zapomnij').addEventListener('click', () => {
   K = null; $('app').hidden = true; $('drop').hidden = false;
 });
 
-// klik w relikwię w kolekcji: włóż ją do pierwszego wolnego gniazda, które pasuje kolorem i typem
+// klik w relikwię w kolekcji: trafia do wybranego gniazda (najpierw kliknij gniazdo w kreatorze)
 $('lista').addEventListener('click', e => {
   const li = e.target.closest('.relic');
   if (!li) return;
-  const v = naczynie();
-  if (!v) return podpowiedz('Najpierw wybierz postać i naczynie w kreatorze.', true);
-  const h = +li.dataset.h, r = byH.get(h), [, kolor, gl] = relInfo(r);
-  if (B.slots.includes(h)) return podpowiedz('Ta relikwia już jest w buildzie.', true);
-  const kolory = gl ? v.d : v.s, offset = gl ? 3 : 0;
-  const i = kolory.findIndex((k, j) => B.slots[offset + j] == null && (k === GNIAZDO_DOWOLNE || k === kolor));
-  if (i < 0) return podpowiedz(`Brak wolnego ${gl ? 'głębokiego' : 'zwykłego'} gniazda w kolorze tej relikwii.`, true);
-  B.slots[offset + i] = h;
-  rysujBuild();
-  podpowiedz(`Włożono „${relInfo(r)[0]}” do gniazda ${gl ? 'głębokiego' : 'zwykłego'} nr ${i + 1}.`);
+  const g = wybraneGniazdo();
+  if (!g) return podpowiedz(naczynie() ? 'Najpierw kliknij gniazdo w kreatorze.' : 'Najpierw wybierz postać, naczynie i kliknij gniazdo.', true);
+  const r = byH.get(+li.dataset.h);
+  B.slots[g.i] = r.h;
+  B.aktywne = null;
+  rysujBuild(); pokazane = 120; rysujKolekcje();
+  podpowiedz(`Włożono „${relInfo(r)[0]}” do gniazda ${g.gleboka ? 'głębokiego' : 'zwykłego'} nr ${g.i % 3 + 1}.`);
+  $('kreator').scrollIntoView({behavior:'smooth', block:'start'});
 });
+addEventListener('keydown', e => { if (e.key === 'Escape' && B.aktywne != null) wybierzGniazdo(null); });
 
 let podpTimer = null;
 function podpowiedz(t, zle){
@@ -246,8 +229,10 @@ function podpowiedz(t, zle){
   podpTimer = setTimeout(domyslnaPodpowiedz, 3500);
 }
 function domyslnaPodpowiedz(){
-  $('kol-hint').classList.remove('zle');
-  $('kol-hint').textContent = naczynie() ? 'kliknij relikwię, żeby włożyć ją do buildu' : 'wybierz naczynie w kreatorze, a klik w relikwię włoży ją do buildu';
+  const g = wybraneGniazdo(), el = $('kol-hint');
+  el.classList.remove('zle');
+  el.textContent = g ? `wybierz relikwię do gniazda ${g.gleboka ? 'głębokiego' : 'zwykłego'} nr ${g.i % 3 + 1} (Esc = anuluj)`
+    : naczynie() ? 'kliknij gniazdo w kreatorze, a potem relikwię tutaj' : '';
 }
 
 $('f-klatwy').addEventListener('change', e => { F.klatwy = e.target.value; pokazane = 120; rysujKolekcje(); });
@@ -273,7 +258,6 @@ $('fx-aktywne').addEventListener('click', e => {
   const b = e.target.closest('[data-del]');
   if (b) { EF.remove(b.dataset.del); poZmianieEfektow(); }
 });
-$('p-fx').addEventListener('change', rysujPicker);
 $('f-szukaj').addEventListener('input', e => { F.szukaj = e.target.value; pokazane = 120; rysujKolekcje(); });
 $('wiecej').addEventListener('click', () => { pokazane += 240; rysujKolekcje(); });
 
@@ -281,7 +265,7 @@ $('wiecej').addEventListener('click', () => { pokazane += 240; rysujKolekcje(); 
 $('postacie').addEventListener('click', e => {
   const b = e.target.closest('button[data-k]');
   if (!b) return;
-  B.hero = +b.dataset.k; B.g = null; B.slots.fill(null);
+  B.hero = +b.dataset.k; B.g = null; B.slots.fill(null); B.aktywne = null;
   rysujPostacie(); rysujNaczynia(); rysujBuild();
 });
 $('naczynia').addEventListener('click', e => {
@@ -294,23 +278,18 @@ $('naczynia').addEventListener('click', e => {
     const k = i < 3 ? nowe.s[i] : nowe.d[i - 3];
     return k === GNIAZDO_DOWOLNE || relInfo(byH.get(h))[1] === k ? h : null;
   });
-  B.g = nowe.id;
+  B.g = nowe.id; B.aktywne = null;
   $('kol-hint').classList.remove('zle'); // stary komunikat „wybierz naczynie” przestaje być aktualny
   rysujNaczynia(); rysujBuild();
 });
 document.querySelector('.vessel').addEventListener('click', e => {
   const s = e.target.closest('.socket');
-  if (s) otworzPicker(+s.dataset.i);
+  if (!s) return;
+  const i = +s.dataset.i;
+  if (B.slots[i] != null) { B.slots[i] = null; B.aktywne = null; rysujBuild(); rysujKolekcje(); return; } // pełne: wyjmij
+  wybierzGniazdo(B.aktywne === i ? null : i); // puste: wybierz (drugi klik = anuluj)
 });
-$('p-szukaj').addEventListener('input', rysujPicker);
-$('p-lista').addEventListener('click', e => {
-  const li = e.target.closest('.relic');
-  if (!li) return;
-  B.slots[gniazdoI] = +li.dataset.h;
-  $('picker').close(); rysujBuild();
-});
-$('p-usun').addEventListener('click', () => { B.slots[gniazdoI] = null; $('picker').close(); rysujBuild(); });
-$('b-wyczysc').addEventListener('click', () => { B.slots.fill(null); rysujBuild(); });
+$('b-wyczysc').addEventListener('click', () => { B.slots.fill(null); B.aktywne = null; rysujBuild(); rysujKolekcje(); });
 $('b-zapisz').addEventListener('click', () => {
   if (!B.slots.some(h => h != null)) return alert('Build jest pusty.');
   const nazwa = $('b-nazwa').value.trim() || `${D.heroes[B.hero]} · ${naczynie().n}`;
@@ -329,7 +308,7 @@ $('zapisane').addEventListener('click', e => {
 });
 
 function zaladuj(hero, stand, slots){
-  B.hero = hero; B.g = stand;
+  B.hero = hero; B.g = stand; B.aktywne = null;
   B.slots = slots.map(h => (h != null && byH.has(h)) ? h : null); // relikwia mogła zostać sprzedana
   rysujPostacie(); rysujNaczynia(); rysujBuild();
   $('build').scrollIntoView({behavior:'smooth', block:'start'});

@@ -112,6 +112,11 @@ input[type="search"]{flex:1 1 220px;min-width:180px}
 .socket b{font-size:.92rem}
 .socket .effs{font-size:.8rem}
 .socket:hover{filter:brightness(1.12)}
+.socket.active{border-style:solid;box-shadow:0 0 0 3px #ffe066,0 0 22px rgba(255,224,102,.45);animation:puls 1.2s ease-in-out infinite}
+.socket.active .empty{color:#ffe066}
+.socket.full:hover::after{content:"✕ wyjmij";position:absolute;top:.4rem;right:.5rem;font-size:.72rem;font-weight:800;color:#ff8a80}
+@keyframes puls{50%{box-shadow:0 0 0 3px #ffe066,0 0 8px rgba(255,224,102,.2)}}
+@media (prefers-reduced-motion:reduce){.socket.active{animation:none}}
 .save-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
 .save-row input{flex:1 1 200px}
 .save-row .btn{border-color:#ffe066;background:#ffe066;color:var(--ink)}
