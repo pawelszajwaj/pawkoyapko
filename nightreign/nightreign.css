@@ -1,56 +1,55 @@
-/* Strona /nightreign. Wspólny pasek i kolory są w /css/base.css. */
-:root{--red:#d32020;--card-w:150px}
-main{padding:calc(var(--bar-h) + 2rem) clamp(1rem,4vw,4rem) 4rem}
-
-.head{margin-bottom:1rem}
-.subnav{display:flex;gap:.4rem;margin:1rem 0 0;flex-wrap:wrap}
-.subnav a{color:var(--ink);text-decoration:none;font-weight:800;padding:.45rem 1rem;border-radius:999px;background:rgba(43,29,14,.1)}
-.subnav a[aria-current="page"]{background:var(--ink);color:#ffe066}
-h1{margin:0;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;letter-spacing:-.045em;font-weight:900}
+/* Strona /nightreign (tier lista). Wspólny pasek: /css/base.css, wspólny nocny wygląd: /nightreign/noc.css. */
+:root{--red:#e0302a;--card-w:150px}
 
 .controls{margin:1.25rem 0 1.5rem;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
-.reset{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:.5rem 1rem;border-radius:999px}
-.reset:hover{background:var(--ink);color:#ffe066}
-[hidden]{display:none !important}
-.seg{display:inline-flex;padding:4px;border-radius:999px;background:rgba(43,29,14,.1)}
-.seg button{font:inherit;font-weight:800;cursor:pointer;border:none;background:transparent;color:var(--ink);padding:.55rem 1.2rem;border-radius:999px;transition:background .2s,color .2s}
-.seg button[aria-selected="true"]{background:var(--ink);color:#ffe066}
-.seg button.red[aria-selected="true"]{background:var(--red);color:#fff}
-.seg button.both[aria-selected="true"]{background:linear-gradient(90deg,var(--ink) 50%,var(--red) 50%);color:#fff}
+.seg{display:inline-flex;padding:3px;gap:3px;border:1px solid rgba(201,164,92,.4);border-radius:3px;background:rgba(10,12,26,.8);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.6)}
+.seg button{font:inherit;font-family:var(--title);font-weight:700;font-size:.95rem;letter-spacing:.07em;cursor:pointer;border:none;background:transparent;
+  color:var(--parch);padding:.5rem 1.15rem;border-radius:2px;transition:background .2s,color .2s,box-shadow .2s}
+.seg button:hover{color:var(--gold-hi)}
+.seg button[aria-selected="true"]{background:linear-gradient(180deg,var(--gold-hi),var(--gold) 60%,#a9853f);color:var(--ink)}
+.seg button.red{color:#ff9a90}
+.seg button.red[aria-selected="true"]{background:linear-gradient(180deg,#f0544a,var(--red) 55%,#9c1712);color:#fff;box-shadow:0 0 16px rgba(224,48,42,.55)}
+.seg button.both[aria-selected="true"]{background:linear-gradient(90deg,var(--gold) 50%,var(--red) 50%);color:#fff;text-shadow:0 1px 2px #000}
 
 /* ---------- rzędy ---------- */
-.tiers{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(80,50,0,.2);background:#1b1b1d}
-.tier{display:grid;grid-template-columns:100px 1fr;min-height:calc(var(--card-w) * .625 + 20px);border-top:2px solid #111}
+.tiers{border:1px solid rgba(201,164,92,.55);border-radius:4px;overflow:hidden;background:rgba(9,11,24,.92);
+  box-shadow:inset 0 0 0 3px rgba(4,5,12,.9),inset 0 0 0 4px rgba(201,164,92,.18),0 0 40px rgba(124,104,255,.16),0 24px 60px rgba(0,0,0,.6)}
+.tier{display:grid;grid-template-columns:100px 1fr;min-height:calc(var(--card-w) * .625 + 20px);border-top:1px solid rgba(201,164,92,.2)}
 .tier:first-child{border-top:none}
-.label{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#2b1d0e;font-weight:900;font-size:1.6rem;letter-spacing:-.02em;line-height:1.1}
-.label small{font-size:.7rem;font-weight:700;opacity:.65;letter-spacing:0}
-.tier[data-i="0"] .label{background:#ff7f7f}
-.tier[data-i="1"] .label{background:#ffbf7f}
-.tier[data-i="2"] .label{background:#ffdf7f}
-.tier[data-i="3"] .label{background:#ffff7f}
-.tier[data-i="4"] .label{background:#bfff7f}
-.tier[data-i="5"] .label{background:#7fff7f}
+.tier:nth-child(even) .row{background:rgba(124,104,255,.035)}
+/* etykiety: kolory klejnotów, od karmazynu do szafiru, wyraźnie różne */
+.label{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fbf3dc;font-family:var(--title);font-weight:700;
+  font-size:1.6rem;letter-spacing:.04em;line-height:1.1;text-shadow:0 1px 3px rgba(0,0,0,.8);
+  background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(0,0,0,.38)),var(--t);
+  box-shadow:inset -1px 0 0 rgba(201,164,92,.55),inset 0 0 18px rgba(0,0,0,.45)}
+.label small{font-size:.62rem;font-weight:600;opacity:.8;letter-spacing:.14em}
+.tier[data-i="0"] .label{--t:#b3261e}
+.tier[data-i="1"] .label{--t:#c0642a}
+.tier[data-i="2"] .label{--t:#b8923a}
+.tier[data-i="3"] .label{--t:#6f8f3a}
+.tier[data-i="4"] .label{--t:#2f7f78}
+.tier[data-i="5"] .label{--t:#3d5ab0}
 .row{display:flex;flex-wrap:wrap;gap:8px;padding:10px;align-content:flex-start}
 
 /* ---------- karta bossa ---------- */
-.card{position:relative;width:var(--card-w);aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#333;
-  box-shadow:0 4px 12px rgba(0,0,0,.4);will-change:transform}
+.card{position:relative;width:var(--card-w);aspect-ratio:16/10;border-radius:3px;overflow:hidden;background:#151a33;
+  box-shadow:0 0 0 1px rgba(201,164,92,.45),0 4px 12px rgba(0,0,0,.55);will-change:transform}
 .card{cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .card img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.card.placeholder{opacity:.25;outline:2px dashed #ffe066;outline-offset:-2px}
-.card.ghost{position:fixed;z-index:1000;pointer-events:none;cursor:grabbing;transform:rotate(-3deg) scale(1.06);box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.card.placeholder{opacity:.35;outline:2px dashed var(--gold-hi);outline-offset:-2px;box-shadow:0 0 16px rgba(124,104,255,.5)}
+.card.ghost{position:fixed;z-index:1000;pointer-events:none;cursor:grabbing;transform:rotate(-3deg) scale(1.06);
+  box-shadow:0 0 0 1px var(--gold-hi),0 0 26px rgba(124,104,255,.65),0 18px 40px rgba(0,0,0,.7)}
 body.dragging,body.dragging *{cursor:grabbing !important}
-.card .name{position:absolute;inset:auto 0 0 0;padding:18px 6px 5px;font-size:.8rem;font-weight:800;line-height:1.15;color:#fff;text-align:center;
-  background:linear-gradient(transparent,rgba(0,0,0,.85));text-shadow:0 1px 2px #000}
+.card .name{position:absolute;inset:auto 0 0 0;padding:18px 6px 5px;font-size:.86rem;font-weight:700;line-height:1.12;color:var(--parch);text-align:center;
+  background:linear-gradient(transparent,rgba(5,6,14,.92));text-shadow:0 1px 2px #000}
 
 /* czerwona wersja: gruba ramka, czerwony pasek z nazwą, czerwonawy obraz i plakietka */
-.card.red{outline:3px solid var(--red);outline-offset:-3px;box-shadow:0 0 14px rgba(211,32,32,.6),0 4px 12px rgba(0,0,0,.4)}
+.card.red{outline:3px solid var(--red);outline-offset:-3px;box-shadow:0 0 16px rgba(224,48,42,.7),0 4px 12px rgba(0,0,0,.5)}
 .card.red img{filter:sepia(.35) saturate(1.6) hue-rotate(-25deg) brightness(.9)}
-.card.red .name{background:var(--red);padding:4px 6px;text-shadow:none}
-.card.red .tag{position:absolute;top:6px;left:6px;font-size:.62rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em;
-  padding:2px 6px;border-radius:4px;background:var(--red);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4)}
-
-.credits{margin-top:1.5rem;font-size:.8rem;opacity:.6;max-width:70ch}
+.card.red .name{background:linear-gradient(180deg,#c22720,#8f1510);color:#fff;padding:4px 6px;text-shadow:0 1px 1px rgba(0,0,0,.6)}
+.card.red .tag{position:absolute;top:6px;left:6px;font-family:var(--title);font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+  padding:2px 6px;border-radius:2px;background:var(--red);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.5)}
 
 @media (max-width:640px){
   :root{--card-w:calc((100vw - 2rem - 64px - 36px) / 2)}
