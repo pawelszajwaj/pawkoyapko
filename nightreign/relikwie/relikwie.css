@@ -101,6 +101,10 @@ input[type="search"]{flex:1 1 220px;min-width:180px}
 .saved li{display:flex;gap:.4rem;align-items:center;padding:.2rem 0}
 .link{font:inherit;background:none;border:none;color:#ffe066;cursor:pointer;text-align:left;padding:0}
 .link.del{color:var(--muted)}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.saved{background:var(--panel2);border-radius:14px;padding:.8rem 1rem}
+.saved small{color:var(--muted)}
+.saved .mt{margin-top:1rem}
 
 /* ---------- okno wyboru relikwii ---------- */
 dialog{width:min(1100px,94vw);max-height:86vh;border:none;border-radius:18px;padding:1rem;background:var(--panel);color:#eee;box-shadow:0 30px 80px rgba(0,0,0,.6)}

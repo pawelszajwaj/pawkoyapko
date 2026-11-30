@@ -11,7 +11,7 @@ let K = null;        // kolekcja: {name, relics:[{h,id,eff,curses}], vessels:[go
 let byH = new Map(); // handle → relikwia
 const F = {kolor:'', typ:'', postac:'', szukaj:''};
 let pokazane = 120;
-const B = {hero:0, g:null, slots:Array(6).fill(null)}; // build: postać (0-9), naczynie (goods id), 3 zwykłe + 3 głębokie
+const B = {hero:0, g:null, slots:Array(6).fill(null)}; // build: postać (0-9), naczynie (ID z AntiqueStandParam), 3 zwykłe + 3 głębokie
 
 // ---------- pomocnicze ----------
 const relInfo = r => D.relics[r.id];                 // [nazwa, kolor, głęboka]
@@ -58,6 +58,7 @@ function start(){
   rysujPostacie();
   rysujNaczynia();
   rysujZapisane();
+  rysujZGry();
 }
 
 // ---------- kolekcja ----------
@@ -89,17 +90,17 @@ function rysujPostacie(){
 }
 
 function rysujNaczynia(){
-  const mam = new Set(K.vessels);
+  const mamG = new Set(K.vessels), ma = v => mamG.has(v.g) || v.start === 1; // podstawowe urny ma każdy
   const list = D.vessels.filter(v => v.h === B.hero + 1 || v.h === 11)
-    .sort((a, b) => (mam.has(b.g) - mam.has(a.g)) || a.n.localeCompare(b.n));
+    .sort((a, b) => (ma(b) - ma(a)) || a.n.localeCompare(b.n));
   $('naczynia').innerHTML = list.map(v => `
-    <button class="vessel-btn ${mam.has(v.g) ? '' : 'nie-mam'}" data-g="${v.g}" aria-pressed="${B.g === v.g}" title="${mam.has(v.g) ? '' : 'Nie masz tego naczynia'}">
+    <button class="vessel-btn ${ma(v) ? '' : 'nie-mam'}" data-g="${v.id}" aria-pressed="${B.g === v.id}" title="${ma(v) ? '' : 'Nie masz tego naczynia'}">
       <span class="dots">${v.s.map(s => `<i class="dot s${s}"></i>`).join('')}<span class="sep"></span>${v.d.map(s => `<i class="dot s${s} deep"></i>`).join('')}</span>
-      <span>${esc(v.n)}</span>${mam.has(v.g) ? '' : '<small>nie masz</small>'}
+      <span>${esc(v.n)}</span>${ma(v) ? '' : '<small>nie masz</small>'}
     </button>`).join('');
 }
 
-const naczynie = () => D.vessels.find(v => v.g === B.g);
+const naczynie = () => D.vessels.find(v => v.id === B.g);
 
 function rysujBuild(){
   const v = naczynie();
@@ -169,7 +170,7 @@ const buildy = () => JSON.parse(localStorage.getItem(LS_BUILDY) || '[]');
 function rysujZapisane(){
   const lista = buildy().filter(b => b.profil === K.name);
   $('zapisane').innerHTML = lista.map((b, i) => {
-    const v = D.vessels.find(x => x.g === b.g);
+    const v = D.vessels.find(x => x.id === b.g);
     return `<li><button class="link" data-wczytaj="${b.id}"><b>${esc(b.nazwa)}</b> · ${esc(D.heroes[b.hero])} · ${esc(v?.n || '?')}</button>
       <button class="link del" data-usun="${b.id}" title="Usuń build">✕</button></li>`;
   }).join('') || '<li class="pusto">Jeszcze nic. Ułóż build i kliknij „zapisz build”.</li>';
@@ -219,14 +220,14 @@ $('postacie').addEventListener('click', e => {
 $('naczynia').addEventListener('click', e => {
   const b = e.target.closest('button[data-g]');
   if (!b) return;
-  const nowe = D.vessels.find(v => v.g === +b.dataset.g);
+  const nowe = D.vessels.find(v => v.id === +b.dataset.g);
   // relikwie, które pasują też do nowego naczynia, zostają na swoich miejscach
   B.slots = B.slots.map((h, i) => {
     if (h == null) return null;
     const k = i < 3 ? nowe.s[i] : nowe.d[i - 3];
     return k === GNIAZDO_DOWOLNE || relInfo(byH.get(h))[1] === k ? h : null;
   });
-  B.g = nowe.g;
+  B.g = nowe.id;
   rysujNaczynia(); rysujBuild();
 });
 document.querySelector('.vessel').addEventListener('click', e => {
@@ -256,10 +257,33 @@ $('zapisane').addEventListener('click', e => {
   if (u) { localStorage.setItem(LS_BUILDY, JSON.stringify(buildy().filter(b => b.id !== +u.dataset.usun))); rysujZapisane(); return; }
   if (!w) return;
   const b = buildy().find(x => x.id === +w.dataset.wczytaj);
-  if (!b) return;
-  B.hero = b.hero; B.g = b.g; B.slots = b.slots.map(h => (h != null && byH.has(h)) ? h : null); // relikwia mogła zostać sprzedana
+  if (b) zaladuj(b.hero, b.g, b.slots);
+});
+
+function zaladuj(hero, stand, slots){
+  B.hero = hero; B.g = stand;
+  B.slots = slots.map(h => (h != null && byH.has(h)) ? h : null); // relikwia mogła zostać sprzedana
   rysujPostacie(); rysujNaczynia(); rysujBuild();
   $('build').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+// ---------- z gry: presety i zestawy zapamiętane w naczyniach ----------
+function rysujZGry(){
+  const vn = id => D.vessels.find(v => v.id === id)?.n || '?';
+  const ile = sl => sl.filter(h => h != null).length;
+  const pr = K.presets || [], lo = K.loadouts || [];
+  $('z-gry').hidden = !pr.length && !lo.length;
+  $('z-presety').innerHTML = pr.map((p, i) => `<li><button class="link" data-preset="${i}"><b>${esc(p.name)}</b> · ${esc(D.heroes[p.hero - 1] || 'każda postać')} · ${esc(vn(p.stand))}</button>
+    <small>${new Date(p.at).toLocaleDateString('pl-PL')} · ${ile(p.slots)}/6</small></li>`).join('') || '<li class="pusto">Brak presetów w zapisie.</li>';
+  $('z-naczynia').innerHTML = lo.map((l, i) => `<li><button class="link" data-loadout="${i}">${esc(D.heroes[l.hero - 1])} · ${esc(vn(l.stand))}</button>
+    <small>${ile(l.slots)}/6</small></li>`).join('') || '<li class="pusto">Brak.</li>';
+}
+$('z-gry').addEventListener('click', e => {
+  const p = e.target.closest('[data-preset]'), l = e.target.closest('[data-loadout]');
+  const x = p ? K.presets[+p.dataset.preset] : l ? K.loadouts[+l.dataset.loadout] : null;
+  if (!x) return;
+  // preset zapisany na graalu dla „każdej postaci” wczytujemy dla aktualnie wybranej postaci
+  zaladuj(x.hero >= 1 && x.hero <= 10 ? x.hero - 1 : B.hero, x.stand, x.slots);
 });
 
 // ---------- start ----------

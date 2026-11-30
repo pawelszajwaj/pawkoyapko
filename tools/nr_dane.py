@@ -56,15 +56,20 @@ def main():
         mask = sum(1 << k for k, h in enumerate(HEROES) if r.get("allow" + h) == "1")
         effects[int(r["ID"])] = [t, mask, int(r["isDebuff"] == "1")]
 
-    # naczynie: goods id, nazwa, postać (1-10, 11 = każda), 3 gniazda + 3 głębokie (0-3 kolor, 4 = dowolny)
+    # naczynie: id (AntiqueStandParam, tego używają presety w save'ie), goods id, nazwa,
+    # postać (1-10, 11 = każda), 3 gniazda + 3 głębokie (0 czerwony, 1 niebieski, 2 żółty, 3 zielony, 4 dowolny),
+    # start = 1 dla naczyń bez warunku odblokowania (podstawowe urny; nie ma ich w ekwipunku, a każdy je ma).
+    # Uwaga: podstawowe urny mają w tabeli disableParam_NT = 1, ale są w grze używane, więc ich nie pomijamy.
+    # Kolory gniazd potwierdzone na presetach z save'a PaFt (np. Wylder's Urn: czerwony, czerwony, niebieski).
     vessels = []
     for r in rows("AntiqueStandParam.csv"):
-        if r["disableParam_NT"] == "1":
-            continue
         g = int(r["goodsId"])
-        vessels.append({"g": g, "n": goods.get(g, f"#{g}"), "h": int(r["heroType"]),
+        if g not in goods:
+            continue
+        vessels.append({"id": int(r["ID"]), "g": g, "n": goods[g], "h": int(r["heroType"]),
                         "s": [int(r[f"relicSlot{i}"]) for i in (1, 2, 3)],
-                        "d": [int(r[f"deepRelicSlot{i}"]) for i in (1, 2, 3)]})
+                        "d": [int(r[f"deepRelicSlot{i}"]) for i in (1, 2, 3)],
+                        "start": int(r["unlockFlag"] in ("0", ""))})
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"heroes": HEROES, "relics": relics, "effects": effects, "vessels": vessels},

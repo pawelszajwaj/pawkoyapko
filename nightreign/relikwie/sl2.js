@@ -81,7 +81,54 @@ const NRSave = (() => {
     }
 
     const vessels = goods.filter(g => g >= 9600 && g < 10000);
-    return {name, relics, vessels, presets:null};
+    const stands = new Set(dane.vessels.map(x => x.id));
+    const slot = h => owned.has(h) ? h : null; // sprzedana albo pusta relikwia = puste gniazdo
+    const zakres = [N, Math.min(p.length - 0x50, N + 0x10000)];
+
+    // Presety zapisane w grze (Relic Rites). Rekord 0x50 B, rozszyfrowany na save'ie PaFt (2026-11-30):
+    //   +0x00 u8 1, u8 postać (1-10, wg heroType), u8 0, u8 numer kolejny | +0x04 nazwa UTF-16 (do 0x28 B)
+    //   +0x2C u32 naczynie (ID z AntiqueStandParam) | +0x30 6×u32 relikwie: 3 zwykłe, potem 3 głębokie | +0x48 FILETIME zapisu
+    const presets = [];
+    for (let o = zakres[0]; o < zakres[1]; o += 4) {
+      if (p[o] !== 1 || p[o + 2] !== 0 || p[o + 1] < 1 || p[o + 1] > 11) continue;
+      const sid = v.getUint32(o + 0x2C, true);
+      if (!stands.has(sid)) continue;
+      const ft = Number(v.getBigUint64(o + 0x48, true));
+      if (!(ft > 1.3e17 && ft < 1.45e17)) continue;
+      const hs = [0, 1, 2, 3, 4, 5].map(k => v.getUint32(o + 0x30 + k * 4, true));
+      if (!hs.every(h => h === 0 || h >>> 24 === 0xC0)) continue;
+      const nm = utf16(p, o + 4, 0x28);
+      if (!nm || /[\u0000-\u001f]/.test(nm)) continue;
+      presets.push({name:nm, hero:p[o + 1], idx:p[o + 3], stand:sid, slots:hs.map(slot),
+                    at:new Date(Date.UTC(1601, 0, 1) + ft / 1e4).toISOString()});
+    }
+    presets.sort((a, b) => a.idx - b.idx);
+
+    // Zestawy zapamiętane w naczyniach: ciągi rekordów 28 B (u32 ID naczynia + 6×u32 relikwie).
+    // Graale (heroType 11) występują w grupach po 4, osobno dla każdej postaci w kolejności Wylder…Undertaker (wywnioskowane).
+    const loadouts = [];
+    const heroOf = new Map(dane.vessels.map(x => [x.id, x.h]));
+    const rek = o => stands.has(v.getUint32(o, true)) &&
+      [1, 2, 3, 4, 5, 6].every(k => { const h = v.getUint32(o + k * 4, true); return h === 0 || h >>> 24 === 0xC0; });
+    let grail = 0;
+    for (let o = zakres[0]; o < zakres[1];) {
+      if (!rek(o)) { o += 4; continue; }
+      let n = 0;
+      while (rek(o + n * 28)) n++;
+      if (n >= 3) {
+        for (let i = 0; i < n; i++, o += 28) {
+          const sid = v.getUint32(o, true), h = heroOf.get(sid);
+          const hero = h === 11 ? Math.floor(grail++ / 4) + 1 : h;
+          const hs = [1, 2, 3, 4, 5, 6].map(k => v.getUint32(o + k * 4, true));
+          if (hs.some(x => x && owned.has(x)) && hero >= 1 && hero <= 10) loadouts.push({hero, stand:sid, slots:hs.map(slot)});
+        }
+      } else o += 4;
+    }
+
+    // aktualnie założony zestaw: 6 relikwii tuż przed ekwipunkiem (N+0x5A0); naczynia nie znamy
+    const equipped = [0, 1, 2, 3, 4, 5].map(k => slot(v.getUint32(N + 0x5A0 + k * 4, true)));
+
+    return {name, relics, vessels, presets, loadouts, equipped};
   }
 
   return {read};
