@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="/img/jablko-64.png">
 <link rel="apple-touch-icon" href="/img/jablko-180.png">
 <link rel="stylesheet" href="/css/base.css?v=874ce140">
-<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=2f65c6e7">
+<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=ad86f735">
 </head>
 <body>
 
@@ -56,8 +56,31 @@
         <div class="chips" id="f-typ" aria-label="Typ">
           <button data-v="" aria-pressed="true">wszystkie</button><button data-v="0" aria-pressed="false">zwykłe</button><button data-v="1" aria-pressed="false">głębokie</button>
         </div>
-        <select id="f-postac" aria-label="Postać"><option value="">każda postać</option></select>
+        <div class="chips" id="f-rozmiar" aria-label="Rozmiar"></div>
+      </div>
+      <div class="filters">
+        <button class="btn fx-btn" id="fx-otworz" aria-expanded="false">efekty ▾</button>
+        <select id="f-klatwy" aria-label="Klątwy">
+          <option value="">klątwy: obojętnie</option><option value="bez">bez klątw</option><option value="z">tylko z klątwami</option>
+        </select>
+        <select id="f-sort" aria-label="Sortowanie">
+          <option value="">sortuj: jak w grze</option><option value="hit">najwięcej trafionych efektów</option>
+          <option value="kolor">kolor</option><option value="rozmiar">rozmiar</option><option value="nazwa">nazwa</option>
+        </select>
         <input type="search" id="f-szukaj" placeholder="szukaj w nazwach i efektach…" autocomplete="off">
+      </div>
+      <div class="fx-active" id="fx-aktywne" hidden></div>
+
+      <!-- panel wszystkich efektów -->
+      <div class="fx" id="fx" hidden>
+        <div class="fx-top">
+          <input type="search" id="fx-szukaj" placeholder="zawęź listę efektów…" autocomplete="off">
+          <div class="chips" id="fx-tryb" aria-label="Tryb">
+            <button data-m="any" aria-pressed="true">mają którykolwiek</button><button data-m="all" aria-pressed="false">mają wszystkie zaznaczone</button>
+          </div>
+          <button class="btn ghost" id="fx-wyczysc">wyczyść efekty</button>
+        </div>
+        <div class="fx-cats" id="fx-lista"></div>
       </div>
       <p class="count" id="count"></p>
       <ol class="relics" id="lista"></ol>
@@ -111,6 +134,7 @@
   <form method="dialog" class="picker-head">
     <b id="p-tytul"></b>
     <input type="search" id="p-szukaj" placeholder="szukaj efektu…" autocomplete="off">
+    <label class="p-fx"><input type="checkbox" id="p-fx" checked> użyj filtrów efektów z kolekcji <span id="p-fx-ile"></span></label>
     <button class="btn ghost" value="cancel">zamknij</button>
   </form>
   <button class="btn ghost" id="p-usun">opróżnij gniazdo</button>
@@ -118,6 +142,7 @@
 </dialog>
 
 <script src="/nightreign/relikwie/sl2.js?v=11cfb510"></script>
-<script src="/nightreign/relikwie/relikwie.js?v=710e285b"></script>
+<script src="/nightreign/relikwie/filtry.js?v=8aed62e0"></script>
+<script src="/nightreign/relikwie/relikwie.js?v=62d74680"></script>
 </body>
 </html>

@@ -41,6 +41,31 @@ select,input[type="search"],.save-row input{font:inherit;padding:.45rem .8rem;bo
 input[type="search"]{flex:1 1 220px;min-width:180px}
 .count{margin:.2rem 0 .8rem;color:var(--muted);font-size:.9rem}
 
+/* ---------- panel efektów ---------- */
+.fx-btn{border-color:#ffe066;background:#ffe066;color:var(--ink)}
+.fx-active{display:flex;flex-wrap:wrap;gap:.35rem;margin:.2rem 0 .6rem}
+.fx-chip{font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;border:none;border-radius:999px;padding:.3rem .7rem;background:#ffe066;color:var(--ink)}
+.fx-chip.cat{background:#ffbf1f}
+.fx{background:var(--panel2);border-radius:14px;padding:.8rem;margin-bottom:.8rem}
+.fx-top{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.6rem}
+.fx-top .btn.ghost{color:#ffe066;border-color:#ffe066}
+.fx-cats{max-height:60vh;overflow:auto;columns:3 300px;column-gap:1rem;padding-right:.4rem}
+.fx-cat{break-inside:avoid;margin:0 0 .9rem;padding:.5rem .6rem;border-radius:10px;background:var(--panel)}
+.fx-cat.on{box-shadow:inset 0 0 0 2px #ffbf1f}
+.fx-cat-h{display:flex;gap:.45rem;align-items:center;cursor:pointer;padding-bottom:.3rem;border-bottom:1px solid #333;margin-bottom:.3rem}
+.fx-cat-h small,.fx-cat li small{color:var(--muted);font-weight:600}
+.fx-cat ul{list-style:none;margin:0;padding:0;font-size:.84rem}
+.fx-cat li{padding:.12rem 0}
+.fx-cat li.brak{opacity:.45}
+.fx-cat li label{cursor:pointer}
+.fx-cat input{accent-color:#ffe066}
+.lv{display:inline-flex;gap:.2rem;margin-left:.3rem;vertical-align:middle}
+.lv button{font:inherit;font-size:.7rem;font-weight:800;cursor:pointer;border:1px solid #555;background:transparent;color:#ccc;padding:0 .35rem;border-radius:4px}
+.lv button[aria-pressed="true"]{background:#ffe066;color:var(--ink);border-color:#ffe066}
+.fx-none{color:var(--muted)}
+.p-fx{font-size:.88rem;color:#ddd;display:flex;gap:.35rem;align-items:center}
+.p-fx span{color:var(--muted)}
+
 /* ---------- karta relikwii ---------- */
 .relics{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.6rem}
 .relic{position:relative;padding:.7rem .8rem .7rem 2.4rem;border-radius:12px;background:var(--panel2);border:1px solid #333}

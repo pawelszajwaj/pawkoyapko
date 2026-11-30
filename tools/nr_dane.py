@@ -71,10 +71,72 @@ def main():
                         "d": [int(r[f"deepRelicSlot{i}"]) for i in (1, 2, 3)],
                         "start": int(r["unlockFlag"] in ("0", ""))})
 
+    # --- efekty, które naprawdę mogą wypaść na relikwiach (pule z AttachEffectTableParam) ---
+    pools = {}
+    for r in rows("AttachEffectTableParam.csv"):
+        e = int(r["attachEffectId"] or -1)
+        if e in effects and (r["chanceWeight"] not in ("0", "") or r["chanceWeight_dlc"] not in ("0", "-1", "")):
+            pools.setdefault(int(r["ID"]), set()).add(e)
+    ant = rows("EquipParamAntique.csv")
+    ids = lambda cols: {int(a[c]) for a in ant for c in cols} - {-1, 0}
+    possible = set().union(*(pools.get(p, set()) for p in ids([f"attachEffectTableId_{k}" for k in (1, 2, 3)])))
+    curses = set().union(*(pools.get(p, set()) for p in ids([f"attachEffectTableId_curse{k}" for k in (1, 2, 3)])))
+
+    # --- rodziny (ten sam efekt na różnych poziomach: „Vigor +1”, „Vigor +2”…) i kategorie ---
+    def podziel(t):
+        m = re.match(r"^(.*?)\s*([+-]\d+(?:\.\d+)?%?)$", t)
+        return (m.group(1), m.group(2)) if m else (t, "")
+    fams, fam_idx = [], {}
+    for e in sorted(possible | curses):
+        baza, poziom = podziel(effects[e][0])
+        klucz = (baza, e in curses)
+        if klucz not in fam_idx:
+            fam_idx[klucz] = len(fams)
+            fams.append([baza, "Klątwy" if e in curses else kategoria(baza)])
+        effects[e].extend([fam_idx[klucz], poziom])  # efekt: [tekst, maska, klątwa, rodzina, poziom]
+    # efekty spoza pul (np. stałe efekty relikwii unikatowych) o tym samym tekście trafiają do tej samej rodziny
+    for e, v in effects.items():
+        if len(v) == 3:
+            baza, poziom = podziel(v[0])
+            if (baza, False) in fam_idx:
+                v.extend([fam_idx[(baza, False)], poziom])
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"heroes": HEROES, "relics": relics, "effects": effects, "vessels": vessels},
+    OUT.write_text(json.dumps({"heroes": HEROES, "relics": relics, "effects": effects, "vessels": vessels,
+                               "fams": fams, "cats": KATEGORIE},
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{OUT.name}: {len(relics)} relikwii, {len(effects)} efektów, {len(vessels)} naczyń, {OUT.stat().st_size // 1024} KB")
+    print(f"{OUT.name}: {len(relics)} relikwii, {len(effects)} efektów ({len(possible)} możliwych, {len(curses)} klątw), "
+          f"{len(fams)} rodzin, {len(vessels)} naczyń, {OUT.stat().st_size // 1024} KB")
+    import collections
+    print("  kategorie:", dict(collections.Counter(f[1] for f in fams)))
+
+
+# Kategorie efektów (gra ma własne, ale ich tabeli nie ma w danych z edytora). Reguły po słowach
+# z treści efektu; kolejność ma znaczenie: pierwsza pasująca wygrywa. Postaci mają osobne kategorie.
+KATEGORIE = ["Statystyki", "Atak", "Obrona", "Odporności", "Statusy", "Umiejętności i Arty",
+             "HP, FP i leczenie", "Przedmioty na start", "Zmiana skilla i zaklęcia broni", "Odkrywanie broni",
+             "Runy i łupy", "Inne", "Klątwy"] + [f"Postać: {h}" for h in HEROES]
+REGULY = [
+    ("Odkrywanie broni", r"dormant power helps discover"),
+    ("Zmiana skilla i zaklęcia broni", r"changes compatible armament"),
+    ("Przedmioty na start", r"start of expedition|in possession|at start"),
+    ("Odporności", r"resistance"),
+    ("Statystyki", r"^(vigor|mind|endurance|strength|dexterity|intelligence|faith|arcane|poise)\b"),
+    ("Umiejętności i Arty", r"\bskill|\bart\b|\barts?\b|ultimate|art gauge|character skill"),
+    ("Statusy", r"poison|rot\b|blood loss|frostbite|sleep|madness|death blight|hemorrhage"),
+    ("HP, FP i leczenie", r"\bhp\b|\bfp\b|flask|heal|restor|recover|stamina"),
+    ("Obrona", r"negation|guard|damage taken|defen|block|parry|dodge|evasion|invulnera"),
+    ("Runy i łupy", r"rune|murk|discovery|item|loot|merchant|shop"),
+    ("Atak", r"attack|damage|critical|stance|stagger|charged|power|projectile|spell|sorcer|incant|weapon|armament"),
+]
+
+
+def kategoria(t):
+    m = re.match(r"^\[(\w+)\]", t)
+    if m and m.group(1) in HEROES:
+        return f"Postać: {m.group(1)}"
+    low = t.lower()
+    return next((k for k, wz in REGULY if re.search(wz, low)), "Inne")
 
 
 if __name__ == "__main__":

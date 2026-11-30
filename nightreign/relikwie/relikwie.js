@@ -9,7 +9,8 @@ const LS_KOLEKCJA = 'nr-kolekcja', LS_BUILDY = 'nr-buildy';
 let D = null;        // dane.json: heroes, relics, effects, vessels
 let K = null;        // kolekcja: {name, relics:[{h,id,eff,curses}], vessels:[goodsId]}
 let byH = new Map(); // handle → relikwia
-const F = {kolor:'', typ:'', postac:'', szukaj:''};
+const F = {kolor:'', typ:'', rozmiar:'', klatwy:'', sort:'', szukaj:''};
+const ROZMIARY = ['Grand', 'Polished', 'Delicate', 'Unique'];
 let pokazane = 120;
 const B = {hero:0, g:null, slots:Array(6).fill(null)}; // build: postać (0-9), naczynie (ID z AntiqueStandParam), 3 zwykłe + 3 głębokie
 
@@ -54,6 +55,8 @@ function start(){
   $('drop').hidden = true;
   $('app').hidden = false;
   $('profil').innerHTML = `<b>${esc(K.name)}</b> · ${K.relics.length} relikwii · ${K.vessels.length} naczyń`;
+  EF.policz(K.relics);
+  EF.render($('fx-lista'));
   rysujKolekcje();
   rysujPostacie();
   rysujNaczynia();
@@ -62,15 +65,39 @@ function start(){
 }
 
 // ---------- kolekcja ----------
+// zwraca relikwie po filtrach, posortowane; hits = ile zaznaczonych grup efektów trafia relikwia
 function filtruj(){
-  const q = F.szukaj.trim().toLowerCase(), k = F.postac === '' ? null : +F.postac;
-  return K.relics.filter(r => {
-    const [, kolor, gl] = relInfo(r);
-    if (F.kolor !== '' && kolor !== +F.kolor) return false;
-    if (F.typ !== '' && gl !== +F.typ) return false;
-    if (k != null && !r.eff.some(e => { const t = tylkoDla(e); return t && t.includes(D.heroes[k]); })) return false;
-    return !q || tekstRel(r).includes(q);
-  });
+  const q = F.szukaj.trim().toLowerCase();
+  const out = [];
+  for (const r of K.relics) {
+    const [nazwa, kolor, gl] = relInfo(r);
+    if (F.kolor !== '' && kolor !== +F.kolor) continue;
+    if (F.typ !== '' && gl !== +F.typ) continue;
+    if (F.rozmiar && rozmiar(nazwa) !== F.rozmiar) continue;
+    if (F.klatwy === 'bez' && r.curses.length) continue;
+    if (F.klatwy === 'z' && !r.curses.length) continue;
+    if (q && !tekstRel(r).includes(q)) continue;
+    const hits = EF.trafia(r);
+    if (hits < 0) continue;
+    out.push({r, hits});
+  }
+  const ROZ = n => ROZMIARY.indexOf(rozmiar(n));
+  const cmp = {
+    hit:(a, b) => b.hits - a.hits,
+    kolor:(a, b) => relInfo(a.r)[1] - relInfo(b.r)[1],
+    rozmiar:(a, b) => ROZ(relInfo(a.r)[0]) - ROZ(relInfo(b.r)[0]),
+    nazwa:(a, b) => relInfo(a.r)[0].localeCompare(relInfo(b.r)[0]),
+  }[F.sort];
+  if (cmp) out.sort(cmp);
+  return out.map(x => x.r);
+}
+
+function poZmianieEfektow(){
+  EF.render($('fx-lista'));
+  EF.chips($('fx-aktywne'));
+  const n = EF.S.groups.size;
+  $('fx-otworz').textContent = `efekty${n ? ` (${n})` : ''} ${$('fx').hidden ? '▾' : '▴'}`;
+  pokazane = 120; rysujKolekcje();
 }
 
 function rysujKolekcje(){
@@ -153,13 +180,20 @@ function rysujPicker(){
   const i = gniazdoI, v = naczynie(), kolor = i < 3 ? v.s[i] : v.d[i - 3], gleboka = i >= 3 ? 1 : 0;
   const zajete = new Set(B.slots.filter((h, j) => h != null && j !== i));
   const q = $('p-szukaj').value.trim().toLowerCase();
+  const fx = $('p-fx').checked && EF.S.groups.size > 0;
+  $('p-fx-ile').textContent = EF.S.groups.size ? `(${EF.S.groups.size})` : '(brak zaznaczonych)';
+  const hits = new Map();
   const pasuje = K.relics.filter(r => {
     const [, k, gl] = relInfo(r);
-    return gl === gleboka && (kolor === GNIAZDO_DOWOLNE || k === kolor) && !zajete.has(r.h) && (!q || tekstRel(r).includes(q));
+    if (gl !== gleboka || !(kolor === GNIAZDO_DOWOLNE || k === kolor) || zajete.has(r.h) || (q && !tekstRel(r).includes(q))) return false;
+    if (!fx) return true;
+    const h = EF.trafia(r);
+    hits.set(r.h, h);
+    return h >= 0;
   });
-  // najpierw relikwie z efektami dla wybranej postaci, potem reszta
-  const wynik = (r) => r.eff.filter(e => tylkoDla(e)?.includes(D.heroes[B.hero])).length;
-  pasuje.sort((a, b) => wynik(b) - wynik(a));
+  // najpierw najwięcej trafionych efektów, potem relikwie z efektami dla wybranej postaci
+  const wynik = r => r.eff.filter(e => tylkoDla(e)?.includes(D.heroes[B.hero])).length;
+  pasuje.sort((a, b) => ((hits.get(b.h) || 0) - (hits.get(a.h) || 0)) || (wynik(b) - wynik(a)));
   $('p-lista').innerHTML = pasuje.slice(0, 150).map(r => kartaRel(r, {hero:B.hero, cls:B.slots[i] === r.h ? 'chosen' : ''})).join('')
     + (pasuje.length > 150 ? `<li class="more-info">…i ${pasuje.length - 150} więcej, zawęź wyszukiwanie</li>` : '')
     + (pasuje.length ? '' : '<li class="more-info">Brak pasujących relikwii.</li>');
@@ -205,8 +239,31 @@ const filtrChip = (id, key) => $(id).addEventListener('click', e => {
   $(id).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
   pokazane = 120; rysujKolekcje();
 });
-filtrChip('f-kolor', 'kolor'); filtrChip('f-typ', 'typ');
-$('f-postac').addEventListener('change', e => { F.postac = e.target.value; pokazane = 120; rysujKolekcje(); });
+filtrChip('f-kolor', 'kolor'); filtrChip('f-typ', 'typ'); filtrChip('f-rozmiar', 'rozmiar');
+$('f-klatwy').addEventListener('change', e => { F.klatwy = e.target.value; pokazane = 120; rysujKolekcje(); });
+$('f-sort').addEventListener('change', e => { F.sort = e.target.value; pokazane = 120; rysujKolekcje(); });
+
+// panel efektów
+$('fx-otworz').addEventListener('click', () => {
+  $('fx').hidden = !$('fx').hidden;
+  $('fx-otworz').setAttribute('aria-expanded', String(!$('fx').hidden));
+  poZmianieEfektow();
+});
+EF.bind($('fx-lista'), poZmianieEfektow);
+$('fx-szukaj').addEventListener('input', e => { EF.S.q = e.target.value; EF.render($('fx-lista')); });
+$('fx-tryb').addEventListener('click', e => {
+  const b = e.target.closest('button[data-m]');
+  if (!b) return;
+  EF.S.mode = b.dataset.m;
+  $('fx-tryb').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  poZmianieEfektow();
+});
+$('fx-wyczysc').addEventListener('click', () => { EF.clear(); poZmianieEfektow(); });
+$('fx-aktywne').addEventListener('click', e => {
+  const b = e.target.closest('[data-del]');
+  if (b) { EF.remove(b.dataset.del); poZmianieEfektow(); }
+});
+$('p-fx').addEventListener('change', rysujPicker);
 $('f-szukaj').addEventListener('input', e => { F.szukaj = e.target.value; pokazane = 120; rysujKolekcje(); });
 $('wiecej').addEventListener('click', () => { pokazane += 240; rysujKolekcje(); });
 
@@ -289,8 +346,9 @@ $('z-gry').addEventListener('click', e => {
 // ---------- start ----------
 (async () => {
   D = await (await fetch('/nightreign/relikwie/dane.json')).json();
+  EF.init(D);
   chipy('f-kolor', [['', 'każdy kolor'], ...KOLORY.map((k, i) => [String(i), k.n, 'c-' + k.c])], 'kolor');
-  $('f-postac').insertAdjacentHTML('beforeend', D.heroes.map((h, k) => `<option value="${k}">efekty dla: ${h}</option>`).join(''));
+  chipy('f-rozmiar', [['', 'każdy rozmiar'], ...ROZMIARY.map(r => [r, r])], 'rozmiar');
   const zapisana = localStorage.getItem(LS_KOLEKCJA);
   if (zapisana) { try { K = JSON.parse(zapisana); start(); } catch { localStorage.removeItem(LS_KOLEKCJA); } }
 })();
