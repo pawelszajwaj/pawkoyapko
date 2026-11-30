@@ -29,7 +29,7 @@ function kartaRel(r, opts = {}){
   return `<li class="relic c-${KOLORY[kolor].c}${opts.cls ? ' ' + opts.cls : ''}" data-h="${r.h}">
     <span class="gem" aria-hidden="true"></span>
     <div class="r-head"><b>${esc(nazwa)}</b>
-      <span class="tags"><span class="tag">${rozmiar(nazwa)}</span>${gleboka ? '<span class="tag deep">głęboka</span>' : ''}</span></div>
+      <span class="tags"><span class="tag">${rozmiar(nazwa)}</span>${gleboka ? '<span class="tag deep" title="Deep of Night">Deep</span>' : ''}</span></div>
     <ul class="effs">${r.eff.map(e => `<li class="${hero != null && !dlaPostaci(e, hero) ? 'nie-dziala' : ''}">${esc(effText(e))}</li>`).join('')}
       ${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul>
   </li>`;
