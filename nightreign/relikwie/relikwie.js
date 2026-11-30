@@ -127,6 +127,7 @@ function rysujNaczynia(){
 const naczynie = () => D.vessels.find(v => v.id === B.g);
 
 function rysujBuild(){
+  if (!$('kol-hint').classList.contains('zle')) domyslnaPodpowiedz();
   const v = naczynie();
   $('build').hidden = !v;
   if (!v) return;
@@ -200,6 +201,7 @@ function rysujPicker(){
 const buildy = () => JSON.parse(localStorage.getItem(LS_BUILDY) || '[]');
 function rysujZapisane(){
   const lista = buildy().filter(b => b.profil === K.name);
+  $('ile-buildy').textContent = lista.length ? `(${lista.length})` : '';
   $('zapisane').innerHTML = lista.map((b, i) => {
     const v = D.vessels.find(x => x.id === b.g);
     return `<li><button class="link" data-wczytaj="${b.id}"><b>${esc(b.nazwa)}</b> · ${esc(D.heroes[b.hero])} · ${esc(v?.n || '?')}</button>
@@ -220,13 +222,33 @@ $('zapomnij').addEventListener('click', () => {
   K = null; $('app').hidden = true; $('drop').hidden = false;
 });
 
-document.querySelector('.tabs').addEventListener('click', e => {
-  const b = e.target.closest('button[data-tab]');
-  if (!b) return;
-  document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
-  $('kolekcja').hidden = b.dataset.tab !== 'kolekcja';
-  $('kreator').hidden = b.dataset.tab !== 'kreator';
+// klik w relikwię w kolekcji: włóż ją do pierwszego wolnego gniazda, które pasuje kolorem i typem
+$('lista').addEventListener('click', e => {
+  const li = e.target.closest('.relic');
+  if (!li) return;
+  const v = naczynie();
+  if (!v) return podpowiedz('Najpierw wybierz postać i naczynie w kreatorze.', true);
+  const h = +li.dataset.h, r = byH.get(h), [, kolor, gl] = relInfo(r);
+  if (B.slots.includes(h)) return podpowiedz('Ta relikwia już jest w buildzie.', true);
+  const kolory = gl ? v.d : v.s, offset = gl ? 3 : 0;
+  const i = kolory.findIndex((k, j) => B.slots[offset + j] == null && (k === GNIAZDO_DOWOLNE || k === kolor));
+  if (i < 0) return podpowiedz(`Brak wolnego ${gl ? 'głębokiego' : 'zwykłego'} gniazda w kolorze tej relikwii.`, true);
+  B.slots[offset + i] = h;
+  rysujBuild();
+  podpowiedz(`Włożono „${relInfo(r)[0]}” do gniazda ${gl ? 'głębokiego' : 'zwykłego'} nr ${i + 1}.`);
 });
+
+let podpTimer = null;
+function podpowiedz(t, zle){
+  const el = $('kol-hint');
+  el.textContent = t; el.classList.toggle('zle', !!zle);
+  clearTimeout(podpTimer);
+  podpTimer = setTimeout(domyslnaPodpowiedz, 3500);
+}
+function domyslnaPodpowiedz(){
+  $('kol-hint').classList.remove('zle');
+  $('kol-hint').textContent = naczynie() ? 'kliknij relikwię, żeby włożyć ją do buildu' : 'wybierz naczynie w kreatorze, a klik w relikwię włoży ją do buildu';
+}
 
 $('f-klatwy').addEventListener('change', e => { F.klatwy = e.target.value; pokazane = 120; rysujKolekcje(); });
 $('f-sort').addEventListener('change', e => { F.sort = e.target.value; pokazane = 120; rysujKolekcje(); });
@@ -273,6 +295,7 @@ $('naczynia').addEventListener('click', e => {
     return k === GNIAZDO_DOWOLNE || relInfo(byH.get(h))[1] === k ? h : null;
   });
   B.g = nowe.id;
+  $('kol-hint').classList.remove('zle'); // stary komunikat „wybierz naczynie” przestaje być aktualny
   rysujNaczynia(); rysujBuild();
 });
 document.querySelector('.vessel').addEventListener('click', e => {
@@ -317,13 +340,14 @@ function rysujZGry(){
   const vn = id => D.vessels.find(v => v.id === id)?.n || '?';
   const ile = sl => sl.filter(h => h != null).length;
   const pr = K.presets || [], lo = K.loadouts || [];
-  $('z-gry').hidden = !pr.length && !lo.length;
+  $('box-presety').hidden = !pr.length; $('ile-presety').textContent = `(${pr.length})`;
+  $('box-naczynia').hidden = !lo.length; $('ile-naczynia').textContent = `(${lo.length})`;
   $('z-presety').innerHTML = pr.map((p, i) => `<li><button class="link" data-preset="${i}"><b>${esc(p.name)}</b> · ${esc(D.heroes[p.hero - 1] || 'każda postać')} · ${esc(vn(p.stand))}</button>
     <small>${new Date(p.at).toLocaleDateString('pl-PL')} · ${ile(p.slots)}/6</small></li>`).join('') || '<li class="pusto">Brak presetów w zapisie.</li>';
   $('z-naczynia').innerHTML = lo.map((l, i) => `<li><button class="link" data-loadout="${i}">${esc(D.heroes[l.hero - 1])} · ${esc(vn(l.stand))}</button>
     <small>${ile(l.slots)}/6</small></li>`).join('') || '<li class="pusto">Brak.</li>';
 }
-$('z-gry').addEventListener('click', e => {
+$('listy').addEventListener('click', e => {
   const p = e.target.closest('[data-preset]'), l = e.target.closest('[data-loadout]');
   const x = p ? K.presets[+p.dataset.preset] : l ? K.loadouts[+l.dataset.loadout] : null;
   if (!x) return;
