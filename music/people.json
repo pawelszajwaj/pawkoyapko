@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Fire for You",
+     "artists": "Cannons",
+     "image": "https://i.scdn.co/image/ab67616d00004851a201a9e6882334f40272453f",
+     "url": "https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig",
+     "played_at": "2026-11-30T10:03:18.182Z"
+    },
+    {
      "name": "The Adults Are Talking",
      "artists": "The Strokes",
      "image": "https://i.scdn.co/image/ab67616d00004851e3f1ba3de4659708c25d0f39",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851752b549c65bf5333612f554a",
      "url": "https://open.spotify.com/track/1jUkHIMc7UaJQuzWe5Iop2",
      "played_at": "2026-11-29T16:54:04.075Z"
-    },
-    {
-     "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-     "artists": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-     "image": "https://i.scdn.co/image/ab67616d000048514c4af9f49f2c276dca687ced",
-     "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-     "played_at": "2026-11-29T16:50:09.289Z"
     }
    ],
    "top": {
@@ -157,24 +157,19 @@
        "url": "https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071"
       },
       {
-       "name": "Molchat Doma",
-       "image": "https://i.scdn.co/image/ab6761610000f178361fadaa6cab897cf6722f72",
-       "url": "https://open.spotify.com/artist/1nVq0hKIVReeaiB3xJgKf0"
-      },
-      {
-       "name": "Ashe",
-       "image": "https://i.scdn.co/image/ab6761610000f1781ecbc7955919e10c45604e85",
-       "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
-      },
-      {
-       "name": "Kaśka Sochacka",
-       "image": "https://i.scdn.co/image/ab6761610000f1784a15a698ac8f0b8286bcd4d0",
-       "url": "https://open.spotify.com/artist/3ClL18AtCAPwXVT6mUkBDN"
+       "name": "Gorillaz",
+       "image": "https://i.scdn.co/image/ab6761610000f178dd5b57b40cf2aaeccd07835e",
+       "url": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ"
       },
       {
        "name": "Golf Trip",
        "image": "https://i.scdn.co/image/ab6761610000f178f2fc945fa0f10462e416b6dc",
        "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
+      },
+      {
+       "name": "Collect 200",
+       "image": "https://i.scdn.co/image/ab6761610000f1789b0b3d482f585c62327ec39a",
+       "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
       },
       {
        "name": "Steve Lacy",
@@ -185,6 +180,11 @@
        "name": "NEIL FRANCES",
        "image": "https://i.scdn.co/image/ab6761610000f17830a5a51cd9f9998007285593",
        "url": "https://open.spotify.com/artist/587PA35pRGL1JwQr6idJbb"
+      },
+      {
+       "name": "Tame Impala",
+       "image": "https://i.scdn.co/image/ab6761610000f178e412a782245eb20d9626c601",
+       "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-11-29T23:10:33+00:00"
+   "updated_at": "2026-11-30T16:16:07+00:00"
   }
  ]
 }
