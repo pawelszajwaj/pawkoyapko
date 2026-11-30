@@ -190,3 +190,8 @@ dialog::backdrop{background:rgba(3,3,10,.7)}
   .build{grid-template-columns:1fr}
   .sockets{grid-template-columns:1fr}
 }
+
+/* relikwia, która jest teraz w buildzie: zostaje na liście, ale wyszarzona */
+.relic.w-buildzie{opacity:.45;filter:grayscale(.75)}
+.relic.w-buildzie:hover{opacity:.7}
+.tag.w-b{background:rgba(201,164,92,.18);color:var(--gold-hi);border-color:rgba(201,164,92,.5)}

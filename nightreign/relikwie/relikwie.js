@@ -29,7 +29,7 @@ function kartaRel(r, opts = {}){
   return `<li class="relic c-${KOLORY[kolor].c}${opts.cls ? ' ' + opts.cls : ''}" data-h="${r.h}">
     <span class="gem" aria-hidden="true"></span>
     <div class="r-head"><b>${esc(nazwa)}</b>
-      <span class="tags"><span class="tag">${rozmiar(nazwa)}</span>${gleboka ? '<span class="tag deep" title="Deep of Night">Deep</span>' : ''}</span></div>
+      <span class="tags">${opts.wBuildzie ? '<span class="tag w-b">w buildzie</span>' : ''}<span class="tag">${rozmiar(nazwa)}</span>${gleboka ? '<span class="tag deep" title="Deep of Night">Deep</span>' : ''}</span></div>
     <ul class="effs">${r.eff.map(e => `<li class="${hero != null && !dlaPostaci(e, hero) ? 'nie-dziala' : ''}">${esc(effText(e))}</li>`).join('')}
       ${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul>
   </li>`;
@@ -110,7 +110,8 @@ function poZmianieEfektow(){
 function rysujKolekcje(){
   const lista = filtruj();
   $('count').textContent = `${lista.length} z ${K.relics.length}`;
-  $('lista').innerHTML = lista.slice(0, pokazane).map(r => kartaRel(r)).join('');
+  const wB = new Set(B.slots.filter(h => h != null));
+  $('lista').innerHTML = lista.slice(0, pokazane).map(r => kartaRel(r, wB.has(r.h) ? {cls:'w-buildzie', wBuildzie:true} : {})).join('');
   $('wiecej').hidden = lista.length <= pokazane;
 }
 
@@ -151,6 +152,20 @@ function rysujBuild(){
   $('g-zwykle').innerHTML = v.s.map((k, i) => gniazdo(k, i)).join('');
   $('g-glebokie').innerHTML = v.d.map((k, i) => gniazdo(k, i + 3)).join('');
   rysujPodsumowanie();
+  odswiezWBuildzie();
+}
+
+// zaznacza w kolekcji relikwie, które są teraz w buildzie (bez przerysowywania całej listy)
+function odswiezWBuildzie(){
+  const wB = new Set(B.slots.filter(h => h != null));
+  document.querySelectorAll('#lista .relic').forEach(li => {
+    const on = wB.has(+li.dataset.h);
+    if (on === li.classList.contains('w-buildzie')) return;
+    li.classList.toggle('w-buildzie', on);
+    const tags = li.querySelector('.tags');
+    if (on) tags.insertAdjacentHTML('afterbegin', '<span class="tag w-b">w buildzie</span>');
+    else tags.querySelector('.w-b')?.remove();
+  });
 }
 
 function rysujPodsumowanie(){
