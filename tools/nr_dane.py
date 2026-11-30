@@ -1,4 +1,4 @@
-"""Tabele dla /nightreign/relikwie: nazwy relikwii, efektów i naczyń (z gniazdami).
+"""Tabele dla /nightreign/ (relikwie i buildy): nazwy relikwii, efektów i naczyń (z gniazdami).
 
 Źródło: pliki wyciągnięte z relic editora przez narzędzie save_tools:
     python fromsoft_save_reader.py extract-data "<Nightreign_Relic_Editor_WIN64.exe>" editor_data

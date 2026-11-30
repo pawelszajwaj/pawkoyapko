@@ -1,4 +1,4 @@
-// /nightreign/relikwie: kolekcja relikwii z zapisu gry + kreator buildów.
+// /nightreign/ (relikwie i buildy): kolekcja relikwii z zapisu gry + kreator buildów.
 // Zapis czyta sl2.js (tylko odczyt, w przeglądarce). Kolekcja i buildy są pamiętane w localStorage tej przeglądarki.
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

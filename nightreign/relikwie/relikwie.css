@@ -1,4 +1,4 @@
-/* /nightreign/relikwie. Wspólny pasek: /css/base.css, wspólny nocny wygląd: /nightreign/noc.css. */
+/* /nightreign/ (relikwie i buildy). Wspólny pasek: /css/base.css, wspólny nocny wygląd: /nightreign/noc.css. */
 /* kolory relikwii to mechanika gry: muszą zostać czytelne */
 :root{--red:#e0483b;--blue:#3f88e6;--yellow:#e6b92a;--green:#43b862;--any:#e8e4da;--deep:#8f6fe0}
 code{font-family:ui-monospace,"Consolas",monospace;font-size:.85em;color:var(--gold-hi);background:rgba(201,164,92,.1);
