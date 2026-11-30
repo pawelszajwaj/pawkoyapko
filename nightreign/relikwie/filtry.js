@@ -8,7 +8,14 @@ const EF = (() => {
   const famLv = new Map();    // rodzina → [[poziom, [id…]]] posortowane
   const catFams = new Map();  // kategoria → [rodzina…]
   let famCount = new Map(), catCount = new Map();
-  const S = {groups:new Map(), mode:'any', q:''}; // groups: klucz → {label, ids:Set}
+  const S = {groups:new Map(), mode:'any', q:'', attr:{kolor:new Set(), typ:new Set(), rozmiar:new Set()}}; // groups: klucz → {label, ids:Set}
+  // cechy samej relikwii: w obrębie sekcji „lub”, między sekcjami „i” (niezależnie od trybu efektów)
+  const CECHY = [
+    ['kolor', 'Kolor', [['0', 'czerwona', 'c-red'], ['1', 'niebieska', 'c-blue'], ['2', 'żółta', 'c-yellow'], ['3', 'zielona', 'c-green']]],
+    ['typ', 'Typ', [['0', 'zwykła'], ['1', 'Deep of Night']]],
+    ['rozmiar', 'Rozmiar', [['Grand', 'Grand'], ['Polished', 'Polished'], ['Delicate', 'Delicate'], ['Unique', 'Unique']]],
+  ];
+  const cechaLabel = (k, v) => CECHY.find(c => c[0] === k)[2].find(x => x[0] === v)[1];
 
   function init(dane){
     D = dane;
@@ -80,7 +87,11 @@ const EF = (() => {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function render(el){
     const q = S.q.trim().toLowerCase();
-    el.innerHTML = D.cats.map(c => {
+    const cechy = CECHY.map(([k, nazwa, opcje]) => `<section class="fx-cat fx-attr">
+        <div class="fx-cat-h"><b>${nazwa}</b></div>
+        <ul>${opcje.map(([v, l, cls]) => `<li><label class="${cls || ''}"><input type="checkbox" data-attr="${k}" value="${v}" ${S.attr[k].has(v) ? 'checked' : ''}>
+          ${cls ? '<i class="gem-mini"></i>' : ''}${l}</label></li>`).join('')}</ul></section>`).join('');
+    el.innerHTML = cechy + D.cats.map(c => {
       const fams = catFams.get(c).filter(f => !q || D.fams[f][0].toLowerCase().includes(q) || c.toLowerCase().includes(q));
       if (!fams.length) return '';
       const catOn = S.groups.has('c:' + c);
@@ -95,19 +106,23 @@ const EF = (() => {
             ${lv.length > 1 ? `<span class="lv">${lv.map(([p, l]) => `<button type="button" data-fam="${f}" data-lv="${esc(p)}" aria-pressed="${!!g && g.ids.size < famIds.get(f).length && l.every(e => g.ids.has(e))}">${esc(p || 'bazowy')}</button>`).join('')}</span>` : ''}
           </li>`;
         }).join('')}</ul></section>`;
-    }).join('') || '<p class="fx-none">Żaden efekt nie pasuje.</p>';
+    }).join('');
   }
 
   function chips(el){
-    el.innerHTML = [...S.groups].map(([k, g]) => `<button type="button" class="fx-chip${g.cat ? ' cat' : ''}" data-del="${esc(k)}">${esc(g.label)} ✕</button>`).join('');
-    el.hidden = !S.groups.size;
+    const attr = Object.entries(S.attr).flatMap(([k, set]) => [...set].map(v =>
+      `<button type="button" class="fx-chip attr" data-del="a:${k}:${esc(v)}">${esc(cechaLabel(k, v))} ✕</button>`));
+    el.innerHTML = attr.join('') + [...S.groups].map(([k, g]) => `<button type="button" class="fx-chip${g.cat ? ' cat' : ''}" data-del="${esc(k)}">${esc(g.label)} ✕</button>`).join('');
+    el.hidden = !attr.length && !S.groups.size;
   }
+  const ileFiltrow = () => S.groups.size + Object.values(S.attr).reduce((n, s) => n + s.size, 0);
 
   // podpina zdarzenia panelu; onChange wywoływane po każdej zmianie zaznaczenia
   function bind(panel, onChange){
     panel.addEventListener('change', e => {
       const t = e.target;
-      if (t.dataset.cat) toggleCat(t.dataset.cat);
+      if (t.dataset.attr) { const set = S.attr[t.dataset.attr]; t.checked ? set.add(t.value) : set.delete(t.value); }
+      else if (t.dataset.cat) toggleCat(t.dataset.cat);
       else if (t.dataset.fam != null && t.type === 'checkbox') toggleFam(+t.dataset.fam);
       else return;
       onChange();
@@ -120,6 +135,7 @@ const EF = (() => {
     });
   }
 
-  return {init, policz, trafia, render, chips, bind, S,
-          remove:k => S.groups.delete(k), clear:() => S.groups.clear()};
+  return {init, policz, trafia, render, chips, bind, S, ileFiltrow,
+          remove:k => { if (k.startsWith('a:')) { const [, a, v] = k.split(':'); S.attr[a].delete(v); } else S.groups.delete(k); },
+          clear:() => { S.groups.clear(); Object.values(S.attr).forEach(x => x.clear()); }};
 })();

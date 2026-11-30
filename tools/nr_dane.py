@@ -112,10 +112,11 @@ def main():
 
 
 # Kategorie efektów (gra ma własne, ale ich tabeli nie ma w danych z edytora). Reguły po słowach
-# z treści efektu; kolejność ma znaczenie: pierwsza pasująca wygrywa. Postaci mają osobne kategorie.
-KATEGORIE = ["Statystyki", "Atak", "Obrona", "Odporności", "Statusy", "Umiejętności i Arty",
+# z treści efektu; kolejność ma znaczenie: pierwsza pasująca wygrywa. Każda postać ma swoją kategorię (nazwa = imię).
+# „Statystyki” (Vigor, Strength…) celowo nie ma na liście: rodziny dostają tę kategorię, ale panel jej nie pokazuje.
+KATEGORIE = ["Atak", "Obrona", "Odporności", "Statusy", "Umiejętności i Arty",
              "HP, FP i leczenie", "Przedmioty na start", "Zmiana skilla i zaklęcia broni", "Odkrywanie broni",
-             "Runy i łupy", "Inne", "Klątwy"] + [f"Postać: {h}" for h in HEROES]
+             "Runy i łupy", "Inne", "Klątwy"] + HEROES
 REGULY = [
     ("Odkrywanie broni", r"dormant power helps discover"),
     ("Zmiana skilla i zaklęcia broni", r"changes compatible armament"),
@@ -134,7 +135,7 @@ REGULY = [
 def kategoria(t):
     m = re.match(r"^\[(\w+)\]", t)
     if m and m.group(1) in HEROES:
-        return f"Postać: {m.group(1)}"
+        return m.group(1)
     low = t.lower()
     return next((k for k, wz in REGULY if re.search(wz, low)), "Inne")
 

@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="/img/jablko-64.png">
 <link rel="apple-touch-icon" href="/img/jablko-180.png">
 <link rel="stylesheet" href="/css/base.css?v=874ce140">
-<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=ad86f735">
+<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=1996fbe8">
 </head>
 <body>
 
@@ -52,14 +52,7 @@
     <!-- kolekcja -->
     <div id="kolekcja" class="panel">
       <div class="filters">
-        <div class="chips" id="f-kolor" aria-label="Kolor"></div>
-        <div class="chips" id="f-typ" aria-label="Typ">
-          <button data-v="" aria-pressed="true">wszystkie</button><button data-v="0" aria-pressed="false">zwykłe</button><button data-v="1" aria-pressed="false">głębokie</button>
-        </div>
-        <div class="chips" id="f-rozmiar" aria-label="Rozmiar"></div>
-      </div>
-      <div class="filters">
-        <button class="btn fx-btn" id="fx-otworz" aria-expanded="false">efekty ▾</button>
+        <button class="btn fx-btn" id="fx-otworz" aria-expanded="false">filtry ▾</button>
         <select id="f-klatwy" aria-label="Klątwy">
           <option value="">klątwy: obojętnie</option><option value="bez">bez klątw</option><option value="z">tylko z klątwami</option>
         </select>
@@ -74,11 +67,11 @@
       <!-- panel wszystkich efektów -->
       <div class="fx" id="fx" hidden>
         <div class="fx-top">
-          <input type="search" id="fx-szukaj" placeholder="zawęź listę efektów…" autocomplete="off">
+          <input type="search" id="fx-szukaj" placeholder="szukaj w filtrach…" autocomplete="off">
           <div class="chips" id="fx-tryb" aria-label="Tryb">
             <button data-m="any" aria-pressed="true">mają którykolwiek</button><button data-m="all" aria-pressed="false">mają wszystkie zaznaczone</button>
           </div>
-          <button class="btn ghost" id="fx-wyczysc">wyczyść efekty</button>
+          <button class="btn ghost" id="fx-wyczysc">wyczyść filtry</button>
         </div>
         <div class="fx-cats" id="fx-lista"></div>
       </div>
@@ -142,7 +135,7 @@
 </dialog>
 
 <script src="/nightreign/relikwie/sl2.js?v=11cfb510"></script>
-<script src="/nightreign/relikwie/filtry.js?v=8aed62e0"></script>
-<script src="/nightreign/relikwie/relikwie.js?v=62d74680"></script>
+<script src="/nightreign/relikwie/filtry.js?v=b867550b"></script>
+<script src="/nightreign/relikwie/relikwie.js?v=0c3fa158"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@ const LS_KOLEKCJA = 'nr-kolekcja', LS_BUILDY = 'nr-buildy';
 let D = null;        // dane.json: heroes, relics, effects, vessels
 let K = null;        // kolekcja: {name, relics:[{h,id,eff,curses}], vessels:[goodsId]}
 let byH = new Map(); // handle → relikwia
-const F = {kolor:'', typ:'', rozmiar:'', klatwy:'', sort:'', szukaj:''};
+const F = {klatwy:'', sort:'', szukaj:''}; // kolor, typ i rozmiar są w panelu filtrów (EF.S.attr)
 const ROZMIARY = ['Grand', 'Polished', 'Delicate', 'Unique'];
 let pokazane = 120;
 const B = {hero:0, g:null, slots:Array(6).fill(null)}; // build: postać (0-9), naczynie (ID z AntiqueStandParam), 3 zwykłe + 3 głębokie
@@ -71,9 +71,10 @@ function filtruj(){
   const out = [];
   for (const r of K.relics) {
     const [nazwa, kolor, gl] = relInfo(r);
-    if (F.kolor !== '' && kolor !== +F.kolor) continue;
-    if (F.typ !== '' && gl !== +F.typ) continue;
-    if (F.rozmiar && rozmiar(nazwa) !== F.rozmiar) continue;
+    const A = EF.S.attr;
+    if (A.kolor.size && !A.kolor.has(String(kolor))) continue;
+    if (A.typ.size && !A.typ.has(String(gl))) continue;
+    if (A.rozmiar.size && !A.rozmiar.has(rozmiar(nazwa))) continue;
     if (F.klatwy === 'bez' && r.curses.length) continue;
     if (F.klatwy === 'z' && !r.curses.length) continue;
     if (q && !tekstRel(r).includes(q)) continue;
@@ -95,8 +96,8 @@ function filtruj(){
 function poZmianieEfektow(){
   EF.render($('fx-lista'));
   EF.chips($('fx-aktywne'));
-  const n = EF.S.groups.size;
-  $('fx-otworz').textContent = `efekty${n ? ` (${n})` : ''} ${$('fx').hidden ? '▾' : '▴'}`;
+  const n = EF.ileFiltrow();
+  $('fx-otworz').textContent = `filtry${n ? ` (${n})` : ''} ${$('fx').hidden ? '▾' : '▴'}`;
   pokazane = 120; rysujKolekcje();
 }
 
@@ -105,10 +106,6 @@ function rysujKolekcje(){
   $('count').textContent = `${lista.length} z ${K.relics.length}`;
   $('lista').innerHTML = lista.slice(0, pokazane).map(r => kartaRel(r)).join('');
   $('wiecej').hidden = lista.length <= pokazane;
-}
-
-function chipy(id, items, key){
-  $(id).innerHTML = items.map(([v, label, cls]) => `<button data-v="${v}" aria-pressed="${F[key] === v}" class="${cls || ''}">${label}</button>`).join('');
 }
 
 // ---------- kreator ----------
@@ -231,15 +228,6 @@ document.querySelector('.tabs').addEventListener('click', e => {
   $('kreator').hidden = b.dataset.tab !== 'kreator';
 });
 
-// filtry kolekcji
-const filtrChip = (id, key) => $(id).addEventListener('click', e => {
-  const b = e.target.closest('button[data-v]');
-  if (!b) return;
-  F[key] = b.dataset.v;
-  $(id).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  pokazane = 120; rysujKolekcje();
-});
-filtrChip('f-kolor', 'kolor'); filtrChip('f-typ', 'typ'); filtrChip('f-rozmiar', 'rozmiar');
 $('f-klatwy').addEventListener('change', e => { F.klatwy = e.target.value; pokazane = 120; rysujKolekcje(); });
 $('f-sort').addEventListener('change', e => { F.sort = e.target.value; pokazane = 120; rysujKolekcje(); });
 
@@ -347,8 +335,6 @@ $('z-gry').addEventListener('click', e => {
 (async () => {
   D = await (await fetch('/nightreign/relikwie/dane.json')).json();
   EF.init(D);
-  chipy('f-kolor', [['', 'każdy kolor'], ...KOLORY.map((k, i) => [String(i), k.n, 'c-' + k.c])], 'kolor');
-  chipy('f-rozmiar', [['', 'każdy rozmiar'], ...ROZMIARY.map(r => [r, r])], 'rozmiar');
   const zapisana = localStorage.getItem(LS_KOLEKCJA);
   if (zapisana) { try { K = JSON.parse(zapisana); start(); } catch { localStorage.removeItem(LS_KOLEKCJA); } }
 })();

@@ -46,6 +46,9 @@ input[type="search"]{flex:1 1 220px;min-width:180px}
 .fx-active{display:flex;flex-wrap:wrap;gap:.35rem;margin:.2rem 0 .6rem}
 .fx-chip{font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;border:none;border-radius:999px;padding:.3rem .7rem;background:#ffe066;color:var(--ink)}
 .fx-chip.cat{background:#ffbf1f}
+.fx-chip.attr{background:#e8e4da}
+.fx-attr label{display:inline-flex;align-items:center;gap:.35rem}
+.gem-mini{display:inline-block;width:10px;height:10px;transform:rotate(45deg);border-radius:2px;background:var(--c);box-shadow:0 0 6px var(--c)}
 .fx{background:var(--panel2);border-radius:14px;padding:.8rem;margin-bottom:.8rem}
 .fx-top{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.6rem}
 .fx-top .btn.ghost{color:#ffe066;border-color:#ffe066}
