@@ -69,7 +69,7 @@ function start(){
 function filtruj(){
   const q = F.szukaj.trim().toLowerCase();
   const out = [];
-  const g = wybraneGniazdo(), zajete = new Set(B.slots.filter(h => h != null));
+  const g = wybraneGniazdo(), zajete = new Set(B.slots.filter((h, j) => h != null && (!g || j !== g.i)));
   for (const r of K.relics) {
     const [nazwa, kolor, gl] = relInfo(r);
     if (g && (gl !== g.gleboka || !(g.kolor === GNIAZDO_DOWOLNE || kolor === g.kolor) || zajete.has(r.h))) continue;
@@ -142,7 +142,8 @@ function rysujBuild(){
     const h = B.slots[i], r = h != null ? byH.get(h) : null;
     const label = kolor === GNIAZDO_DOWOLNE ? 'dowolny kolor' : ['czerwone', 'niebieskie', 'żółte', 'zielone'][kolor];
     return `<button class="socket s${kolor}${i >= 3 ? ' deep' : ''}${r ? ' full' : ''}${B.aktywne === i ? ' active' : ''}" data-i="${i}"
-      title="${r ? 'Kliknij, żeby wyjąć relikwię' : 'Kliknij, a potem wybierz relikwię z kolekcji poniżej'}">
+      title="${r ? 'Kliknij, żeby podmienić relikwię na inną z kolekcji' : 'Kliknij, a potem wybierz relikwię z kolekcji poniżej'}">
+      ${r ? '<span class="wyjmij" data-wyjmij="' + i + '" title="Wyjmij relikwię">✕ wyjmij</span>' : ''}
       ${r ? `<b>${esc(relInfo(r)[0])}</b><ul class="effs">${r.eff.map(e => `<li class="${dlaPostaci(e, B.hero) ? '' : 'nie-dziala'}">${esc(effText(e))}</li>`).join('')}${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul>`
           : `<span class="empty">+ ${label}${i >= 3 ? ', głęboka' : ''}</span>`}
     </button>`;
@@ -231,7 +232,9 @@ function podpowiedz(t, zle){
 function domyslnaPodpowiedz(){
   const g = wybraneGniazdo(), el = $('kol-hint');
   el.classList.remove('zle');
-  el.textContent = g ? `wybierz relikwię do gniazda ${g.gleboka ? 'głębokiego' : 'zwykłego'} nr ${g.i % 3 + 1} (Esc = anuluj)`
+  el.textContent = g ? (B.slots[g.i] != null
+      ? `podmień relikwię w ${g.gleboka ? 'głębokim' : 'zwykłym'} gnieździe nr ${g.i % 3 + 1} (Esc = anuluj)`
+      : `wybierz relikwię do ${g.gleboka ? 'głębokiego' : 'zwykłego'} gniazda nr ${g.i % 3 + 1} (Esc = anuluj)`)
     : naczynie() ? 'kliknij gniazdo w kreatorze, a potem relikwię tutaj' : '';
 }
 
@@ -283,11 +286,12 @@ $('naczynia').addEventListener('click', e => {
   rysujNaczynia(); rysujBuild();
 });
 document.querySelector('.vessel').addEventListener('click', e => {
+  const w = e.target.closest('[data-wyjmij]');
+  if (w) { B.slots[+w.dataset.wyjmij] = null; B.aktywne = null; rysujBuild(); rysujKolekcje(); return; } // tylko „✕ wyjmij” wyjmuje
   const s = e.target.closest('.socket');
   if (!s) return;
   const i = +s.dataset.i;
-  if (B.slots[i] != null) { B.slots[i] = null; B.aktywne = null; rysujBuild(); rysujKolekcje(); return; } // pełne: wyjmij
-  wybierzGniazdo(B.aktywne === i ? null : i); // puste: wybierz (drugi klik = anuluj)
+  wybierzGniazdo(B.aktywne === i ? null : i); // puste: wybór, pełne: podmiana; drugi klik = anuluj
 });
 $('b-wyczysc').addEventListener('click', () => { B.slots.fill(null); B.aktywne = null; rysujBuild(); rysujKolekcje(); });
 $('b-zapisz').addEventListener('click', () => {
