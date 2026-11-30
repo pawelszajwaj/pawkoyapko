@@ -3,6 +3,9 @@
 main{padding:calc(var(--bar-h) + 2rem) clamp(1rem,4vw,4rem) 4rem}
 
 .head{margin-bottom:1rem}
+.subnav{display:flex;gap:.4rem;margin:1rem 0 0;flex-wrap:wrap}
+.subnav a{color:var(--ink);text-decoration:none;font-weight:800;padding:.45rem 1rem;border-radius:999px;background:rgba(43,29,14,.1)}
+.subnav a[aria-current="page"]{background:var(--ink);color:#ffe066}
 h1{margin:0;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;letter-spacing:-.045em;font-weight:900}
 
 .controls{margin:1.25rem 0 1.5rem;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}

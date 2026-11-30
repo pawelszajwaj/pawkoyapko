@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>relikwie – nightreign – pawkoyapko</title>
+<link rel="icon" type="image/png" href="/img/jablko-64.png">
+<link rel="apple-touch-icon" href="/img/jablko-180.png">
+<link rel="stylesheet" href="/css/base.css?v=874ce140">
+<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=8db70db0">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko-64.png" alt="">pawkoyapko</a>
+  <nav class="nav"><a href="/music/">music</a><a href="/rckik/">rckik</a><a href="/nightreign/" aria-current="page">nightreign</a><a href="/mfds/">mfds</a></nav>
+</header>
+
+<main>
+  <section class="head">
+    <h1>relikwie.</h1>
+    <nav class="subnav" aria-label="Nightreign"><a href="/nightreign/">tier lista</a><a href="/nightreign/relikwie/" aria-current="page">relikwie i buildy</a></nav>
+  </section>
+
+  <!-- wczytywanie zapisu -->
+  <section class="drop" id="drop">
+    <input type="file" id="plik" accept=".sl2,.co2,.CL_SAVE">
+    <div class="drop-inner">
+      <b>Upuść tutaj plik zapisu <code>NR0000.sl2</code></b>
+      <span>albo kliknij, żeby go wybrać</span>
+    </div>
+    <p class="drop-note">Plik jest czytany <b>tylko w Twojej przeglądarce</b>: nic nie jest wysyłane ani zapisywane z powrotem do gry.
+      Najbezpieczniej wczytać <b>kopię</b> zapisu. Oryginał leży w <code>%APPDATA%\Nightreign\&lt;numer Steam&gt;\NR0000.sl2</code>.</p>
+    <p class="err" id="err" hidden></p>
+  </section>
+
+  <!-- po wczytaniu -->
+  <section id="app" hidden>
+    <div class="profil">
+      <span id="profil"></span>
+      <span class="profil-btns">
+        <label class="btn ghost file">wczytaj inny zapis<input type="file" id="plik2" accept=".sl2,.co2,.CL_SAVE"></label>
+        <button class="btn ghost" id="zapomnij" title="Usuń wczytaną kolekcję i buildy z tej przeglądarki">zapomnij</button>
+      </span>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="kolekcja" aria-selected="true">kolekcja</button>
+      <button role="tab" data-tab="kreator" aria-selected="false">kreator buildów</button>
+    </div>
+
+    <!-- kolekcja -->
+    <div id="kolekcja" class="panel">
+      <div class="filters">
+        <div class="chips" id="f-kolor" aria-label="Kolor"></div>
+        <div class="chips" id="f-typ" aria-label="Typ">
+          <button data-v="" aria-pressed="true">wszystkie</button><button data-v="0" aria-pressed="false">zwykłe</button><button data-v="1" aria-pressed="false">głębokie</button>
+        </div>
+        <select id="f-postac" aria-label="Postać"><option value="">każda postać</option></select>
+        <input type="search" id="f-szukaj" placeholder="szukaj w nazwach i efektach…" autocomplete="off">
+      </div>
+      <p class="count" id="count"></p>
+      <ol class="relics" id="lista"></ol>
+      <button class="btn ghost more" id="wiecej" hidden>pokaż więcej</button>
+    </div>
+
+    <!-- kreator -->
+    <div id="kreator" class="panel" hidden>
+      <div class="chips heroes" id="postacie" aria-label="Postać"></div>
+      <div class="vessels" id="naczynia"></div>
+
+      <div class="build" id="build" hidden>
+        <div class="vessel">
+          <h2 id="v-nazwa"></h2>
+          <div class="row-label">zwykłe gniazda</div>
+          <div class="sockets" id="g-zwykle"></div>
+          <div class="row-label">głębokie gniazda</div>
+          <div class="sockets" id="g-glebokie"></div>
+          <div class="save-row">
+            <input id="b-nazwa" placeholder="nazwa buildu" maxlength="40">
+            <button class="btn" id="b-zapisz">zapisz build</button>
+            <button class="btn ghost" id="b-wyczysc">wyczyść gniazda</button>
+          </div>
+        </div>
+        <aside class="summary">
+          <h3>efekty buildu</h3>
+          <ul id="s-efekty"></ul>
+          <h3 class="curse-h" id="s-klatwy-h" hidden>klątwy</h3>
+          <ul id="s-klatwy"></ul>
+        </aside>
+      </div>
+
+      <div class="saved">
+        <h3>zapisane buildy</h3>
+        <ul id="zapisane"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- wybór relikwii do gniazda -->
+<dialog id="picker">
+  <form method="dialog" class="picker-head">
+    <b id="p-tytul"></b>
+    <input type="search" id="p-szukaj" placeholder="szukaj efektu…" autocomplete="off">
+    <button class="btn ghost" value="cancel">zamknij</button>
+  </form>
+  <button class="btn ghost" id="p-usun">opróżnij gniazdo</button>
+  <ol class="relics compact" id="p-lista"></ol>
+</dialog>
+
+<script src="/nightreign/relikwie/sl2.js?v=2d5c4916"></script>
+<script src="/nightreign/relikwie/relikwie.js?v=977a72f1"></script>
+</body>
+</html>
