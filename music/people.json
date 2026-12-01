@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Follow The River",
+     "artists": "RIO KOSTA",
+     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+     "url": "https://open.spotify.com/track/4lqy6A33h6N9Yy1GhLkD93",
+     "played_at": "2026-12-01T21:21:56.631Z"
+    },
+    {
      "name": "FEELS RIGHT",
      "artists": "Darius, Duñe",
      "image": "https://i.scdn.co/image/ab67616d000048516ed5600bc9e3c3878b190248",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485126f7f19c7f0381e56156c94a",
      "url": "https://open.spotify.com/track/7rbECVPkY5UODxoOUVKZnA",
      "played_at": "2026-11-30T10:16:25.267Z"
-    },
-    {
-     "name": "Fire for You",
-     "artists": "Cannons",
-     "image": "https://i.scdn.co/image/ab67616d00004851a201a9e6882334f40272453f",
-     "url": "https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig",
-     "played_at": "2026-11-30T10:03:18.182Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-01T20:38:58+00:00"
+   "updated_at": "2026-12-01T21:30:59+00:00"
   }
  ]
 }
