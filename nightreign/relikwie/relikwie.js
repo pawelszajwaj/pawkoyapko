@@ -62,6 +62,7 @@ function start(){
   rysujNaczynia();
   rysujZapisane();
   rysujZGry();
+  AUTO.start();
 }
 
 // ---------- kolekcja ----------
@@ -217,8 +218,8 @@ $('plik2').addEventListener('change', e => { if (e.target.files[0]) { $('app').h
 $('drop').addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) wczytaj(f); });
 
 $('zapomnij').addEventListener('click', () => {
-  if (!confirm('Usunąć wczytaną kolekcję i zapisane buildy z tej przeglądarki? Plik gry pozostaje nietknięty.')) return;
-  localStorage.removeItem(LS_KOLEKCJA); localStorage.removeItem(LS_BUILDY);
+  if (!confirm('Usunąć wczytaną kolekcję, zapisane buildy i życzenia z tej przeglądarki? Plik gry pozostaje nietknięty.')) return;
+  localStorage.removeItem(LS_KOLEKCJA); localStorage.removeItem(LS_BUILDY); AUTO.zapomnij();
   K = null; $('app').hidden = true; $('drop').hidden = false;
 });
 

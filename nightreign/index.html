@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="/img/jablko-180.png">
 <link rel="stylesheet" href="/css/base.css?v=5ae850be">
 <link rel="stylesheet" href="/nightreign/noc.css?v=afa7eb44">
-<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=f3b5c674">
+<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=15d9d87f">
 </head>
 <body>
 
@@ -88,6 +88,32 @@
       </div>
     </div>
 
+    <!-- automatyczne buildy -->
+    <div id="auto" class="panel">
+      <h2 class="panel-h">automatyczne buildy <small>wybierz postać i efekty, a strona ułoży buildy z Twoich relikwii</small></h2>
+      <div class="chips heroes" id="a-postacie" aria-label="Postać"></div>
+      <div class="a-opcje">
+        <label><input type="checkbox" id="a-deep"> używaj gniazd Deep of Night</label>
+        <label><input type="checkbox" id="a-bezklatw"> bez klątw</label>
+        <label><input type="checkbox" id="a-wszystkie"> pokaż też naczynia, których nie mam</label>
+      </div>
+      <div class="row-label">życzenia <span id="a-ile"></span></div>
+      <div class="a-zyczenia"><span id="a-zyczenia"></span><button class="btn ghost" id="a-wyczysc" hidden>wyczyść życzenia</button></div>
+      <div class="fx">
+        <div class="fx-top"><input type="search" id="a-szukaj" placeholder="szukaj efektu, np. evergaol, blood loss…" autocomplete="off"></div>
+        <div class="a-scroll"><div class="fx-cats" id="a-efekty"></div></div>
+      </div>
+      <details class="a-zasady">
+        <summary>jak wybierane są najlepsze buildy?</summary>
+        <p>Najpierw liczy się, ile różnych życzeń spełnia build, potem powtórzenia (gdy ustawisz ×2 i więcej), a na końcu wartość wszystkich efektów dla wybranej postaci
+          minus klątwy. Na przykład dla Wyldera Strength jest cenne, a Mind prawie nic nie daje. Wolne gniazda wypełniają się relikwiami o największej wartości:
+          efekty z poziomami (+1, +2…) i statystyki mogą się powtarzać, zwłaszcza te z życzeń (np. Physical Attack Up), a pozostałe (evergaol, Night Invader, efekty postaci) liczą się raz.
+          Oceny efektów są przybliżone i dobrane ręcznie. Złoty efekt = życzenie, przekreślony = nie działa na tę postać. Kostka przy relikwii podmienia ją na kolejną podobną, z tymi samymi życzeniami. Liczba przy efekcie mówi, ile Twoich relikwii go ma.</p>
+      </details>
+      <p class="count" id="a-stan" aria-live="polite"></p>
+      <div id="a-wyniki"></div>
+    </div>
+
     <!-- kolekcja -->
     <div id="kolekcja" class="panel">
       <h2 class="panel-h">kolekcja <small id="kol-hint"></small></h2>
@@ -126,6 +152,9 @@
 
 <script src="/nightreign/relikwie/sl2.js?v=11cfb510"></script>
 <script src="/nightreign/relikwie/filtry.js?v=b867550b"></script>
-<script src="/nightreign/relikwie/relikwie.js?v=d5f67af6"></script>
+<script src="/nightreign/relikwie/wagi.js?v=ca1b4f56"></script>
+<script src="/nightreign/relikwie/uklad.js?v=304b8b66"></script>
+<script src="/nightreign/relikwie/auto.js?v=eca4f332"></script>
+<script src="/nightreign/relikwie/relikwie.js?v=3f51422e"></script>
 </body>
 </html>
