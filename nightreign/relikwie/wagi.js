@@ -71,19 +71,22 @@ const WAGI = (() => {
   for (const z of ['Magic', 'Fire', 'Lightning', 'Holy']) PROCENTY[z + ' Attack Power Up'] = [4.5, 5.5, 6.5, 10.5, 12];
   /** mnożnik za poziom efektu: z procentów, a gdy ich nie znamy, +1 = 130%, +2 = 160%… */
   const poziom = (nazwa, p) => PROCENTY[nazwa]?.[p] ? PROCENTY[nazwa][p] / PROCENTY[nazwa][0] : 1 + .3 * p;
-  // Efekty, które NIE sumują się same ze sobą (druga sztuka nic nie daje). Źródła: eldenring.wiki.gg (Nightreign:Effects)
-  // i relics.pages.dev/compendium, grudzień 2026; przy sprzecznych albo brakujących danych ostrożnie „nie”.
-  // Do tego nie sumują się żadne efekty postaci ([Wylder] itd.). Reszta się sumuje.
-  const NIE_SUMUJE = [
-    /^Starting armament|^Changes compatible|^Dormant Power|with 3\+/, /^(HP|FP) Restoration upon (?!Successive|Landing)/,
-    /for each/, /^Switching Weapons|^Taking attacks|^Status Ailment|^Guard counter is given|grease items/, /in Vicinity|Totem Stela/, /-afflicted enemy/,
-    /^Improved Poise & Damage|^Continuous FP Recovery|^Slowly restore|^HP Recovery From|^Partial HP|^Stamina Recovery upon/,
-    /^Critical Hits Earn|Inflict Rot|^Draw enemy|^Occasionally Nullify|fills? more of the Art/,
-    /^Treasure marked|rune discount|^Flask Also Heals|^Items confer|in possession at start|^Gesture/i,
-    /^Attacks (Summon|Release|Call|Unleash|Generate)|Follows? Charge Attacks|While Walking|Surge Sprint|Periodical|Produces? a /,
+  // Czy efekt sumuje się sam ze sobą. Źródła: eldenring.wiki.gg (Nightreign:Effects) i relics.pages.dev/compendium, grudzień 2026.
+  // NIE: źródła mówią, że druga sztuka nic nie daje (tak samo wszystkie efekty postaci: [Wylder] itd.).
+  const NIE = [
+    /^Starting armament|^Changes compatible|^Dormant Power|with 3\+/, /^(HP|FP) Restoration upon (?!Successive|Landing|Thrusting Counter)/,
+    /for each/, /^Switching Weapons|^Taking attacks|^Status Ailment|^Guard counter is given|grease items/, /in Vicinity/,
+    /^Improved Poise & Damage|^Continuous FP Recovery|^Slowly restore/, /^Critical Hits Earn|Inflict Rot|^Draw enemy|^Occasionally Nullify|fills? more of the Art/,
+    /^Treasure marked|rune discount|^Flask Also Heals|^Items confer|^Stonesword Key/i, /^Attacks (Summon|Release|Call|Unleash|Generate)|Periodical/,
+  ];
+  // NIEPEWNE: źródła się różnią, brakuje danych albo zwykle wystarcza jedna sztuka (przedmioty na start)
+  const NIEPEWNE = [
+    /Totem Stela|-afflicted enemy|^HP Recovery From|^Partial HP|^Stamina Recovery upon|Thrusting Counterattack/, /in possession at start|^Gesture/,
+    /Follows? Charge Attacks|While Walking|Surge Sprint|Produces? a /,
     /^Successive Attacks Negate|^Taking Damage|^Dmg Negation Up|^Successful Guarding Ups|^Defeating Enemies Restores/,
   ];
-  const sumuje = (nazwa, kategoria) => !(kategoria in POSTACIE) && !NIE_SUMUJE.some(r => r.test(nazwa));
-  return {efekt, klatwa, sumuje, poziom, PROCENTY, STATY};
+  const nieSumuje = (nazwa, kategoria) => kategoria in POSTACIE || NIE.some(r => r.test(nazwa));
+  const sumuje = (nazwa, kategoria) => !nieSumuje(nazwa, kategoria) && !NIEPEWNE.some(r => r.test(nazwa));
+  return {efekt, klatwa, sumuje, nieSumuje, poziom, PROCENTY, STATY};
 })();
 if (typeof module !== 'undefined') module.exports = WAGI;

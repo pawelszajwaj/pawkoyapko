@@ -53,8 +53,8 @@ const AUTO = (() => {
           <span>${esc(D.fams[f][0])}</span>
           ${t > 0 ? `<button type="button" data-kat="${f}" data-do="${t - 1}" title="Przenieś do: ${KATEGORIE[t - 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t - 1][0]}">▲</button>` : ''}
           ${t < 2 ? `<button type="button" data-kat="${f}" data-do="${t + 1}" title="Przenieś do: ${KATEGORIE[t + 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t + 1][0]}">▼</button>` : ''}
-          <select data-ile="${f}" aria-label="Ile sztuk" title="${powtarzalny(f) ? 'Ten efekt się sumuje' : 'Według wiki druga sztuka tego efektu nic nie daje albo nie ma pewnych danych'}">${
-            [1, 2, 3, 4, 5, 6, 0].map(x => `<option value="${x}" ${x === n ? 'selected' : ''}>${x === 1 ? '1 wystarczy' : x ? '×' + x : 'max'}</option>`).join('')}</select>
+          ${WAGI.nieSumuje(...D.fams[f]) ? '<em title="Druga sztuka tego efektu nic nie daje, więc liczy się jedna">nie sumuje się</em>' : `<select data-ile="${f}" aria-label="Ile sztuk" title="${powtarzalny(f) ? 'Ten efekt się sumuje' : 'Nie ma pewnych danych, czy ten efekt się sumuje'}">${
+            [1, 2, 3, 4, 5, 6, 0].map(x => `<option value="${x}" ${x === n ? 'selected' : ''}>${x === 1 ? '1 wystarczy' : x ? '×' + x : 'max'}</option>`).join('')}</select>`}
           <button type="button" data-usun="${f}" title="Usuń życzenie" aria-label="Usuń życzenie">✕</button></span>`).join('') || `<span class="pusto-a">${l.length ? 'pusto' : t ? '' : 'Zaznacz poniżej efekty, które chcesz mieć.'}</span>`}</div></div>`;
     }).join('');
     el('a-ile').textContent = `${l.length} z ${MAX}`;
@@ -339,7 +339,7 @@ const AUTO = (() => {
         const z = JSON.parse(localStorage.getItem(LS) || '{}');
         for (const k of ['hero', 'tor', 'zycz', 'deep', 'bezKlatw', 'wszystkie']) if (z[k] != null) S[k] = z[k];
         for (const k in S.zycz) S.zycz[k] = S.zycz[k].filter(([f]) => D.fams[f]).map(([f, n, t]) =>
-          [f, z.ver !== 2 && n === 1 ? domyslnie(f) : n, t ?? 0]); // dane gry mogły się zmienić; starsze zapisy nie mają kategorii ani „max”
+          [f, WAGI.nieSumuje(...D.fams[f]) ? 1 : z.ver !== 2 && n === 1 ? domyslnie(f) : n, t ?? 0]); // dane gry mogły się zmienić; starsze zapisy nie mają kategorii ani „max”
       } catch { /* uszkodzony zapis: zaczynamy od zera */ }
       bind();
     }
