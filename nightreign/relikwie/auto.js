@@ -155,15 +155,10 @@ const AUTO = (() => {
   }
 
   // ---------- podsumowanie buildu ----------
-  // „×2 · łącznie +6 · ok. +18%”: suma tylko tam, gdzie efekt się sumuje i znamy sens plusów
-  function suma(f, lv){
-    const nazwa = D.fams[f][0], pr = WAGI.PROCENTY[nazwa], plus = lv.reduce((a, x) => a + x, 0), out = [];
-    if (lv.length > 1) out.push('×' + lv.length);
-    if (pr || WAGI.STATY.includes(nazwa)) {
-      if (plus) out.push((lv.length > 1 ? 'łącznie ' : '') + '+' + plus);
-      if (pr) out.push('ok. +' + lv.reduce((a, x) => a + (pr[x] || 0), 0).toLocaleString('pl-PL') + '%');
-    } else if (plus) out.push(lv.map(x => x ? '+' + x : 'bazowy').join(', '));
-    return out.length ? ` <b>${out.join(' · ')}</b>` : '';
+  // zwykła suma plusów, np. +4 i +4 → „+8”; bez plusów tylko liczba sztuk
+  function suma(lv){
+    const plus = lv.reduce((a, x) => a + x, 0);
+    return plus ? ` <b>+${plus}</b>` : lv.length > 1 ? ` <b>×${lv.length}</b>` : '';
   }
   function podsumowanie(b, zy){
     const dziala = new Map(), nie = new Map(), kl = new Map(), dodaj = (m, k) => m.set(k, (m.get(k) || 0) + 1);
@@ -178,8 +173,8 @@ const AUTO = (() => {
     }
     const razy = n => n > 1 ? ` <b>×${n}</b>` : '', moje = new Set(zy.map(x => x.f));
     return `<ul class="a-lista">${zy.map(x => `<li class="${x.jest === x.ile ? 'jest' : x.jest ? 'czesc' : 'brak'}">
-        <span class="sr">${x.jest === x.ile ? 'spełnione:' : x.jest ? 'częściowo:' : 'brakuje:'}</span> ${esc(D.fams[x.f][0])}${x.ile > 1 && x.jest < x.ile ? ` <b>${x.jest}/${x.ile}</b>` : ''}${x.razem ? suma(x.f, dziala.get(x.f)) : ''}</li>`).join('')}
-      ${[...dziala].filter(([f]) => !moje.has(f)).map(([f, lv]) => `<li class="inny">${esc(D.fams[f][0])}${suma(f, lv)}</li>`).join('')}
+        <span class="sr">${x.jest === x.ile ? 'spełnione:' : x.jest ? 'częściowo:' : 'brakuje:'}</span> ${esc(D.fams[x.f][0])}${x.ile > 1 && x.jest < x.ile ? ` <b>${x.jest}/${x.ile}</b>` : ''}${x.razem ? suma(dziala.get(x.f)) : ''}</li>`).join('')}
+      ${[...dziala].filter(([f]) => !moje.has(f)).map(([f, lv]) => `<li class="inny">${esc(D.fams[f][0])}${suma(lv)}</li>`).join('')}
       ${[...nie].map(([t, n]) => `<li class="inny"><s>${esc(t)}</s>${razy(n)} <small>(nie działa)</small></li>`).join('')}
       ${[...kl].map(([t, n]) => `<li class="klatwa"><span class="sr">klątwa:</span> ${esc(t)}${razy(n)}</li>`).join('')}</ul>`;
   }
