@@ -1,10 +1,10 @@
 // Automatyczne buildy: wybór postaci i życzeń (rodzin efektów) + wyniki dla każdego naczynia.
 // Samo szukanie robi uklad.js w Web Workerze. Korzysta z globalnych D, K, byH i funkcji z relikwie.js (ładowanego później).
 const AUTO = (() => {
-  const LS = 'nr-zyczenia', MAX = 12, MAX_SZTUK = 6;
+  const LS = 'nr-zyczenia', MAX = 12;
   const el = id => document.getElementById(id);
-  // zycz: postać → [[rodzina, ile sztuk, kategoria 0-2]…], tor: kategoria dla nowych życzeń; każda postać ma własną listę
-  const S = {hero:0, tor:0, zycz:{}, deep:true, bezKlatw:false, wszystkie:false, q:''};
+  // zycz: postać → [[rodzina, ile sztuk (0 = max), kategoria 0-2]…], tor: kategoria dla nowych życzeń; każda postać ma własną listę
+  const S = {ver:2, hero:0, tor:0, zycz:{}, deep:true, bezKlatw:false, wszystkie:false, q:''};
   const wyniki = new Map(); // id naczynia → [{slots, p}]
   const otwarte = new Map(); // id naczynia → czy rozwinięte (gdy użytkownik sam kliknął)
   let ocenione = new Map(); // handle → relikwia przygotowana dla uklad.js (potrzebna też przy kostce)
@@ -13,12 +13,8 @@ const AUTO = (() => {
   const lista = () => S.zycz[S.hero] || (S.zycz[S.hero] = []);
   const fam = e => D.effects[e]?.[3];
   const poziom = e => parseInt(D.effects[e]?.[4]) || 0;
-  // efekt z poziomami (+1, +2…) albo statystyka: kolejne sztuki też coś dają; pozostałe liczymy raz
-  const zPoziomami = new Set();
-  const powtarzalny = f => {
-    if (!zPoziomami.size) for (const v of Object.values(D.effects)) if (v.length > 3 && v[4]) zPoziomami.add(v[3]);
-    return zPoziomami.has(f);
-  };
+  const powtarzalny = f => WAGI.sumuje(...D.fams[f]); // czy kolejne sztuki też coś dają
+  const domyslnie = f => powtarzalny(f) ? 0 : 1;     // 0 = max, 1 = jedna wystarczy
   const wartosc = e => WAGI.efekt(...D.fams[fam(e)], D.heroes[S.hero]) * WAGI.poziom(D.fams[fam(e)][0], poziom(e));
   const zapisz = () => { try { const {q, ...x} = S; localStorage.setItem(LS, JSON.stringify(x)); } catch { /* działa bez pamiętania */ } };
   const ma = v => K.vessels.includes(v.g) || v.start === 1;
@@ -57,7 +53,8 @@ const AUTO = (() => {
           <span>${esc(D.fams[f][0])}</span>
           ${t > 0 ? `<button type="button" data-kat="${f}" data-do="${t - 1}" title="Przenieś do: ${KATEGORIE[t - 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t - 1][0]}">▲</button>` : ''}
           ${t < 2 ? `<button type="button" data-kat="${f}" data-do="${t + 1}" title="Przenieś do: ${KATEGORIE[t + 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t + 1][0]}">▼</button>` : ''}
-          <button type="button" data-ile="${f}" title="Ile razy chcesz mieć ten efekt (klik = więcej)" aria-label="Ile razy: ${n}">×${n}</button>
+          <select data-ile="${f}" aria-label="Ile sztuk" title="${powtarzalny(f) ? 'Ten efekt się sumuje' : 'Według wiki druga sztuka tego efektu nic nie daje albo nie ma pewnych danych'}">${
+            [1, 2, 3, 4, 5, 6, 0].map(x => `<option value="${x}" ${x === n ? 'selected' : ''}>${x === 1 ? '1 wystarczy' : x ? '×' + x : 'max'}</option>`).join('')}</select>
           <button type="button" data-usun="${f}" title="Usuń życzenie" aria-label="Usuń życzenie">✕</button></span>`).join('') || `<span class="pusto-a">${l.length ? 'pusto' : t ? '' : 'Zaznacz poniżej efekty, które chcesz mieć.'}</span>`}</div></div>`;
     }).join('');
     el('a-ile').textContent = `${l.length} z ${MAX}`;
@@ -102,20 +99,20 @@ const AUTO = (() => {
   function szukaj(){
     const l = lista(), nr = new Map(l.map(([f], i) => [f, i])), podpisy = new Map();
     const relics = dozwolone().map(r => {
-      const [, k, g] = relInfo(r), w = [], o = [];
-      let a = 0, m = 0;
+      const [, k, g] = relInfo(r), w = [], l2 = [], o = [];
+      let a = 0;
       for (const e of r.eff) {
         if (!dlaPostaci(e, S.hero)) continue;
         const f = fam(e), i = nr.get(f);
         if (f == null) continue;
-        if (i != null) { w.push(i); if (powtarzalny(f)) m += WAGI.poziom(D.fams[f][0], poziom(e)); }
+        if (i != null) { w.push(i); l2.push(WAGI.poziom(D.fams[f][0], poziom(e))); }
         else if (powtarzalny(f)) a += wartosc(e);
         else { const x = wartosc(e); if (x > 0) o.push([f, x]); else a += x; }
       }
       for (const c of r.curses) a -= WAGI.klatwa(effText(c), D.heroes[S.hero]);
       const s = [...r.eff].sort().join() + '/' + [...r.curses].sort().join();
       if (!podpisy.has(s)) podpisy.set(s, podpisy.size);
-      return {h:r.h, k, g, s:podpisy.get(s), w, m, c:r.curses.length, a, o};
+      return {h:r.h, k, g, s:podpisy.get(s), w, l:l2, c:r.curses.length, a, o};
     });
     ocenione = new Map(relics.map(r => [r.h, r]));
     // ten sam plik (z tym samym ?v=), który wczytała strona
@@ -134,7 +131,7 @@ const AUTO = (() => {
   function spelnione(slots){
     const n = new Map();
     for (const h of slots) if (h != null) for (const e of byH.get(h).eff) if (dlaPostaci(e, S.hero)) n.set(fam(e), (n.get(fam(e)) || 0) + 1);
-    return [...lista()].sort((a, b) => a[2] - b[2]).map(([f, ile, t]) => ({f, ile, t, jest:Math.min(ile, n.get(f) || 0), razem:n.get(f) || 0}));
+    return [...lista()].sort((a, b) => a[2] - b[2]).map(([f, n0, t]) => ({f, ile:n0 || 1, t, jest:Math.min(n0 || 1, n.get(f) || 0), razem:n.get(f) || 0}));
   }
 
   // ---------- kostka: podmiana jednej relikwii na podobną ----------
@@ -279,7 +276,7 @@ const AUTO = (() => {
     el('a-efekty').addEventListener('change', e => {
       if (e.target.dataset.f == null) return;
       const f = +e.target.dataset.f, l = lista(), i = l.findIndex(x => x[0] === f), bylo = l.length;
-      if (i >= 0) l.splice(i, 1); else if (l.length < MAX) l.push([f, 1, S.tor]);
+      if (i >= 0) l.splice(i, 1); else if (l.length < MAX) l.push([f, domyslnie(f), S.tor]);
       rysujZyczenia();
       if (bylo >= MAX || l.length >= MAX) rysujEfekty(); // blokada przy limicie
       zmiana();
@@ -288,11 +285,14 @@ const AUTO = (() => {
       const tor = e.target.closest('[data-tor]'), kat = e.target.closest('[data-kat]');
       if (tor) { S.tor = +tor.dataset.tor; zapisz(); rysujZyczenia(); return; }
       if (kat) { przenies(+kat.dataset.kat, +kat.dataset.do); return; }
-      const n = e.target.closest('[data-ile]'), u = e.target.closest('[data-usun]'), l = lista();
-      if (n) { const x = l.find(y => y[0] === +n.dataset.ile); x[1] = x[1] % MAX_SZTUK + 1; rysujZyczenia(); }
-      else if (u) { S.zycz[S.hero] = l.filter(y => y[0] !== +u.dataset.usun); rysujZyczenia(); rysujEfekty(); }
+      const u = e.target.closest('[data-usun]'), l = lista();
+      if (u) { S.zycz[S.hero] = l.filter(y => y[0] !== +u.dataset.usun); rysujZyczenia(); rysujEfekty(); }
       else return;
       zmiana();
+    });
+    el('a-zyczenia').addEventListener('change', e => {
+      const x = lista().find(y => y[0] === +e.target.dataset.ile);
+      if (x) { x[1] = +e.target.value; zmiana(); }
     });
     // przeciąganie między kategoriami (myszą; na telefonie są strzałki)
     const zy = el('a-zyczenia');
@@ -338,7 +338,8 @@ const AUTO = (() => {
       try {
         const z = JSON.parse(localStorage.getItem(LS) || '{}');
         for (const k of ['hero', 'tor', 'zycz', 'deep', 'bezKlatw', 'wszystkie']) if (z[k] != null) S[k] = z[k];
-        for (const k in S.zycz) S.zycz[k] = S.zycz[k].filter(([f]) => D.fams[f]).map(([f, n, t]) => [f, n, t ?? 0]); // dane gry mogły się zmienić, starsze zapisy nie mają kategorii
+        for (const k in S.zycz) S.zycz[k] = S.zycz[k].filter(([f]) => D.fams[f]).map(([f, n, t]) =>
+          [f, z.ver !== 2 && n === 1 ? domyslnie(f) : n, t ?? 0]); // dane gry mogły się zmienić; starsze zapisy nie mają kategorii ani „max”
       } catch { /* uszkodzony zapis: zaczynamy od zera */ }
       bind();
     }
