@@ -6,8 +6,9 @@
 //              m: moc życzeń, które się sumują (np. Physical Attack Up z poziomem), c: liczba klątw,
 //              a: wartość pozostałych sumujących się efektów minus ciężar klątw, o: [[rodzina, wartość]…] efekty liczone tylko raz}]
 //   ile:     ile sztuk każdego życzenia chcemy (np. [1, 1, 2])
+//   kat:     kategoria każdego życzenia: 0 = obowiązkowe, 1 = preferowane, 2 = pozostałe
 //   vessel:  {s: [3 kolory zwykłych gniazd], d: [3 kolory głębokich]}; kolor 4 = dowolny
-// Kolejność ważności: 1. ile różnych życzeń, 2. ile sztuk łącznie (przy ×2, ×3…), 3. moc sumujących się życzeń, 4. mniej klątw,
+// Kolejność ważności: 1. ile różnych życzeń obowiązkowych, potem ile ich sztuk (przy ×2, ×3…), 2. tak samo preferowane i pozostałe, 3. moc sumujących się życzeń, 4. mniej klątw,
 // 5. wartość pozostałych efektów (i lżejsze klątwy).
 // Dwa kroki: szukanie zestawów spełniających życzenia, potem wypełnianie wolnych gniazd i podmiany na lepsze.
 const Uklad = (() => {
@@ -17,12 +18,26 @@ const Uklad = (() => {
   const STARTY = 60;       // ile zestawów z kroku 1 ulepszamy w kroku 2
 
   const pasuje = (r, gn) => r.g === gn.g && (gn.k === DOWOLNE || r.k === gn.k);
-  const ROZNE = 1e12, SZTUKA = 1e10, MOC = 1e6, KLATWA = 1e3; // wagi kolejnych kryteriów (reszta mieści się poniżej 1000)
+  const MOC = 1e6, KLATWA = 1e3; // wagi kolejnych kryteriów (reszta mieści się poniżej 1000)
+  const MAX_EFEKTOW = 18;        // 6 relikwii po 3 efekty
+
+  /** cel = ile sztuk + punkty za pierwszą (R) i każdą (C) sztukę życzenia, tak żeby żadna suma z niższej kategorii nie przebiła wyższej */
+  function cel(ile, kat){
+    const R = [], C = [];
+    let waga = 1e8; // ponad wszystkim, co daje moc, klątwy i reszta efektów
+    for (const k of [2, 1, 0]) {
+      const nr = ile.map((_, i) => i).filter(i => kat[i] === k);
+      const sztuk = Math.min(MAX_EFEKTOW, nr.reduce((n, i) => n + ile[i], 0));
+      for (const i of nr) { C[i] = waga; R[i] = waga * (sztuk + 1); }
+      waga *= (sztuk + 1) * (nr.length + 1);
+    }
+    return {ile, R, C};
+  }
   const baza = r => r.m * MOC - r.c * KLATWA + r.a;
   const wartRel = r => baza(r) + r.o.reduce((n, x) => n + x[1], 0);
 
   /** pełna ocena zestawu relikwii (null = puste gniazdo) */
-  function ocena(rel, ile){
+  function ocena(rel, {ile, R, C}){
     const n = ile.map(() => 0), raz = new Map();
     let w = 0;
     for (const r of rel) {
@@ -34,9 +49,8 @@ const Uklad = (() => {
         if (x > y) { raz.set(f, x); w += x - y; }
       }
     }
-    let rozne = 0, sztuk = 0;
-    for (let i = 0; i < n.length; i++) if (n[i]) { rozne++; sztuk += Math.min(n[i], ile[i]); }
-    return rozne * ROZNE + sztuk * SZTUKA + w;
+    for (let i = 0; i < n.length; i++) if (n[i]) w += R[i] + C[i] * Math.min(n[i], ile[i]);
+    return w;
   }
 
   const nowyStan = (st, w, ile) => {
@@ -46,7 +60,7 @@ const Uklad = (() => {
   };
 
   /** krok 1: zestawy relikwii spełniające jak najwięcej życzeń (gniazda mogą zostać puste) */
-  function zestawy(relics, ile, gniazda){
+  function zestawy(relics, {ile, R, C}, gniazda){
     const grupy = new Map();
     for (const r of relics) {
       if (!r.w.length) continue;
@@ -56,7 +70,7 @@ const Uklad = (() => {
     }
     const kand = [];
     for (const g of grupy.values()) kand.push(...g.sort((a, b) => b.p - a.p).slice(0, 6));
-    const pusty = ile.map(() => 0), punkty = st => st.reduce((n, x) => n + (x ? ROZNE + x * SZTUKA : 0), 0);
+    const pusty = ile.map(() => 0), punkty = st => st.reduce((n, x, i) => n + (x ? R[i] + x * C[i] : 0), 0);
     let stany = new Map([[pusty.join(), {st:pusty, p:0, z:[{rel:gniazda.map(() => null), p:0}]}]]);
     gniazda.forEach((gn, nr) => {
       const dobre = kand.filter(x => pasuje(x.r, gn));
@@ -86,7 +100,7 @@ const Uklad = (() => {
     return out.sort((a, b) => b.p - a.p).slice(0, STARTY).map(x => x.rel);
   }
 
-  function szukaj(relics, ile, vessel, deep){
+  function szukaj(relics, c, vessel, deep){
     const gniazda = [...vessel.s.map(k => ({k, g:0})), ...(deep ? vessel.d.map(k => ({k, g:1})) : [])];
     const opcje = gniazda.map(gn => [null, ...relics.filter(r => pasuje(r, gn) && (r.w.length || wartRel(r) > 0))]);
     const top = []; // najlepsze różne zestawy spośród wszystkich ocenionych
@@ -98,20 +112,20 @@ const Uklad = (() => {
       top.sort((a, b) => b.p - a.p);
       if (top.length > ILE_WYNIKOW) top.pop();
     };
-    for (const start of zestawy(relics, ile, gniazda)) {
+    for (const start of zestawy(relics, c, gniazda)) {
       const rel = start.slice();
-      let p = ocena(rel, ile);
+      let p = ocena(rel, c);
       zglos(rel, p);
       // podmieniaj po jednym gnieździe (puste też), dopóki coś się poprawia
       for (let zmiana = true; zmiana;) {
         zmiana = false;
-        let best = p + .005, bi = -1, br = null;
+        let best = p + .03, bi = -1, br = null;
         for (let i = 0; i < rel.length; i++) {
           const stara = rel[i];
           for (const r of opcje[i]) {
             if (r && rel.includes(r)) continue;
             rel[i] = r;
-            const x = ocena(rel, ile);
+            const x = ocena(rel, c);
             if (x > best) { best = x; bi = i; br = r; }
             zglos(rel, x);
           }
@@ -123,15 +137,15 @@ const Uklad = (() => {
     return top.map(x => ({p:x.p, slots:[0, 1, 2, 3, 4, 5].map(i => x.rel[i]?.h ?? null)}));
   }
 
-  return {szukaj, ocena};
+  return {szukaj, ocena, cel};
 })();
 
 if (typeof module !== 'undefined') module.exports = Uklad;
 else if (typeof document === 'undefined') {
   // worker: odsyła wynik po każdym naczyniu, żeby strona mogła je pokazywać na bieżąco
   onmessage = e => {
-    const {relics, ile, vessels, deep} = e.data;
-    for (const v of vessels) postMessage({id:v.id, buildy:Uklad.szukaj(relics, ile, v, deep)});
+    const {relics, ile, kat, vessels, deep} = e.data, c = Uklad.cel(ile, kat);
+    for (const v of vessels) postMessage({id:v.id, buildy:Uklad.szukaj(relics, c, v, deep)});
     postMessage({koniec:true});
   };
 }
