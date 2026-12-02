@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Metamodernity",
+     "artists": "Vansire",
+     "image": "https://i.scdn.co/image/ab67616d0000485134a91a2fad5a628c55811518",
+     "url": "https://open.spotify.com/track/4RGWHfQeJftd5XrP8JUgFj",
+     "played_at": "2026-12-02T09:43:53.478Z"
+    },
+    {
+     "name": "oh yeah?",
+     "artists": "Steve Lacy",
+     "image": "https://i.scdn.co/image/ab67616d000048514ea9ba86cd9506a004bab042",
+     "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
+     "played_at": "2026-12-02T09:41:10.297Z"
+    },
+    {
+     "name": "Sweet Boy",
+     "artists": "Malcolm Todd",
+     "image": "https://i.scdn.co/image/ab67616d000048512c1f34ecc1929fb59908aad1",
+     "url": "https://open.spotify.com/track/59c2xv2kMzYM6HR9oY6BIa",
+     "played_at": "2026-12-02T09:38:19.275Z"
+    },
+    {
+     "name": "Loverboy",
+     "artists": "A-Wall",
+     "image": "https://i.scdn.co/image/ab67616d00004851742112f4ac904a52f9b7f29d",
+     "url": "https://open.spotify.com/track/1qmCoDHyfO0k2Kh3kqXwPs",
+     "played_at": "2026-12-02T09:35:18.764Z"
+    },
+    {
      "name": "Follow The River",
      "artists": "RIO KOSTA",
      "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851bb0c51f02a25bef0a34f3dd1",
      "url": "https://open.spotify.com/track/0s5BMQdvag1LRB6Y1SF6WA",
      "played_at": "2026-12-01T08:15:21.516Z"
-    },
-    {
-     "name": "Baby Brazil feat. Las Palabras",
-     "artists": "Σtella, Las Palabras",
-     "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
-     "url": "https://open.spotify.com/track/3NYwBfpXtucYLmt0UehvAg",
-     "played_at": "2026-12-01T08:12:16.133Z"
-    },
-    {
-     "name": "Keep Me Satisfied",
-     "artists": "Jungle",
-     "image": "https://i.scdn.co/image/ab67616d00004851c45eebdcf697b32ab3b8f9c0",
-     "url": "https://open.spotify.com/track/4OxDppy29ZuxXgQ1kMEjCr",
-     "played_at": "2026-12-01T08:08:28.705Z"
-    },
-    {
-     "name": "The Wave",
-     "artists": "Jungle",
-     "image": "https://i.scdn.co/image/ab67616d0000485195383b4fc062a7fc3e582a0f",
-     "url": "https://open.spotify.com/track/6Ln44Up5lBxNgCsaLoXY6W",
-     "played_at": "2026-12-01T08:06:02.601Z"
-    },
-    {
-     "name": "I Wonder",
-     "artists": "Kanye West",
-     "image": "https://i.scdn.co/image/ab67616d0000485126f7f19c7f0381e56156c94a",
-     "url": "https://open.spotify.com/track/7rbECVPkY5UODxoOUVKZnA",
-     "played_at": "2026-11-30T10:16:25.267Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-01T21:30:59+00:00"
+   "updated_at": "2026-12-02T09:45:45+00:00"
   }
  ]
 }
