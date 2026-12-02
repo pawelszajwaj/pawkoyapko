@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Microdose",
+     "artists": "Jackson Laird",
+     "image": "https://i.scdn.co/image/ab67616d00004851cb7539b65e1ef00c5379163d",
+     "url": "https://open.spotify.com/track/2AFwAqheImJxyzIu8Dv0vE",
+     "played_at": "2026-12-02T16:43:06.985Z"
+    },
+    {
+     "name": "Chandelier",
+     "artists": "Will Paquin",
+     "image": "https://i.scdn.co/image/ab67616d000048514ae22ccf1ee264de7d464978",
+     "url": "https://open.spotify.com/track/4ENgK9ehJ9PxxrjY2iEH1j",
+     "played_at": "2026-12-02T16:40:19.865Z"
+    },
+    {
+     "name": "Always Forever",
+     "artists": "Cults",
+     "image": "https://i.scdn.co/image/ab67616d00004851b03096e45464122b278aef93",
+     "url": "https://open.spotify.com/track/2enPRFda84VE2wtI8c86Uf",
+     "played_at": "2026-12-02T16:38:11.976Z"
+    },
+    {
+     "name": "Lovers Rock",
+     "artists": "TV Girl",
+     "image": "https://i.scdn.co/image/ab67616d00004851e1bc1af856b42dd7fdba9f84",
+     "url": "https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM",
+     "played_at": "2026-12-02T11:02:02.214Z"
+    },
+    {
      "name": "Something About You",
      "artists": "Eyedress, Dent May",
      "image": "https://i.scdn.co/image/ab67616d000048514641ca89cd79b552d77145dd",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048514ea9ba86cd9506a004bab042",
      "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
      "played_at": "2026-12-02T09:41:10.297Z"
-    },
-    {
-     "name": "Sweet Boy",
-     "artists": "Malcolm Todd",
-     "image": "https://i.scdn.co/image/ab67616d000048512c1f34ecc1929fb59908aad1",
-     "url": "https://open.spotify.com/track/59c2xv2kMzYM6HR9oY6BIa",
-     "played_at": "2026-12-02T09:38:19.275Z"
-    },
-    {
-     "name": "Loverboy",
-     "artists": "A-Wall",
-     "image": "https://i.scdn.co/image/ab67616d00004851742112f4ac904a52f9b7f29d",
-     "url": "https://open.spotify.com/track/1qmCoDHyfO0k2Kh3kqXwPs",
-     "played_at": "2026-12-02T09:35:18.764Z"
-    },
-    {
-     "name": "Follow The River",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/4lqy6A33h6N9Yy1GhLkD93",
-     "played_at": "2026-12-01T21:21:56.631Z"
-    },
-    {
-     "name": "FEELS RIGHT",
-     "artists": "Darius, Duñe",
-     "image": "https://i.scdn.co/image/ab67616d000048516ed5600bc9e3c3878b190248",
-     "url": "https://open.spotify.com/track/5s07MbAYauHkLEyPhH3NOw",
-     "played_at": "2026-12-01T09:25:28.947Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-02T16:15:44+00:00"
+   "updated_at": "2026-12-02T16:45:45+00:00"
   }
  ]
 }
