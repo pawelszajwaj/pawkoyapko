@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Space Song",
+     "artists": "Beach House",
+     "image": "https://i.scdn.co/image/ab67616d00004851d1430224d631eaa5954f13c9",
+     "url": "https://open.spotify.com/track/1ZgMsA55GIY7ICkQh5MILA",
+     "played_at": "2026-12-02T17:55:41.803Z"
+    },
+    {
      "name": "Piggypink",
      "artists": "Hotel Ugly",
      "image": "https://i.scdn.co/image/ab67616d00004851cbf0bdcd9873bb26d6db072b",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851b03096e45464122b278aef93",
      "url": "https://open.spotify.com/track/2enPRFda84VE2wtI8c86Uf",
      "played_at": "2026-12-02T16:38:11.976Z"
-    },
-    {
-     "name": "Lovers Rock",
-     "artists": "TV Girl",
-     "image": "https://i.scdn.co/image/ab67616d00004851e1bc1af856b42dd7fdba9f84",
-     "url": "https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM",
-     "played_at": "2026-12-02T11:02:02.214Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-02T17:15:48+00:00"
+   "updated_at": "2026-12-02T18:01:16+00:00"
   }
  ]
 }
