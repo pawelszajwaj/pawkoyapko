@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Piggypink",
+     "artists": "Hotel Ugly",
+     "image": "https://i.scdn.co/image/ab67616d00004851cbf0bdcd9873bb26d6db072b",
+     "url": "https://open.spotify.com/track/7oe04qLMdQxHXhcGIfShXf",
+     "played_at": "2026-12-02T17:01:38.665Z"
+    },
+    {
      "name": "Solo",
      "artists": "A-Wall",
      "image": "https://i.scdn.co/image/ab67616d00004851c3fda82526cdb2b0ffd68944",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851e1bc1af856b42dd7fdba9f84",
      "url": "https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM",
      "played_at": "2026-12-02T11:02:02.214Z"
-    },
-    {
-     "name": "Something About You",
-     "artists": "Eyedress, Dent May",
-     "image": "https://i.scdn.co/image/ab67616d000048514641ca89cd79b552d77145dd",
-     "url": "https://open.spotify.com/track/3oNQ6NkihVzQkV5qhk2Pbe",
-     "played_at": "2026-12-02T09:53:48.960Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-02T17:01:23+00:00"
+   "updated_at": "2026-12-02T17:15:48+00:00"
   }
  ]
 }
