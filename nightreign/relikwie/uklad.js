@@ -7,6 +7,8 @@
 //              a: wartość pozostałych sumujących się efektów minus ciężar klątw, o: [[rodzina, wartość]…] efekty liczone tylko raz}]
 //   ile:     ile sztuk każdego życzenia chcemy (np. [1, 1, 2]); 0 = max: jedna sztuka obowiązuje, a każda następna jest mile widziana
 //   kat:     kategoria każdego życzenia: 0 = obowiązkowe, 1 = preferowane, 2 = pozostałe
+//   kl:      życzenie może być klątwą: wtedy kl = jej ciężar (zwykły efekt = 0). Chciana klątwa nie jest wliczona w c i a relikwii,
+//            dopiero sztuki ponad życzenie kosztują tyle, co każda inna klątwa
 //   vessel:  {s: [3 kolory zwykłych gniazd], d: [3 kolory głębokich]}; kolor 4 = dowolny
 // Kolejność ważności: 1. ile różnych życzeń obowiązkowych, potem ile ich sztuk (przy ×2, ×3…), 2. tak samo preferowane i pozostałe, 3. siła życzeń (liczona z tylu najmocniejszych sztuk, ile ktoś chce; wyższa kategoria waży więcej), 4. mniej klątw,
 // 5. wartość pozostałych efektów (i lżejsze klątwy).
@@ -20,27 +22,28 @@ const Uklad = (() => {
   const pasuje = (r, gn) => r.g === gn.g && (gn.k === DOWOLNE || r.k === gn.k);
   const MOC = 1e5, KLATWA = 400; // wagi kolejnych kryteriów (reszta mieści się poniżej 400)
   const WAGA_KAT = [4, 2, 1];      // przy wypełnianiu wolnych gniazd dodatkowa sztuka obowiązkowego życzenia jest warta najwięcej
-  const MAX_EFEKTOW = 18;        // 6 relikwii po 3 efekty
+  const MAX_EFEKTOW = 18, MAX_KLATW = 9; // 6 relikwii po 3 efekty, 3 głębokie po 3 klątwy
 
   /** cel = ile sztuk + punkty za pierwszą (R) i każdą (C) sztukę życzenia, tak żeby żadna suma z niższej kategorii nie przebiła wyższej */
-  function cel(chce, kat){
-    const ile = chce.map(n => n || 1), gora = chce.map(n => n || MAX_EFEKTOW), M = kat.map(k => WAGA_KAT[k] * MOC);
+  function cel(chce, kat, kl = chce.map(() => 0)){
+    const ile = chce.map(n => n || 1), gora = chce.map(n => n || MAX_EFEKTOW), nadmiar = kl.map(x => x ? x + KLATWA : 0), M = kat.map(k => WAGA_KAT[k] * MOC);
     const R = [], C = [];
     let waga = 1e8; // ponad wszystkim, co daje moc, klątwy i reszta efektów
     for (const k of [2, 1, 0]) {
       const nr = ile.map((_, i) => i).filter(i => kat[i] === k);
-      const sztuk = Math.min(MAX_EFEKTOW, nr.reduce((n, i) => n + ile[i], 0));
+      const razem = klatwa => nr.reduce((n, i) => n + (!!kl[i] === klatwa ? ile[i] : 0), 0);
+      const sztuk = Math.min(MAX_EFEKTOW, razem(false)) + Math.min(MAX_KLATW, razem(true));
       for (const i of nr) { C[i] = waga; R[i] = waga * (sztuk + 1); }
       waga *= (sztuk + 1) * (nr.length + 1);
     }
-    return {ile, gora, M, R, C};
+    return {ile, gora, nadmiar, M, R, C};
   }
   const baza = r => r.a - r.c * KLATWA;
   // samodzielna wartość relikwii (bez patrzenia na resztę buildu)
   const wartRel = (r, M) => r.w.reduce((n, i, j) => n + r.l[j] * M[i], baza(r)) + r.o.reduce((n, x) => n + x[1], 0);
 
   /** pełna ocena zestawu relikwii (null = puste gniazdo) */
-  function ocena(rel, {ile, gora, M, R, C}){
+  function ocena(rel, {ile, gora, nadmiar, M, R, C}){
     const n = ile.map(() => 0), sily = ile.map(() => null), raz = new Map();
     let w = 0;
     for (const r of rel) {
@@ -56,7 +59,7 @@ const Uklad = (() => {
       if (!n[i]) continue;
       w += R[i] + C[i] * Math.min(n[i], ile[i]);
       const s = sily[i];
-      if (s.length > gora[i]) { s.sort((a, b) => b - a); s.length = gora[i]; }
+      if (s.length > gora[i]) { w -= (s.length - gora[i]) * nadmiar[i]; s.sort((a, b) => b - a); s.length = gora[i]; }
       for (const x of s) w += x * M[i];
     }
     return w;
@@ -153,7 +156,7 @@ if (typeof module !== 'undefined') module.exports = Uklad;
 else if (typeof document === 'undefined') {
   // worker: odsyła wynik po każdym naczyniu, żeby strona mogła je pokazywać na bieżąco
   onmessage = e => {
-    const {relics, ile, kat, vessels, deep} = e.data, c = Uklad.cel(ile, kat);
+    const {relics, ile, kat, kl, vessels, deep} = e.data, c = Uklad.cel(ile, kat, kl);
     for (const v of vessels) postMessage({id:v.id, buildy:Uklad.szukaj(relics, c, v, deep)});
     postMessage({koniec:true});
   };

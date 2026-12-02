@@ -85,8 +85,9 @@ const WAGI = (() => {
     /Follows? Charge Attacks|While Walking|Surge Sprint|Produces? a /,
     /^Successive Attacks Negate|^Taking Damage|^Dmg Negation Up|^Successful Guarding Ups|^Defeating Enemies Restores/,
   ];
-  const nieSumuje = (nazwa, kategoria) => kategoria in POSTACIE || NIE.some(r => r.test(nazwa));
-  const sumuje = (nazwa, kategoria) => !nieSumuje(nazwa, kategoria) && !NIEPEWNE.some(r => r.test(nazwa));
+  // o klątwach źródła nic nie mówią, więc wszystkie są niepewne
+  const nieSumuje = (nazwa, kategoria) => kategoria in POSTACIE || (kategoria !== 'Klątwy' && NIE.some(r => r.test(nazwa)));
+  const sumuje = (nazwa, kategoria) => kategoria !== 'Klątwy' && !nieSumuje(nazwa, kategoria) && !NIEPEWNE.some(r => r.test(nazwa));
   return {efekt, klatwa, sumuje, nieSumuje, poziom, PROCENTY, STATY};
 })();
 if (typeof module !== 'undefined') module.exports = WAGI;

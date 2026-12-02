@@ -14,18 +14,25 @@ const AUTO = (() => {
   const fam = e => D.effects[e]?.[3];
   const poziom = e => parseInt(D.effects[e]?.[4]) || 0;
   const powtarzalny = f => WAGI.sumuje(...D.fams[f]); // czy kolejne sztuki też coś dają
+  const klatwa = f => D.fams[f]?.[1] === 'Klątwy';   // klątwę też można sobie życzyć
   const domyslnie = f => powtarzalny(f) ? 0 : 1;     // 0 = max, 1 = jedna wystarczy
   const wartosc = e => WAGI.efekt(...D.fams[fam(e)], D.heroes[S.hero]) * WAGI.poziom(D.fams[fam(e)][0], poziom(e));
   const zapisz = () => { try { const {q, ...x} = S; localStorage.setItem(LS, JSON.stringify(x)); } catch { /* działa bez pamiętania */ } };
   const ma = v => K.vessels.includes(v.g) || v.start === 1;
   const naczynia = () => D.vessels.filter(v => (v.h === S.hero + 1 || v.h === 11) && (S.wszystkie || ma(v)));
   // relikwie, które w ogóle wolno brać przy obecnych opcjach
-  const dozwolone = () => K.relics.filter(r => (S.deep || !relInfo(r)[2]) && !(S.bezKlatw && r.curses.length));
+  const dozwolone = () => {
+    const moje = new Set(lista().map(x => x[0]));
+    return K.relics.filter(r => (S.deep || !relInfo(r)[2]) && !(S.bezKlatw && r.curses.some(e => !moje.has(fam(e)))));
+  };
+  // efekty i klątwy relikwii, które działają na wybraną postać
+  const dzialajace = r => [...r.eff, ...r.curses].filter(e => fam(e) != null && dlaPostaci(e, S.hero));
+  const celZyczen = () => { const l = lista(); return [l.map(x => x[1]), l.map(x => x[2]), l.map(([f]) => klatwa(f) ? WAGI.klatwa(D.fams[f][0], D.heroes[S.hero]) : 0)]; };
 
-  // rodziny efektów, które działają na wybraną postać (bez klątw)
+  // rodziny efektów, które działają na wybraną postać (z klątwami)
   function rodziny(){
     const out = new Set();
-    for (const [id, v] of Object.entries(D.effects)) if (v.length > 3 && !v[2] && dlaPostaci(id, S.hero)) out.add(v[3]);
+    for (const [id, v] of Object.entries(D.effects)) if (v.length > 3 && dlaPostaci(id, S.hero)) out.add(v[3]);
     return out;
   }
 
@@ -50,7 +57,7 @@ const AUTO = (() => {
       return `<div class="a-tor t${t}${on ? ' on' : ''}" data-t="${t}">
         <button type="button" class="a-tor-h" data-tor="${t}" aria-pressed="${on}" title="Kliknij, żeby nowe życzenia trafiały tutaj"><b>${nazwa}</b> <small>${opis}</small></button>
         <div class="a-tor-l">${w.map(([f, n]) => `<span class="a-zycz" draggable="true" data-f="${f}">
-          <span>${esc(D.fams[f][0])}</span>
+          <span>${klatwa(f) ? '<span title="Klątwa">☠</span> ' : ''}${esc(D.fams[f][0])}</span>
           ${t > 0 ? `<button type="button" data-kat="${f}" data-do="${t - 1}" title="Przenieś do: ${KATEGORIE[t - 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t - 1][0]}">▲</button>` : ''}
           ${t < 2 ? `<button type="button" data-kat="${f}" data-do="${t + 1}" title="Przenieś do: ${KATEGORIE[t + 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t + 1][0]}">▼</button>` : ''}
           ${WAGI.nieSumuje(...D.fams[f]) ? '<em title="Druga sztuka tego efektu nic nie daje, więc liczy się jedna">nie sumuje się</em>' : `<select data-ile="${f}" aria-label="Ile sztuk" title="${powtarzalny(f) ? 'Ten efekt się sumuje' : 'Nie ma pewnych danych, czy ten efekt się sumuje'}">${
@@ -70,14 +77,16 @@ const AUTO = (() => {
   function rysujEfekty(){
     const q = S.q.trim().toLowerCase(), dobre = rodziny(), wybrane = new Set(lista().map(x => x[0]));
     const licz = new Map();
-    for (const r of dozwolone()) new Set(r.eff.filter(e => dlaPostaci(e, S.hero)).map(fam)).forEach(f => licz.set(f, (licz.get(f) || 0) + 1));
+    const dodaj = (r, kl) => new Set(dzialajace(r).map(fam)).forEach(f => { if (klatwa(f) === kl) licz.set(f, (licz.get(f) || 0) + 1); });
+    dozwolone().forEach(r => dodaj(r, false));
+    K.relics.forEach(r => { if (S.deep || !relInfo(r)[2]) dodaj(r, true); }); // klątwy widać też przy „bez innych klątw”
     const moja = D.heroes[S.hero], pelno = wybrane.size >= MAX;
-    const kat = [moja, ...D.cats.filter(c => c !== moja)];
+    const kat = [moja, 'Klątwy', ...D.cats.filter(c => c !== moja && c !== 'Klątwy')];
     el('a-efekty').innerHTML = kat.map(c => {
       const fs = [...dobre].filter(f => D.fams[f][1] === c && (!q || D.fams[f][0].toLowerCase().includes(q) || c.toLowerCase().includes(q)))
         .sort((a, b) => D.fams[a][0].localeCompare(D.fams[b][0]));
       if (!fs.length) return '';
-      return `<section class="fx-cat"><div class="fx-cat-h"><b>${esc(c)}</b></div><ul>${fs.map(f => {
+      return `<section class="fx-cat${c === 'Klątwy' ? ' kl' : ''}"><div class="fx-cat-h"><b>${c === 'Klątwy' ? '☠ ' : ''}${esc(c)}</b></div><ul>${fs.map(f => {
         const n = licz.get(f) || 0, on = wybrane.has(f);
         return `<li class="${n || on ? '' : 'brak'}"><label><input type="checkbox" data-f="${f}" ${on ? 'checked' : ''} ${pelno && !on ? 'disabled' : ''}>
           ${esc(D.fams[f][0])} <small>${n}</small></label></li>`;
@@ -109,10 +118,15 @@ const AUTO = (() => {
         else if (powtarzalny(f)) a += wartosc(e);
         else { const x = wartosc(e); if (x > 0) o.push([f, x]); else a += x; }
       }
-      for (const c of r.curses) a -= WAGI.klatwa(effText(c), D.heroes[S.hero]);
+      let c = 0; // klątwy spoza życzeń
+      for (const e of r.curses) {
+        const i = dlaPostaci(e, S.hero) ? nr.get(fam(e)) : null;
+        if (i != null) { w.push(i); l2.push(1); }
+        else { c++; a -= WAGI.klatwa(effText(e), D.heroes[S.hero]); }
+      }
       const s = [...r.eff].sort().join() + '/' + [...r.curses].sort().join();
       if (!podpisy.has(s)) podpisy.set(s, podpisy.size);
-      return {h:r.h, k, g, s:podpisy.get(s), w, l:l2, c:r.curses.length, a, o};
+      return {h:r.h, k, g, s:podpisy.get(s), w, l:l2, c, a, o};
     });
     ocenione = new Map(relics.map(r => [r.h, r]));
     // ten sam plik (z tym samym ?v=), który wczytała strona
@@ -123,15 +137,16 @@ const AUTO = (() => {
       rysujWyniki();
     };
     worker.onerror = () => { liczy = false; worker = null; el('a-stan').textContent = 'Nie udało się policzyć buildów. Odśwież stronę.'; };
-    worker.postMessage({relics, ile:l.map(x => x[1]), kat:l.map(x => x[2]), vessels:naczynia().map(v => ({id:v.id, s:v.s, d:v.d})), deep:S.deep});
+    const [ile, kat, kl] = celZyczen();
+    worker.postMessage({relics, ile, kat, kl, vessels:naczynia().map(v => ({id:v.id, s:v.s, d:v.d})), deep:S.deep});
   }
 
   // ---------- wyniki ----------
   // ile sztuk każdego życzenia daje build
   function spelnione(slots){
     const n = new Map();
-    for (const h of slots) if (h != null) for (const e of byH.get(h).eff) if (dlaPostaci(e, S.hero)) n.set(fam(e), (n.get(fam(e)) || 0) + 1);
-    return [...lista()].sort((a, b) => a[2] - b[2]).map(([f, n0, t]) => ({f, ile:n0 || 1, t, jest:Math.min(n0 || 1, n.get(f) || 0), razem:n.get(f) || 0}));
+    for (const h of slots) if (h != null) for (const e of dzialajace(byH.get(h))) n.set(fam(e), (n.get(fam(e)) || 0) + 1);
+    return [...lista()].sort((a, b) => a[2] - b[2]).map(([f, n0, t]) => ({f, ile:n0 || 1, gora:n0 || Infinity, t, jest:Math.min(n0 || 1, n.get(f) || 0), razem:n.get(f) || 0}));
   }
 
   // ---------- kostka: podmiana jednej relikwii na podobną ----------
@@ -140,7 +155,7 @@ const AUTO = (() => {
   function podobne(v, b, j){
     b.kostka ??= {};
     if (b.kostka[j]) return b.kostka[j];
-    const org = ocenione.get(b.slots[j]), k = j < 3 ? v.s[j] : v.d[j - 3], cel = Uklad.cel(lista().map(x => x[1]), lista().map(x => x[2]));
+    const org = ocenione.get(b.slots[j]), k = j < 3 ? v.s[j] : v.d[j - 3], cel = Uklad.cel(...celZyczen());
     const zyczenia = new Set(org.w), widziane = new Set([org.k + '.' + org.s]), inne = [];
     for (const r of ocenione.values()) {
       if (r.g !== (j >= 3 ? 1 : 0) || (k !== GNIAZDO_DOWOLNE && r.k !== k) || b.slots.includes(r.h)) continue;
@@ -185,19 +200,20 @@ const AUTO = (() => {
   }
   function podsumowanie(b, zy){
     const dziala = new Map(), nie = new Map(), kl = new Map(), dodaj = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+    const moje = new Set(zy.map(x => x.f)), dodajEfekt = e => { const f = fam(e); if (!dziala.has(f)) dziala.set(f, []); dziala.get(f).push(poziom(e)); };
     for (const h of b.slots) {
       if (h == null) continue;
       const r = byH.get(h);
       for (const e of r.eff) {
         if (!dlaPostaci(e, S.hero) || fam(e) == null) dodaj(nie, effText(e));
-        else { const f = fam(e); if (!dziala.has(f)) dziala.set(f, []); dziala.get(f).push(poziom(e)); }
+        else dodajEfekt(e);
       }
-      r.curses.forEach(e => dodaj(kl, effText(e)));
+      r.curses.forEach(e => moje.has(fam(e)) ? dodajEfekt(e) : dodaj(kl, effText(e)));
     }
-    const razy = n => n > 1 ? ` <b>×${n}</b>` : '', moje = new Set(zy.map(x => x.f));
+    const razy = n => n > 1 ? ` <b>×${n}</b>` : '';
     const wiele = new Set(zy.map(x => x.t)).size > 1;
     return `<ul class="a-lista">${zy.map((x, i) => `${wiele && zy[i - 1]?.t !== x.t ? `<li class="a-kat">${KATEGORIE[x.t][0]}</li>` : ''}<li class="${x.jest === x.ile ? 'jest' : x.jest ? 'czesc' : 'brak'}">
-        <span class="sr">${x.jest === x.ile ? 'spełnione:' : x.jest ? 'częściowo:' : 'brakuje:'}</span> ${esc(D.fams[x.f][0])}${x.ile > 1 && x.jest < x.ile ? ` <b>${x.jest}/${x.ile}</b>` : ''}${x.razem ? suma(dziala.get(x.f)) : ''}</li>`).join('')}
+        <span class="sr">${x.jest === x.ile ? 'spełnione:' : x.jest ? 'częściowo:' : 'brakuje:'}</span> ${klatwa(x.f) ? '☠ ' : ''}${esc(D.fams[x.f][0])}${x.ile > 1 && x.jest < x.ile ? ` <b>${x.jest}/${x.ile}</b>` : ''}${x.razem ? suma(dziala.get(x.f)) : ''}</li>`).join('')}
       ${wiele ? '<li class="a-kat">reszta efektów</li>' : ''}${[...dziala].filter(([f]) => !moje.has(f)).map(([f, lv]) => `<li class="inny">${esc(D.fams[f][0])}${suma(lv)}</li>`).join('')}
       ${[...nie].map(([t, n]) => `<li class="inny"><s>${esc(t)}</s>${razy(n)} <small>(nie działa)</small></li>`).join('')}
       ${[...kl].map(([t, n]) => `<li class="klatwa"><span class="sr">klątwa:</span> ${esc(t)}${razy(n)}</li>`).join('')}</ul>`;
@@ -224,7 +240,8 @@ const AUTO = (() => {
 
   function kartaBuildu(v, b, i, ogolny){
     const zy = spelnione(b.slots), moje = new Set(zy.map(x => x.f));
-    const klatwy = b.slots.reduce((s, h) => s + (h != null ? byH.get(h).curses.length : 0), 0);
+    // klątwy, których nie ma w życzeniach, i sztuki ponad życzenie
+    const klatwy = b.slots.reduce((s, h) => s + (h != null ? byH.get(h).curses.length : 0), 0) - zy.reduce((s, x) => s + (klatwa(x.f) ? Math.min(x.razem, x.gora) : 0), 0);
     const gn = (S.deep ? [0, 1, 2, 3, 4, 5] : [0, 1, 2]).map(j => {
       const h = b.slots[j], k = j < 3 ? v.s[j] : v.d[j - 3], dot = `<i class="dot s${k}${j >= 3 ? ' deep' : ''}"></i>`;
       const linia = j === 3 ? '<li class="row-label">Deep of Night</li>' : '';
@@ -232,12 +249,12 @@ const AUTO = (() => {
       const r = byH.get(h);
       return `${linia}<li class="a-rel c-${KOLORY[relInfo(r)[1]].c}">${dot}<div><span class="a-rel-h"><b>${esc(relInfo(r)[0])}</b>${przyciskiKostki(v, b, j)}</span>
         <ul class="effs">${r.eff.map(e => `<li class="${!dlaPostaci(e, S.hero) ? 'nie-dziala' : moje.has(fam(e)) ? 'traf' : ''}">${esc(effText(e))}</li>`).join('')}
-        ${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul></div></li>`;
+        ${r.curses.map(e => `<li class="curse${moje.has(fam(e)) ? ' traf' : ''}">${esc(effText(e))}</li>`).join('')}</ul></div></li>`;
     }).join('');
     const m = miejsca.get(v.id + ':' + i);
     return `<article class="a-build${m ? ' naj' : ''}" data-v="${v.id}" data-b="${i}">
       ${m ? `<div class="a-naj">★ najlepszy ogólnie: nr ${m}${zmieniony(b) ? ' <small>(zmieniony kostką)</small>' : ''}</div>` : ''}
-      <header><b>${ogolny ? esc(v.n) : `${i + 1}. build`}</b><span class="a-wynik">${skrot(zy)}${klatwy ? ` · <span class="kl">☠ ${klatwy}</span>` : ''}</span></header>
+      <header><b>${ogolny ? esc(v.n) : `${i + 1}. build`}</b><span class="a-wynik">${skrot(zy)}${klatwy ? ` · <span class="kl" title="Niechciane klątwy">☠ ${klatwy}</span>` : ''}</span></header>
       ${podsumowanie(b, zy)}
       <ul class="a-rels">${gn}</ul>
       <button type="button" class="btn ghost" data-v="${v.id}" data-i="${i}">otwórz w kreatorze</button>
@@ -278,7 +295,10 @@ const AUTO = (() => {
       const f = +e.target.dataset.f, l = lista(), i = l.findIndex(x => x[0] === f), bylo = l.length;
       if (i >= 0) l.splice(i, 1); else if (l.length < MAX) l.push([f, domyslnie(f), S.tor]);
       rysujZyczenia();
-      if (bylo >= MAX || l.length >= MAX) rysujEfekty(); // blokada przy limicie
+      if (bylo >= MAX || l.length >= MAX || (S.bezKlatw && klatwa(f))) { // blokada przy limicie, inne liczby przy „bez innych klątw”
+        rysujEfekty();
+        el('a-efekty').querySelector(`[data-f="${f}"]`)?.focus({preventScroll:true});
+      }
       zmiana();
     });
     el('a-zyczenia').addEventListener('click', e => {

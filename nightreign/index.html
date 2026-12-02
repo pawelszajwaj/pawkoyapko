@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="/img/jablko-180.png">
 <link rel="stylesheet" href="/css/base.css?v=5ae850be">
 <link rel="stylesheet" href="/nightreign/noc.css?v=afa7eb44">
-<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=76ac3dd0">
+<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=3e06ad1e">
 </head>
 <body>
 
@@ -94,13 +94,13 @@
       <div class="chips heroes" id="a-postacie" aria-label="Postać"></div>
       <div class="a-opcje">
         <label><input type="checkbox" id="a-deep"> używaj gniazd Deep of Night</label>
-        <label><input type="checkbox" id="a-bezklatw"> bez klątw</label>
+        <label><input type="checkbox" id="a-bezklatw"> bez klątw (poza tymi z życzeń)</label>
         <label><input type="checkbox" id="a-wszystkie"> pokaż też naczynia, których nie mam</label>
       </div>
       <div class="row-label">życzenia <span id="a-ile"></span></div>
       <div class="a-zyczenia"><div id="a-zyczenia"></div><button class="btn ghost" id="a-wyczysc" hidden>wyczyść życzenia</button></div>
       <div class="fx">
-        <div class="fx-top"><input type="search" id="a-szukaj" placeholder="szukaj efektu, np. evergaol, blood loss…" autocomplete="off"></div>
+        <div class="fx-top"><input type="search" id="a-szukaj" placeholder="szukaj efektu lub klątwy, np. evergaol, blood loss…" autocomplete="off"></div>
         <div class="a-scroll"><div class="fx-cats" id="a-efekty"></div></div>
       </div>
       <details class="a-zasady">
@@ -110,7 +110,7 @@
           następnie najmniej klątw, a na końcu wartość pozostałych efektów dla wybranej postaci. Na przykład dla Wyldera Strength jest cenne, a Mind prawie nic nie daje.
           Ta sama zasada wybiera 3 najlepsze ogólnie. „Max” nigdy nie odbiera miejsca innemu życzeniu, tylko wypełnia to, co zostanie. Domyślnie jest przy efektach, które się sumują (według eldenring.wiki.gg i relics.pages.dev), a „1 wystarczy” tam, gdzie nie ma pewnych danych. Napis „nie sumuje się” (np. evergaol i efekty postaci) znaczy, że druga sztuka nic nie daje, więc nie ma czego wybierać.
           Plus przy efekcie na górze buildu to zwykła suma plusów ze wszystkich relikwii (+4 i +4 = +8). Oceny pozostałych efektów są przybliżone i dobrane ręcznie.
-          Złoty efekt = życzenie, przekreślony = nie działa na tę postać. Kostka przy relikwii podmienia ją na kolejną podobną, z tymi samymi życzeniami. Liczba przy efekcie mówi, ile Twoich relikwii go ma.</p>
+          Złoty efekt = życzenie, przekreślony = nie działa na tę postać. Klątwę (☠) też możesz dodać do życzeń: wtedy build jej szuka i nie liczy jej jako wady. Dopiero sztuki ponad wybraną liczbę są traktowane jak każda inna klątwa. Kostka przy relikwii podmienia ją na kolejną podobną, z tymi samymi życzeniami. Liczba przy efekcie mówi, ile Twoich relikwii go ma.</p>
       </details>
       <p class="count" id="a-stan" aria-live="polite"></p>
       <div id="a-wyniki"></div>
@@ -154,9 +154,9 @@
 
 <script src="/nightreign/relikwie/sl2.js?v=11cfb510"></script>
 <script src="/nightreign/relikwie/filtry.js?v=b867550b"></script>
-<script src="/nightreign/relikwie/wagi.js?v=b9f16bd3"></script>
-<script src="/nightreign/relikwie/uklad.js?v=f8476985"></script>
-<script src="/nightreign/relikwie/auto.js?v=5cbbdac9"></script>
+<script src="/nightreign/relikwie/wagi.js?v=f58c2698"></script>
+<script src="/nightreign/relikwie/uklad.js?v=cefeef09"></script>
+<script src="/nightreign/relikwie/auto.js?v=35ad824f"></script>
 <script src="/nightreign/relikwie/relikwie.js?v=3f51422e"></script>
 </body>
 </html>

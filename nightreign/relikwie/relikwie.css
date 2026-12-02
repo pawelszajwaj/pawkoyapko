@@ -223,6 +223,7 @@ dialog::backdrop{background:rgba(3,3,10,.7)}
 .a-zycz button:hover,.a-zycz select:hover{background:rgba(0,0,0,.14)}
 .pusto-a{color:var(--muted);font-style:italic}
 .a-scroll{max-height:42vh;overflow:auto} /* przewija rodzic: kolumny z max-height uciekają w bok */
+#auto .fx-cat.kl .fx-cat-h b{color:#ff8a80}
 #auto .fx-cats{max-height:none;overflow:visible}
 .a-zasady{margin-bottom:.6rem;color:#c9c1ad;font-size:.95rem}
 .a-zasady summary{cursor:pointer;color:var(--gold-hi)}
