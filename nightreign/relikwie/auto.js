@@ -19,7 +19,7 @@ const AUTO = (() => {
     if (!zPoziomami.size) for (const v of Object.values(D.effects)) if (v.length > 3 && v[4]) zPoziomami.add(v[3]);
     return zPoziomami.has(f);
   };
-  const wartosc = e => WAGI.efekt(...D.fams[fam(e)], D.heroes[S.hero]) * WAGI.poziom(poziom(e));
+  const wartosc = e => WAGI.efekt(...D.fams[fam(e)], D.heroes[S.hero]) * WAGI.poziom(D.fams[fam(e)][0], poziom(e));
   const zapisz = () => { try { const {q, ...x} = S; localStorage.setItem(LS, JSON.stringify(x)); } catch { /* działa bez pamiętania */ } };
   const ma = v => K.vessels.includes(v.g) || v.start === 1;
   const naczynia = () => D.vessels.filter(v => (v.h === S.hero + 1 || v.h === 11) && (S.wszystkie || ma(v)));
@@ -85,19 +85,19 @@ const AUTO = (() => {
     const l = lista(), nr = new Map(l.map(([f], i) => [f, i])), podpisy = new Map();
     const relics = dozwolone().map(r => {
       const [, k, g] = relInfo(r), w = [], o = [];
-      let a = 0;
+      let a = 0, m = 0;
       for (const e of r.eff) {
         if (!dlaPostaci(e, S.hero)) continue;
         const f = fam(e), i = nr.get(f);
         if (f == null) continue;
-        if (i != null) { w.push(i); if (powtarzalny(f)) a += WAGI.ZYCZENIE * WAGI.poziom(poziom(e)); }
+        if (i != null) { w.push(i); if (powtarzalny(f)) m += WAGI.poziom(D.fams[f][0], poziom(e)); }
         else if (powtarzalny(f)) a += wartosc(e);
         else { const x = wartosc(e); if (x > 0) o.push([f, x]); else a += x; }
       }
       for (const c of r.curses) a -= WAGI.klatwa(effText(c), D.heroes[S.hero]);
       const s = [...r.eff].sort().join() + '/' + [...r.curses].sort().join();
       if (!podpisy.has(s)) podpisy.set(s, podpisy.size);
-      return {h:r.h, k, g, s:podpisy.get(s), w, a, o};
+      return {h:r.h, k, g, s:podpisy.get(s), w, m, c:r.curses.length, a, o};
     });
     ocenione = new Map(relics.map(r => [r.h, r]));
     // ten sam plik (z tym samym ?v=), który wczytała strona
@@ -154,7 +154,56 @@ const AUTO = (() => {
       <button type="button" ${d} data-krok="1" title="Podmień na podobną (te same życzenia, ten sam kolor gniazda). Do wyboru: ${n - 1}" aria-label="Podmień na podobną relikwię">${KOSTKA}</button></span>`;
   }
 
-  function kartaBuildu(v, b, i){
+  // ---------- podsumowanie buildu ----------
+  // „×2 · łącznie +6 · ok. +18%”: suma tylko tam, gdzie efekt się sumuje i znamy sens plusów
+  function suma(f, lv){
+    const nazwa = D.fams[f][0], pr = WAGI.PROCENTY[nazwa], plus = lv.reduce((a, x) => a + x, 0), out = [];
+    if (lv.length > 1) out.push('×' + lv.length);
+    if (pr || WAGI.STATY.includes(nazwa)) {
+      if (plus) out.push((lv.length > 1 ? 'łącznie ' : '') + '+' + plus);
+      if (pr) out.push('ok. +' + lv.reduce((a, x) => a + (pr[x] || 0), 0).toLocaleString('pl-PL') + '%');
+    } else if (plus) out.push(lv.map(x => x ? '+' + x : 'bazowy').join(', '));
+    return out.length ? ` <b>${out.join(' · ')}</b>` : '';
+  }
+  function podsumowanie(b, zy){
+    const dziala = new Map(), nie = new Map(), kl = new Map(), dodaj = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+    for (const h of b.slots) {
+      if (h == null) continue;
+      const r = byH.get(h);
+      for (const e of r.eff) {
+        if (!dlaPostaci(e, S.hero) || fam(e) == null) dodaj(nie, effText(e));
+        else { const f = fam(e); if (!dziala.has(f)) dziala.set(f, []); dziala.get(f).push(poziom(e)); }
+      }
+      r.curses.forEach(e => dodaj(kl, effText(e)));
+    }
+    const razy = n => n > 1 ? ` <b>×${n}</b>` : '', moje = new Set(zy.map(x => x.f));
+    return `<ul class="a-lista">${zy.map(x => `<li class="${x.jest === x.ile ? 'jest' : x.jest ? 'czesc' : 'brak'}">
+        <span class="sr">${x.jest === x.ile ? 'spełnione:' : x.jest ? 'częściowo:' : 'brakuje:'}</span> ${esc(D.fams[x.f][0])}${x.ile > 1 && x.jest < x.ile ? ` <b>${x.jest}/${x.ile}</b>` : ''}${x.razem ? suma(x.f, dziala.get(x.f)) : ''}</li>`).join('')}
+      ${[...dziala].filter(([f]) => !moje.has(f)).map(([f, lv]) => `<li class="inny">${esc(D.fams[f][0])}${suma(f, lv)}</li>`).join('')}
+      ${[...nie].map(([t, n]) => `<li class="inny"><s>${esc(t)}</s>${razy(n)} <small>(nie działa)</small></li>`).join('')}
+      ${[...kl].map(([t, n]) => `<li class="klatwa"><span class="sr">klątwa:</span> ${esc(t)}${razy(n)}</li>`).join('')}</ul>`;
+  }
+
+  // miejsce w trójce najlepszych ze wszystkich posiadanych naczyń: „naczynie:nr” → 1-3
+  const miejsca = new Map();
+  function policzNajlepsze(){
+    miejsca.clear();
+    if (liczy) return [];
+    const widziane = new Set(), out = [];
+    const wszystkie = naczynia().filter(ma).flatMap(v => (wyniki.get(v.id) || []).map((b, i) => ({v, b, i})));
+    for (const x of wszystkie.sort((a, b) => b.b.p - a.b.p)) {
+      x.b.id ??= x.b.slots.filter(h => h != null).sort().join(); // ten sam zestaw relikwii może pasować do kilku naczyń
+      if (widziane.has(x.b.id)) continue;
+      widziane.add(x.b.id);
+      out.push(x);
+      miejsca.set(x.v.id + ':' + x.i, out.length);
+      if (out.length === 3) break;
+    }
+    return out;
+  }
+  const zmieniony = b => Object.values(b.kostka || {}).some(q => q.i);
+
+  function kartaBuildu(v, b, i, ogolny){
     const zy = spelnione(b.slots), moje = new Set(zy.map(x => x.f)), ok = zy.filter(x => x.jest).length;
     const klatwy = b.slots.reduce((s, h) => s + (h != null ? byH.get(h).curses.length : 0), 0);
     const gn = (S.deep ? [0, 1, 2, 3, 4, 5] : [0, 1, 2]).map(j => {
@@ -166,10 +215,11 @@ const AUTO = (() => {
         <ul class="effs">${r.eff.map(e => `<li class="${!dlaPostaci(e, S.hero) ? 'nie-dziala' : moje.has(fam(e)) ? 'traf' : ''}">${esc(effText(e))}</li>`).join('')}
         ${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul></div></li>`;
     }).join('');
-    return `<article class="a-build" data-b="${i}">
-      <header><b>${i + 1}. build</b><span class="a-wynik">${ok}/${zy.length} życzeń${klatwy ? ` · <span class="kl">☠ ${klatwy}</span>` : ''}</span></header>
-      <ul class="a-lista">${zy.map(x => `<li class="${x.jest === x.ile ? 'jest' : x.jest ? 'czesc' : 'brak'}">
-        <span class="sr">${x.jest === x.ile ? 'spełnione:' : x.jest ? 'częściowo:' : 'brakuje:'}</span> ${esc(D.fams[x.f][0])}${x.ile > 1 && x.jest < x.ile ? ` <b>${x.jest}/${x.ile}</b>` : x.razem > 1 ? ` <b>×${x.razem}</b>` : ''}</li>`).join('')}</ul>
+    const m = miejsca.get(v.id + ':' + i);
+    return `<article class="a-build${m ? ' naj' : ''}" data-v="${v.id}" data-b="${i}">
+      ${m ? `<div class="a-naj">★ najlepszy ogólnie: nr ${m}${zmieniony(b) ? ' <small>(zmieniony kostką)</small>' : ''}</div>` : ''}
+      <header><b>${ogolny ? esc(v.n) : `${i + 1}. build`}</b><span class="a-wynik">${ok}/${zy.length} życzeń${klatwy ? ` · <span class="kl">☠ ${klatwy}</span>` : ''}</span></header>
+      ${podsumowanie(b, zy)}
       <ul class="a-rels">${gn}</ul>
       <button type="button" class="btn ghost" data-v="${v.id}" data-i="${i}">otwórz w kreatorze</button>
     </article>`;
@@ -181,12 +231,15 @@ const AUTO = (() => {
     // najpierw posiadane, w nich od najlepszego wyniku
     const gotowe = vs.filter(v => wyniki.has(v.id)).sort((a, b) => (ma(b) - ma(a)) || ((wyniki.get(b.id)[0]?.p || 0) - (wyniki.get(a.id)[0]?.p || 0)) || a.n.localeCompare(b.n));
     const telefon = matchMedia('(max-width:820px)').matches;
-    el('a-wyniki').innerHTML = gotowe.map((v, i) => {
+    const naj = policzNajlepsze();
+    el('a-wyniki').innerHTML = (naj.length ? `<section class="a-top"><h3>★ 3 najlepsze ogólnie <small>ze wszystkich naczyń, które masz</small></h3>
+        <div class="a-buildy">${naj.map(x => kartaBuildu(x.v, x.b, x.i, true)).join('')}</div></section>` : '') + gotowe.map((v, i) => {
       const b = wyniki.get(v.id), m = ma(v), ok = b.length ? spelnione(b[0].slots).filter(x => x.jest).length : 0;
+      const gw = b.map((_, j) => miejsca.get(v.id + ':' + j)).filter(Boolean).sort();
       const open = otwarte.get(v.id) ?? (!telefon || i === 0);
       return `<details class="a-naczynie${m ? '' : ' nie-mam'}" data-v="${v.id}" ${open ? 'open' : ''}>
         <summary><span class="dots">${v.s.map(s => `<i class="dot s${s}"></i>`).join('')}${S.deep ? `<span class="sep"></span>${v.d.map(s => `<i class="dot s${s} deep"></i>`).join('')}` : ''}</span>
-          <b>${esc(v.n)}</b>${m ? '' : '<span class="tag nie">nie masz</span>'}<small>${b.length ? `najlepszy: ${ok}/${l.length}` : 'brak buildów'}</small></summary>
+          <b>${esc(v.n)}</b>${m ? '' : '<span class="tag nie">nie masz</span>'}<small>${b.length ? `najlepszy: ${ok}/${l.length}` : 'brak buildów'}</small>${gw.length ? `<span class="a-gw">★ nr ${gw.join(', ')} ogólnie</span>` : ''}</summary>
         ${b.length ? `<div class="a-buildy">${b.map((x, j) => kartaBuildu(v, x, j)).join('')}</div>`
                    : '<p class="pusto-a">Żadna Twoja relikwia pasująca do tego naczynia nie ma wybranych efektów.</p>'}
       </details>`;
@@ -227,9 +280,11 @@ const AUTO = (() => {
       if (k) {
         const karta = k.closest('.a-build'), i = +karta.dataset.b, v = D.vessels.find(x => x.id === +k.dataset.v), bu = wyniki.get(v.id)[i];
         rzuc(v, bu, +k.dataset.j, +k.dataset.krok);
-        karta.outerHTML = kartaBuildu(v, bu, i);
-        // podmieniamy tylko tę kartę; fokus wraca na tę samą kostkę
-        const nowa = el('a-wyniki').querySelector(`.a-naczynie[data-v="${v.id}"] .a-build[data-b="${i}"]`);
+        // ta sama karta może być też w sekcji „najlepsze ogólnie”: odśwież obie
+        const wTop = !!karta.closest('.a-top'), sel = `.a-build[data-v="${v.id}"][data-b="${i}"]`;
+        el('a-wyniki').querySelectorAll(sel).forEach(x => { x.outerHTML = kartaBuildu(v, bu, i, !!x.closest('.a-top')); });
+        // fokus wraca na tę samą kostkę
+        const nowa = el('a-wyniki').querySelector((wTop ? '.a-top ' : '.a-naczynie ') + sel);
         (nowa.querySelector(`[data-j="${k.dataset.j}"][data-krok="${k.dataset.krok}"]`) || nowa.querySelector(`[data-j="${k.dataset.j}"]`))?.focus({preventScroll:true});
         return;
       }

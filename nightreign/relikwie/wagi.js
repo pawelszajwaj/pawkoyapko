@@ -66,8 +66,11 @@ const WAGI = (() => {
     if (/^Reduced/.test(nazwa) && s.length) return 1 + s.reduce((n, x) => n + stat(p, x), 0);
     return /^Continuous HP Loss|^Lower Attack/.test(nazwa) ? 7 : /Rune Acquisition/.test(nazwa) ? 2 : 4;
   }
-  const poziom = p => 1 + .3 * p; // +1 = 130%, +2 = 160%…
-  const ZYCZENIE = 8;             // powtórzenie życzenia z poziomami (np. drugie Physical Attack Up)
-  return {efekt, klatwa, poziom, ZYCZENIE, STATY};
+  // procenty wg eldenring.wiki.gg (Nightreign:Effects, grudzień 2026), kolejno: bez plusa, +1, +2, +3, +4
+  const PROCENTY = {'Physical Attack Up':[4, 5, 6, 10.5, 12], 'Improved Affinity Attack Power':[5, 8, 10]};
+  for (const z of ['Magic', 'Fire', 'Lightning', 'Holy']) PROCENTY[z + ' Attack Power Up'] = [4.5, 5.5, 6.5, 10.5, 12];
+  /** mnożnik za poziom efektu: z procentów, a gdy ich nie znamy, +1 = 130%, +2 = 160%… */
+  const poziom = (nazwa, p) => PROCENTY[nazwa]?.[p] ? PROCENTY[nazwa][p] / PROCENTY[nazwa][0] : 1 + .3 * p;
+  return {efekt, klatwa, poziom, PROCENTY, STATY};
 })();
 if (typeof module !== 'undefined') module.exports = WAGI;
