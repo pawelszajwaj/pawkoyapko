@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Good Luck Charm",
+     "artists": "Lowercase Committee",
+     "image": "https://i.scdn.co/image/ab67616d00004851873f99d1923d74ce8065db6e",
+     "url": "https://open.spotify.com/track/1mxAl56K6iFEt6cjxPymQD",
+     "played_at": "2026-12-03T09:49:07.691Z"
+    },
+    {
+     "name": "Loverboy",
+     "artists": "A-Wall",
+     "image": "https://i.scdn.co/image/ab67616d00004851742112f4ac904a52f9b7f29d",
+     "url": "https://open.spotify.com/track/1qmCoDHyfO0k2Kh3kqXwPs",
+     "played_at": "2026-12-03T09:46:17.381Z"
+    },
+    {
      "name": "Space Song",
      "artists": "Beach House",
      "image": "https://i.scdn.co/image/ab67616d00004851d1430224d631eaa5954f13c9",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851cb7539b65e1ef00c5379163d",
      "url": "https://open.spotify.com/track/2AFwAqheImJxyzIu8Dv0vE",
      "played_at": "2026-12-02T16:43:06.985Z"
-    },
-    {
-     "name": "Chandelier",
-     "artists": "Will Paquin",
-     "image": "https://i.scdn.co/image/ab67616d000048514ae22ccf1ee264de7d464978",
-     "url": "https://open.spotify.com/track/4ENgK9ehJ9PxxrjY2iEH1j",
-     "played_at": "2026-12-02T16:40:19.865Z"
-    },
-    {
-     "name": "Always Forever",
-     "artists": "Cults",
-     "image": "https://i.scdn.co/image/ab67616d00004851b03096e45464122b278aef93",
-     "url": "https://open.spotify.com/track/2enPRFda84VE2wtI8c86Uf",
-     "played_at": "2026-12-02T16:38:11.976Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-02T18:01:16+00:00"
+   "updated_at": "2026-12-03T10:01:21+00:00"
   }
  ]
 }
