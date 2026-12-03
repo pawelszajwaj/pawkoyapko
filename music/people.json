@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "windburn",
+     "artists": "Kinji",
+     "image": "https://i.scdn.co/image/ab67616d00004851401fed3250a05867215c4390",
+     "url": "https://open.spotify.com/track/6X2Kjn7DZmLXFmeSTyRpU6",
+     "played_at": "2026-12-03T10:49:39.229Z"
+    },
+    {
      "name": "Pass the Buck",
      "artists": "Wain St.",
      "image": "https://i.scdn.co/image/ab67616d000048517a4a9825fb7a6149140a295e",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851cbf0bdcd9873bb26d6db072b",
      "url": "https://open.spotify.com/track/7oe04qLMdQxHXhcGIfShXf",
      "played_at": "2026-12-02T17:01:38.665Z"
-    },
-    {
-     "name": "Solo",
-     "artists": "A-Wall",
-     "image": "https://i.scdn.co/image/ab67616d00004851c3fda82526cdb2b0ffd68944",
-     "url": "https://open.spotify.com/track/70Z90AgliJqDZbHXitLwIC",
-     "played_at": "2026-12-02T16:58:58.145Z"
     }
    ],
    "top": {
@@ -96,6 +96,12 @@
        "artists": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
        "url": "https://open.spotify.com/track/4W6FETLmQUIzTuft0zhgCY"
+      },
+      {
+       "name": "Loverboy",
+       "artists": "A-Wall",
+       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
+       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
       },
       {
        "name": "Crawling",
@@ -132,12 +138,6 @@
        "artists": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
        "url": "https://open.spotify.com/track/2J88GgPpK1qwUUz2gPLXSy"
-      },
-      {
-       "name": "Save My Soul",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/4BEVl9QUXReuPlTmH2Cfy3"
       }
      ],
      "artists": [
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-03T10:31:01+00:00"
+   "updated_at": "2026-12-03T11:01:19+00:00"
   }
  ]
 }
