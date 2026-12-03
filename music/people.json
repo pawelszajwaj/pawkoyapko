@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Pass the Buck",
+     "artists": "Wain St.",
+     "image": "https://i.scdn.co/image/ab67616d000048517a4a9825fb7a6149140a295e",
+     "url": "https://open.spotify.com/track/68lDsd2Ni0s53gmpOv4DXN",
+     "played_at": "2026-12-03T10:19:14.583Z"
+    },
+    {
+     "name": "See Your Friends",
+     "artists": "Coated",
+     "image": "https://i.scdn.co/image/ab67616d00004851ca8f9dfeda2c1be8974e9f20",
+     "url": "https://open.spotify.com/track/1qI37Rpd45bjX3cubJPsSo",
+     "played_at": "2026-12-03T10:16:15.869Z"
+    },
+    {
      "name": "I Can Still Hear Them Crying",
      "artists": "Louis Sévigny",
      "image": "https://i.scdn.co/image/ab67616d000048512ce7afe40fadebe11b386240",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851c3fda82526cdb2b0ffd68944",
      "url": "https://open.spotify.com/track/70Z90AgliJqDZbHXitLwIC",
      "played_at": "2026-12-02T16:58:58.145Z"
-    },
-    {
-     "name": "Fly Out West",
-     "artists": "Yot Club",
-     "image": "https://i.scdn.co/image/ab67616d000048511a72818330a056c9d3556a68",
-     "url": "https://open.spotify.com/track/1GPmqcYcbgQeOiu7P3S6Xo",
-     "played_at": "2026-12-02T16:55:57.168Z"
-    },
-    {
-     "name": "Jane!",
-     "artists": "The Long Faces",
-     "image": "https://i.scdn.co/image/ab67616d00004851e0436c2da0c63c4b5fec22fa",
-     "url": "https://open.spotify.com/track/1VXu0l60UkpybzcyX38pzc",
-     "played_at": "2026-12-02T16:53:15.727Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-03T10:15:49+00:00"
+   "updated_at": "2026-12-03T10:31:01+00:00"
   }
  ]
 }
