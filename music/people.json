@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "You're Gonna Be Okay",
+     "artists": "Lowercase Committee",
+     "image": "https://i.scdn.co/image/ab67616d0000485187eb117bad466f96caedba74",
+     "url": "https://open.spotify.com/track/1PkpQx9zQ5Ccxn9Ua1ltcy",
+     "played_at": "2026-12-03T12:19:06.646Z"
+    },
+    {
      "name": "windburn",
      "artists": "Kinji",
      "image": "https://i.scdn.co/image/ab67616d00004851401fed3250a05867215c4390",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851d1430224d631eaa5954f13c9",
      "url": "https://open.spotify.com/track/1ZgMsA55GIY7ICkQh5MILA",
      "played_at": "2026-12-02T17:55:41.803Z"
-    },
-    {
-     "name": "Piggypink",
-     "artists": "Hotel Ugly",
-     "image": "https://i.scdn.co/image/ab67616d00004851cbf0bdcd9873bb26d6db072b",
-     "url": "https://open.spotify.com/track/7oe04qLMdQxHXhcGIfShXf",
-     "played_at": "2026-12-02T17:01:38.665Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-03T11:01:19+00:00"
+   "updated_at": "2026-12-03T14:15:44+00:00"
   }
  ]
 }
