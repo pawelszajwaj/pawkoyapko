@@ -379,14 +379,14 @@
        "url": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
       },
       {
-       "name": "Gorillaz",
-       "image": "https://i.scdn.co/image/ab6761610000f178dd5b57b40cf2aaeccd07835e",
-       "url": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ"
-      },
-      {
        "name": "Everything Everything",
        "image": "https://i.scdn.co/image/ab6761610000f17842fd236175d2496bb87ae667",
        "url": "https://open.spotify.com/artist/1HOeqtP7tHkKNJNLzQ2tnr"
+      },
+      {
+       "name": "Gorillaz",
+       "image": "https://i.scdn.co/image/ab6761610000f178dd5b57b40cf2aaeccd07835e",
+       "url": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ"
       },
       {
        "name": "Stromae",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-03T19:31:02+00:00"
+   "updated_at": "2026-12-04T09:30:59+00:00"
   }
  ]
 }
