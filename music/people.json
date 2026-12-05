@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "My Dreams",
+     "artists": "RIO KOSTA",
+     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+     "url": "https://open.spotify.com/track/1TB3orbh3ULHgzrgiTSz3n",
+     "played_at": "2026-12-05T07:40:39.227Z"
+    },
+    {
+     "name": "L in Vain",
+     "artists": "Golf Trip",
+     "image": "https://i.scdn.co/image/ab67616d000048512a51acc8959871f31742d488",
+     "url": "https://open.spotify.com/track/7GbiGMXMmtoAOznmgLDt4H",
+     "played_at": "2026-12-05T07:37:01.521Z"
+    },
+    {
+     "name": "Day & Night",
+     "artists": "Tonique & Man, Jean Tonique, Mi Man",
+     "image": "https://i.scdn.co/image/ab67616d0000485115ec492bc23f0c4a5a560a6a",
+     "url": "https://open.spotify.com/track/7B2RswVcMbBs70dFyxVGak",
+     "played_at": "2026-12-05T07:32:46.419Z"
+    },
+    {
      "name": "Ask Me Again",
      "artists": "Tutankhamun",
      "image": "https://i.scdn.co/image/ab67616d000048510ab952babbe482774f3d6555",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048515fde798f6842d0ccc57c4bba",
      "url": "https://open.spotify.com/track/7lirdOcXuV6nIPH1NTNwW8",
      "played_at": "2026-12-05T07:06:34.755Z"
-    },
-    {
-     "name": "It's Starting",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/09t9XJnyzfCqqeAmBJpoKW",
-     "played_at": "2026-12-05T07:03:27.626Z"
-    },
-    {
-     "name": "You're Gonna Be Okay",
-     "artists": "Lowercase Committee",
-     "image": "https://i.scdn.co/image/ab67616d0000485187eb117bad466f96caedba74",
-     "url": "https://open.spotify.com/track/1PkpQx9zQ5Ccxn9Ua1ltcy",
-     "played_at": "2026-12-03T12:19:06.646Z"
-    },
-    {
-     "name": "windburn",
-     "artists": "Kinji",
-     "image": "https://i.scdn.co/image/ab67616d00004851401fed3250a05867215c4390",
-     "url": "https://open.spotify.com/track/6X2Kjn7DZmLXFmeSTyRpU6",
-     "played_at": "2026-12-03T10:49:39.229Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T07:30:56+00:00"
+   "updated_at": "2026-12-05T07:45:40+00:00"
   }
  ]
 }
