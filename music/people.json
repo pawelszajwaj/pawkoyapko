@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Collect 200",
+     "artists": "Collect 200",
+     "image": "https://i.scdn.co/image/ab67616d0000485149a69053ed859070d8a1ab8e",
+     "url": "https://open.spotify.com/track/4AsS1khbavjTZ5Nh4ChAAV",
+     "played_at": "2026-12-05T19:28:54.174Z"
+    },
+    {
      "name": "Garden",
      "artists": "Tutankhamun",
      "image": "https://i.scdn.co/image/ab67616d000048510ab952babbe482774f3d6555",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
      "url": "https://open.spotify.com/track/1TB3orbh3ULHgzrgiTSz3n",
      "played_at": "2026-12-05T07:40:39.227Z"
-    },
-    {
-     "name": "L in Vain",
-     "artists": "Golf Trip",
-     "image": "https://i.scdn.co/image/ab67616d000048512a51acc8959871f31742d488",
-     "url": "https://open.spotify.com/track/7GbiGMXMmtoAOznmgLDt4H",
-     "played_at": "2026-12-05T07:37:01.521Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T15:15:39+00:00"
+   "updated_at": "2026-12-05T19:30:58+00:00"
   }
  ]
 }
