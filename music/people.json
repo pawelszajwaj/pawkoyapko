@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Sky Queen - Moonlight",
+     "artists": "Rose Rose",
+     "image": "https://i.scdn.co/image/ab67616d000048515b3ce8c8dd548b5765b296de",
+     "url": "https://open.spotify.com/track/41E2mNbYOmKuqYYqbc2BDq",
+     "played_at": "2026-12-05T08:06:21.420Z"
+    },
+    {
+     "name": "One with You",
+     "artists": "RIO KOSTA",
+     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+     "url": "https://open.spotify.com/track/4UA9BY8JQInSZIn8I1XztA",
+     "played_at": "2026-12-05T08:02:24.920Z"
+    },
+    {
      "name": "Dos Uvas",
      "artists": "Pale Jay",
      "image": "https://i.scdn.co/image/ab67616d0000485108b49210c5b49f839428d994",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485115ec492bc23f0c4a5a560a6a",
      "url": "https://open.spotify.com/track/7B2RswVcMbBs70dFyxVGak",
      "played_at": "2026-12-05T07:32:46.419Z"
-    },
-    {
-     "name": "Ask Me Again",
-     "artists": "Tutankhamun",
-     "image": "https://i.scdn.co/image/ab67616d000048510ab952babbe482774f3d6555",
-     "url": "https://open.spotify.com/track/4VFkGznsfnDSPGrLhb7msW",
-     "played_at": "2026-12-05T07:27:50.059Z"
-    },
-    {
-     "name": "Let It All Out",
-     "artists": "LEISURE",
-     "image": "https://i.scdn.co/image/ab67616d00004851d06caa464c032687af348b31",
-     "url": "https://open.spotify.com/track/3fV7Wlf9YE5KpUt67e2YGV",
-     "played_at": "2026-12-05T07:24:15.529Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T08:01:08+00:00"
+   "updated_at": "2026-12-05T08:15:40+00:00"
   }
  ]
 }
