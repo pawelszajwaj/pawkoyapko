@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Garden",
+     "artists": "Tutankhamun",
+     "image": "https://i.scdn.co/image/ab67616d000048510ab952babbe482774f3d6555",
+     "url": "https://open.spotify.com/track/3m2nRBf1Z1Ef3vCBeR2npM",
+     "played_at": "2026-12-05T12:39:41.757Z"
+    },
+    {
      "name": "Sky Queen - Moonlight",
      "artists": "Rose Rose",
      "image": "https://i.scdn.co/image/ab67616d000048515b3ce8c8dd548b5765b296de",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048512a51acc8959871f31742d488",
      "url": "https://open.spotify.com/track/7GbiGMXMmtoAOznmgLDt4H",
      "played_at": "2026-12-05T07:37:01.521Z"
-    },
-    {
-     "name": "Day & Night",
-     "artists": "Tonique & Man, Jean Tonique, Mi Man",
-     "image": "https://i.scdn.co/image/ab67616d0000485115ec492bc23f0c4a5a560a6a",
-     "url": "https://open.spotify.com/track/7B2RswVcMbBs70dFyxVGak",
-     "played_at": "2026-12-05T07:32:46.419Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T09:01:09+00:00"
+   "updated_at": "2026-12-05T15:15:39+00:00"
   }
  ]
 }
