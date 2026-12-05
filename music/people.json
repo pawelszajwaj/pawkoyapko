@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Baby Brazil feat. Las Palabras",
+     "artists": "Σtella, Las Palabras",
+     "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
+     "url": "https://open.spotify.com/track/3NYwBfpXtucYLmt0UehvAg",
+     "played_at": "2026-12-05T19:43:22.203Z"
+    },
+    {
+     "name": "Ancients",
+     "artists": "RIO KOSTA",
+     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+     "url": "https://open.spotify.com/track/2J88GgPpK1qwUUz2gPLXSy",
+     "played_at": "2026-12-05T19:39:34.814Z"
+    },
+    {
+     "name": "Keep Coming Back To You",
+     "artists": "Vicky Sometani",
+     "image": "https://i.scdn.co/image/ab67616d00004851d2506939d850adea5d6d1f45",
+     "url": "https://open.spotify.com/track/55uA56TpLi1Xu0OBb95RTN",
+     "played_at": "2026-12-05T19:35:35.073Z"
+    },
+    {
+     "name": "Falling for You",
+     "artists": "NEIL FRANCES",
+     "image": "https://i.scdn.co/image/ab67616d00004851ded7701fcf65dbecade31f3b",
+     "url": "https://open.spotify.com/track/7o8VEpWXIvvnDIQaXDHI8S",
+     "played_at": "2026-12-05T19:32:04.734Z"
+    },
+    {
      "name": "Collect 200",
      "artists": "Collect 200",
      "image": "https://i.scdn.co/image/ab67616d0000485149a69053ed859070d8a1ab8e",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485119a829e03d517119aed3a720",
      "url": "https://open.spotify.com/track/6O9dLUnm1cJGL6aTcilNf8",
      "played_at": "2026-12-05T07:54:52.608Z"
-    },
-    {
-     "name": "December Sunshine",
-     "artists": "Olympia Vitalis, Common Saints",
-     "image": "https://i.scdn.co/image/ab67616d000048513c5a7d251663a4e3d6f4aecd",
-     "url": "https://open.spotify.com/track/52JNz2JSYdRVDQwGb2KKPd",
-     "played_at": "2026-12-05T07:51:17.233Z"
-    },
-    {
-     "name": "Adagio",
-     "artists": "Σtella",
-     "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
-     "url": "https://open.spotify.com/track/3Ex4tGyBZsmbxzlyZyzdsX",
-     "played_at": "2026-12-05T07:48:39.017Z"
-    },
-    {
-     "name": "Sailing Away",
-     "artists": "Antoine Bourachot",
-     "image": "https://i.scdn.co/image/ab67616d0000485155b6ee399687afb02c7ac59e",
-     "url": "https://open.spotify.com/track/6LkwvXgYfM5qoW198vlIn8",
-     "played_at": "2026-12-05T07:45:30.317Z"
-    },
-    {
-     "name": "My Dreams",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/1TB3orbh3ULHgzrgiTSz3n",
-     "played_at": "2026-12-05T07:40:39.227Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T19:30:58+00:00"
+   "updated_at": "2026-12-05T19:45:41+00:00"
   }
  ]
 }
