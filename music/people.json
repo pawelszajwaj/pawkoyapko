@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Dumb Love",
+     "artists": "NEIL FRANCES",
+     "image": "https://i.scdn.co/image/ab67616d00004851374803ddd167e8493884ab05",
+     "url": "https://open.spotify.com/track/2Al2n6ziP5XjIMZEL4laQj",
+     "played_at": "2026-12-05T19:59:45.282Z"
+    },
+    {
+     "name": "Pull Together",
+     "artists": "Poolside, Satin Jackets",
+     "image": "https://i.scdn.co/image/ab67616d00004851975a3b4314024badec00c49f",
+     "url": "https://open.spotify.com/track/4En0kUtwgYue2FoxmoEXc4",
+     "played_at": "2026-12-05T19:55:02.037Z"
+    },
+    {
+     "name": "Givin' Up On Lovin'",
+     "artists": "Magic City Hippies, NoMBe",
+     "image": "https://i.scdn.co/image/ab67616d00004851607dc442195bc05514657c18",
+     "url": "https://open.spotify.com/track/4DJQAOC8iGot5RcyPFCaNz",
+     "played_at": "2026-12-05T19:47:08.237Z"
+    },
+    {
      "name": "Baby Brazil feat. Las Palabras",
      "artists": "Σtella, Las Palabras",
      "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048515b3ce8c8dd548b5765b296de",
      "url": "https://open.spotify.com/track/41E2mNbYOmKuqYYqbc2BDq",
      "played_at": "2026-12-05T08:06:21.420Z"
-    },
-    {
-     "name": "One with You",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/4UA9BY8JQInSZIn8I1XztA",
-     "played_at": "2026-12-05T08:02:24.920Z"
-    },
-    {
-     "name": "Dos Uvas",
-     "artists": "Pale Jay",
-     "image": "https://i.scdn.co/image/ab67616d0000485108b49210c5b49f839428d994",
-     "url": "https://open.spotify.com/track/0cr4j4bhchcuO86N9wAvH8",
-     "played_at": "2026-12-05T07:58:22.406Z"
-    },
-    {
-     "name": "Is It Loud Enough",
-     "artists": "Tom Fills",
-     "image": "https://i.scdn.co/image/ab67616d0000485119a829e03d517119aed3a720",
-     "url": "https://open.spotify.com/track/6O9dLUnm1cJGL6aTcilNf8",
-     "played_at": "2026-12-05T07:54:52.608Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T19:45:41+00:00"
+   "updated_at": "2026-12-05T20:01:07+00:00"
   }
  ]
 }
