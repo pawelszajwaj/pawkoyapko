@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "tokyo",
+     "artists": "dirty brunette",
+     "image": "https://i.scdn.co/image/ab67616d000048514bad923cefea42c559ba3a16",
+     "url": "https://open.spotify.com/track/4084zeP4efuRwcYH0o6GTA",
+     "played_at": "2026-12-06T17:42:10.052Z"
+    },
+    {
      "name": "Volar Lejos (Like A Feather)",
      "artists": "RIO KOSTA",
      "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851d2506939d850adea5d6d1f45",
      "url": "https://open.spotify.com/track/55uA56TpLi1Xu0OBb95RTN",
      "played_at": "2026-12-05T19:35:35.073Z"
-    },
-    {
-     "name": "Falling for You",
-     "artists": "NEIL FRANCES",
-     "image": "https://i.scdn.co/image/ab67616d00004851ded7701fcf65dbecade31f3b",
-     "url": "https://open.spotify.com/track/7o8VEpWXIvvnDIQaXDHI8S",
-     "played_at": "2026-12-05T19:32:04.734Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-05T23:01:09+00:00"
+   "updated_at": "2026-12-06T17:45:42+00:00"
   }
  ]
 }
