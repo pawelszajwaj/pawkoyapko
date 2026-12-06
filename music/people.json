@@ -6,6 +6,48 @@
    "owner": true,
    "recent": [
     {
+     "name": "Feels Good to Laugh",
+     "artists": "Honeywhip",
+     "image": "https://i.scdn.co/image/ab67616d000048515d7b163afdd7428ee8afdb23",
+     "url": "https://open.spotify.com/track/2mcfbhM10CF3Kobonpst1P",
+     "played_at": "2026-12-06T17:59:50.255Z"
+    },
+    {
+     "name": "Feel Love",
+     "artists": "Dear Frankie",
+     "image": "https://i.scdn.co/image/ab67616d00004851ebc9570df36955b647328a22",
+     "url": "https://open.spotify.com/track/68m19I50dbayGQh7DUi7WL",
+     "played_at": "2026-12-06T17:57:00.177Z"
+    },
+    {
+     "name": "Electrolyte",
+     "artists": "Fetch Tiger",
+     "image": "https://i.scdn.co/image/ab67616d00004851bf6655473a69a15c7d832292",
+     "url": "https://open.spotify.com/track/41LtHViLLfv2fJnSCBRXnl",
+     "played_at": "2026-12-06T17:54:27.068Z"
+    },
+    {
+     "name": "All Over Again",
+     "artists": "Devin Lucas",
+     "image": "https://i.scdn.co/image/ab67616d00004851189e563c68ad8eba54404a92",
+     "url": "https://open.spotify.com/track/4zEGSyD28eQaq4rieEsdFG",
+     "played_at": "2026-12-06T17:51:08.884Z"
+    },
+    {
+     "name": "Sink My Boat",
+     "artists": "Louis Sévigny",
+     "image": "https://i.scdn.co/image/ab67616d00004851915bbbc854a3bf501bda0810",
+     "url": "https://open.spotify.com/track/18xXlum5qb3tOuxzRGM9nR",
+     "played_at": "2026-12-06T17:49:08.298Z"
+    },
+    {
+     "name": "Playing Easy Would Be Better",
+     "artists": "Volcania Dread",
+     "image": "https://i.scdn.co/image/ab67616d0000485137590add330f837610effcb5",
+     "url": "https://open.spotify.com/track/2Bpfit1xbcCPu0YcWuORtY",
+     "played_at": "2026-12-06T17:45:33.032Z"
+    },
+    {
      "name": "tokyo",
      "artists": "dirty brunette",
      "image": "https://i.scdn.co/image/ab67616d000048514bad923cefea42c559ba3a16",
@@ -32,48 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048516313ff6e298c909c94e3f8b5",
      "url": "https://open.spotify.com/track/5ximBuNomzngYRthvVtMUs",
      "played_at": "2026-12-05T20:03:45.649Z"
-    },
-    {
-     "name": "Dumb Love",
-     "artists": "NEIL FRANCES",
-     "image": "https://i.scdn.co/image/ab67616d00004851374803ddd167e8493884ab05",
-     "url": "https://open.spotify.com/track/2Al2n6ziP5XjIMZEL4laQj",
-     "played_at": "2026-12-05T19:59:45.282Z"
-    },
-    {
-     "name": "Pull Together",
-     "artists": "Poolside, Satin Jackets",
-     "image": "https://i.scdn.co/image/ab67616d00004851975a3b4314024badec00c49f",
-     "url": "https://open.spotify.com/track/4En0kUtwgYue2FoxmoEXc4",
-     "played_at": "2026-12-05T19:55:02.037Z"
-    },
-    {
-     "name": "Givin' Up On Lovin'",
-     "artists": "Magic City Hippies, NoMBe",
-     "image": "https://i.scdn.co/image/ab67616d00004851607dc442195bc05514657c18",
-     "url": "https://open.spotify.com/track/4DJQAOC8iGot5RcyPFCaNz",
-     "played_at": "2026-12-05T19:47:08.237Z"
-    },
-    {
-     "name": "Baby Brazil feat. Las Palabras",
-     "artists": "Σtella, Las Palabras",
-     "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
-     "url": "https://open.spotify.com/track/3NYwBfpXtucYLmt0UehvAg",
-     "played_at": "2026-12-05T19:43:22.203Z"
-    },
-    {
-     "name": "Ancients",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/2J88GgPpK1qwUUz2gPLXSy",
-     "played_at": "2026-12-05T19:39:34.814Z"
-    },
-    {
-     "name": "Keep Coming Back To You",
-     "artists": "Vicky Sometani",
-     "image": "https://i.scdn.co/image/ab67616d00004851d2506939d850adea5d6d1f45",
-     "url": "https://open.spotify.com/track/55uA56TpLi1Xu0OBb95RTN",
-     "played_at": "2026-12-05T19:35:35.073Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-06T17:45:42+00:00"
+   "updated_at": "2026-12-06T18:01:09+00:00"
   }
  ]
 }
