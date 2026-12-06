@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Monodrama",
+     "artists": "benches",
+     "image": "https://i.scdn.co/image/ab67616d0000485121cac786451f0e94aa70a442",
+     "url": "https://open.spotify.com/track/6ckTubYkPQPegMg5zfJRjZ",
+     "played_at": "2026-12-06T18:11:03.772Z"
+    },
+    {
+     "name": "Drive, Don't Talk",
+     "artists": "Makeout Reef",
+     "image": "https://i.scdn.co/image/ab67616d000048515c2d25d62e80f4017ed7cc7e",
+     "url": "https://open.spotify.com/track/2CiJH4kFVfEmFke2bmEqj5",
+     "played_at": "2026-12-06T18:08:14.735Z"
+    },
+    {
+     "name": "lemon gelato",
+     "artists": "Cassia",
+     "image": "https://i.scdn.co/image/ab67616d0000485189dfe7a48f19fc1c6003d56f",
+     "url": "https://open.spotify.com/track/12GejIUGQaJU4thjDREpkV",
+     "played_at": "2026-12-06T18:05:06.314Z"
+    },
+    {
+     "name": "The Sound",
+     "artists": "The Rose Hips",
+     "image": "https://i.scdn.co/image/ab67616d00004851955249cc24639793589cc97f",
+     "url": "https://open.spotify.com/track/3MS3JmwhfwijxbDuLakUjD",
+     "played_at": "2026-12-06T18:02:31.684Z"
+    },
+    {
      "name": "Feels Good to Laugh",
      "artists": "Honeywhip",
      "image": "https://i.scdn.co/image/ab67616d000048515d7b163afdd7428ee8afdb23",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485137590add330f837610effcb5",
      "url": "https://open.spotify.com/track/2Bpfit1xbcCPu0YcWuORtY",
      "played_at": "2026-12-06T17:45:33.032Z"
-    },
-    {
-     "name": "tokyo",
-     "artists": "dirty brunette",
-     "image": "https://i.scdn.co/image/ab67616d000048514bad923cefea42c559ba3a16",
-     "url": "https://open.spotify.com/track/4084zeP4efuRwcYH0o6GTA",
-     "played_at": "2026-12-06T17:42:10.052Z"
-    },
-    {
-     "name": "Volar Lejos (Like A Feather)",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/0wg5K5Pue6KmGrUA5lyZnq",
-     "played_at": "2026-12-05T20:18:07.354Z"
-    },
-    {
-     "name": "Once Upon a Time",
-     "artists": "Munan",
-     "image": "https://i.scdn.co/image/ab67616d00004851fe39420a8eda2cf3b8dc3504",
-     "url": "https://open.spotify.com/track/1PhU0beKROIDBxxwf0B7lr",
-     "played_at": "2026-12-05T20:07:25.832Z"
-    },
-    {
-     "name": "Dancing On My Own",
-     "artists": "Flight Facilities, DRAMA",
-     "image": "https://i.scdn.co/image/ab67616d000048516313ff6e298c909c94e3f8b5",
-     "url": "https://open.spotify.com/track/5ximBuNomzngYRthvVtMUs",
-     "played_at": "2026-12-05T20:03:45.649Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-06T18:01:09+00:00"
+   "updated_at": "2026-12-06T18:15:43+00:00"
   }
  ]
 }
