@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "See Your Friends",
+     "artists": "Coated",
+     "image": "https://i.scdn.co/image/ab67616d00004851ca8f9dfeda2c1be8974e9f20",
+     "url": "https://open.spotify.com/track/1qI37Rpd45bjX3cubJPsSo",
+     "played_at": "2026-12-06T18:40:32.643Z"
+    },
+    {
      "name": "Moonlight",
      "artists": "Louis Metric",
      "image": "https://i.scdn.co/image/ab67616d0000485102893be5e19ed4930cd7e247",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048515d7b163afdd7428ee8afdb23",
      "url": "https://open.spotify.com/track/2mcfbhM10CF3Kobonpst1P",
      "played_at": "2026-12-06T17:59:50.255Z"
-    },
-    {
-     "name": "Feel Love",
-     "artists": "Dear Frankie",
-     "image": "https://i.scdn.co/image/ab67616d00004851ebc9570df36955b647328a22",
-     "url": "https://open.spotify.com/track/68m19I50dbayGQh7DUi7WL",
-     "played_at": "2026-12-06T17:57:00.177Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-06T18:31:05+00:00"
+   "updated_at": "2026-12-07T07:30:57+00:00"
   }
  ]
 }
