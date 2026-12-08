@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Beauty Was Made for You",
+     "artists": "Lowercase Committee",
+     "image": "https://i.scdn.co/image/ab67616d00004851a45c31bd5653127f4006801c",
+     "url": "https://open.spotify.com/track/5SSk4jGkXtp131Wl9Mfsyj",
+     "played_at": "2026-12-08T10:06:02.272Z"
+    },
+    {
+     "name": "Spacey",
+     "artists": "The Rose Hips",
+     "image": "https://i.scdn.co/image/ab67616d00004851955249cc24639793589cc97f",
+     "url": "https://open.spotify.com/track/6uZhZYb13L1W92I6SL9HVO",
+     "played_at": "2026-12-08T10:02:53.558Z"
+    },
+    {
      "name": "Sunkissed",
      "artists": "Sunrise Academy",
      "image": "https://i.scdn.co/image/ab67616d00004851a2ec24e4428d4a28e42331d3",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485121cac786451f0e94aa70a442",
      "url": "https://open.spotify.com/track/6ckTubYkPQPegMg5zfJRjZ",
      "played_at": "2026-12-06T18:11:03.772Z"
-    },
-    {
-     "name": "Drive, Don't Talk",
-     "artists": "Makeout Reef",
-     "image": "https://i.scdn.co/image/ab67616d000048515c2d25d62e80f4017ed7cc7e",
-     "url": "https://open.spotify.com/track/2CiJH4kFVfEmFke2bmEqj5",
-     "played_at": "2026-12-06T18:08:14.735Z"
-    },
-    {
-     "name": "lemon gelato",
-     "artists": "Cassia",
-     "image": "https://i.scdn.co/image/ab67616d0000485189dfe7a48f19fc1c6003d56f",
-     "url": "https://open.spotify.com/track/12GejIUGQaJU4thjDREpkV",
-     "played_at": "2026-12-06T18:05:06.314Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-08T10:01:18+00:00"
+   "updated_at": "2026-12-08T10:15:47+00:00"
   }
  ]
 }
