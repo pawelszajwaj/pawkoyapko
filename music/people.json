@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Third Eye Candy",
+     "artists": "VoodooV",
+     "image": "https://i.scdn.co/image/ab67616d00004851e1c190a3a6c4c9a0bdc20790",
+     "url": "https://open.spotify.com/track/3MbKXiDAPUBYEHtYdgFRhh",
+     "played_at": "2026-12-08T10:55:25.559Z"
+    },
+    {
      "name": "Beauty Was Made for You",
      "artists": "Lowercase Committee",
      "image": "https://i.scdn.co/image/ab67616d00004851a45c31bd5653127f4006801c",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485134dcf2748313bcc7ee65567e",
      "url": "https://open.spotify.com/track/5Tt9tTIMgKIcL2Wmaq7Fty",
      "played_at": "2026-12-06T18:15:50.578Z"
-    },
-    {
-     "name": "Monodrama",
-     "artists": "benches",
-     "image": "https://i.scdn.co/image/ab67616d0000485121cac786451f0e94aa70a442",
-     "url": "https://open.spotify.com/track/6ckTubYkPQPegMg5zfJRjZ",
-     "played_at": "2026-12-06T18:11:03.772Z"
     }
    ],
    "top": {
@@ -96,12 +96,6 @@
        "artists": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
        "url": "https://open.spotify.com/track/4W6FETLmQUIzTuft0zhgCY"
-      },
-      {
-       "name": "Loverboy",
-       "artists": "A-Wall",
-       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
-       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
       },
       {
        "name": "It's Starting",
@@ -138,6 +132,12 @@
        "artists": "Linkin Park",
        "image": "https://i.scdn.co/image/ab67616d0000485108f8d87db5940b41a2672531",
        "url": "https://open.spotify.com/track/7Dhv6BTigPr4zlKMwgSuS8"
+      },
+      {
+       "name": "Save My Soul",
+       "artists": "RIO KOSTA",
+       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+       "url": "https://open.spotify.com/track/4BEVl9QUXReuPlTmH2Cfy3"
       }
      ],
      "artists": [
@@ -177,14 +177,14 @@
        "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
       },
       {
-       "name": "Steve Lacy",
-       "image": "https://i.scdn.co/image/ab6761610000f1787e3150cffbfda40c6eaf28dd",
-       "url": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp"
-      },
-      {
        "name": "Hotel Ugly",
        "image": "https://i.scdn.co/image/ab6761610000f17877039980a84fb5a790a80e52",
        "url": "https://open.spotify.com/artist/35WVTyRnKAoaGExqgktVyb"
+      },
+      {
+       "name": "A-Wall",
+       "image": "https://i.scdn.co/image/ab6761610000f17830a52d617ded3c909c631834",
+       "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-08T10:15:47+00:00"
+   "updated_at": "2026-12-08T10:58:40+00:00"
   }
  ]
 }
