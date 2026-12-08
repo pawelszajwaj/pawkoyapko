@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Sunkissed",
+     "artists": "Sunrise Academy",
+     "image": "https://i.scdn.co/image/ab67616d00004851a2ec24e4428d4a28e42331d3",
+     "url": "https://open.spotify.com/track/3AGTJWVefnEcrhpiqa8bJy",
+     "played_at": "2026-12-08T09:59:43.390Z"
+    },
+    {
+     "name": "Passenger",
+     "artists": "Rikas",
+     "image": "https://i.scdn.co/image/ab67616d000048519c2893034345fe1fd661fc05",
+     "url": "https://open.spotify.com/track/3MJGcBbiSjoaGJzQy7awn5",
+     "played_at": "2026-12-08T09:56:40.407Z"
+    },
+    {
      "name": "See Your Friends",
      "artists": "Coated",
      "image": "https://i.scdn.co/image/ab67616d00004851ca8f9dfeda2c1be8974e9f20",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485189dfe7a48f19fc1c6003d56f",
      "url": "https://open.spotify.com/track/12GejIUGQaJU4thjDREpkV",
      "played_at": "2026-12-06T18:05:06.314Z"
-    },
-    {
-     "name": "The Sound",
-     "artists": "The Rose Hips",
-     "image": "https://i.scdn.co/image/ab67616d00004851955249cc24639793589cc97f",
-     "url": "https://open.spotify.com/track/3MS3JmwhfwijxbDuLakUjD",
-     "played_at": "2026-12-06T18:02:31.684Z"
-    },
-    {
-     "name": "Feels Good to Laugh",
-     "artists": "Honeywhip",
-     "image": "https://i.scdn.co/image/ab67616d000048515d7b163afdd7428ee8afdb23",
-     "url": "https://open.spotify.com/track/2mcfbhM10CF3Kobonpst1P",
-     "played_at": "2026-12-06T17:59:50.255Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-07T07:30:57+00:00"
+   "updated_at": "2026-12-08T10:01:18+00:00"
   }
  ]
 }
