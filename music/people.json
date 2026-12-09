@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Bóg - 2008 Remaster",
+     "artists": "T.Love",
+     "image": "https://i.scdn.co/image/ab67616d00004851aecd9a37a591fa4fa6924f87",
+     "url": "https://open.spotify.com/track/3sfdIENSegL6j8PZL8jEes",
+     "played_at": "2026-12-09T17:06:00.309Z"
+    },
+    {
      "name": "Jak żądło",
      "artists": "T.Love",
      "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851915bbbc854a3bf501bda0810",
      "url": "https://open.spotify.com/track/7yQOYvesAFyEX838P9pXy1",
      "played_at": "2026-12-06T18:21:37.409Z"
-    },
-    {
-     "name": "So Boring",
-     "artists": "Juniper",
-     "image": "https://i.scdn.co/image/ab67616d00004851d6493950a47bd67959c83214",
-     "url": "https://open.spotify.com/track/2jOHivPoSufXuCNZOOLyiz",
-     "played_at": "2026-12-06T18:18:40.850Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-09T18:01:10+00:00"
+   "updated_at": "2026-12-09T20:01:10+00:00"
   }
  ]
 }
