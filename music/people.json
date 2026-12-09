@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Jak żądło",
+     "artists": "T.Love",
+     "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
+     "url": "https://open.spotify.com/track/1LMQD9IuXNG1KqYX8no3E0",
+     "played_at": "2026-12-09T16:53:53.880Z"
+    },
+    {
      "name": "Third Eye Candy",
      "artists": "VoodooV",
      "image": "https://i.scdn.co/image/ab67616d00004851e1c190a3a6c4c9a0bdc20790",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851d6493950a47bd67959c83214",
      "url": "https://open.spotify.com/track/2jOHivPoSufXuCNZOOLyiz",
      "played_at": "2026-12-06T18:18:40.850Z"
-    },
-    {
-     "name": "Kamikaze",
-     "artists": "Slumbernaut",
-     "image": "https://i.scdn.co/image/ab67616d0000485134dcf2748313bcc7ee65567e",
-     "url": "https://open.spotify.com/track/5Tt9tTIMgKIcL2Wmaq7Fty",
-     "played_at": "2026-12-06T18:15:50.578Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-08T10:58:40+00:00"
+   "updated_at": "2026-12-09T17:01:18+00:00"
   }
  ]
 }
