@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Na Balkonie",
+     "artists": "metro",
+     "image": "https://i.scdn.co/image/ab67616d000048519a53efd5253b9dc19b62c384",
+     "url": "https://open.spotify.com/track/2skNdMQEtrU1zKLf1THBJY",
+     "played_at": "2026-12-10T09:59:34.562Z"
+    },
+    {
+     "name": "Wojenka",
+     "artists": "Lao Che",
+     "image": "https://i.scdn.co/image/ab67616d000048511710d73d18cb4204f95ad6e0",
+     "url": "https://open.spotify.com/track/4TWWjzIDXdu1blHXjhOdAa",
+     "played_at": "2026-12-10T09:50:54.531Z"
+    },
+    {
      "name": "Bóg - 2008 Remaster",
      "artists": "T.Love",
      "image": "https://i.scdn.co/image/ab67616d00004851aecd9a37a591fa4fa6924f87",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ca8f9dfeda2c1be8974e9f20",
      "url": "https://open.spotify.com/track/1qI37Rpd45bjX3cubJPsSo",
      "played_at": "2026-12-06T18:40:32.643Z"
-    },
-    {
-     "name": "Moonlight",
-     "artists": "Louis Metric",
-     "image": "https://i.scdn.co/image/ab67616d0000485102893be5e19ed4930cd7e247",
-     "url": "https://open.spotify.com/track/18e6vhR3z8xjJlOxRUsGBL",
-     "played_at": "2026-12-06T18:24:45.935Z"
-    },
-    {
-     "name": "It’s All Just Memories",
-     "artists": "Louis Sévigny",
-     "image": "https://i.scdn.co/image/ab67616d00004851915bbbc854a3bf501bda0810",
-     "url": "https://open.spotify.com/track/7yQOYvesAFyEX838P9pXy1",
-     "played_at": "2026-12-06T18:21:37.409Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-09T20:01:10+00:00"
+   "updated_at": "2026-12-10T10:01:12+00:00"
   }
  ]
 }
