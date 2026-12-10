@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Chcę Ci powiedzieć coś",
+     "artists": "Kora",
+     "image": "https://i.scdn.co/image/ab67616d00004851c6619d79e2df032f3fc70e5e",
+     "url": "https://open.spotify.com/track/3xda00PJhL4k22ZF128QiL",
+     "played_at": "2026-12-10T15:30:42.979Z"
+    },
+    {
+     "name": "Warszawa",
+     "artists": "T.Love",
+     "image": "https://i.scdn.co/image/ab67616d00004851096e01920d872029ceab5a64",
+     "url": "https://open.spotify.com/track/5lFmuFUZM6vF36fzjnJZSu",
+     "played_at": "2026-12-10T15:28:03.188Z"
+    },
+    {
+     "name": "Łydka",
+     "artists": "Happysad",
+     "image": "https://i.scdn.co/image/ab67616d000048512a4d9dc761b04ac9dbd5d244",
+     "url": "https://open.spotify.com/track/49lCLRbUyr1OBnSx6PDiX2",
+     "played_at": "2026-12-10T10:46:06.047Z"
+    },
+    {
      "name": "Na Balkonie",
      "artists": "metro",
      "image": "https://i.scdn.co/image/ab67616d000048519a53efd5253b9dc19b62c384",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851955249cc24639793589cc97f",
      "url": "https://open.spotify.com/track/6uZhZYb13L1W92I6SL9HVO",
      "played_at": "2026-12-08T10:02:53.558Z"
-    },
-    {
-     "name": "Sunkissed",
-     "artists": "Sunrise Academy",
-     "image": "https://i.scdn.co/image/ab67616d00004851a2ec24e4428d4a28e42331d3",
-     "url": "https://open.spotify.com/track/3AGTJWVefnEcrhpiqa8bJy",
-     "played_at": "2026-12-08T09:59:43.390Z"
-    },
-    {
-     "name": "Passenger",
-     "artists": "Rikas",
-     "image": "https://i.scdn.co/image/ab67616d000048519c2893034345fe1fd661fc05",
-     "url": "https://open.spotify.com/track/3MJGcBbiSjoaGJzQy7awn5",
-     "played_at": "2026-12-08T09:56:40.407Z"
-    },
-    {
-     "name": "See Your Friends",
-     "artists": "Coated",
-     "image": "https://i.scdn.co/image/ab67616d00004851ca8f9dfeda2c1be8974e9f20",
-     "url": "https://open.spotify.com/track/1qI37Rpd45bjX3cubJPsSo",
-     "played_at": "2026-12-06T18:40:32.643Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-10T10:51:58+00:00"
+   "updated_at": "2026-12-10T15:31:12+00:00"
   }
  ]
 }
