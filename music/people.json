@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Spotkajmy sie pod koniec sierpnia",
+     "artists": "Komety",
+     "image": "https://i.scdn.co/image/ab67616d00004851dc8c426458279a36f7b04707",
+     "url": "https://open.spotify.com/track/5iYOAWWiM0JEuLedGc6IRV",
+     "played_at": "2026-12-10T15:51:18.248Z"
+    },
+    {
      "name": "Ostatki - nie widzisz stawki",
      "artists": "Strachy Na Lachy",
      "image": "https://i.scdn.co/image/ab67616d000048518d8900a6fc976b6a9cd2eb15",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
      "url": "https://open.spotify.com/track/1LMQD9IuXNG1KqYX8no3E0",
      "played_at": "2026-12-09T16:53:53.880Z"
-    },
-    {
-     "name": "Third Eye Candy",
-     "artists": "VoodooV",
-     "image": "https://i.scdn.co/image/ab67616d00004851e1c190a3a6c4c9a0bdc20790",
-     "url": "https://open.spotify.com/track/3MbKXiDAPUBYEHtYdgFRhh",
-     "played_at": "2026-12-08T10:55:25.559Z"
     }
    ],
    "top": {
@@ -116,12 +116,6 @@
        "url": "https://open.spotify.com/track/0T0MpMfY1qUj7dfyLSaIHo"
       },
       {
-       "name": "Endlessly",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/7iopHgPxvY4subexohARKy"
-      },
-      {
        "name": "Loverboy",
        "artists": "A-Wall",
        "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
@@ -138,6 +132,12 @@
        "artists": "Linkin Park",
        "image": "https://i.scdn.co/image/ab67616d00004851f208c8aa667a6d4f6feb8bbc",
        "url": "https://open.spotify.com/track/4kfm1uI9QGaoN9qm6CkAMn"
+      },
+      {
+       "name": "Volar Lejos (Like A Feather)",
+       "artists": "RIO KOSTA",
+       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+       "url": "https://open.spotify.com/track/0wg5K5Pue6KmGrUA5lyZnq"
       }
      ],
      "artists": [
@@ -172,6 +172,11 @@
        "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
       },
       {
+       "name": "T.Love",
+       "image": "https://i.scdn.co/image/ab6761610000f178502a5fcfb3c554301ffcd147",
+       "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
+      },
+      {
        "name": "Collect 200",
        "image": "https://i.scdn.co/image/ab6761610000f1789b0b3d482f585c62327ec39a",
        "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
@@ -180,11 +185,6 @@
        "name": "Hotel Ugly",
        "image": "https://i.scdn.co/image/ab6761610000f17877039980a84fb5a790a80e52",
        "url": "https://open.spotify.com/artist/35WVTyRnKAoaGExqgktVyb"
-      },
-      {
-       "name": "A-Wall",
-       "image": "https://i.scdn.co/image/ab6761610000f17830a52d617ded3c909c631834",
-       "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-10T15:45:45+00:00"
+   "updated_at": "2026-12-10T16:31:04+00:00"
   }
  ]
 }
