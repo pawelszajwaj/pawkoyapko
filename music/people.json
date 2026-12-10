@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Nie raj",
+     "artists": "Lao Che",
+     "image": "https://i.scdn.co/image/ab67616d00004851d2b195cb71d2e18b52c6dc07",
+     "url": "https://open.spotify.com/track/6KMN4q26zzIT45MZHI1uVr",
+     "played_at": "2026-12-10T22:16:56.308Z"
+    },
+    {
      "name": "Spotkajmy sie pod koniec sierpnia",
      "artists": "Komety",
      "image": "https://i.scdn.co/image/ab67616d00004851dc8c426458279a36f7b04707",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851aecd9a37a591fa4fa6924f87",
      "url": "https://open.spotify.com/track/3sfdIENSegL6j8PZL8jEes",
      "played_at": "2026-12-09T17:06:00.309Z"
-    },
-    {
-     "name": "Jak żądło",
-     "artists": "T.Love",
-     "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
-     "url": "https://open.spotify.com/track/1LMQD9IuXNG1KqYX8no3E0",
-     "played_at": "2026-12-09T16:53:53.880Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-10T16:31:04+00:00"
+   "updated_at": "2026-12-10T22:30:58+00:00"
   }
  ]
 }
