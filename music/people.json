@@ -116,28 +116,28 @@
        "url": "https://open.spotify.com/track/0T0MpMfY1qUj7dfyLSaIHo"
       },
       {
-       "name": "Higher",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/1gChbCgtcUKeAgsJx3Uza0"
-      },
-      {
-       "name": "Save My Soul",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/4BEVl9QUXReuPlTmH2Cfy3"
-      },
-      {
-       "name": "Intermission",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/4W6FETLmQUIzTuft0zhgCY"
-      },
-      {
        "name": "Endlessly",
        "artists": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
        "url": "https://open.spotify.com/track/7iopHgPxvY4subexohARKy"
+      },
+      {
+       "name": "Loverboy",
+       "artists": "A-Wall",
+       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
+       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
+      },
+      {
+       "name": "Come Back to Me",
+       "artists": "Jungle",
+       "image": "https://i.scdn.co/image/ab67616d00004851775f28b18db542ae81fafee3",
+       "url": "https://open.spotify.com/track/0BnugXqRqfNqBSDHFyTVQn"
+      },
+      {
+       "name": "What I've Done",
+       "artists": "Linkin Park",
+       "image": "https://i.scdn.co/image/ab67616d00004851f208c8aa667a6d4f6feb8bbc",
+       "url": "https://open.spotify.com/track/4kfm1uI9QGaoN9qm6CkAMn"
       }
      ],
      "artists": [
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-10T10:01:12+00:00"
+   "updated_at": "2026-12-10T10:51:58+00:00"
   }
  ]
 }
