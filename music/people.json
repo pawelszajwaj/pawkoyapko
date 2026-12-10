@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Ostatki - nie widzisz stawki",
+     "artists": "Strachy Na Lachy",
+     "image": "https://i.scdn.co/image/ab67616d000048518d8900a6fc976b6a9cd2eb15",
+     "url": "https://open.spotify.com/track/3Ano51DT6nmy3NeO0M7QJN",
+     "played_at": "2026-12-10T15:37:31.267Z"
+    },
+    {
+     "name": "Mówię ci, że",
+     "artists": "Tilt",
+     "image": "https://i.scdn.co/image/ab67616d00004851e408b750db1034cf2d3a7fc5",
+     "url": "https://open.spotify.com/track/7wYVm3OFsQvR8o8UwPoxQ0",
+     "played_at": "2026-12-10T15:33:44.895Z"
+    },
+    {
      "name": "Chcę Ci powiedzieć coś",
      "artists": "Kora",
      "image": "https://i.scdn.co/image/ab67616d00004851c6619d79e2df032f3fc70e5e",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851e1c190a3a6c4c9a0bdc20790",
      "url": "https://open.spotify.com/track/3MbKXiDAPUBYEHtYdgFRhh",
      "played_at": "2026-12-08T10:55:25.559Z"
-    },
-    {
-     "name": "Beauty Was Made for You",
-     "artists": "Lowercase Committee",
-     "image": "https://i.scdn.co/image/ab67616d00004851a45c31bd5653127f4006801c",
-     "url": "https://open.spotify.com/track/5SSk4jGkXtp131Wl9Mfsyj",
-     "played_at": "2026-12-08T10:06:02.272Z"
-    },
-    {
-     "name": "Spacey",
-     "artists": "The Rose Hips",
-     "image": "https://i.scdn.co/image/ab67616d00004851955249cc24639793589cc97f",
-     "url": "https://open.spotify.com/track/6uZhZYb13L1W92I6SL9HVO",
-     "played_at": "2026-12-08T10:02:53.558Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-10T15:31:12+00:00"
+   "updated_at": "2026-12-10T15:45:45+00:00"
   }
  ]
 }
