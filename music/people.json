@@ -80,12 +80,6 @@
     "short_term": {
      "tracks": [
       {
-       "name": "Follow The River",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/4lqy6A33h6N9Yy1GhLkD93"
-      },
-      {
        "name": "It's Starting",
        "artists": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
@@ -114,6 +108,12 @@
        "artists": "Jungle",
        "image": "https://i.scdn.co/image/ab67616d00004851775f28b18db542ae81fafee3",
        "url": "https://open.spotify.com/track/0T0MpMfY1qUj7dfyLSaIHo"
+      },
+      {
+       "name": "Follow The River",
+       "artists": "RIO KOSTA",
+       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+       "url": "https://open.spotify.com/track/4lqy6A33h6N9Yy1GhLkD93"
       },
       {
        "name": "Loverboy",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-11T08:01:22+00:00"
+   "updated_at": "2026-12-11T09:01:19+00:00"
   }
  ]
 }
