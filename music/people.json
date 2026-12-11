@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Miasto Doznań - Remastered",
+     "artists": "Muchy",
+     "image": "https://i.scdn.co/image/ab67616d00004851c386ac98866bdc0634afa582",
+     "url": "https://open.spotify.com/track/4pN5q1gNJvuDUMbw2FwKg1",
+     "played_at": "2026-12-11T16:13:07.772Z"
+    },
+    {
+     "name": "Słońce",
+     "artists": "Happysad",
+     "image": "https://i.scdn.co/image/ab67616d000048512a4d9dc761b04ac9dbd5d244",
+     "url": "https://open.spotify.com/track/3nZY123opbTR4yeyQRh7wl",
+     "played_at": "2026-12-11T16:09:27.064Z"
+    },
+    {
+     "name": "1996",
+     "artists": "T.Love",
+     "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
+     "url": "https://open.spotify.com/track/00ozvmPT6Ws8cZBk0Jt6Vi",
+     "played_at": "2026-12-11T16:06:01.761Z"
+    },
+    {
      "name": "Kiler - 2014",
      "artists": "Elektryczne Gitary",
      "image": "https://i.scdn.co/image/ab67616d00004851e7c9dea08dd39a26d11f54b2",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851096e01920d872029ceab5a64",
      "url": "https://open.spotify.com/track/5lFmuFUZM6vF36fzjnJZSu",
      "played_at": "2026-12-10T15:28:03.188Z"
-    },
-    {
-     "name": "Łydka",
-     "artists": "Happysad",
-     "image": "https://i.scdn.co/image/ab67616d000048512a4d9dc761b04ac9dbd5d244",
-     "url": "https://open.spotify.com/track/49lCLRbUyr1OBnSx6PDiX2",
-     "played_at": "2026-12-10T10:46:06.047Z"
-    },
-    {
-     "name": "Na Balkonie",
-     "artists": "metro",
-     "image": "https://i.scdn.co/image/ab67616d000048519a53efd5253b9dc19b62c384",
-     "url": "https://open.spotify.com/track/2skNdMQEtrU1zKLf1THBJY",
-     "played_at": "2026-12-10T09:59:34.562Z"
-    },
-    {
-     "name": "Wojenka",
-     "artists": "Lao Che",
-     "image": "https://i.scdn.co/image/ab67616d000048511710d73d18cb4204f95ad6e0",
-     "url": "https://open.spotify.com/track/4TWWjzIDXdu1blHXjhOdAa",
-     "played_at": "2026-12-10T09:50:54.531Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-11T16:01:11+00:00"
+   "updated_at": "2026-12-11T16:15:44+00:00"
   }
  ]
 }
