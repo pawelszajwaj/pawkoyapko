@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Kiler - 2014",
+     "artists": "Elektryczne Gitary",
+     "image": "https://i.scdn.co/image/ab67616d00004851e7c9dea08dd39a26d11f54b2",
+     "url": "https://open.spotify.com/track/6wwTI407wox26wgel9Ahdx",
+     "played_at": "2026-12-10T22:36:21.919Z"
+    },
+    {
      "name": "Nie raj",
      "artists": "Lao Che",
      "image": "https://i.scdn.co/image/ab67616d00004851d2b195cb71d2e18b52c6dc07",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048511710d73d18cb4204f95ad6e0",
      "url": "https://open.spotify.com/track/4TWWjzIDXdu1blHXjhOdAa",
      "played_at": "2026-12-10T09:50:54.531Z"
-    },
-    {
-     "name": "Bóg - 2008 Remaster",
-     "artists": "T.Love",
-     "image": "https://i.scdn.co/image/ab67616d00004851aecd9a37a591fa4fa6924f87",
-     "url": "https://open.spotify.com/track/3sfdIENSegL6j8PZL8jEes",
-     "played_at": "2026-12-09T17:06:00.309Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-10T22:30:58+00:00"
+   "updated_at": "2026-12-11T08:01:22+00:00"
   }
  ]
 }
