@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Załoga G",
+     "artists": "Hurt",
+     "image": "https://i.scdn.co/image/ab67616d00004851957fbc60939ee82e81a356b9",
+     "url": "https://open.spotify.com/track/5rze8txDmX8Ux1CWdYlEhf",
+     "played_at": "2026-12-11T16:40:33.912Z"
+    },
+    {
+     "name": "Drogi panie, Pt. 1",
+     "artists": "Lao Che",
+     "image": "https://i.scdn.co/image/ab67616d00004851ef6a4b89eddacc83eae46dbc",
+     "url": "https://open.spotify.com/track/0EBuPwQaevhJyh4xDrJBc8",
+     "played_at": "2026-12-11T16:37:02.680Z"
+    },
+    {
+     "name": "Bezsenne noce",
+     "artists": "Komety",
+     "image": "https://i.scdn.co/image/ab67616d000048515613c29f636f2b3ced64f865",
+     "url": "https://open.spotify.com/track/5HWA9D5A8KQA1Mr7VPCNQk",
+     "played_at": "2026-12-11T16:33:17.160Z"
+    },
+    {
      "name": "Potrzebuję wczoraj (2008 Remaster)",
      "artists": "T.Love",
      "image": "https://i.scdn.co/image/ab67616d00004851aecd9a37a591fa4fa6924f87",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
      "url": "https://open.spotify.com/track/00ozvmPT6Ws8cZBk0Jt6Vi",
      "played_at": "2026-12-11T16:06:01.761Z"
-    },
-    {
-     "name": "Kiler - 2014",
-     "artists": "Elektryczne Gitary",
-     "image": "https://i.scdn.co/image/ab67616d00004851e7c9dea08dd39a26d11f54b2",
-     "url": "https://open.spotify.com/track/6wwTI407wox26wgel9Ahdx",
-     "played_at": "2026-12-10T22:36:21.919Z"
-    },
-    {
-     "name": "Nie raj",
-     "artists": "Lao Che",
-     "image": "https://i.scdn.co/image/ab67616d00004851d2b195cb71d2e18b52c6dc07",
-     "url": "https://open.spotify.com/track/6KMN4q26zzIT45MZHI1uVr",
-     "played_at": "2026-12-10T22:16:56.308Z"
-    },
-    {
-     "name": "Spotkajmy sie pod koniec sierpnia",
-     "artists": "Komety",
-     "image": "https://i.scdn.co/image/ab67616d00004851dc8c426458279a36f7b04707",
-     "url": "https://open.spotify.com/track/5iYOAWWiM0JEuLedGc6IRV",
-     "played_at": "2026-12-10T15:51:18.248Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-11T16:31:16+00:00"
+   "updated_at": "2026-12-11T16:45:45+00:00"
   }
  ]
 }
