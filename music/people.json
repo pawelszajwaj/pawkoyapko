@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Wolność słowa (jedzie jedzie wózek)",
+     "artists": "Pudelsi",
+     "image": "https://i.scdn.co/image/ab67616d0000485150f9bc7b517bc743d37cea33",
+     "url": "https://open.spotify.com/track/3BhtcRH6vQ7FTMte0Zuqoh",
+     "played_at": "2026-12-11T16:45:25.250Z"
+    },
+    {
      "name": "Załoga G",
      "artists": "Hurt",
      "image": "https://i.scdn.co/image/ab67616d00004851957fbc60939ee82e81a356b9",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048512a4d9dc761b04ac9dbd5d244",
      "url": "https://open.spotify.com/track/3nZY123opbTR4yeyQRh7wl",
      "played_at": "2026-12-11T16:09:27.064Z"
-    },
-    {
-     "name": "1996",
-     "artists": "T.Love",
-     "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
-     "url": "https://open.spotify.com/track/00ozvmPT6Ws8cZBk0Jt6Vi",
-     "played_at": "2026-12-11T16:06:01.761Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-11T16:45:45+00:00"
+   "updated_at": "2026-12-11T17:01:15+00:00"
   }
  ]
 }
