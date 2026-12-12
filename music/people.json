@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Wszystko ch. - 2014",
+     "artists": "Elektryczne Gitary",
+     "image": "https://i.scdn.co/image/ab67616d00004851e7c9dea08dd39a26d11f54b2",
+     "url": "https://open.spotify.com/track/5rMYk4lloFwHEQWR4RACFS",
+     "played_at": "2026-12-12T00:14:46.585Z"
+    },
+    {
+     "name": "Nie stało się nic",
+     "artists": "Robert Gawlinski",
+     "image": "https://i.scdn.co/image/ab67616d000048510d8b03159aa0d7754f8012aa",
+     "url": "https://open.spotify.com/track/23S5Wwh3PudQpnmncsiIBV",
+     "played_at": "2026-12-12T00:12:34.182Z"
+    },
+    {
      "name": "Marchewkowe pole",
      "artists": "Lady Pank",
      "image": "https://i.scdn.co/image/ab67616d00004851a4e95824f3ca38fbddb59a44",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851b3fa8ed0b8e50476aa32eb78",
      "url": "https://open.spotify.com/track/1kAb8sDgCY43mRRw8lskmp",
      "played_at": "2026-12-11T16:20:10.550Z"
-    },
-    {
-     "name": "Tak ... Tak ... To Ja",
-     "artists": "Obywatel G.C.",
-     "image": "https://i.scdn.co/image/ab67616d000048516b06f7efe336d61739bd779f",
-     "url": "https://open.spotify.com/track/1D0ZS8zYoR3AlrHPzmovmf",
-     "played_at": "2026-12-11T16:16:47.263Z"
-    },
-    {
-     "name": "Miasto Doznań - Remastered",
-     "artists": "Muchy",
-     "image": "https://i.scdn.co/image/ab67616d00004851c386ac98866bdc0634afa582",
-     "url": "https://open.spotify.com/track/4pN5q1gNJvuDUMbw2FwKg1",
-     "played_at": "2026-12-11T16:13:07.772Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-11T21:01:12+00:00"
+   "updated_at": "2026-12-12T00:15:46+00:00"
   }
  ]
 }
