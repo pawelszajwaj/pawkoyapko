@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Wymyśliłem Ciebie",
+     "artists": "Dzamble",
+     "image": "https://i.scdn.co/image/ab67616d00004851a57d101c8dac3f899ba80083",
+     "url": "https://open.spotify.com/track/5p7umW7hZRTMEoUZgSmz7a",
+     "played_at": "2026-12-12T00:55:16.727Z"
+    },
+    {
      "name": "Piła tango",
      "artists": "Strachy Na Lachy",
      "image": "https://i.scdn.co/image/ab67616d000048516da43304656ce4e86c9278ec",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851957fbc60939ee82e81a356b9",
      "url": "https://open.spotify.com/track/5rze8txDmX8Ux1CWdYlEhf",
      "played_at": "2026-12-11T16:40:33.912Z"
-    },
-    {
-     "name": "Drogi panie, Pt. 1",
-     "artists": "Lao Che",
-     "image": "https://i.scdn.co/image/ab67616d00004851ef6a4b89eddacc83eae46dbc",
-     "url": "https://open.spotify.com/track/0EBuPwQaevhJyh4xDrJBc8",
-     "played_at": "2026-12-11T16:37:02.680Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T01:30:55+00:00"
+   "updated_at": "2026-12-12T09:15:44+00:00"
   }
  ]
 }
