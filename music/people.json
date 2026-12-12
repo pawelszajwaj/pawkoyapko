@@ -177,14 +177,14 @@
        "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
       },
       {
+       "name": "Lao Che",
+       "image": "https://i.scdn.co/image/ab6772690000bac38ec906fc4fbb47f28e5f5f4a",
+       "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
+      },
+      {
        "name": "Pudelsi",
        "image": "https://i.scdn.co/image/ab6761610000f17809339dff46cb5f63ae5b8e1d",
        "url": "https://open.spotify.com/artist/3AmHkRVrEoFkfdWJZgch7a"
-      },
-      {
-       "name": "Collect 200",
-       "image": "https://i.scdn.co/image/ab6761610000f1789b0b3d482f585c62327ec39a",
-       "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T00:45:47+00:00"
+   "updated_at": "2026-12-12T01:30:55+00:00"
   }
  ]
 }
