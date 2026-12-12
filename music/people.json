@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Kapitan Polska",
+     "artists": "Lao Che",
+     "image": "https://i.scdn.co/image/ab67616d00004851d2b195cb71d2e18b52c6dc07",
+     "url": "https://open.spotify.com/track/5gCi14MEMNrL7R5PAeOYcQ",
+     "played_at": "2026-12-12T14:39:44.852Z"
+    },
+    {
+     "name": "Żurawie origami",
+     "artists": "Mela Koteluk",
+     "image": "https://i.scdn.co/image/ab67616d0000485137e2613801e1fb0e39c0dca9",
+     "url": "https://open.spotify.com/track/6dRJJMO9URXnTJaz401b4Q",
+     "played_at": "2026-12-12T14:34:16.157Z"
+    },
+    {
      "name": "Wymyśliłem Ciebie",
      "artists": "Dzamble",
      "image": "https://i.scdn.co/image/ab67616d00004851a57d101c8dac3f899ba80083",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851a4e95824f3ca38fbddb59a44",
      "url": "https://open.spotify.com/track/1MfMmKR6bBR1S0yqOsi1mS",
      "played_at": "2026-12-11T19:01:46.007Z"
-    },
-    {
-     "name": "Wolność słowa (jedzie jedzie wózek)",
-     "artists": "Pudelsi",
-     "image": "https://i.scdn.co/image/ab67616d0000485150f9bc7b517bc743d37cea33",
-     "url": "https://open.spotify.com/track/3BhtcRH6vQ7FTMte0Zuqoh",
-     "played_at": "2026-12-11T16:45:25.250Z"
-    },
-    {
-     "name": "Załoga G",
-     "artists": "Hurt",
-     "image": "https://i.scdn.co/image/ab67616d00004851957fbc60939ee82e81a356b9",
-     "url": "https://open.spotify.com/track/5rze8txDmX8Ux1CWdYlEhf",
-     "played_at": "2026-12-11T16:40:33.912Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T09:15:44+00:00"
+   "updated_at": "2026-12-12T14:45:44+00:00"
   }
  ]
 }
