@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "See You Again (feat. Kali Uchis)",
+     "artists": "Tyler, The Creator, Kali Uchis",
+     "image": "https://i.scdn.co/image/ab67616d000048518940ac99f49e44f59e6f7fb3",
+     "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
+     "played_at": "2026-12-12T16:33:41.078Z"
+    },
+    {
      "name": "Hey Lover!",
      "artists": "Wabie",
      "image": "https://i.scdn.co/image/ab67616d0000485191ee4ab5782c9b197766ca02",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048511c934f99dcc4ead133c531ae",
      "url": "https://open.spotify.com/track/5Nxp7zG4uWQGqIJ541lCNP",
      "played_at": "2026-12-12T14:58:18.342Z"
-    },
-    {
-     "name": "Kapitan Polska",
-     "artists": "Lao Che",
-     "image": "https://i.scdn.co/image/ab67616d00004851d2b195cb71d2e18b52c6dc07",
-     "url": "https://open.spotify.com/track/5gCi14MEMNrL7R5PAeOYcQ",
-     "played_at": "2026-12-12T14:39:44.852Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T18:30:59+00:00"
+   "updated_at": "2026-12-12T20:45:52+00:00"
   }
  ]
 }
