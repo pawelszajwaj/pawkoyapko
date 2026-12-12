@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Piła tango",
+     "artists": "Strachy Na Lachy",
+     "image": "https://i.scdn.co/image/ab67616d000048516da43304656ce4e86c9278ec",
+     "url": "https://open.spotify.com/track/32sSR7MgxuLxQP4q4F4tGH",
+     "played_at": "2026-12-12T00:32:05.232Z"
+    },
+    {
      "name": "Rower",
      "artists": "Lech Janerka",
      "image": "https://i.scdn.co/image/ab67616d00004851827c989b9e3ee910eac0ec32",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ef6a4b89eddacc83eae46dbc",
      "url": "https://open.spotify.com/track/0EBuPwQaevhJyh4xDrJBc8",
      "played_at": "2026-12-11T16:37:02.680Z"
-    },
-    {
-     "name": "Bezsenne noce",
-     "artists": "Komety",
-     "image": "https://i.scdn.co/image/ab67616d000048515613c29f636f2b3ced64f865",
-     "url": "https://open.spotify.com/track/5HWA9D5A8KQA1Mr7VPCNQk",
-     "played_at": "2026-12-11T16:33:17.160Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T00:30:55+00:00"
+   "updated_at": "2026-12-12T00:45:47+00:00"
   }
  ]
 }
