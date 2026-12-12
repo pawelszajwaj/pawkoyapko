@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Oprocz - Blekitnego Nieba",
+     "artists": "Golden Life",
+     "image": "https://i.scdn.co/image/ab67616d000048511c934f99dcc4ead133c531ae",
+     "url": "https://open.spotify.com/track/5Nxp7zG4uWQGqIJ541lCNP",
+     "played_at": "2026-12-12T14:58:18.342Z"
+    },
+    {
      "name": "Kapitan Polska",
      "artists": "Lao Che",
      "image": "https://i.scdn.co/image/ab67616d00004851d2b195cb71d2e18b52c6dc07",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048510d8b03159aa0d7754f8012aa",
      "url": "https://open.spotify.com/track/23S5Wwh3PudQpnmncsiIBV",
      "played_at": "2026-12-12T00:12:34.182Z"
-    },
-    {
-     "name": "Marchewkowe pole",
-     "artists": "Lady Pank",
-     "image": "https://i.scdn.co/image/ab67616d00004851a4e95824f3ca38fbddb59a44",
-     "url": "https://open.spotify.com/track/1MfMmKR6bBR1S0yqOsi1mS",
-     "played_at": "2026-12-11T19:01:46.007Z"
     }
    ],
    "top": {
@@ -167,6 +167,11 @@
        "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
       },
       {
+       "name": "Lao Che",
+       "image": "https://i.scdn.co/image/ab6772690000bac38ec906fc4fbb47f28e5f5f4a",
+       "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
+      },
+      {
        "name": "NEIL FRANCES",
        "image": "https://i.scdn.co/image/ab6761610000f17830a5a51cd9f9998007285593",
        "url": "https://open.spotify.com/artist/587PA35pRGL1JwQr6idJbb"
@@ -175,11 +180,6 @@
        "name": "Golf Trip",
        "image": "https://i.scdn.co/image/ab6761610000f178f2fc945fa0f10462e416b6dc",
        "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
-      },
-      {
-       "name": "Lao Che",
-       "image": "https://i.scdn.co/image/ab6772690000bac38ec906fc4fbb47f28e5f5f4a",
-       "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
       },
       {
        "name": "Pudelsi",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T14:45:44+00:00"
+   "updated_at": "2026-12-12T15:30:56+00:00"
   }
  ]
 }
