@@ -278,14 +278,14 @@
        "url": "https://open.spotify.com/artist/26T3LtbuGT1Fu9m0eRq5X3"
       },
       {
-       "name": "sombr",
-       "image": "https://i.scdn.co/image/ab6761610000f17878edaa6468cae153565c2c97",
-       "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-      },
-      {
        "name": "Earth, Wind & Fire",
        "image": "https://i.scdn.co/image/ab6761610000f1789722e16a886767adf1178f92",
        "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+      },
+      {
+       "name": "sombr",
+       "image": "https://i.scdn.co/image/ab6761610000f17878edaa6468cae153565c2c97",
+       "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
       },
       {
        "name": "Astels",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T16:01:11+00:00"
+   "updated_at": "2026-12-12T18:30:59+00:00"
   }
  ]
 }
