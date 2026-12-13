@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Disco",
+     "artists": "Surf Curse",
+     "image": "https://i.scdn.co/image/ab67616d00004851a7060ab3ca5dc05fc9552e66",
+     "url": "https://open.spotify.com/track/2Lumsra3kuU61wXkEKzKaK",
+     "played_at": "2026-12-12T22:03:09.430Z"
+    },
+    {
      "name": "Earrings",
      "artists": "Malcolm Todd",
      "image": "https://i.scdn.co/image/ab67616d000048512c1f34ecc1929fb59908aad1",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851405cd4b8c7bcd69a21c7fc2a",
      "url": "https://open.spotify.com/track/755inykyaG4w22GWAsA3MX",
      "played_at": "2026-12-12T15:51:54.361Z"
-    },
-    {
-     "name": "Distant Past",
-     "artists": "Everything Everything",
-     "image": "https://i.scdn.co/image/ab67616d00004851889741e4d5cfc40e4610770c",
-     "url": "https://open.spotify.com/track/4L2F0LcDVtNrFc1K4lmx3m",
-     "played_at": "2026-12-12T15:48:51.337Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-12T22:01:08+00:00"
+   "updated_at": "2026-12-13T08:45:44+00:00"
   }
  ]
 }
