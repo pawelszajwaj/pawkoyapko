@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Slam Dunk",
+     "artists": "A-Wall",
+     "image": "https://i.scdn.co/image/ab67616d000048517c4f51d92b512f10be141193",
+     "url": "https://open.spotify.com/track/0AGH8HByliwPZAht2rs8cP",
+     "played_at": "2026-12-14T10:14:47.313Z"
+    },
+    {
+     "name": "Harvey",
+     "artists": "Her's",
+     "image": "https://i.scdn.co/image/ab67616d00004851280a001e43c93792dd1e27c7",
+     "url": "https://open.spotify.com/track/1zFbBrZmJr1Z49HYe84dBg",
+     "played_at": "2026-12-14T10:10:46.745Z"
+    },
+    {
+     "name": "Needs",
+     "artists": "Verzache",
+     "image": "https://i.scdn.co/image/ab67616d00004851dfe89f411a87a5feed8a69ba",
+     "url": "https://open.spotify.com/track/2lO7sDzhG2LMhSwpn8MwJB",
+     "played_at": "2026-12-14T10:07:15.063Z"
+    },
+    {
+     "name": "Notion - Acoustic",
+     "artists": "The Rare Occasions",
+     "image": "https://i.scdn.co/image/ab67616d00004851feed1847435b705b90f8312a",
+     "url": "https://open.spotify.com/track/4Xw8WDsBrcdtw9wHMFwKYb",
+     "played_at": "2026-12-14T10:04:17.113Z"
+    },
+    {
      "name": "Disco",
      "artists": "Surf Curse",
      "image": "https://i.scdn.co/image/ab67616d00004851a7060ab3ca5dc05fc9552e66",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048518940ac99f49e44f59e6f7fb3",
      "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
      "played_at": "2026-12-12T16:33:41.078Z"
-    },
-    {
-     "name": "Hey Lover!",
-     "artists": "Wabie",
-     "image": "https://i.scdn.co/image/ab67616d0000485191ee4ab5782c9b197766ca02",
-     "url": "https://open.spotify.com/track/7rC3P7tpWriaC4hYWKwGQd",
-     "played_at": "2026-12-12T16:00:24.049Z"
-    },
-    {
-     "name": "Beanie",
-     "artists": "Chezile",
-     "image": "https://i.scdn.co/image/ab67616d000048519d181176cafa856a3c8b5537",
-     "url": "https://open.spotify.com/track/5e0b9LgOfi3aJSKXFcOWRe",
-     "played_at": "2026-12-12T15:57:40.946Z"
-    },
-    {
-     "name": "Love Me Not",
-     "artists": "Ravyn Lenae",
-     "image": "https://i.scdn.co/image/ab67616d000048510e62daaea2c7b94053e1c142",
-     "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-     "played_at": "2026-12-12T15:55:28.265Z"
-    },
-    {
-     "name": "Marlboro Nights",
-     "artists": "Lonely God",
-     "image": "https://i.scdn.co/image/ab67616d00004851405cd4b8c7bcd69a21c7fc2a",
-     "url": "https://open.spotify.com/track/755inykyaG4w22GWAsA3MX",
-     "played_at": "2026-12-12T15:51:54.361Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-13T08:45:44+00:00"
+   "updated_at": "2026-12-14T10:15:47+00:00"
   }
  ]
 }
