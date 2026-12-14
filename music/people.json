@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Sweater Weather",
+     "artists": "The Neighbourhood",
+     "image": "https://i.scdn.co/image/ab67616d000048518265a736a1eb838ad5a0b921",
+     "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+     "played_at": "2026-12-14T10:38:15.719Z"
+    },
+    {
      "name": "Slam Dunk",
      "artists": "A-Wall",
      "image": "https://i.scdn.co/image/ab67616d000048517c4f51d92b512f10be141193",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048518940ac99f49e44f59e6f7fb3",
      "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
      "played_at": "2026-12-12T21:42:35.401Z"
-    },
-    {
-     "name": "See You Again (feat. Kali Uchis)",
-     "artists": "Tyler, The Creator, Kali Uchis",
-     "image": "https://i.scdn.co/image/ab67616d000048518940ac99f49e44f59e6f7fb3",
-     "url": "https://open.spotify.com/track/7KA4W4McWYRpgf0fWsJZWB",
-     "played_at": "2026-12-12T16:33:41.078Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-14T10:15:47+00:00"
+   "updated_at": "2026-12-14T11:15:44+00:00"
   }
  ]
 }
