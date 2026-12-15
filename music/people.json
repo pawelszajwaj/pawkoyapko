@@ -288,14 +288,14 @@
        "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
       },
       {
-       "name": "Astels",
-       "image": "https://i.scdn.co/image/ab6761610000f1782b12b1c80b43a12b696095b2",
-       "url": "https://open.spotify.com/artist/4azViUTvRLgNwb3GmtZvii"
-      },
-      {
        "name": "Polo & Pan",
        "image": "https://i.scdn.co/image/ab6761610000f178b3a1dfb61289ad814c46d564",
        "url": "https://open.spotify.com/artist/45yEuthJ9yq1rNXAOpBnqM"
+      },
+      {
+       "name": "Daft Punk",
+       "image": "https://i.scdn.co/image/ab6761610000f178d3aa7cc0e419b6c459b08e8e",
+       "url": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-15T17:15:44+00:00"
+   "updated_at": "2026-12-15T19:45:44+00:00"
   }
  ]
 }
