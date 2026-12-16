@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Give Me Everything (feat. Nayer)",
+     "artists": "Pitbull, AFROJACK, Ne-Yo, Nayer",
+     "image": "https://i.scdn.co/image/ab67616d000048511dc7483a9fcfce54822a2f19",
+     "url": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
+     "played_at": "2026-12-16T08:30:10.078Z"
+    },
+    {
+     "name": "Poker Face",
+     "artists": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
+     "url": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg",
+     "played_at": "2026-12-16T08:25:57.299Z"
+    },
+    {
+     "name": "Gasolina",
+     "artists": "Daddy Yankee",
+     "image": "https://i.scdn.co/image/ab67616d0000485111b9999b620ef9bc0e957623",
+     "url": "https://open.spotify.com/track/5YoITs1m0q8UOQ4AW7N5ga",
+     "played_at": "2026-12-16T08:21:59.546Z"
+    },
+    {
      "name": "This Love",
      "artists": "Maroon 5",
      "image": "https://i.scdn.co/image/ab67616d0000485192f2d790c6a97b195f66d51e",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485145680a4a57c97894490a01c1",
      "url": "https://open.spotify.com/track/5IVuqXILoxVWvWEPm82Jxr",
      "played_at": "2026-12-15T09:21:30.176Z"
-    },
-    {
-     "name": "Yeah! (feat. Lil Jon & Ludacris)",
-     "artists": "USHER, Lil Jon, Ludacris",
-     "image": "https://i.scdn.co/image/ab67616d00004851365b3fb800c19f7ff72602da",
-     "url": "https://open.spotify.com/track/5rb9QrpfcKFHM1EUbSIurX",
-     "played_at": "2026-12-15T09:17:33.504Z"
-    },
-    {
-     "name": "Sweater Weather",
-     "artists": "The Neighbourhood",
-     "image": "https://i.scdn.co/image/ab67616d000048518265a736a1eb838ad5a0b921",
-     "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
-     "played_at": "2026-12-14T10:38:15.719Z"
-    },
-    {
-     "name": "Slam Dunk",
-     "artists": "A-Wall",
-     "image": "https://i.scdn.co/image/ab67616d000048517c4f51d92b512f10be141193",
-     "url": "https://open.spotify.com/track/0AGH8HByliwPZAht2rs8cP",
-     "played_at": "2026-12-14T10:14:47.313Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-15T19:45:44+00:00"
+   "updated_at": "2026-12-16T08:31:08+00:00"
   }
  ]
 }
