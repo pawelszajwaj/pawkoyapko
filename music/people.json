@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Don't Stop The Music",
+     "artists": "Rihanna",
+     "image": "https://i.scdn.co/image/ab67616d00004851f9f27162ab1ed45b8d7a7e98",
+     "url": "https://open.spotify.com/track/0ByMNEPAPpOR5H69DVrTNy",
+     "played_at": "2026-12-16T08:44:12.896Z"
+    },
+    {
      "name": "Give Me Everything (feat. Nayer)",
      "artists": "Pitbull, AFROJACK, Ne-Yo, Nayer",
      "image": "https://i.scdn.co/image/ab67616d000048511dc7483a9fcfce54822a2f19",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ceb0b3423d21e3da43c58b0b",
      "url": "https://open.spotify.com/track/1vxw6aYJls2oq3gW0DujAo",
      "played_at": "2026-12-15T09:26:26.089Z"
-    },
-    {
-     "name": "Crazy In Love (feat. JAŸ-Z)",
-     "artists": "Beyoncé, JAŸ-Z",
-     "image": "https://i.scdn.co/image/ab67616d0000485145680a4a57c97894490a01c1",
-     "url": "https://open.spotify.com/track/5IVuqXILoxVWvWEPm82Jxr",
-     "played_at": "2026-12-15T09:21:30.176Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-16T08:31:08+00:00"
+   "updated_at": "2026-12-16T09:01:26+00:00"
   }
  ]
 }
