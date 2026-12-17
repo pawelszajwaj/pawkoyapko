@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Maneater",
+     "artists": "Nelly Furtado",
+     "image": "https://i.scdn.co/image/ab67616d00004851a6f439c8957170652f9410e2",
+     "url": "https://open.spotify.com/track/4wH4dJgrsxONID6KS2tDQM",
+     "played_at": "2026-12-17T10:10:42.568Z"
+    },
+    {
+     "name": "Avant Nous",
+     "artists": "Le Klub K7",
+     "image": "https://i.scdn.co/image/ab67616d00004851251bd8005b96fcaaefb63200",
+     "url": "https://open.spotify.com/track/75f8Nw9wGIiJksZxobThHC",
+     "played_at": "2026-12-17T10:06:23.252Z"
+    },
+    {
+     "name": "Bye Bye Bye",
+     "artists": "*NSYNC",
+     "image": "https://i.scdn.co/image/ab67616d00004851fceb9d92981970dbeea23257",
+     "url": "https://open.spotify.com/track/4r8lRYnoOGdEi6YyI5OC1o",
+     "played_at": "2026-12-17T10:03:49.254Z"
+    },
+    {
      "name": "Bleeding Love",
      "artists": "Leona Lewis",
      "image": "https://i.scdn.co/image/ab67616d0000485134fd9eb8cd48e518598aec55",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851c1e3659212de0f437bbf395e",
      "url": "https://open.spotify.com/track/7uKcScNXuO3MWw6LowBjW1",
      "played_at": "2026-12-15T16:24:06.434Z"
-    },
-    {
-     "name": "Stronger",
-     "artists": "Kanye West",
-     "image": "https://i.scdn.co/image/ab67616d0000485126f7f19c7f0381e56156c94a",
-     "url": "https://open.spotify.com/track/0j2T0R9dR9qdJYsB7ciXhf",
-     "played_at": "2026-12-15T16:20:42.175Z"
-    },
-    {
-     "name": "The Real Slim Shady",
-     "artists": "Eminem",
-     "image": "https://i.scdn.co/image/ab67616d00004851dbb3dd82da45b7d7f31b1b42",
-     "url": "https://open.spotify.com/track/3yfqSUWxFvZELEM4PmlwIR",
-     "played_at": "2026-12-15T16:15:10.470Z"
-    },
-    {
-     "name": "Mr. Brightside",
-     "artists": "The Killers",
-     "image": "https://i.scdn.co/image/ab67616d00004851ccdddd46119a4ff53eaf1f5d",
-     "url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
-     "played_at": "2026-12-15T12:09:14.334Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-17T10:01:19+00:00"
+   "updated_at": "2026-12-17T10:15:50+00:00"
   }
  ]
 }
