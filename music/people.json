@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "What Makes You Beautiful",
+     "artists": "One Direction",
+     "image": "https://i.scdn.co/image/ab67616d000048514a5584795dc73860653a9a3e",
+     "url": "https://open.spotify.com/track/4cluDES4hQEUhmXj6TXkSo",
+     "played_at": "2026-12-17T18:42:16.076Z"
+    },
+    {
+     "name": "Just the Way You Are",
+     "artists": "Bruno Mars",
+     "image": "https://i.scdn.co/image/ab67616d000048518a9eb5a1f701d1d367a5ea10",
+     "url": "https://open.spotify.com/track/47Slg6LuqLaX0VodpSCvPt",
+     "played_at": "2026-12-17T18:38:55.571Z"
+    },
+    {
+     "name": "Riptide",
+     "artists": "Vance Joy",
+     "image": "https://i.scdn.co/image/ab67616d0000485105d081cbdc2f67d37a364d63",
+     "url": "https://open.spotify.com/track/2uXlHCUbq9OMUwx3hrk06o",
+     "played_at": "2026-12-17T18:35:14.477Z"
+    },
+    {
+     "name": "Timber",
+     "artists": "Pitbull, Kesha",
+     "image": "https://i.scdn.co/image/ab67616d000048512ffc2c580b6595a3e675a730",
+     "url": "https://open.spotify.com/track/3cHyrEgdyYRjgJKSOiOtcS",
+     "played_at": "2026-12-17T18:31:49.575Z"
+    },
+    {
      "name": "Replay",
      "artists": "Iyaz",
      "image": "https://i.scdn.co/image/ab67616d00004851246fa1e0cb263a33e5115540",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851f9f27162ab1ed45b8d7a7e98",
      "url": "https://open.spotify.com/track/0ByMNEPAPpOR5H69DVrTNy",
      "played_at": "2026-12-16T08:44:12.896Z"
-    },
-    {
-     "name": "Give Me Everything (feat. Nayer)",
-     "artists": "Pitbull, AFROJACK, Ne-Yo, Nayer",
-     "image": "https://i.scdn.co/image/ab67616d000048511dc7483a9fcfce54822a2f19",
-     "url": "https://open.spotify.com/track/4QNpBfC0zvjKqPJcyqBy9W",
-     "played_at": "2026-12-16T08:30:10.078Z"
-    },
-    {
-     "name": "Poker Face",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
-     "url": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg",
-     "played_at": "2026-12-16T08:25:57.299Z"
-    },
-    {
-     "name": "Gasolina",
-     "artists": "Daddy Yankee",
-     "image": "https://i.scdn.co/image/ab67616d0000485111b9999b620ef9bc0e957623",
-     "url": "https://open.spotify.com/track/5YoITs1m0q8UOQ4AW7N5ga",
-     "played_at": "2026-12-16T08:21:59.546Z"
-    },
-    {
-     "name": "This Love",
-     "artists": "Maroon 5",
-     "image": "https://i.scdn.co/image/ab67616d0000485192f2d790c6a97b195f66d51e",
-     "url": "https://open.spotify.com/track/6ECp64rv50XVz93WvxXMGF",
-     "played_at": "2026-12-15T17:00:25.312Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-17T11:15:48+00:00"
+   "updated_at": "2026-12-17T18:45:49+00:00"
   }
  ]
 }
