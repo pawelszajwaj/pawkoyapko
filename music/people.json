@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Dynamite",
+     "artists": "Taio Cruz",
+     "image": "https://i.scdn.co/image/ab67616d0000485166c3eb32692a0ae487079cf1",
+     "url": "https://open.spotify.com/track/2CEgGE6aESpnmtfiZwYlbV",
+     "played_at": "2026-12-17T18:57:22.857Z"
+    },
+    {
+     "name": "The Way I Are",
+     "artists": "Timbaland, Keri Hilson, D.O.E.",
+     "image": "https://i.scdn.co/image/ab67616d000048514ed674ab91bdc566534f9285",
+     "url": "https://open.spotify.com/track/2bLqfJjuC5syrsgDsZfGmn",
+     "played_at": "2026-12-17T18:53:59.794Z"
+    },
+    {
+     "name": "Bad Romance",
+     "artists": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab67616d000048515c9890c0456a3719eeecd8aa",
+     "url": "https://open.spotify.com/track/0SiywuOBRcynK0uKGWdCnn",
+     "played_at": "2026-12-17T18:51:00.153Z"
+    },
+    {
+     "name": "All My Heroes - Radio Edit",
+     "artists": "Naeleck, Sarah Rebecca",
+     "image": "https://i.scdn.co/image/ab67616d00004851f626d2b6241902732b75bf0e",
+     "url": "https://open.spotify.com/track/0cNiRA8jy4GIBttIQGzgtI",
+     "played_at": "2026-12-17T18:46:05.133Z"
+    },
+    {
      "name": "What Makes You Beautiful",
      "artists": "One Direction",
      "image": "https://i.scdn.co/image/ab67616d000048514a5584795dc73860653a9a3e",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851a6f439c8957170652f9410e2",
      "url": "https://open.spotify.com/track/4wH4dJgrsxONID6KS2tDQM",
      "played_at": "2026-12-17T10:10:42.568Z"
-    },
-    {
-     "name": "Avant Nous",
-     "artists": "Le Klub K7",
-     "image": "https://i.scdn.co/image/ab67616d00004851251bd8005b96fcaaefb63200",
-     "url": "https://open.spotify.com/track/75f8Nw9wGIiJksZxobThHC",
-     "played_at": "2026-12-17T10:06:23.252Z"
-    },
-    {
-     "name": "Bye Bye Bye",
-     "artists": "*NSYNC",
-     "image": "https://i.scdn.co/image/ab67616d00004851fceb9d92981970dbeea23257",
-     "url": "https://open.spotify.com/track/4r8lRYnoOGdEi6YyI5OC1o",
-     "played_at": "2026-12-17T10:03:49.254Z"
-    },
-    {
-     "name": "Bleeding Love",
-     "artists": "Leona Lewis",
-     "image": "https://i.scdn.co/image/ab67616d0000485134fd9eb8cd48e518598aec55",
-     "url": "https://open.spotify.com/track/7wZUrN8oemZfsEd1CGkbXE",
-     "played_at": "2026-12-17T10:00:28.217Z"
-    },
-    {
-     "name": "Don't Stop The Music",
-     "artists": "Rihanna",
-     "image": "https://i.scdn.co/image/ab67616d00004851f9f27162ab1ed45b8d7a7e98",
-     "url": "https://open.spotify.com/track/0ByMNEPAPpOR5H69DVrTNy",
-     "played_at": "2026-12-16T08:44:12.896Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-17T18:45:49+00:00"
+   "updated_at": "2026-12-17T19:01:13+00:00"
   }
  ]
 }
