@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Monster",
+     "artists": "Out Run",
+     "image": "https://i.scdn.co/image/ab67616d000048518a41ff82c6bc454b95e9aff2",
+     "url": "https://open.spotify.com/track/3ft0lM99hqKKm3K8BWMpJA",
+     "played_at": "2026-12-18T17:15:32.504Z"
+    },
+    {
+     "name": "Néon Rouge",
+     "artists": "Egide",
+     "image": "https://i.scdn.co/image/ab67616d0000485196a7d892ab75d85421fea039",
+     "url": "https://open.spotify.com/track/5s5kCsX47ECIA8iVuLMs6y",
+     "played_at": "2026-12-18T17:12:29.908Z"
+    },
+    {
+     "name": "Allo la peur",
+     "artists": "C-ROM",
+     "image": "https://i.scdn.co/image/ab67616d00004851ea6a7cc1fc953beb395a170e",
+     "url": "https://open.spotify.com/track/369WzStG18z4gzbwPybmF4",
+     "played_at": "2026-12-18T17:08:21.709Z"
+    },
+    {
+     "name": "Avant Nous",
+     "artists": "Le Klub K7",
+     "image": "https://i.scdn.co/image/ab67616d00004851251bd8005b96fcaaefb63200",
+     "url": "https://open.spotify.com/track/75f8Nw9wGIiJksZxobThHC",
+     "played_at": "2026-12-18T17:05:32.538Z"
+    },
+    {
      "name": "Gold Digger",
      "artists": "Kanye West, Jamie Foxx",
      "image": "https://i.scdn.co/image/ab67616d00004851428d2255141c2119409a31b2",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048510bd44f5ff9ecc99f7770acc5",
      "url": "https://open.spotify.com/track/4kLLWz7srcuLKA7Et40PQR",
      "played_at": "2026-12-17T19:06:50.976Z"
-    },
-    {
-     "name": "Backseat Drivin'",
-     "artists": "Slightly Stoopid, Wiz Khalifa, G. Love & Special Sauce",
-     "image": "https://i.scdn.co/image/ab67616d0000485136b1d4d743128093e88904f1",
-     "url": "https://open.spotify.com/track/6v65wlluPMQEiWXFeRf06r",
-     "played_at": "2026-12-17T19:01:10.838Z"
-    },
-    {
-     "name": "Dynamite",
-     "artists": "Taio Cruz",
-     "image": "https://i.scdn.co/image/ab67616d0000485166c3eb32692a0ae487079cf1",
-     "url": "https://open.spotify.com/track/2CEgGE6aESpnmtfiZwYlbV",
-     "played_at": "2026-12-17T18:57:22.857Z"
-    },
-    {
-     "name": "The Way I Are",
-     "artists": "Timbaland, Keri Hilson, D.O.E.",
-     "image": "https://i.scdn.co/image/ab67616d000048514ed674ab91bdc566534f9285",
-     "url": "https://open.spotify.com/track/2bLqfJjuC5syrsgDsZfGmn",
-     "played_at": "2026-12-17T18:53:59.794Z"
-    },
-    {
-     "name": "Bad Romance",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d000048515c9890c0456a3719eeecd8aa",
-     "url": "https://open.spotify.com/track/0SiywuOBRcynK0uKGWdCnn",
-     "played_at": "2026-12-17T18:51:00.153Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-18T16:45:49+00:00"
+   "updated_at": "2026-12-18T17:15:55+00:00"
   }
  ]
 }
