@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Adeleine",
+     "artists": "CHAMPS",
+     "image": "https://i.scdn.co/image/ab67616d0000485181ec66947d3d10dec2844c1d",
+     "url": "https://open.spotify.com/track/64ENNDFb2iUajIuQ5iam4c",
+     "played_at": "2026-12-18T17:42:04.808Z"
+    },
+    {
+     "name": "Velvet Flight",
+     "artists": "Yassin Keetan",
+     "image": "https://i.scdn.co/image/ab67616d000048514ab1e4aa2ab6d10dbf419d51",
+     "url": "https://open.spotify.com/track/6pR8TBuRCi6n9ZZTxNlIKI",
+     "played_at": "2026-12-18T17:37:35.302Z"
+    },
+    {
+     "name": "Say Less",
+     "artists": "Volcania Dread",
+     "image": "https://i.scdn.co/image/ab67616d00004851f1f19c81a7272f92a8f2ba82",
+     "url": "https://open.spotify.com/track/4G81eemx2rd0ra7I7n9P1V",
+     "played_at": "2026-12-18T17:33:21.009Z"
+    },
+    {
      "name": "Space Invaders",
      "artists": "Liv del Estal",
      "image": "https://i.scdn.co/image/ab67616d0000485109017c2528ee9a858de7bd21",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ea6a7cc1fc953beb395a170e",
      "url": "https://open.spotify.com/track/369WzStG18z4gzbwPybmF4",
      "played_at": "2026-12-18T17:08:21.709Z"
-    },
-    {
-     "name": "Avant Nous",
-     "artists": "Le Klub K7",
-     "image": "https://i.scdn.co/image/ab67616d00004851251bd8005b96fcaaefb63200",
-     "url": "https://open.spotify.com/track/75f8Nw9wGIiJksZxobThHC",
-     "played_at": "2026-12-18T17:05:32.538Z"
-    },
-    {
-     "name": "Gold Digger",
-     "artists": "Kanye West, Jamie Foxx",
-     "image": "https://i.scdn.co/image/ab67616d00004851428d2255141c2119409a31b2",
-     "url": "https://open.spotify.com/track/1PS1QMdUqOal0ai3Gt7sDQ",
-     "played_at": "2026-12-17T19:44:44.127Z"
-    },
-    {
-     "name": "Rock Your Body",
-     "artists": "Justin Timberlake",
-     "image": "https://i.scdn.co/image/ab67616d00004851346a5742374ab4cf9ed32dee",
-     "url": "https://open.spotify.com/track/1AWQoqb9bSvzTjaLralEkT",
-     "played_at": "2026-12-17T19:24:12.277Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-18T17:31:09+00:00"
+   "updated_at": "2026-12-18T17:45:46+00:00"
   }
  ]
 }
