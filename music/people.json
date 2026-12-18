@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Gold Digger",
+     "artists": "Kanye West, Jamie Foxx",
+     "image": "https://i.scdn.co/image/ab67616d00004851428d2255141c2119409a31b2",
+     "url": "https://open.spotify.com/track/1PS1QMdUqOal0ai3Gt7sDQ",
+     "played_at": "2026-12-17T19:44:44.127Z"
+    },
+    {
      "name": "Rock Your Body",
      "artists": "Justin Timberlake",
      "image": "https://i.scdn.co/image/ab67616d00004851346a5742374ab4cf9ed32dee",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048515c9890c0456a3719eeecd8aa",
      "url": "https://open.spotify.com/track/0SiywuOBRcynK0uKGWdCnn",
      "played_at": "2026-12-17T18:51:00.153Z"
-    },
-    {
-     "name": "All My Heroes - Radio Edit",
-     "artists": "Naeleck, Sarah Rebecca",
-     "image": "https://i.scdn.co/image/ab67616d00004851f626d2b6241902732b75bf0e",
-     "url": "https://open.spotify.com/track/0cNiRA8jy4GIBttIQGzgtI",
-     "played_at": "2026-12-17T18:46:05.133Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-17T19:46:08+00:00"
+   "updated_at": "2026-12-18T15:45:55+00:00"
   }
  ]
 }
