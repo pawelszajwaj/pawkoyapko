@@ -142,11 +142,6 @@
      ],
      "artists": [
       {
-       "name": "Linkin Park",
-       "image": "https://i.scdn.co/image/ab6761610000f178527d95dabbe8b8b527e8136f",
-       "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
-      },
-      {
        "name": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab6761610000f178159dde08a83d0cb799f39113",
        "url": "https://open.spotify.com/artist/4xU7M9wEvpnvkNOyPdVi5y"
@@ -155,6 +150,11 @@
        "name": "Jungle",
        "image": "https://i.scdn.co/image/ab6761610000f17821f6e9ccd576bb2ef541a3fe",
        "url": "https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071"
+      },
+      {
+       "name": "Linkin Park",
+       "image": "https://i.scdn.co/image/ab6761610000f178527d95dabbe8b8b527e8136f",
+       "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
       },
       {
        "name": "Gorillaz",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-18T15:45:55+00:00"
+   "updated_at": "2026-12-18T16:45:49+00:00"
   }
  ]
 }
