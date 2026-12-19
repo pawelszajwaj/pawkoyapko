@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "THE MOON ROSE",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/3jAuBhzQd6rSiWpDSbHPfV",
+     "played_at": "2026-12-19T17:40:17.724Z"
+    },
+    {
      "name": "THE SUNSET VALLEY",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485109017c2528ee9a858de7bd21",
      "url": "https://open.spotify.com/track/4SKVcIaAP4JCr8HFRWtKqv",
      "played_at": "2026-12-18T17:30:36.714Z"
-    },
-    {
-     "name": "Conduite solitaire",
-     "artists": "Bleu nuage",
-     "image": "https://i.scdn.co/image/ab67616d00004851b36d5b0df53d3adc6d1962a9",
-     "url": "https://open.spotify.com/track/52Q73GGUVOQVPPnVBnHN3y",
-     "played_at": "2026-12-18T17:26:18.509Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-19T17:31:02+00:00"
+   "updated_at": "2026-12-19T17:45:48+00:00"
   }
  ]
 }
