@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "RAINBOW PARADISE",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/6n6bygCpRpcfjbUTd4AIva",
+     "played_at": "2026-12-19T17:53:40.803Z"
+    },
+    {
+     "name": "MAGICAL NIGHT LIGHT",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/2aFs8HzRLP6S900nMX38GY",
+     "played_at": "2026-12-19T17:48:37.123Z"
+    },
+    {
+     "name": "SOON",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/4MP44POXXBfjLaurH7MXcG",
+     "played_at": "2026-12-19T17:46:44.723Z"
+    },
+    {
      "name": "THE MOON ROSE",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485181ec66947d3d10dec2844c1d",
      "url": "https://open.spotify.com/track/64ENNDFb2iUajIuQ5iam4c",
      "played_at": "2026-12-18T17:42:04.808Z"
-    },
-    {
-     "name": "Velvet Flight",
-     "artists": "Yassin Keetan",
-     "image": "https://i.scdn.co/image/ab67616d000048514ab1e4aa2ab6d10dbf419d51",
-     "url": "https://open.spotify.com/track/6pR8TBuRCi6n9ZZTxNlIKI",
-     "played_at": "2026-12-18T17:37:35.302Z"
-    },
-    {
-     "name": "Say Less",
-     "artists": "Volcania Dread",
-     "image": "https://i.scdn.co/image/ab67616d00004851f1f19c81a7272f92a8f2ba82",
-     "url": "https://open.spotify.com/track/4G81eemx2rd0ra7I7n9P1V",
-     "played_at": "2026-12-18T17:33:21.009Z"
-    },
-    {
-     "name": "Space Invaders",
-     "artists": "Liv del Estal",
-     "image": "https://i.scdn.co/image/ab67616d0000485109017c2528ee9a858de7bd21",
-     "url": "https://open.spotify.com/track/4SKVcIaAP4JCr8HFRWtKqv",
-     "played_at": "2026-12-18T17:30:36.714Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-19T17:45:48+00:00"
+   "updated_at": "2026-12-19T18:01:17+00:00"
   }
  ]
 }
