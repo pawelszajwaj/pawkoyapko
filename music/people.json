@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "No Scrubs",
+     "artists": "TLC",
+     "image": "https://i.scdn.co/image/ab67616d0000485161ffafd5e31a37336531cf95",
+     "url": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
+     "played_at": "2026-12-19T16:00:11.253Z"
+    },
+    {
+     "name": "Toxic",
+     "artists": "Britney Spears",
+     "image": "https://i.scdn.co/image/ab67616d00004851efc6988972cb04105f002cd4",
+     "url": "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
+     "played_at": "2026-12-19T15:56:36.264Z"
+    },
+    {
      "name": "Gold Digger",
      "artists": "Kanye West, Jamie Foxx",
      "image": "https://i.scdn.co/image/ab67616d00004851428d2255141c2119409a31b2",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048510791e04a8c7db68720ba2d32",
      "url": "https://open.spotify.com/track/78HzQQb5oGkS6NLcfKEuoU",
      "played_at": "2026-12-18T17:17:59.507Z"
-    },
-    {
-     "name": "Monster",
-     "artists": "Out Run",
-     "image": "https://i.scdn.co/image/ab67616d000048518a41ff82c6bc454b95e9aff2",
-     "url": "https://open.spotify.com/track/3ft0lM99hqKKm3K8BWMpJA",
-     "played_at": "2026-12-18T17:15:32.504Z"
-    },
-    {
-     "name": "Néon Rouge",
-     "artists": "Egide",
-     "image": "https://i.scdn.co/image/ab67616d0000485196a7d892ab75d85421fea039",
-     "url": "https://open.spotify.com/track/5s5kCsX47ECIA8iVuLMs6y",
-     "played_at": "2026-12-18T17:12:29.908Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-19T15:55:50+00:00"
+   "updated_at": "2026-12-19T16:01:13+00:00"
   }
  ]
 }
