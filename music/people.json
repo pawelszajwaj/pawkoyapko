@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Gold Digger",
+     "artists": "Kanye West, Jamie Foxx",
+     "image": "https://i.scdn.co/image/ab67616d00004851428d2255141c2119409a31b2",
+     "url": "https://open.spotify.com/track/1PS1QMdUqOal0ai3Gt7sDQ",
+     "played_at": "2026-12-19T15:52:59.028Z"
+    },
+    {
      "name": "Adeleine",
      "artists": "CHAMPS",
      "image": "https://i.scdn.co/image/ab67616d0000485181ec66947d3d10dec2844c1d",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485196a7d892ab75d85421fea039",
      "url": "https://open.spotify.com/track/5s5kCsX47ECIA8iVuLMs6y",
      "played_at": "2026-12-18T17:12:29.908Z"
-    },
-    {
-     "name": "Allo la peur",
-     "artists": "C-ROM",
-     "image": "https://i.scdn.co/image/ab67616d00004851ea6a7cc1fc953beb395a170e",
-     "url": "https://open.spotify.com/track/369WzStG18z4gzbwPybmF4",
-     "played_at": "2026-12-18T17:08:21.709Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-18T17:45:46+00:00"
+   "updated_at": "2026-12-19T15:55:50+00:00"
   }
  ]
 }
