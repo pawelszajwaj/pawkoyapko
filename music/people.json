@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "SEVEN GOBLINS",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/1tCsI24edBbWnvU7UMeHDZ",
+     "played_at": "2026-12-19T17:11:13.026Z"
+    },
+    {
      "name": "No Scrubs",
      "artists": "TLC",
      "image": "https://i.scdn.co/image/ab67616d0000485161ffafd5e31a37336531cf95",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851643c3a89456f40cd594d6cec",
      "url": "https://open.spotify.com/track/7iTKzfE7lcUMPfqNyeKQcE",
      "played_at": "2026-12-18T17:21:19.041Z"
-    },
-    {
-     "name": "L'Amour",
-     "artists": "emma who?",
-     "image": "https://i.scdn.co/image/ab67616d000048510791e04a8c7db68720ba2d32",
-     "url": "https://open.spotify.com/track/78HzQQb5oGkS6NLcfKEuoU",
-     "played_at": "2026-12-18T17:17:59.507Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-19T17:01:21+00:00"
+   "updated_at": "2026-12-19T17:15:46+00:00"
   }
  ]
 }
