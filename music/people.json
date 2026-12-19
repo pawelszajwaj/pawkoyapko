@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "THE SUNSET VALLEY",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/1kSH1ayRa78zLw5u5ML6Gd",
+     "played_at": "2026-12-19T17:14:01.633Z"
+    },
+    {
      "name": "SEVEN GOBLINS",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851b36d5b0df53d3adc6d1962a9",
      "url": "https://open.spotify.com/track/52Q73GGUVOQVPPnVBnHN3y",
      "played_at": "2026-12-18T17:26:18.509Z"
-    },
-    {
-     "name": "Dans quelques années",
-     "artists": "Arca M",
-     "image": "https://i.scdn.co/image/ab67616d00004851643c3a89456f40cd594d6cec",
-     "url": "https://open.spotify.com/track/7iTKzfE7lcUMPfqNyeKQcE",
-     "played_at": "2026-12-18T17:21:19.041Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-19T17:15:46+00:00"
+   "updated_at": "2026-12-19T17:31:02+00:00"
   }
  ]
 }
