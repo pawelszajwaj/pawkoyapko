@@ -134,18 +134,13 @@
        "url": "https://open.spotify.com/track/7Dhv6BTigPr4zlKMwgSuS8"
       },
       {
-       "name": "Mountain Top",
-       "artists": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-       "url": "https://open.spotify.com/track/0AqWEuMIS9ZF26VwlfXW0j"
+       "name": "Nuit Blanche",
+       "artists": "MUNYA",
+       "image": "https://i.scdn.co/image/ab67616d0000485193df84e11b4d116bc29a106d",
+       "url": "https://open.spotify.com/track/00MorcYwzL3mlzXcKq1jld"
       }
      ],
      "artists": [
-      {
-       "name": "RIO KOSTA",
-       "image": "https://i.scdn.co/image/ab6761610000f178159dde08a83d0cb799f39113",
-       "url": "https://open.spotify.com/artist/4xU7M9wEvpnvkNOyPdVi5y"
-      },
       {
        "name": "Jungle",
        "image": "https://i.scdn.co/image/ab6761610000f17821f6e9ccd576bb2ef541a3fe",
@@ -172,19 +167,24 @@
        "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
       },
       {
+       "name": "RIO KOSTA",
+       "image": "https://i.scdn.co/image/ab6761610000f178159dde08a83d0cb799f39113",
+       "url": "https://open.spotify.com/artist/4xU7M9wEvpnvkNOyPdVi5y"
+      },
+      {
        "name": "Pudelsi",
        "image": "https://i.scdn.co/image/ab6761610000f17809339dff46cb5f63ae5b8e1d",
        "url": "https://open.spotify.com/artist/3AmHkRVrEoFkfdWJZgch7a"
       },
       {
-       "name": "Collect 200",
-       "image": "https://i.scdn.co/image/ab6761610000f1789b0b3d482f585c62327ec39a",
-       "url": "https://open.spotify.com/artist/3MFpHeyqVwW0n7mZbJPNyE"
-      },
-      {
        "name": "A-Wall",
        "image": "https://i.scdn.co/image/ab6761610000f17830a52d617ded3c909c631834",
        "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
+      },
+      {
+       "name": "Kanye West",
+       "image": "https://i.scdn.co/image/ab6761610000f1786e835a500e791bf9c27a422a",
+       "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-19T16:01:13+00:00"
+   "updated_at": "2026-12-19T17:01:21+00:00"
   }
  ]
 }
