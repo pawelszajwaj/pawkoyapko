@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "RAINBOW WAS REBORN",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/7cz9OCNDOpP08Xi2PPz7ik",
+     "played_at": "2026-12-20T17:28:07.780Z"
+    },
+    {
+     "name": "JUST CHUCKLE",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/67WD6IZPFkMeTOJdGcuYRk",
+     "played_at": "2026-12-20T17:22:11.782Z"
+    },
+    {
+     "name": "RISING ARCH",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/1CBqy5d5Vuh4fiLGCsIoQK",
+     "played_at": "2026-12-20T17:18:28.848Z"
+    },
+    {
      "name": "THUNDERSTORM",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
      "url": "https://open.spotify.com/track/1kSH1ayRa78zLw5u5ML6Gd",
      "played_at": "2026-12-19T17:14:01.633Z"
-    },
-    {
-     "name": "SEVEN GOBLINS",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/1tCsI24edBbWnvU7UMeHDZ",
-     "played_at": "2026-12-19T17:11:13.026Z"
-    },
-    {
-     "name": "No Scrubs",
-     "artists": "TLC",
-     "image": "https://i.scdn.co/image/ab67616d0000485161ffafd5e31a37336531cf95",
-     "url": "https://open.spotify.com/track/1KGi9sZVMeszgZOWivFpxs",
-     "played_at": "2026-12-19T16:00:11.253Z"
-    },
-    {
-     "name": "Toxic",
-     "artists": "Britney Spears",
-     "image": "https://i.scdn.co/image/ab67616d00004851efc6988972cb04105f002cd4",
-     "url": "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
-     "played_at": "2026-12-19T15:56:36.264Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-20T17:15:47+00:00"
+   "updated_at": "2026-12-20T17:31:02+00:00"
   }
  ]
 }
