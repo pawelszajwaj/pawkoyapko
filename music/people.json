@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "BLUE LAGOON",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d000048519f7ac0665d3566dc8f9b6a0b",
+     "url": "https://open.spotify.com/track/3k7KzfBfHnynqyCUPxk7L8",
+     "played_at": "2026-12-20T17:47:54.456Z"
+    },
+    {
      "name": "YOU CAN NEVER COME TO THIS PLACE",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
      "url": "https://open.spotify.com/track/2aFs8HzRLP6S900nMX38GY",
      "played_at": "2026-12-19T17:48:37.123Z"
-    },
-    {
-     "name": "SOON",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/4MP44POXXBfjLaurH7MXcG",
-     "played_at": "2026-12-19T17:46:44.723Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-20T18:15:54+00:00"
+   "updated_at": "2026-12-20T23:30:59+00:00"
   }
  ]
 }
