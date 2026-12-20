@@ -10,6 +10,13 @@
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
      "url": "https://open.spotify.com/track/6b3nsAiy6uf6nypefi4qC4",
+     "played_at": "2026-12-20T17:13:38.806Z"
+    },
+    {
+     "name": "THUNDERSTORM",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/6b3nsAiy6uf6nypefi4qC4",
      "played_at": "2026-12-19T22:00:46.862Z"
     },
     {
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851efc6988972cb04105f002cd4",
      "url": "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
      "played_at": "2026-12-19T15:56:36.264Z"
-    },
-    {
-     "name": "Gold Digger",
-     "artists": "Kanye West, Jamie Foxx",
-     "image": "https://i.scdn.co/image/ab67616d00004851428d2255141c2119409a31b2",
-     "url": "https://open.spotify.com/track/1PS1QMdUqOal0ai3Gt7sDQ",
-     "played_at": "2026-12-19T15:52:59.028Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-20T13:15:48+00:00"
+   "updated_at": "2026-12-20T17:15:47+00:00"
   }
  ]
 }
