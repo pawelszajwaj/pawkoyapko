@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "YOU CAN NEVER COME TO THIS PLACE",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/2XpyxGzsM4mSDN5MllXjAw",
+     "played_at": "2026-12-20T17:43:45.782Z"
+    },
+    {
+     "name": "PLUMED BIRD",
+     "artists": "Masayoshi Takanaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+     "url": "https://open.spotify.com/track/2wASzsSIvWjVifEvgnlVvh",
+     "played_at": "2026-12-20T17:35:40.782Z"
+    },
+    {
      "name": "RAINBOW WAS REBORN",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
      "url": "https://open.spotify.com/track/4MP44POXXBfjLaurH7MXcG",
      "played_at": "2026-12-19T17:46:44.723Z"
-    },
-    {
-     "name": "THE MOON ROSE",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/3jAuBhzQd6rSiWpDSbHPfV",
-     "played_at": "2026-12-19T17:40:17.724Z"
-    },
-    {
-     "name": "THE SUNSET VALLEY",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/1kSH1ayRa78zLw5u5ML6Gd",
-     "played_at": "2026-12-19T17:14:01.633Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-20T17:31:02+00:00"
+   "updated_at": "2026-12-20T18:01:13+00:00"
   }
  ]
 }
