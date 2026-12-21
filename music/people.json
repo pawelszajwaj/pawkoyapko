@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "La montagne",
+     "artists": "Février",
+     "image": "https://i.scdn.co/image/ab67616d00004851ab8e31dc39d85e8bcf36b26c",
+     "url": "https://open.spotify.com/track/7JlMiyTqdTDSap1EOUoXBs",
+     "played_at": "2026-12-21T11:58:04.821Z"
+    },
+    {
+     "name": "Ça va le faire",
+     "artists": "Mou",
+     "image": "https://i.scdn.co/image/ab67616d00004851789439ac7d9dad53b22dce66",
+     "url": "https://open.spotify.com/track/1tMCiVcIEMhaVRiGu61ZeI",
+     "played_at": "2026-12-21T11:52:25.731Z"
+    },
+    {
+     "name": "Teardrops",
+     "artists": "NEIL FRANCES",
+     "image": "https://i.scdn.co/image/ab67616d000048513feee87ba987459cd681b071",
+     "url": "https://open.spotify.com/track/3GdogCZTpPHBODiiEJbqQm",
+     "played_at": "2026-12-21T11:48:38.820Z"
+    },
+    {
      "name": "Pareidolies",
      "artists": "Polo & Pan",
      "image": "https://i.scdn.co/image/ab67616d000048513c11030decfea5e8e8c53c42",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048519d34d0ef6203c14423794357",
      "url": "https://open.spotify.com/track/0pcZlAlQgjLyfzgldyXH0H",
      "played_at": "2026-12-21T11:16:32.523Z"
-    },
-    {
-     "name": "BLUE LAGOON",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d000048519f7ac0665d3566dc8f9b6a0b",
-     "url": "https://open.spotify.com/track/3k7KzfBfHnynqyCUPxk7L8",
-     "played_at": "2026-12-20T17:47:54.456Z"
-    },
-    {
-     "name": "YOU CAN NEVER COME TO THIS PLACE",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/2XpyxGzsM4mSDN5MllXjAw",
-     "played_at": "2026-12-20T17:43:45.782Z"
-    },
-    {
-     "name": "PLUMED BIRD",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/2wASzsSIvWjVifEvgnlVvh",
-     "played_at": "2026-12-20T17:35:40.782Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T11:45:51+00:00"
+   "updated_at": "2026-12-21T12:01:24+00:00"
   }
  ]
 }
