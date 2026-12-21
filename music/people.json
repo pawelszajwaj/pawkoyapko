@@ -268,6 +268,11 @@
        "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
       },
       {
+       "name": "Masayoshi Takanaka",
+       "image": "https://i.scdn.co/image/ab6761610000f178d675cbb190672fb7c8c7a9dd",
+       "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
+      },
+      {
        "name": "Linkin Park",
        "image": "https://i.scdn.co/image/ab6761610000f178527d95dabbe8b8b527e8136f",
        "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
@@ -291,11 +296,6 @@
        "name": "Polo & Pan",
        "image": "https://i.scdn.co/image/ab6761610000f178b3a1dfb61289ad814c46d564",
        "url": "https://open.spotify.com/artist/45yEuthJ9yq1rNXAOpBnqM"
-      },
-      {
-       "name": "Masayoshi Takanaka",
-       "image": "https://i.scdn.co/image/ab6761610000f178d675cbb190672fb7c8c7a9dd",
-       "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-20T23:30:59+00:00"
+   "updated_at": "2026-12-21T04:15:49+00:00"
   }
  ]
 }
