@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Attrape-rêve",
+     "artists": "Polo & Pan",
+     "image": "https://i.scdn.co/image/ab67616d00004851aaf57ed3bbc2e6df325c1cd2",
+     "url": "https://open.spotify.com/track/6ro7bmnTuOhGoKeYFRPN3G",
+     "played_at": "2026-12-21T12:37:17.747Z"
+    },
+    {
      "name": "On the Way Home",
      "artists": "Fellini Félin",
      "image": "https://i.scdn.co/image/ab67616d00004851c3b27484934082b690df8bfd",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048513feee87ba987459cd681b071",
      "url": "https://open.spotify.com/track/3GdogCZTpPHBODiiEJbqQm",
      "played_at": "2026-12-21T11:48:38.820Z"
-    },
-    {
-     "name": "Pareidolies",
-     "artists": "Polo & Pan",
-     "image": "https://i.scdn.co/image/ab67616d000048513c11030decfea5e8e8c53c42",
-     "url": "https://open.spotify.com/track/4tXoe58rZ9pOZ8hch7EkqB",
-     "played_at": "2026-12-21T11:45:20.006Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T12:31:26+00:00"
+   "updated_at": "2026-12-21T13:01:21+00:00"
   }
  ]
 }
