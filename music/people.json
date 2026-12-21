@@ -6,6 +6,41 @@
    "owner": true,
    "recent": [
     {
+     "name": "Rampage (BEZ BITU)",
+     "artists": "Vito Bambino, BEZ BITU, Moo Latte",
+     "image": "https://i.scdn.co/image/ab67616d00004851551ccad7eb4cbcb0097f338b",
+     "url": "https://open.spotify.com/track/6MlLFfaODzfUcegQdUwHZ2",
+     "played_at": "2026-12-21T16:44:52.200Z"
+    },
+    {
+     "name": "Te same błędy co starzy",
+     "artists": "Vito Bambino",
+     "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
+     "url": "https://open.spotify.com/track/3GFMxZBduRNHhLPtW3N6Fh",
+     "played_at": "2026-12-21T16:41:05.204Z"
+    },
+    {
+     "name": "Cyber PRL",
+     "artists": "Vito Bambino",
+     "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
+     "url": "https://open.spotify.com/track/6oWXd92C9rOPJt2fSSqnbI",
+     "played_at": "2026-12-21T16:37:58.081Z"
+    },
+    {
+     "name": "Owocowy las",
+     "artists": "nago",
+     "image": "https://i.scdn.co/image/ab67616d000048512c92a09f9c2e22f5cf388047",
+     "url": "https://open.spotify.com/track/7BK43DqtwhOQTd0GSa5sD2",
+     "played_at": "2026-12-21T16:34:21.201Z"
+    },
+    {
+     "name": "Francoise Hardy",
+     "artists": "Lordofon",
+     "image": "https://i.scdn.co/image/ab67616d000048519f67255efe2274a145d0c391",
+     "url": "https://open.spotify.com/track/1SHnZJeePPbkHgEjminlL1",
+     "played_at": "2026-12-21T16:31:29.702Z"
+    },
+    {
      "name": "sezon",
      "artists": "Dawid Podsiadło",
      "image": "https://i.scdn.co/image/ab67616d000048515048272b09dd806f65ec2747",
@@ -39,41 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851fafb64f0f3a0ddfaebdffa42",
      "url": "https://open.spotify.com/track/1abxcDBiezcNnSQ2WJjZCP",
      "played_at": "2026-12-21T16:15:45.110Z"
-    },
-    {
-     "name": "PAM PAM PAM",
-     "artists": "Lor, Dawid Tyszkowski",
-     "image": "https://i.scdn.co/image/ab67616d00004851bebd8a1d92550c7684725b64",
-     "url": "https://open.spotify.com/track/5NVSa9FM6l1Kvzqe5OkXr6",
-     "played_at": "2026-12-21T15:07:39.159Z"
-    },
-    {
-     "name": "Nikt tak pięknie nie mówił, że się boi miłości",
-     "artists": "Męskie Granie Orkiestra, Daria Zawiałow, Dawid Podsiadło",
-     "image": "https://i.scdn.co/image/ab67616d0000485139b094e72543c4c6f7ea84f4",
-     "url": "https://open.spotify.com/track/6uMe6deDnQdvAtsHROVf5A",
-     "played_at": "2026-12-21T15:04:04.982Z"
-    },
-    {
-     "name": "Helena",
-     "artists": "Igo",
-     "image": "https://i.scdn.co/image/ab67616d00004851cae6d3c4c578b95a7811ddc3",
-     "url": "https://open.spotify.com/track/5HoGLRydfDTwIWGrTzJPbQ",
-     "played_at": "2026-12-21T14:58:14.404Z"
-    },
-    {
-     "name": "Nie chcę psa",
-     "artists": "Patrick the Pan",
-     "image": "https://i.scdn.co/image/ab67616d00004851dddd23235baf2d868545a00c",
-     "url": "https://open.spotify.com/track/2YxaRM8y5WIjU4UODw2JF7",
-     "played_at": "2026-12-21T14:54:21.954Z"
-    },
-    {
-     "name": "Na apatię - Radio edit",
-     "artists": "Krzysztof Zalewski",
-     "image": "https://i.scdn.co/image/ab67616d00004851d45cadd7f2b91480062f47ee",
-     "url": "https://open.spotify.com/track/4xuAUrEC9NjetB2exLjd2q",
-     "played_at": "2026-12-21T14:50:13.693Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T16:31:11+00:00"
+   "updated_at": "2026-12-21T16:45:47+00:00"
   }
  ]
 }
