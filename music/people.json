@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "PAM PAM PAM",
+     "artists": "Lor, Dawid Tyszkowski",
+     "image": "https://i.scdn.co/image/ab67616d00004851bebd8a1d92550c7684725b64",
+     "url": "https://open.spotify.com/track/5NVSa9FM6l1Kvzqe5OkXr6",
+     "played_at": "2026-12-21T15:07:39.159Z"
+    },
+    {
+     "name": "Nikt tak pięknie nie mówił, że się boi miłości",
+     "artists": "Męskie Granie Orkiestra, Daria Zawiałow, Dawid Podsiadło",
+     "image": "https://i.scdn.co/image/ab67616d0000485139b094e72543c4c6f7ea84f4",
+     "url": "https://open.spotify.com/track/6uMe6deDnQdvAtsHROVf5A",
+     "played_at": "2026-12-21T15:04:04.982Z"
+    },
+    {
      "name": "Helena",
      "artists": "Igo",
      "image": "https://i.scdn.co/image/ab67616d00004851cae6d3c4c578b95a7811ddc3",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851c3b27484934082b690df8bfd",
      "url": "https://open.spotify.com/track/7G4RW8KUKOLjpCKt2bmQVF",
      "played_at": "2026-12-21T12:23:22.801Z"
-    },
-    {
-     "name": "Séquences - Parcels Remix",
-     "artists": "L'Impératrice, Parcels",
-     "image": "https://i.scdn.co/image/ab67616d000048514eb5d0ddad9e44dde121be92",
-     "url": "https://open.spotify.com/track/46Yk35nGRNyvoAhBOIF8n6",
-     "played_at": "2026-12-21T12:17:26.224Z"
-    },
-    {
-     "name": "Adventures",
-     "artists": "Futuro Pelo",
-     "image": "https://i.scdn.co/image/ab67616d00004851ca6cd0cfd8e52b630c1fe1e4",
-     "url": "https://open.spotify.com/track/1cFafTZ4kcW0lb4TIOyBqm",
-     "played_at": "2026-12-21T12:12:59.921Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T15:01:23+00:00"
+   "updated_at": "2026-12-21T15:15:49+00:00"
   }
  ]
 }
