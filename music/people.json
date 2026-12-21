@@ -399,19 +399,19 @@
        "url": "https://open.spotify.com/artist/57DlMWmbVIf2ssJ8QBpBau"
       },
       {
-       "name": "Aphex Twin",
-       "image": "https://i.scdn.co/image/ab6761610000f178eb89035b7c0d65720926d511",
-       "url": "https://open.spotify.com/artist/6kBDZFXuLrZgHnvmPu9NsG"
-      },
-      {
        "name": "Masayoshi Takanaka",
        "image": "https://i.scdn.co/image/ab6761610000f178d675cbb190672fb7c8c7a9dd",
        "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
+      },
+      {
+       "name": "Aphex Twin",
+       "image": "https://i.scdn.co/image/ab6761610000f178eb89035b7c0d65720926d511",
+       "url": "https://open.spotify.com/artist/6kBDZFXuLrZgHnvmPu9NsG"
       }
      ]
     }
    },
-   "updated_at": "2026-12-21T17:45:51+00:00"
+   "updated_at": "2026-12-21T17:57:12+00:00"
   }
  ]
 }
