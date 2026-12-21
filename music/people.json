@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Roman d'Amour",
+     "artists": "Alastair Lane, Sarah Degny",
+     "image": "https://i.scdn.co/image/ab67616d0000485174003464dc94616ea78c75db",
+     "url": "https://open.spotify.com/track/1fVQmMgrOUnrh8KgndKGzP",
+     "played_at": "2026-12-21T11:28:51.721Z"
+    },
+    {
+     "name": "Très Disco",
+     "artists": "Claude",
+     "image": "https://i.scdn.co/image/ab67616d0000485114b67fd4cfcdaba9fc304f05",
+     "url": "https://open.spotify.com/track/0xVsnpBRJq8rmnN9uv2hJQ",
+     "played_at": "2026-12-21T11:26:00.122Z"
+    },
+    {
+     "name": "Ani Kuni",
+     "artists": "Polo & Pan",
+     "image": "https://i.scdn.co/image/ab67616d00004851aaf57ed3bbc2e6df325c1cd2",
+     "url": "https://open.spotify.com/track/1PiASZMKp39IsWwiiIYgPO",
+     "played_at": "2026-12-21T11:21:10.452Z"
+    },
+    {
+     "name": "Le feu",
+     "artists": "Walter Astral",
+     "image": "https://i.scdn.co/image/ab67616d000048519d34d0ef6203c14423794357",
+     "url": "https://open.spotify.com/track/0pcZlAlQgjLyfzgldyXH0H",
+     "played_at": "2026-12-21T11:16:32.523Z"
+    },
+    {
      "name": "BLUE LAGOON",
      "artists": "Masayoshi Takanaka",
      "image": "https://i.scdn.co/image/ab67616d000048519f7ac0665d3566dc8f9b6a0b",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
      "url": "https://open.spotify.com/track/1CBqy5d5Vuh4fiLGCsIoQK",
      "played_at": "2026-12-20T17:18:28.848Z"
-    },
-    {
-     "name": "THUNDERSTORM",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/6b3nsAiy6uf6nypefi4qC4",
-     "played_at": "2026-12-20T17:13:38.806Z"
-    },
-    {
-     "name": "THUNDERSTORM",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/6b3nsAiy6uf6nypefi4qC4",
-     "played_at": "2026-12-19T22:00:46.862Z"
-    },
-    {
-     "name": "RAINBOW PARADISE",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/6n6bygCpRpcfjbUTd4AIva",
-     "played_at": "2026-12-19T17:53:40.803Z"
-    },
-    {
-     "name": "MAGICAL NIGHT LIGHT",
-     "artists": "Masayoshi Takanaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
-     "url": "https://open.spotify.com/track/2aFs8HzRLP6S900nMX38GY",
-     "played_at": "2026-12-19T17:48:37.123Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T04:15:49+00:00"
+   "updated_at": "2026-12-21T11:31:08+00:00"
   }
  ]
 }
