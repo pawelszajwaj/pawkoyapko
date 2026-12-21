@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Harvest Moon",
+     "artists": "Poolside",
+     "image": "https://i.scdn.co/image/ab67616d000048518cee2552556239686dc58a1a",
+     "url": "https://open.spotify.com/track/35U4PXL3W3XIkAjEUdhr36",
+     "played_at": "2026-12-21T14:38:29.966Z"
+    },
+    {
+     "name": "Attrape-rêve",
+     "artists": "Polo & Pan",
+     "image": "https://i.scdn.co/image/ab67616d00004851aaf57ed3bbc2e6df325c1cd2",
+     "url": "https://open.spotify.com/track/6ro7bmnTuOhGoKeYFRPN3G",
+     "played_at": "2026-12-21T14:32:20.719Z"
+    },
+    {
      "name": "Attrape-rêve",
      "artists": "Polo & Pan",
      "image": "https://i.scdn.co/image/ab67616d00004851aaf57ed3bbc2e6df325c1cd2",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ab8e31dc39d85e8bcf36b26c",
      "url": "https://open.spotify.com/track/7JlMiyTqdTDSap1EOUoXBs",
      "played_at": "2026-12-21T11:58:04.821Z"
-    },
-    {
-     "name": "Ça va le faire",
-     "artists": "Mou",
-     "image": "https://i.scdn.co/image/ab67616d00004851789439ac7d9dad53b22dce66",
-     "url": "https://open.spotify.com/track/1tMCiVcIEMhaVRiGu61ZeI",
-     "played_at": "2026-12-21T11:52:25.731Z"
-    },
-    {
-     "name": "Teardrops",
-     "artists": "NEIL FRANCES",
-     "image": "https://i.scdn.co/image/ab67616d000048513feee87ba987459cd681b071",
-     "url": "https://open.spotify.com/track/3GdogCZTpPHBODiiEJbqQm",
-     "played_at": "2026-12-21T11:48:38.820Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T13:01:21+00:00"
+   "updated_at": "2026-12-21T14:46:06+00:00"
   }
  ]
 }
