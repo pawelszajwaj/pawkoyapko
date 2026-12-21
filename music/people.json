@@ -162,11 +162,6 @@
        "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
       },
       {
-       "name": "Jungle",
-       "image": "https://i.scdn.co/image/ab6761610000f17821f6e9ccd576bb2ef541a3fe",
-       "url": "https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071"
-      },
-      {
        "name": "Lao Che",
        "image": "https://i.scdn.co/image/ab6772690000bac38ec906fc4fbb47f28e5f5f4a",
        "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
@@ -185,6 +180,11 @@
        "name": "A-Wall",
        "image": "https://i.scdn.co/image/ab6761610000f17830a52d617ded3c909c631834",
        "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
+      },
+      {
+       "name": "Polo & Pan",
+       "image": "https://i.scdn.co/image/ab6761610000f178b3a1dfb61289ad814c46d564",
+       "url": "https://open.spotify.com/artist/45yEuthJ9yq1rNXAOpBnqM"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T19:15:50+00:00"
+   "updated_at": "2026-12-21T21:01:22+00:00"
   }
  ]
 }
