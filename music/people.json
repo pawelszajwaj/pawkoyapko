@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "On the Way Home",
+     "artists": "Fellini Félin",
+     "image": "https://i.scdn.co/image/ab67616d00004851c3b27484934082b690df8bfd",
+     "url": "https://open.spotify.com/track/7G4RW8KUKOLjpCKt2bmQVF",
+     "played_at": "2026-12-21T12:23:22.801Z"
+    },
+    {
+     "name": "Séquences - Parcels Remix",
+     "artists": "L'Impératrice, Parcels",
+     "image": "https://i.scdn.co/image/ab67616d000048514eb5d0ddad9e44dde121be92",
+     "url": "https://open.spotify.com/track/46Yk35nGRNyvoAhBOIF8n6",
+     "played_at": "2026-12-21T12:17:26.224Z"
+    },
+    {
      "name": "Adventures",
      "artists": "Futuro Pelo",
      "image": "https://i.scdn.co/image/ab67616d00004851ca6cd0cfd8e52b630c1fe1e4",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048513c11030decfea5e8e8c53c42",
      "url": "https://open.spotify.com/track/4tXoe58rZ9pOZ8hch7EkqB",
      "played_at": "2026-12-21T11:45:20.006Z"
-    },
-    {
-     "name": "Nevada",
-     "artists": "Kerala Dust",
-     "image": "https://i.scdn.co/image/ab67616d00004851a8683b0701eb2b1110695427",
-     "url": "https://open.spotify.com/track/4eP7VbswtkGd5Hlyj4E7Qx",
-     "played_at": "2026-12-21T11:39:32.228Z"
-    },
-    {
-     "name": "Koop Island Blues",
-     "artists": "Koop, Ane Brun",
-     "image": "https://i.scdn.co/image/ab67616d0000485166fc428c55f772d63f2d469b",
-     "url": "https://open.spotify.com/track/28Zg3EXyibO3UEda2WirSV",
-     "played_at": "2026-12-21T11:33:28.530Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T12:15:58+00:00"
+   "updated_at": "2026-12-21T12:31:26+00:00"
   }
  ]
 }
