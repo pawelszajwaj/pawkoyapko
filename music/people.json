@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Forever",
+     "artists": "Chris Brown",
+     "image": "https://i.scdn.co/image/ab67616d00004851b0d747e54b78eb460dcb9316",
+     "url": "https://open.spotify.com/track/3NZJlJemX3mzjf56MqC5ML",
+     "played_at": "2026-12-21T17:17:42.200Z"
+    },
+    {
      "name": "...Baby One More Time",
      "artists": "Britney Spears",
      "image": "https://i.scdn.co/image/ab67616d0000485136cf58e3e7cf36a145b1da18",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048519f67255efe2274a145d0c391",
      "url": "https://open.spotify.com/track/1SHnZJeePPbkHgEjminlL1",
      "played_at": "2026-12-21T16:31:29.702Z"
-    },
-    {
-     "name": "sezon",
-     "artists": "Dawid Podsiadło",
-     "image": "https://i.scdn.co/image/ab67616d000048515048272b09dd806f65ec2747",
-     "url": "https://open.spotify.com/track/5CvvWZp4Lsw97zYMg30PyL",
-     "played_at": "2026-12-21T16:28:20.912Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-21T17:57:12+00:00"
+   "updated_at": "2026-12-21T19:15:50+00:00"
   }
  ]
 }
