@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Etna",
+     "artists": "Vito Bambino",
+     "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
+     "url": "https://open.spotify.com/track/4a2f67pH0pY1P7EQRFjwOh",
+     "played_at": "2026-12-22T17:58:34.912Z"
+    },
+    {
+     "name": "Knockerville - Electro",
+     "artists": "maks.tachasiuk",
+     "image": "https://i.scdn.co/image/ab67616d000048513c050d49d600f2a866435c38",
+     "url": "https://open.spotify.com/track/4oxjBJTgUivryfgwERuGZ1",
+     "played_at": "2026-12-22T17:54:14.334Z"
+    },
+    {
+     "name": "UFO",
+     "artists": "Przebiśniegi",
+     "image": "https://i.scdn.co/image/ab67616d00004851185a7e921cb1cc535c5ac8c6",
+     "url": "https://open.spotify.com/track/6K32THsAK37xqoHPHvFtCa",
+     "played_at": "2026-12-22T17:49:53.418Z"
+    },
+    {
+     "name": "Adagio",
+     "artists": "Σtella",
+     "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
+     "url": "https://open.spotify.com/track/3Ex4tGyBZsmbxzlyZyzdsX",
+     "played_at": "2026-12-22T17:47:28.912Z"
+    },
+    {
      "name": "Rosa",
      "artists": "Kathia, Lor",
      "image": "https://i.scdn.co/image/ab67616d00004851bfecfef90daad90e5d982054",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
      "url": "https://open.spotify.com/track/2Is0jRpxNR4meGXcE38zNU",
      "played_at": "2026-12-22T14:14:56.440Z"
-    },
-    {
-     "name": "Forever",
-     "artists": "Chris Brown",
-     "image": "https://i.scdn.co/image/ab67616d00004851b0d747e54b78eb460dcb9316",
-     "url": "https://open.spotify.com/track/3NZJlJemX3mzjf56MqC5ML",
-     "played_at": "2026-12-21T17:17:42.200Z"
-    },
-    {
-     "name": "...Baby One More Time",
-     "artists": "Britney Spears",
-     "image": "https://i.scdn.co/image/ab67616d0000485136cf58e3e7cf36a145b1da18",
-     "url": "https://open.spotify.com/track/3MjUtNVVq3C8Fn0MP3zhXa",
-     "played_at": "2026-12-21T16:59:11.802Z"
-    },
-    {
-     "name": "$hrek 2",
-     "artists": "Lor, Zbigniew Zamachowski",
-     "image": "https://i.scdn.co/image/ab67616d000048514be6c05698a135257256c741",
-     "url": "https://open.spotify.com/track/7osztEmDbXPMh1EsTzvWlj",
-     "played_at": "2026-12-21T16:54:50.789Z"
-    },
-    {
-     "name": "Psy",
-     "artists": "maks.tachasiuk",
-     "image": "https://i.scdn.co/image/ab67616d00004851cf713b2da96f5e52536c1387",
-     "url": "https://open.spotify.com/track/3did8Vort3LZjpNwnJsjGU",
-     "played_at": "2026-12-21T16:51:49.602Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-22T17:45:47+00:00"
+   "updated_at": "2026-12-22T18:01:30+00:00"
   }
  ]
 }
