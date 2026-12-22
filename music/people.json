@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Betonowy las - Ptaki Remix",
+     "artists": "The Dumplings",
+     "image": "https://i.scdn.co/image/ab67616d0000485134b730aea3d1ea02a10e659e",
+     "url": "https://open.spotify.com/track/0sP0swjMShiES4FREqVEbz",
+     "played_at": "2026-12-22T17:27:32.359Z"
+    },
+    {
      "name": "Luv tu da max",
      "artists": "Vito Bambino",
      "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
      "url": "https://open.spotify.com/track/3GFMxZBduRNHhLPtW3N6Fh",
      "played_at": "2026-12-21T16:41:05.204Z"
-    },
-    {
-     "name": "Cyber PRL",
-     "artists": "Vito Bambino",
-     "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
-     "url": "https://open.spotify.com/track/6oWXd92C9rOPJt2fSSqnbI",
-     "played_at": "2026-12-21T16:37:58.081Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-22T15:15:47+00:00"
+   "updated_at": "2026-12-22T17:31:07+00:00"
   }
  ]
 }
