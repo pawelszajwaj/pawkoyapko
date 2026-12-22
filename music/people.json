@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Rosa",
+     "artists": "Kathia, Lor",
+     "image": "https://i.scdn.co/image/ab67616d00004851bfecfef90daad90e5d982054",
+     "url": "https://open.spotify.com/track/1D1M1kuMJOyptaS9A7JzYt",
+     "played_at": "2026-12-22T17:44:32.410Z"
+    },
+    {
+     "name": "fanfiction",
+     "artists": "Lor",
+     "image": "https://i.scdn.co/image/ab67616d000048514be6c05698a135257256c741",
+     "url": "https://open.spotify.com/track/4mQjy4P2mq8IDyTenE6u4l",
+     "played_at": "2026-12-22T17:41:38.620Z"
+    },
+    {
+     "name": "Cyber PRL",
+     "artists": "Vito Bambino",
+     "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
+     "url": "https://open.spotify.com/track/2Is0jRpxNR4meGXcE38zNU",
+     "played_at": "2026-12-22T17:38:34.319Z"
+    },
+    {
      "name": "Betonowy las - Ptaki Remix",
      "artists": "The Dumplings",
      "image": "https://i.scdn.co/image/ab67616d0000485134b730aea3d1ea02a10e659e",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851cf713b2da96f5e52536c1387",
      "url": "https://open.spotify.com/track/3did8Vort3LZjpNwnJsjGU",
      "played_at": "2026-12-21T16:51:49.602Z"
-    },
-    {
-     "name": "Safari",
-     "artists": "Piotr Zioła",
-     "image": "https://i.scdn.co/image/ab67616d00004851ce96d8750c3c2ac3372d0ba6",
-     "url": "https://open.spotify.com/track/6iWe35n6ufDWMQaNUTDXdN",
-     "played_at": "2026-12-21T16:48:29.321Z"
-    },
-    {
-     "name": "Rampage (BEZ BITU)",
-     "artists": "Vito Bambino, BEZ BITU, Moo Latte",
-     "image": "https://i.scdn.co/image/ab67616d00004851551ccad7eb4cbcb0097f338b",
-     "url": "https://open.spotify.com/track/6MlLFfaODzfUcegQdUwHZ2",
-     "played_at": "2026-12-21T16:44:52.200Z"
-    },
-    {
-     "name": "Te same błędy co starzy",
-     "artists": "Vito Bambino",
-     "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
-     "url": "https://open.spotify.com/track/3GFMxZBduRNHhLPtW3N6Fh",
-     "played_at": "2026-12-21T16:41:05.204Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-22T17:31:07+00:00"
+   "updated_at": "2026-12-22T17:45:47+00:00"
   }
  ]
 }
