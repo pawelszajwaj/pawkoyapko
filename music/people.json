@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Małgośka (feat. Daria Zawiałow & Dawid Podsiadło)",
+     "artists": "Męskie Granie Orkiestra, Vito Bambino, Daria Zawiałow, Dawid Podsiadło",
+     "image": "https://i.scdn.co/image/ab67616d0000485139b094e72543c4c6f7ea84f4",
+     "url": "https://open.spotify.com/track/3sy5Wu8pYYG3Mxcyn9EBcC",
+     "played_at": "2026-12-22T18:21:48.630Z"
+    },
+    {
      "name": "SUPRO",
      "artists": "Daria Zawiałow, Taco Hemingway",
      "image": "https://i.scdn.co/image/ab67616d00004851098835b4767d1e782d7eca2c",
@@ -67,29 +74,22 @@
      "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
      "url": "https://open.spotify.com/track/2Is0jRpxNR4meGXcE38zNU",
      "played_at": "2026-12-22T17:38:34.319Z"
-    },
-    {
-     "name": "Betonowy las - Ptaki Remix",
-     "artists": "The Dumplings",
-     "image": "https://i.scdn.co/image/ab67616d0000485134b730aea3d1ea02a10e659e",
-     "url": "https://open.spotify.com/track/0sP0swjMShiES4FREqVEbz",
-     "played_at": "2026-12-22T17:27:32.359Z"
     }
    ],
    "top": {
     "short_term": {
      "tracks": [
       {
-       "name": "Loverboy",
-       "artists": "A-Wall",
-       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
-       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
-      },
-      {
        "name": "Cyber PRL",
        "artists": "Vito Bambino",
        "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
        "url": "https://open.spotify.com/track/2Is0jRpxNR4meGXcE38zNU"
+      },
+      {
+       "name": "Loverboy",
+       "artists": "A-Wall",
+       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
+       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
       },
       {
        "name": "Orchestral Intro (feat. Sinfonia ViVA)",
@@ -128,16 +128,16 @@
        "url": "https://open.spotify.com/track/4OxZTOHpZlz3Y2XZ1qm1aN"
       },
       {
-       "name": "What I've Done",
-       "artists": "Linkin Park",
-       "image": "https://i.scdn.co/image/ab67616d00004851f208c8aa667a6d4f6feb8bbc",
-       "url": "https://open.spotify.com/track/4kfm1uI9QGaoN9qm6CkAMn"
-      },
-      {
        "name": "THUNDERSTORM",
        "artists": "Masayoshi Takanaka",
        "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
        "url": "https://open.spotify.com/track/6b3nsAiy6uf6nypefi4qC4"
+      },
+      {
+       "name": "Nuit Blanche",
+       "artists": "MUNYA",
+       "image": "https://i.scdn.co/image/ab67616d0000485193df84e11b4d116bc29a106d",
+       "url": "https://open.spotify.com/track/00MorcYwzL3mlzXcKq1jld"
       }
      ],
      "artists": [
@@ -162,6 +162,11 @@
        "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
       },
       {
+       "name": "Vito Bambino",
+       "image": "https://i.scdn.co/image/ab6761610000f1786bcd3e7baafb19a816d835c8",
+       "url": "https://open.spotify.com/artist/5XGkLMcwitYFdwroktQs7o"
+      },
+      {
        "name": "Lao Che",
        "image": "https://i.scdn.co/image/ab6772690000bac38ec906fc4fbb47f28e5f5f4a",
        "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
@@ -180,11 +185,6 @@
        "name": "A-Wall",
        "image": "https://i.scdn.co/image/ab6761610000f17830a52d617ded3c909c631834",
        "url": "https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV"
-      },
-      {
-       "name": "Vito Bambino",
-       "image": "https://i.scdn.co/image/ab6761610000f1786bcd3e7baafb19a816d835c8",
-       "url": "https://open.spotify.com/artist/5XGkLMcwitYFdwroktQs7o"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-22T18:15:47+00:00"
+   "updated_at": "2026-12-22T18:31:15+00:00"
   }
  ]
 }
