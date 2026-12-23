@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Breaking Up Is Hard to Do",
+     "artists": "Neil Sedaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851222931b7e84ea3e8f5e308d9",
+     "url": "https://open.spotify.com/track/2x6pbpjVGjiWCcH89IK8AX",
+     "played_at": "2026-12-23T08:28:00.320Z"
+    },
+    {
+     "name": "Year of the Cat - 2001 Remaster",
+     "artists": "Al Stewart",
+     "image": "https://i.scdn.co/image/ab67616d000048514d1556d406a19cf829e6e0b8",
+     "url": "https://open.spotify.com/track/5jYYumalS1qELrcChOCZrK",
+     "played_at": "2026-12-23T08:25:40.635Z"
+    },
+    {
+     "name": "Arthur's Theme (Best That You Can Do)",
+     "artists": "Christopher Cross",
+     "image": "https://i.scdn.co/image/ab67616d00004851b00a6721828724ce38a1e7a3",
+     "url": "https://open.spotify.com/track/5fnOrhQ4KgT5irGCjIccGH",
+     "played_at": "2026-12-23T08:18:58.794Z"
+    },
+    {
      "name": "Alone Again (Naturally)",
      "artists": "Gilbert O'Sullivan",
      "image": "https://i.scdn.co/image/ab67616d00004851acc5e23ac0089a5649961ca0",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
      "url": "https://open.spotify.com/track/4a2f67pH0pY1P7EQRFjwOh",
      "played_at": "2026-12-22T17:58:34.912Z"
-    },
-    {
-     "name": "Knockerville - Electro",
-     "artists": "maks.tachasiuk",
-     "image": "https://i.scdn.co/image/ab67616d000048513c050d49d600f2a866435c38",
-     "url": "https://open.spotify.com/track/4oxjBJTgUivryfgwERuGZ1",
-     "played_at": "2026-12-22T17:54:14.334Z"
-    },
-    {
-     "name": "UFO",
-     "artists": "Przebiśniegi",
-     "image": "https://i.scdn.co/image/ab67616d00004851185a7e921cb1cc535c5ac8c6",
-     "url": "https://open.spotify.com/track/6K32THsAK37xqoHPHvFtCa",
-     "played_at": "2026-12-22T17:49:53.418Z"
-    },
-    {
-     "name": "Adagio",
-     "artists": "Σtella",
-     "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
-     "url": "https://open.spotify.com/track/3Ex4tGyBZsmbxzlyZyzdsX",
-     "played_at": "2026-12-22T17:47:28.912Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-23T08:15:46+00:00"
+   "updated_at": "2026-12-23T08:31:05+00:00"
   }
  ]
 }
