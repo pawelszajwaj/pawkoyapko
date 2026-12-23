@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Dance with Me",
+     "artists": "Orleans",
+     "image": "https://i.scdn.co/image/ab67616d000048517e6acc29c6632ded821d2acf",
+     "url": "https://open.spotify.com/track/2GORop0i2cyx8C0A3JzL44",
+     "played_at": "2026-12-23T08:42:11.300Z"
+    },
+    {
+     "name": "The Air That I Breathe - 2008 Remaster",
+     "artists": "The Hollies",
+     "image": "https://i.scdn.co/image/ab67616d00004851a1a6624920aef54c91d83100",
+     "url": "https://open.spotify.com/track/3P3fymPrC9KgV2Kf5oMnx0",
+     "played_at": "2026-12-23T08:39:10.135Z"
+    },
+    {
+     "name": "How Long",
+     "artists": "Ace",
+     "image": "https://i.scdn.co/image/ab67616d000048519fef97cc8a71410656b60358",
+     "url": "https://open.spotify.com/track/6Wgst4P9SOnc6WGLtfTb1z",
+     "played_at": "2026-12-23T08:34:52.610Z"
+    },
+    {
+     "name": "Steal Away",
+     "artists": "Robbie Dupree",
+     "image": "https://i.scdn.co/image/ab67616d00004851195275633700b15019a762ce",
+     "url": "https://open.spotify.com/track/3MshXF4YQRoFw82plcsUge",
+     "played_at": "2026-12-23T08:31:27.824Z"
+    },
+    {
      "name": "Breaking Up Is Hard to Do",
      "artists": "Neil Sedaka",
      "image": "https://i.scdn.co/image/ab67616d00004851222931b7e84ea3e8f5e308d9",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485105ab46dbaf585da6622cca5e",
      "url": "https://open.spotify.com/track/3BB9X2iano4KjZY1u9Kc12",
      "played_at": "2026-12-23T08:06:55.628Z"
-    },
-    {
-     "name": "Małgośka (feat. Daria Zawiałow & Dawid Podsiadło)",
-     "artists": "Męskie Granie Orkiestra, Vito Bambino, Daria Zawiałow, Dawid Podsiadło",
-     "image": "https://i.scdn.co/image/ab67616d0000485139b094e72543c4c6f7ea84f4",
-     "url": "https://open.spotify.com/track/3sy5Wu8pYYG3Mxcyn9EBcC",
-     "played_at": "2026-12-22T18:21:48.630Z"
-    },
-    {
-     "name": "SUPRO",
-     "artists": "Daria Zawiałow, Taco Hemingway",
-     "image": "https://i.scdn.co/image/ab67616d00004851098835b4767d1e782d7eca2c",
-     "url": "https://open.spotify.com/track/0DDsdWwUGvwMsIl62fFyXQ",
-     "played_at": "2026-12-22T18:08:14.712Z"
-    },
-    {
-     "name": "Wariat",
-     "artists": "Piotr Zioła",
-     "image": "https://i.scdn.co/image/ab67616d00004851e56df6ea194165868b3fba9d",
-     "url": "https://open.spotify.com/track/4SmZZfCmKbVWPxq0sQx5I2",
-     "played_at": "2026-12-22T18:03:06.852Z"
-    },
-    {
-     "name": "Etna",
-     "artists": "Vito Bambino",
-     "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
-     "url": "https://open.spotify.com/track/4a2f67pH0pY1P7EQRFjwOh",
-     "played_at": "2026-12-22T17:58:34.912Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-23T08:31:05+00:00"
+   "updated_at": "2026-12-23T08:45:48+00:00"
   }
  ]
 }
