@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Alone Again (Naturally)",
+     "artists": "Gilbert O'Sullivan",
+     "image": "https://i.scdn.co/image/ab67616d00004851acc5e23ac0089a5649961ca0",
+     "url": "https://open.spotify.com/track/54pvEYFocTlvIAQOfXSjqV",
+     "played_at": "2026-12-23T08:15:03.774Z"
+    },
+    {
+     "name": "I Just Want To Be Your Everything",
+     "artists": "Andy Gibb",
+     "image": "https://i.scdn.co/image/ab67616d000048519007e7e22a518d1a8647c70b",
+     "url": "https://open.spotify.com/track/5EdlwzcgIAYs2HGvOnczPN",
+     "played_at": "2026-12-23T08:11:21.948Z"
+    },
+    {
+     "name": "Laughter In The Rain",
+     "artists": "Neil Sedaka",
+     "image": "https://i.scdn.co/image/ab67616d0000485105ab46dbaf585da6622cca5e",
+     "url": "https://open.spotify.com/track/3BB9X2iano4KjZY1u9Kc12",
+     "played_at": "2026-12-23T08:06:55.628Z"
+    },
+    {
      "name": "Małgośka (feat. Daria Zawiałow & Dawid Podsiadło)",
      "artists": "Męskie Granie Orkiestra, Vito Bambino, Daria Zawiałow, Dawid Podsiadło",
      "image": "https://i.scdn.co/image/ab67616d0000485139b094e72543c4c6f7ea84f4",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485113d3f3903f4b7d119c398b17",
      "url": "https://open.spotify.com/track/3Ex4tGyBZsmbxzlyZyzdsX",
      "played_at": "2026-12-22T17:47:28.912Z"
-    },
-    {
-     "name": "Rosa",
-     "artists": "Kathia, Lor",
-     "image": "https://i.scdn.co/image/ab67616d00004851bfecfef90daad90e5d982054",
-     "url": "https://open.spotify.com/track/1D1M1kuMJOyptaS9A7JzYt",
-     "played_at": "2026-12-22T17:44:32.410Z"
-    },
-    {
-     "name": "fanfiction",
-     "artists": "Lor",
-     "image": "https://i.scdn.co/image/ab67616d000048514be6c05698a135257256c741",
-     "url": "https://open.spotify.com/track/4mQjy4P2mq8IDyTenE6u4l",
-     "played_at": "2026-12-22T17:41:38.620Z"
-    },
-    {
-     "name": "Cyber PRL",
-     "artists": "Vito Bambino",
-     "image": "https://i.scdn.co/image/ab67616d000048516b7272db19590c384e09a392",
-     "url": "https://open.spotify.com/track/2Is0jRpxNR4meGXcE38zNU",
-     "played_at": "2026-12-22T17:38:34.319Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-23T00:30:59+00:00"
+   "updated_at": "2026-12-23T08:15:46+00:00"
   }
  ]
 }
