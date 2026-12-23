@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "When You're In Love With A Beautiful Woman",
+     "artists": "Dr. Hook",
+     "image": "https://i.scdn.co/image/ab67616d0000485162ee3a243ec7e3606d521a80",
+     "url": "https://open.spotify.com/track/1UiKUFbCfgbVjwY8W657Pv",
+     "played_at": "2026-12-23T09:28:37.412Z"
+    },
+    {
+     "name": "Dream Weaver",
+     "artists": "Gary Wright",
+     "image": "https://i.scdn.co/image/ab67616d000048510c51c850e900c074c093fce6",
+     "url": "https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP",
+     "played_at": "2026-12-23T09:25:38.136Z"
+    },
+    {
+     "name": "Shadow Dancing",
+     "artists": "Andy Gibb",
+     "image": "https://i.scdn.co/image/ab67616d000048514397d8ed9cc4d6b2ad191d2f",
+     "url": "https://open.spotify.com/track/4cPPgWxiyokgQdWVbl5NgE",
+     "played_at": "2026-12-23T09:21:21.394Z"
+    },
+    {
+     "name": "Fool (If You Think It's Over) - 2025 Remaster",
+     "artists": "Chris Rea",
+     "image": "https://i.scdn.co/image/ab67616d00004851dcb88b001f3e05035c7090a0",
+     "url": "https://open.spotify.com/track/54aZjlxK52YS5PBGf6u7Qh",
+     "played_at": "2026-12-23T09:16:49.373Z"
+    },
+    {
      "name": "Can't Smile Without You",
      "artists": "Barry Manilow",
      "image": "https://i.scdn.co/image/ab67616d00004851419d720d1c3b36cfc6eba201",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048518b2238ebc2b233ba73b8c4ca",
      "url": "https://open.spotify.com/track/3cfnGXJ9bmiWvFqEO6ff8B",
      "played_at": "2026-12-23T08:54:39.155Z"
-    },
-    {
-     "name": "If You Leave Me Now",
-     "artists": "Chicago",
-     "image": "https://i.scdn.co/image/ab67616d000048511de27f12958ceb8b1f65461a",
-     "url": "https://open.spotify.com/track/0KMGxYKeUzK9wc5DZCt3HT",
-     "played_at": "2026-12-23T08:50:00.734Z"
-    },
-    {
-     "name": "Bad and Beautiful",
-     "artists": "Neil Sedaka",
-     "image": "https://i.scdn.co/image/ab67616d00004851c0ecbb43922c674e76f990ef",
-     "url": "https://open.spotify.com/track/03JWTf35QC4I7j46PFKAK5",
-     "played_at": "2026-12-23T08:46:04.810Z"
-    },
-    {
-     "name": "Dance with Me",
-     "artists": "Orleans",
-     "image": "https://i.scdn.co/image/ab67616d000048517e6acc29c6632ded821d2acf",
-     "url": "https://open.spotify.com/track/2GORop0i2cyx8C0A3JzL44",
-     "played_at": "2026-12-23T08:42:11.300Z"
-    },
-    {
-     "name": "The Air That I Breathe - 2008 Remaster",
-     "artists": "The Hollies",
-     "image": "https://i.scdn.co/image/ab67616d00004851a1a6624920aef54c91d83100",
-     "url": "https://open.spotify.com/track/3P3fymPrC9KgV2Kf5oMnx0",
-     "played_at": "2026-12-23T08:39:10.135Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-23T09:15:46+00:00"
+   "updated_at": "2026-12-23T09:31:07+00:00"
   }
  ]
 }
