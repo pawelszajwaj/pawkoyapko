@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Clair",
+     "artists": "Gilbert O'Sullivan",
+     "image": "https://i.scdn.co/image/ab67616d00004851acc5e23ac0089a5649961ca0",
+     "url": "https://open.spotify.com/track/6yzN1aLjcsP5coOUZPOrJb",
+     "played_at": "2026-12-23T08:57:41.796Z"
+    },
+    {
+     "name": "After the Love Has Gone",
+     "artists": "Earth, Wind & Fire",
+     "image": "https://i.scdn.co/image/ab67616d000048518b2238ebc2b233ba73b8c4ca",
+     "url": "https://open.spotify.com/track/3cfnGXJ9bmiWvFqEO6ff8B",
+     "played_at": "2026-12-23T08:54:39.155Z"
+    },
+    {
+     "name": "If You Leave Me Now",
+     "artists": "Chicago",
+     "image": "https://i.scdn.co/image/ab67616d000048511de27f12958ceb8b1f65461a",
+     "url": "https://open.spotify.com/track/0KMGxYKeUzK9wc5DZCt3HT",
+     "played_at": "2026-12-23T08:50:00.734Z"
+    },
+    {
+     "name": "Bad and Beautiful",
+     "artists": "Neil Sedaka",
+     "image": "https://i.scdn.co/image/ab67616d00004851c0ecbb43922c674e76f990ef",
+     "url": "https://open.spotify.com/track/03JWTf35QC4I7j46PFKAK5",
+     "played_at": "2026-12-23T08:46:04.810Z"
+    },
+    {
      "name": "Dance with Me",
      "artists": "Orleans",
      "image": "https://i.scdn.co/image/ab67616d000048517e6acc29c6632ded821d2acf",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048514d1556d406a19cf829e6e0b8",
      "url": "https://open.spotify.com/track/5jYYumalS1qELrcChOCZrK",
      "played_at": "2026-12-23T08:25:40.635Z"
-    },
-    {
-     "name": "Arthur's Theme (Best That You Can Do)",
-     "artists": "Christopher Cross",
-     "image": "https://i.scdn.co/image/ab67616d00004851b00a6721828724ce38a1e7a3",
-     "url": "https://open.spotify.com/track/5fnOrhQ4KgT5irGCjIccGH",
-     "played_at": "2026-12-23T08:18:58.794Z"
-    },
-    {
-     "name": "Alone Again (Naturally)",
-     "artists": "Gilbert O'Sullivan",
-     "image": "https://i.scdn.co/image/ab67616d00004851acc5e23ac0089a5649961ca0",
-     "url": "https://open.spotify.com/track/54pvEYFocTlvIAQOfXSjqV",
-     "played_at": "2026-12-23T08:15:03.774Z"
-    },
-    {
-     "name": "I Just Want To Be Your Everything",
-     "artists": "Andy Gibb",
-     "image": "https://i.scdn.co/image/ab67616d000048519007e7e22a518d1a8647c70b",
-     "url": "https://open.spotify.com/track/5EdlwzcgIAYs2HGvOnczPN",
-     "played_at": "2026-12-23T08:11:21.948Z"
-    },
-    {
-     "name": "Laughter In The Rain",
-     "artists": "Neil Sedaka",
-     "image": "https://i.scdn.co/image/ab67616d0000485105ab46dbaf585da6622cca5e",
-     "url": "https://open.spotify.com/track/3BB9X2iano4KjZY1u9Kc12",
-     "played_at": "2026-12-23T08:06:55.628Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-23T08:45:48+00:00"
+   "updated_at": "2026-12-23T09:01:17+00:00"
   }
  ]
 }
