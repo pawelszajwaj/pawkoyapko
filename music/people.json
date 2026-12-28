@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Jet Stream Heart",
+     "artists": "Temples",
+     "image": "https://i.scdn.co/image/ab67616d00004851d227aac8a805c0afcfaa807f",
+     "url": "https://open.spotify.com/track/327USdNnxJzONn0UrVBgZt",
+     "played_at": "2026-12-28T21:28:45.096Z"
+    },
+    {
+     "name": "Be My Lover",
+     "artists": "Midnight Generation",
+     "image": "https://i.scdn.co/image/ab67616d000048517a2bdbb24aa4ec683141005a",
+     "url": "https://open.spotify.com/track/7efLTzRtu4icrvzloHZZEL",
+     "played_at": "2026-12-28T21:25:05.830Z"
+    },
+    {
+     "name": "Bluish",
+     "artists": "Father Of Peace",
+     "image": "https://i.scdn.co/image/ab67616d00004851daa48b5d310c37f4268fb3cb",
+     "url": "https://open.spotify.com/track/2hGcxTBOm5i8N4ey68uVIY",
+     "played_at": "2026-12-28T21:19:47.393Z"
+    },
+    {
      "name": "If You Want It",
      "artists": "Niteflyte",
      "image": "https://i.scdn.co/image/ab67616d000048515dc21edad42644ab81612d9a",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048514275ec095a72b84743934fce",
      "url": "https://open.spotify.com/track/0VMGij4wSGBM5pSTcqjxeD",
      "played_at": "2026-12-23T10:50:13.896Z"
-    },
-    {
-     "name": "Ain’t Nothing Gonna Keep Me From You",
-     "artists": "Teri DeSario",
-     "image": "https://i.scdn.co/image/ab67616d00004851750263f4f3d4d1ad01344cd4",
-     "url": "https://open.spotify.com/track/2NfkIVo84zxqeq1vKUrTI2",
-     "played_at": "2026-12-23T10:47:09.434Z"
-    },
-    {
-     "name": "Never Let Her Slip Away",
-     "artists": "Andrew Gold",
-     "image": "https://i.scdn.co/image/ab67616d00004851cf453e9c6f5dcfdca507cf5f",
-     "url": "https://open.spotify.com/track/4jV4ld7z4BrswF3uKqz8Ny",
-     "played_at": "2026-12-23T10:43:14.434Z"
-    },
-    {
-     "name": "Morning Train (Nine to Five) - Edit",
-     "artists": "Sheena Easton",
-     "image": "https://i.scdn.co/image/ab67616d000048516b8c2394ee8a85afecc2e04e",
-     "url": "https://open.spotify.com/track/1qvDt6W8oaTO9Q4pFNMFEm",
-     "played_at": "2026-12-23T10:39:45.635Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-23T11:15:47+00:00"
+   "updated_at": "2026-12-28T21:31:08+00:00"
   }
  ]
 }
