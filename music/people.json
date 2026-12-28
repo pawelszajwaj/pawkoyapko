@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Make It Better",
+     "artists": "Sūn Byrd",
+     "image": "https://i.scdn.co/image/ab67616d00004851e522c33b624380bfc5e5f784",
+     "url": "https://open.spotify.com/track/3zSUWnMkN2VJMz9N1Lvi0X",
+     "played_at": "2026-12-28T21:32:41.290Z"
+    },
+    {
      "name": "Jet Stream Heart",
      "artists": "Temples",
      "image": "https://i.scdn.co/image/ab67616d00004851d227aac8a805c0afcfaa807f",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851f8d70296bc3346da2133ee71",
      "url": "https://open.spotify.com/track/5hXJ02Jt8ARGXTbhdJhQmY",
      "played_at": "2026-12-23T10:53:25.034Z"
-    },
-    {
-     "name": "Sea of Love - 2006 Remaster",
-     "artists": "The Honeydrippers",
-     "image": "https://i.scdn.co/image/ab67616d000048514275ec095a72b84743934fce",
-     "url": "https://open.spotify.com/track/0VMGij4wSGBM5pSTcqjxeD",
-     "played_at": "2026-12-23T10:50:13.896Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-28T21:31:08+00:00"
+   "updated_at": "2026-12-28T21:45:52+00:00"
   }
  ]
 }
