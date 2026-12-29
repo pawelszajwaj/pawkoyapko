@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 250 · brakuje: 387**
+**Gotowe: 260 · brakuje: 377**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-748302.svg` | Człowiek-scyzoryk (Swiss Army Man) | 2016 | Dramat, Komedia, Przygodowy | obejrzane · ★7 |
-| `film-836440.svg` | Doktor Strange w multiwersum obłędu (Doctor Strange in the Multiverse of Madness) | 2022 | Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-8716.svg` | Pocałunek wampira (Vampire's Kiss) | 1988 | Horror, Komedia, Dramat | obejrzane · ★6 |
-| `film-841602.svg` | Wiking (The Northman) | 2022 | Akcja, Thriller | obejrzane · ★7 |
-| `film-848389.svg` | Nieznośny ciężar wielkiego talentu (The Unbearable Weight of Massive Talent) | 2022 | Komedia | obejrzane · ★8 |
-| `film-857170.svg` | Sonic 2: Szybki jak błyskawica (Sonic the Hedgehog 2 ) | 2022 | Komedia, Przygodowy | obejrzane · ★7 |
-| `film-853675.svg` | Wszystko wszędzie naraz (Everything Everywhere All at Once) | 2022 | Komedia, Sci-Fi, Dramat, Akcja | obejrzane · ★9 |
-| `film-764224.svg` | Sonic: Szybki jak błyskawica (Sonic the Hedgehog) | 2020 | Przygodowy, Komedia | obejrzane · ★5 |
-| `film-731997.svg` | Fantastyczne zwierzęta: Tajemnice Dumbledore'a (Fantastic Beasts: The Secrets of Dumbledore) | 2022 | Familijny, Fantasy, Przygodowy | obejrzane · ★3 |
-| `film-751753.svg` | Legion samobójców: The Suicide Squad (The Suicide Squad) | 2021 | Akcja, Sci-Fi | obejrzane · ★6 |
 | `film-875499.svg` | Belle (Belle: Ryū to Sobakasu no Hime) | 2021 | Sci-Fi, Anime | obejrzane · ★7 |
 | `film-247603.svg` | Nacho Libre | 2006 | Sportowy, Komedia | obejrzane · ★6 |
 | `film-504.svg` | Osiem milimetrów (8MM) | 1999 | Thriller | obejrzane · ★7 |
@@ -581,15 +571,19 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-731322.svg` — Rekiny wojny
+- `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
 - `film-736182.svg` — Manchester by the Sea
 - `film-739524.svg` — Pięć koszmarnych nocy
 - `film-748224.svg` — Okja
+- `film-748302.svg` — Człowiek-scyzoryk
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
 - `film-751.svg` — Rejs
 - `film-751495.svg` — Dungeons & Dragons: Złodziejski honor
+- `film-751753.svg` — Legion samobójców: The Suicide Squad
 - `film-754800.svg` — Barbie
 - `film-763722.svg` — Szybcy i wściekli 10
+- `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
 - `film-777.svg` — Cube
 - `film-778537.svg` — Minionki: Wejście Gru
@@ -613,18 +607,23 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-831520.svg` — John Wick 4
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
+- `film-836440.svg` — Doktor Strange w multiwersum obłędu
 - `film-836441.svg` — Thor: Miłość i grom
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
+- `film-841602.svg` — Wiking
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
+- `film-848389.svg` — Nieznośny ciężar wielkiego talentu
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-849941.svg` — Hamilton
 - `film-850581.svg` — Super Mario Bros. Film
+- `film-853675.svg` — Wszystko wszędzie naraz
 - `film-854369.svg` — Demon Slayer: Mugen Train
 - `film-856701.svg` — Bullet Train
 - `film-856764.svg` — Elvis
 - `film-856901.svg` — Duchy Inisherin
+- `film-857170.svg` — Sonic 2: Szybki jak błyskawica
 - `film-857724.svg` — Luca
 - `film-862.svg` — Zielona mila
 - `film-862100.svg` — Uśmiechnięci przyjaciele
@@ -635,6 +634,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-869679.svg` — Nie!
 - `film-870175.svg` — Kos
+- `film-8716.svg` — Pocałunek wampira
 - `film-873373.svg` — Zbrodnie przyszłości
 - `film-874687.svg` — Biedne istoty
 - `film-875647.svg` — Menu

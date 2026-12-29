@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Fantastyczne zwierzęta: Tajemnice Dumbledore'a: górskie ruiny w Bhutanie w świetle księżyca, na kamiennym tarasie pod świątynią stoi drewniana skrzynia z otwartym wiekiem, z której wydobywa się niebieskie światło, a obok w trawie stoi drobny jeleń z lśniącymi plamkami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1a3a"/><stop offset="1" stop-color="#3a4a6a"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c8f0ff" stop-opacity=".8"/><stop offset="1" stop-color="#3a8aff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="40" cy="40" r="10" fill="#f0f0e0"/>
+  <!-- góry i świątynia -->
+  <path d="M0 80 L40 50 L80 70 L130 36 L180 60 L200 52 V100 H0Z" fill="#1a2440"/>
+  <g transform="translate(120 46)" fill="#2a2a3a"><rect x="0" y="10" width="40" height="26"/><path d="M-6 10 L20 -2 L46 10Z"/><path d="M4 0 L20 -12 L36 0Z"/></g>
+  <g fill="#ffd890" opacity=".6"><rect x="128" y="62" width="4" height="5"/><rect x="148" y="62" width="4" height="5"/></g>
+  <!-- taras -->
+  <path d="M0 96 H200 V200 H0Z" fill="#4a4a54"/>
+  <g stroke="#3a3a44" stroke-width=".6"><path d="M0 104 H200 M0 112 H200 M40 96 V104 M90 104 V112 M140 96 V104"/></g>
+  <!-- skrzynia -->
+  <g transform="translate(22 -10)">
+  <circle cx="72" cy="84" r="24" fill="url(#l)"/>
+  <g transform="translate(60 88)"><rect x="0" y="0" width="26" height="16" fill="#5a3a1e"/><path d="M0 0 L4 -14 H30 L26 0Z" fill="#6a4a2a"/><rect x="0" y="6" width="26" height="1.6" fill="#c8a050"/><rect x="11" y="4" width="4" height="5" fill="#c8a050"/><rect x="2" y="0" width="22" height="2" fill="#c8f0ff"/></g>
+  </g>
+  <!-- jeleń -->
+  <g transform="translate(140 98)" fill="#a8b8d0">
+    <ellipse cx="0" cy="0" rx="8" ry="4"/>
+    <path d="M6 -2 L10 -10 L13 -9 L10 0Z"/>
+    <path d="M11 -10 L10 -16 M12 -10 L15 -15" stroke="#a8b8d0" stroke-width="1"/>
+    <path d="M-5 3 V10 M-2 3 V10 M3 3 V10 M6 3 V10" stroke="#a8b8d0" stroke-width="1.2"/>
+    <g fill="#fff"><circle cx="-3" cy="-1" r=".7"/><circle cx="1" cy="0" r=".7"/><circle cx="4" cy="-2" r=".7"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1018"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sonic 2: zaśnieżone szczyty Syberii w jasnym słońcu, w lodowej jaskini w zboczu świeci ogromny zielony szmaragd na kamiennym ołtarzu, po zboczu biegnie niebieska smuga prędkości, a obok niej pomarańczowa, kręcąca się jak śmigło -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8ae8"/><stop offset="1" stop-color="#e8f4ff"/></linearGradient>
+    <radialGradient id="e" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c8ffd0"/><stop offset=".5" stop-color="#3ae86a"/><stop offset="1" stop-color="#1a8a3a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 90 L40 40 L70 70 L110 24 L150 64 L180 40 L200 56 V100 H0Z" fill="#a8b8d0"/>
+  <path d="M30 52 L40 40 L50 50Z M98 38 L110 24 L122 38 L114 34 L110 40 L104 34Z M172 48 L180 40 L188 48Z" fill="#fff"/>
+  <!-- jaskinia ze szmaragdem -->
+  <path d="M86 92 Q86 64 110 62 Q134 64 134 92Z" fill="#2a3a5a"/>
+  <circle cx="110" cy="76" r="16" fill="url(#e)"/>
+  <path d="M104 72 L110 66 L116 72 L113 82 H107Z" fill="#5aff8a"/>
+  <rect x="100" y="84" width="20" height="8" fill="#6a6a7a"/>
+  <!-- śnieg -->
+  <path d="M0 92 Q100 86 200 94 V200 H0Z" fill="#f0f4fa"/>
+  <!-- smugi -->
+  <path d="M10 112 Q60 96 150 104" stroke="#2a5aff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M20 118 Q70 104 140 110" stroke="#ff9a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g fill="#ffd23a"><circle cx="160" cy="102" r="3" fill="none" stroke="#ffd23a" stroke-width="1.4"/><circle cx="172" cy="98" r="3" fill="none" stroke="#ffd23a" stroke-width="1.4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a2234"/>
+</svg>

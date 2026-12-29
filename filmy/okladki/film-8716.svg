@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pocałunek wampira: nowojorskie mieszkanie lat 80. nocą, przewrócona kanapa zastawiona w kącie jak legowisko, okno zasłonięte czarną folią z jednym rozdarciem, przez które wpada pasek księżyca, na podłodze leżą plastikowe sztuczne kły i rozbite lusterko -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1420"/><stop offset="1" stop-color="#2e2434"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno w folii -->
+  <rect x="96" y="30" width="60" height="56" fill="#0a080c"/>
+  <path d="M120 30 L126 50 L122 64 L128 86" stroke="#c8d0f0" stroke-width="3" fill="none"/>
+  <path d="M126 50 L60 110 L72 116 L124 64Z" fill="#c8d0f0" opacity=".1"/>
+  <g stroke="#2a2430" stroke-width=".8"><path d="M100 40 Q110 44 104 52 M140 60 Q148 66 144 74"/></g>
+  <!-- przewrócona kanapa -->
+  <g transform="translate(20 70)"><path d="M0 40 V0 H16 V40Z" fill="#5a2a3a"/><path d="M16 0 H50 V40 H16Z" fill="#4a1a2a"/><path d="M18 4 H48 V36 H18Z" fill="#3a1220"/></g>
+  <!-- podłoga -->
+  <path d="M0 108 H200 V200 H0Z" fill="#3a3028"/>
+  <!-- kły -->
+  <g transform="translate(98 112)"><path d="M-10 0 Q0 -4 10 0 V3 H-10Z" fill="#e8687a"/><path d="M-6 3 L-5 8 L-3 3Z M3 3 L5 8 L6 3Z" fill="#fff"/><path d="M-8 3 H8" stroke="#f0f0e8" stroke-width="1.2"/></g>
+  <!-- lusterko -->
+  <g transform="translate(150 112)"><ellipse rx="10" ry="4" fill="#8a9ab0"/><path d="M-6 -2 L2 1 L-2 3 M2 1 L8 -1" stroke="#1a1420" stroke-width=".6" fill="none"/><path d="M10 0 H18" stroke="#c8a050" stroke-width="2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0a0e"/>
+</svg>

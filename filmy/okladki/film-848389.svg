@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nieznośny ciężar wielkiego talentu: luksusowa willa na Majorce nad turkusową zatoką, przy basenie stoi nadmuchiwany flaming, na leżaku leży rozpięty scenariusz i stare kasety VHS, a obok w gablocie świeci gipsowe popiersie bez rysów twarzy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa8e8"/><stop offset="1" stop-color="#d8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zatoka i góry -->
+  <path d="M0 60 Q40 44 80 56 Q130 40 200 56 V72 H0Z" fill="#8a9a7a"/>
+  <path d="M0 70 H200 V80 H0Z" fill="#2ab8c8"/>
+  <!-- willa -->
+  <g transform="translate(120 40)"><rect x="0" y="10" width="70" height="30" fill="#f4ecdc"/><path d="M-4 10 L35 0 L74 10Z" fill="#c8603a"/><g fill="#3a5a7a"><rect x="8" y="18" width="10" height="12"/><rect x="26" y="18" width="10" height="12"/><rect x="48" y="18" width="10" height="12"/></g></g>
+  <!-- taras i basen -->
+  <path d="M0 80 H200 V200 H0Z" fill="#e8dcc0"/>
+  <path d="M20 88 H120 V108 H20Z" fill="#3ad0e8"/>
+  <path d="M30 96 Q60 92 90 98" stroke="#e8ffff" stroke-width="1" fill="none"/>
+  <!-- flaming -->
+  <g transform="translate(70 96)"><ellipse cx="0" cy="2" rx="10" ry="4" fill="#ff7ab0"/><path d="M6 0 Q10 -10 6 -16 Q4 -20 8 -20 L12 -18" stroke="#ff7ab0" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+  <!-- leżak z kasetami -->
+  <g transform="translate(136 100)"><path d="M0 6 L30 6 L40 -6" stroke="#5a3a2a" stroke-width="2" fill="none"/><path d="M0 6 L-4 14 M30 6 L34 14" stroke="#5a3a2a" stroke-width="1.4"/><rect x="4" y="1" width="16" height="5" fill="#f8f8f4"/><rect x="22" y="0" width="8" height="5" fill="#1a1a1a"/><rect x="23" y="-4" width="8" height="4" fill="#2a2a2a"/></g>
+  <!-- popiersie -->
+  <g transform="translate(40 84)"><rect x="-6" y="-2" width="12" height="4" fill="#d8d0c0"/><path d="M-5 -2 Q-6 -10 0 -12 Q6 -10 5 -2Z" fill="#f0ece4"/><ellipse cx="0" cy="-15" rx="3.4" ry="4" fill="#f0ece4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a2418"/>
+</svg>

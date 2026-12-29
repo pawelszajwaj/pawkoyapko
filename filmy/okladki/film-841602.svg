@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wiking: Islandia, czarna wulkaniczna plaża pod ołowianym niebem, w tle dymiący wulkan z rzeką lawy, na plaży stoi zakopany do połowy w piasku smukły drakkar z wygiętą dziobnicą, a na pierwszym planie wbity w piasek miecz i zawieszony na nim rogowy amulet -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2e34"/><stop offset="1" stop-color="#6a6e74"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wulkan -->
+  <path d="M100 80 L140 36 H156 L196 80Z" fill="#1a1a1e"/>
+  <path d="M146 36 L144 50 L150 62 L146 80" stroke="#ff5a1a" stroke-width="2.4" fill="none"/>
+  <path d="M148 36 Q140 20 152 12 Q164 6 160 -4" stroke="#4a4a50" stroke-width="10" fill="none" opacity=".6"/>
+  <!-- morze -->
+  <path d="M0 74 H100 V86 H0Z" fill="#3a4a54"/>
+  <!-- plaża -->
+  <path d="M0 84 Q100 76 200 82 V200 H0Z" fill="#141418"/>
+  <!-- drakkar -->
+  <g transform="translate(60 88) rotate(-6)">
+    <path d="M-40 0 Q0 10 30 0 L34 -6 H-44Z" fill="#4a3220"/>
+    <path d="M30 0 Q40 -6 38 -18 Q36 -24 30 -22 Q34 -16 32 -10" stroke="#4a3220" stroke-width="3" fill="none"/>
+    <path d="M-40 -2 Q-48 -8 -46 -14" stroke="#4a3220" stroke-width="3" fill="none"/>
+    <g fill="#8a6a3a"><circle cx="-30" cy="-4" r="2.4"/><circle cx="-18" cy="-4" r="2.4"/><circle cx="-6" cy="-4" r="2.4"/><circle cx="6" cy="-4" r="2.4"/><circle cx="18" cy="-4" r="2.4"/></g>
+  </g>
+  <!-- miecz z amuletem -->
+  <g transform="translate(150 80)"><path d="M0 0 V36" stroke="#a8acb4" stroke-width="2.4"/><path d="M-6 0 H6" stroke="#6a4a2a" stroke-width="2.4"/><path d="M0 0 V-8" stroke="#6a4a2a" stroke-width="2"/><circle cx="0" cy="-9" r="1.6" fill="#8a8a8a"/><path d="M0 0 Q-4 6 -2 12" stroke="#5a4a3a" stroke-width=".6" fill="none"/><path d="M-4 12 Q-2 18 2 16 Q0 14 -2 12Z" fill="#e8dcc0"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#08080a"/>
+</svg>

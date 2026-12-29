@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Doktor Strange w multiwersum obłędu: rozbita na kawałki ulica Nowego Jorku – każdy odłamek ukazuje inny świat w innym kolorze, od malowanego po kreskówkowy – w środku wiruje pomarańczowy krąg iskier, a na bruku leży stara księga oprawiona w ciemną skórę -->
+  <defs>
+    <radialGradient id="n" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#3a1a5a"/><stop offset="1" stop-color="#08040e"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- odłamki światów -->
+  <path d="M20 30 L70 24 L60 60 L24 56Z" fill="#3ab0a8"/><path d="M30 40 H50 V54 H30Z" fill="#1a6a6a"/>
+  <path d="M130 26 L180 34 L172 66 L134 58Z" fill="#ff8ab8"/><circle cx="156" cy="46" r="6" fill="#ffe03a"/>
+  <path d="M16 70 L50 66 L46 96 L20 98Z" fill="#e8c83a"/><path d="M24 90 L32 76 L40 90Z" fill="#8a3a1a"/>
+  <path d="M150 72 L184 70 L182 100 L148 98Z" fill="#5a3ad8"/><g fill="#fff"><circle cx="160" cy="80" r="1"/><circle cx="172" cy="86" r="1"/></g>
+  <g stroke="#08040e" stroke-width="1"><path d="M20 30 L70 24 L60 60 L24 56Z M130 26 L180 34 L172 66 L134 58Z M16 70 L50 66 L46 96 L20 98Z M150 72 L184 70 L182 100 L148 98Z" fill="none"/></g>
+  <!-- krąg iskier -->
+  <circle cx="100" cy="62" r="24" fill="none" stroke="#ff9a1a" stroke-width="3"/>
+  <circle cx="100" cy="62" r="18" fill="none" stroke="#ffd23a" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M100 38 L104 62 L100 86 L96 62Z M76 62 L100 58 L124 62 L100 66Z" fill="#ffb03a" opacity=".6"/>
+  <g fill="#ffd23a"><circle cx="126" cy="54" r="1.2"/><circle cx="74" cy="72" r="1.2"/><circle cx="112" cy="88" r="1"/><circle cx="86" cy="36" r="1"/></g>
+  <!-- bruk -->
+  <path d="M0 102 L200 100 V200 H0Z" fill="#2a2a34"/>
+  <g transform="translate(120 108) rotate(-8)"><rect x="0" y="0" width="22" height="14" fill="#3a2010"/><rect x="2" y="2" width="18" height="10" fill="none" stroke="#c8a050" stroke-width=".8"/><circle cx="11" cy="7" r="2.4" fill="none" stroke="#c8a050" stroke-width=".8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06040a"/>
+</svg>
