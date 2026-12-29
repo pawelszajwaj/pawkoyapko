@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Your Love",
+     "artists": "Theodor",
+     "image": "https://i.scdn.co/image/ab67616d000048516bddba079399283000d8a859",
+     "url": "https://open.spotify.com/track/6Q23S84TVozqfNdUMyLIkc",
+     "played_at": "2026-12-28T22:37:34.745Z"
+    },
+    {
      "name": "Don't Speak",
      "artists": "Loaded Honey, Lydia Kitto, J Lloyd",
      "image": "https://i.scdn.co/image/ab67616d000048518e515a0c788f14697d9c6faa",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851bf0a788cf8e4613722d49ebd",
      "url": "https://open.spotify.com/track/2fUF0S4TdsP4qp8on6k2Fr",
      "played_at": "2026-12-28T21:55:18.293Z"
-    },
-    {
-     "name": "Rapp Snitch Knishes - Sitar Edition",
-     "artists": "OMA, SitarNik",
-     "image": "https://i.scdn.co/image/ab67616d0000485124f0352908c0eb55e799ab35",
-     "url": "https://open.spotify.com/track/2Rgm3N7GlCBacSWW4HoDwu",
-     "played_at": "2026-12-28T21:51:58.274Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-28T22:31:18+00:00"
+   "updated_at": "2026-12-29T09:15:49+00:00"
   }
  ]
 }
