@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kler: wnętrze wiejskiego kościoła w Polsce w półmroku, przez witraż wpada kolorowe światło, w kącie stoi drewniany konfesjonał z zasuniętą zasłonką, a na ławce na pierwszym planie leżą butelka wódki, różaniec i gruba koperta z wystającymi banknotami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a140e"/><stop offset="1" stop-color="#3a2a1e"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- witraż -->
+  <path d="M90 30 H120 V70 H90Z M90 30 Q105 16 120 30" fill="#2a2a3a"/>
+  <g><rect x="92" y="32" width="13" height="18" fill="#c83a3a" opacity=".85"/><rect x="106" y="32" width="12" height="18" fill="#3a6ac8" opacity=".85"/><rect x="92" y="51" width="13" height="18" fill="#e8c03a" opacity=".85"/><rect x="106" y="51" width="12" height="18" fill="#3aa86a" opacity=".85"/></g>
+  <path d="M105 30 V70 M90 50 H120" stroke="#1a1a1a" stroke-width="1.4"/>
+  <path d="M90 70 L70 110 H140 L120 70Z" fill="#e8c890" opacity=".12"/>
+  <!-- konfesjonał -->
+  <g transform="translate(156 60)"><path d="M-18 40 V0 L0 -12 L18 0 V40Z" fill="#5a3a20"/><rect x="-12" y="4" width="10" height="30" fill="#8a1a2a"/><rect x="2" y="4" width="10" height="30" fill="#3a2010"/><g stroke="#3a2010" stroke-width=".6"><path d="M4 8 H10 M4 12 H10 M4 16 H10"/></g></g>
+  <!-- posadzka -->
+  <path d="M0 98 H200 V200 H0Z" fill="#4a3a2a"/>
+  <!-- ławka -->
+  <rect x="40" y="102" width="120" height="6" fill="#6a4a2a"/>
+  <path d="M46 108 V122 M154 108 V122" stroke="#5a3a20" stroke-width="3"/>
+  <!-- wódka -->
+  <g transform="translate(70 92)"><rect x="-4" y="-2" width="8" height="12" rx="1" fill="#e8f0f0" opacity=".85"/><rect x="-1.4" y="-8" width="2.8" height="6" fill="#e8f0f0" opacity=".85"/><rect x="-1.6" y="-9" width="3.2" height="2" fill="#c81a1a"/><rect x="-4" y="2" width="8" height="4" fill="#c81a1a"/></g>
+  <!-- różaniec -->
+  <g fill="#c8a870"><circle cx="90" cy="102" r=".9"/><circle cx="93" cy="100" r=".9"/><circle cx="96" cy="99" r=".9"/><circle cx="99" cy="99" r=".9"/><circle cx="102" cy="100" r=".9"/><circle cx="104" cy="102" r=".9"/></g>
+  <path d="M97 102 V106 M95 104 H99" stroke="#c8a870" stroke-width=".8"/>
+  <!-- koperta -->
+  <g transform="translate(126 100) rotate(-6)"><rect x="-10" y="-5" width="20" height="9" fill="#e8dcc0"/><g fill="#8ab878"><rect x="-6" y="-8" width="10" height="4"/><rect x="-4" y="-9" width="10" height="4" opacity=".8"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0806"/>
+</svg>

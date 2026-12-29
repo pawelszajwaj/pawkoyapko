@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 530 · brakuje: 107**
+**Gotowe: 540 · brakuje: 97**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-743496.svg` | Kingsman: Złoty krąg (Kingsman: The Golden Circle) | 2017 | Akcja, Komedia kryminalna | obejrzane · ★8 |
-| `film-671051.svg` | Gwiezdne wojny: Przebudzenie Mocy (Star Wars: Episode VII - The Force Awakens) | 2015 | Sci-Fi, Przygodowy | obejrzane · ★7 |
-| `film-714538.svg` | The Disaster Artist | 2017 | Biograficzny, Dramat, Komedia | obejrzane · ★7 |
-| `film-707970.svg` | Thor: Ragnarok | 2017 | Przygodowy, Fantasy | obejrzane · ★8 |
-| `film-717250.svg` | Jumanji: Przygoda w dżungli (Jumanji: Welcome to the Jungle) | 2017 | Przygodowy, Fantasy | obejrzane · ★7 |
-| `film-375547.svg` | Mamma Mia! | 2008 | Komedia rom., Musical | obejrzane · ★8 |
-| `film-810402.svg` | Kler | 2018 | Obyczajowy | obejrzane · ★7 |
-| `film-804561.svg` | Pewnego razu... w Hollywood (Once Upon a Time... in Hollywood) | 2019 | Komedia, Dramat | obejrzane · ★8 |
-| `film-619201.svg` | Bohemian Rhapsody | 2018 | Dramat, Biograficzny, Muzyczny | obejrzane · ★8 |
-| `film-809630.svg` | Green Book | 2018 | Dramat, Komedia | obejrzane · ★9 |
 | `film-469867.svg` | Hobbit: Pustkowie Smauga (The Hobbit: The Desolation of Smaug) | 2013 | Fantasy, Przygodowy | obejrzane · ★7 |
 | `film-343217.svg` | Hobbit: Niezwykła podróż (The Hobbit: An Unexpected Journey) | 2012 | Fantasy, Przygodowy | obejrzane · ★8 |
 | `film-1211.svg` | Lista Schindlera (Schindler's List) | 1993 | Dramat, Wojenny | obejrzane · ★8 |
@@ -339,6 +329,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-35914.svg` — 28 dni później
 - `film-36447.svg` — Ostatni samuraj
 - `film-37511.svg` — Tożsamość
+- `film-375547.svg` — Mamma Mia!
 - `film-375629.svg` — Interstellar
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
@@ -424,6 +415,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-612189.svg` — Chappie
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
+- `film-619201.svg` — Bohemian Rhapsody
 - `film-62.svg` — Gra
 - `film-6223.svg` — Hot Shots!
 - `film-623761.svg` — Iluzja
@@ -455,6 +447,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
 - `film-671.svg` — Leon zawodowiec
 - `film-671050.svg` — Gwiezdne wojny: Skywalker. Odrodzenie
+- `film-671051.svg` — Gwiezdne wojny: Przebudzenie Mocy
 - `film-6721.svg` — Kevin sam w domu
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
@@ -477,11 +470,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-704635.svg` — Vaiana: Skarb oceanu
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
+- `film-707970.svg` — Thor: Ragnarok
 - `film-711.svg` — Toy Story
 - `film-711933.svg` — Auta 3
 - `film-712896.svg` — Nowy początek
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
+- `film-714538.svg` — The Disaster Artist
+- `film-717250.svg` — Jumanji: Przygoda w dżungli
 - `film-717736.svg` — Dureń
 - `film-718819.svg` — La La Land
 - `film-719690.svg` — Hardcore Henry
@@ -503,6 +499,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-740144.svg` — Iniemamocni 2
 - `film-741135.svg` — John Wick 2
 - `film-743233.svg` — Spider-Man Uniwersum
+- `film-743496.svg` — Kingsman: Złoty krąg
 - `film-748224.svg` — Okja
 - `film-748302.svg` — Człowiek-scyzoryk
 - `film-748690.svg` — Oślizgły dusiciel
@@ -545,11 +542,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-798143.svg` — Parasite
 - `film-801191.svg` — SNAFU
 - `film-803179.svg` — Lighthouse
+- `film-804561.svg` — Pewnego razu... w Hollywood
 - `film-805204.svg` — Czas krwawego księżyca
 - `film-805637.svg` — Roma
 - `film-806077.svg` — Strażnicy Galaktyki: Volume 3
 - `film-808437.svg` — Przemytnik
 - `film-808863.svg` — Boże Ciało
+- `film-809630.svg` — Green Book
+- `film-810402.svg` — Kler
 - `film-8106.svg` — Nienawiść
 - `film-811327.svg` — Nimona
 - `film-816099.svg` — Kłamstewko

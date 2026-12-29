@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Thor: Ragnarok: planeta-wysypisko pod niebem pełnym kolorowych, wirujących tuneli czasoprzestrzennych, ze stert złomu wyrasta kolorowa arena gladiatorów, a na piasku na pierwszym planie leżą odłamki rozbitego, kamiennego młota -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a5a"/><stop offset="1" stop-color="#e86a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- tunele -->
+  <g fill="none" stroke-width="2"><g transform="translate(70 44)"><circle r="12" stroke="#ffd23a"/><circle r="8" stroke="#3ae8ff"/><circle r="4" stroke="#ff3ab0"/></g><g transform="translate(150 36)"><circle r="16" stroke="#3ae8ff"/><circle r="10" stroke="#ff3ab0"/><circle r="5" stroke="#ffd23a"/></g></g>
+  <!-- arena -->
+  <g transform="translate(116 72)"><path d="M-30 24 V0 Q0 -10 30 0 V24Z" fill="#8a7a9a"/><g fill="#e83a5a"><rect x="-28" y="2" width="6" height="20"/><rect x="-12" y="-2" width="6" height="24"/><rect x="6" y="-2" width="6" height="24"/><rect x="22" y="2" width="6" height="20"/></g><g fill="#ffd23a"><path d="M-20 -6 L-18 -14 L-16 -6Z"/><path d="M16 -6 L18 -14 L20 -6Z"/></g></g>
+  <!-- złom -->
+  <path d="M0 96 L20 80 L40 86 L56 78 L70 92 H0Z" fill="#5a4a5a"/>
+  <path d="M150 96 L166 82 L184 88 L200 80 V96Z" fill="#5a4a5a"/>
+  <!-- piasek -->
+  <path d="M0 94 H200 V200 H0Z" fill="#c8885a"/>
+  <!-- odłamki młota -->
+  <g transform="translate(100 108)"><path d="M-14 -6 L-2 -8 L0 2 L-12 4Z" fill="#8a8e96"/><path d="M2 -6 L14 -4 L12 6 L0 4Z" fill="#7a7e86"/><path d="M-4 -12 L4 -10 L2 -6 L-4 -8Z" fill="#9a9ea6"/><g stroke="#3a3a40" stroke-width=".6"><path d="M-10 -4 L-4 0 M6 -2 L10 2"/></g><path d="M16 4 L30 8" stroke="#5a3a1a" stroke-width="2.4"/><circle cx="30" cy="8" r="1.4" fill="#c8a050"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0e0a"/>
+</svg>

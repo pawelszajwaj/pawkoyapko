@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kingsman: Złoty krąg: ukryta baza w ruinach świątyni w kambodżańskiej dżungli, między omszałymi kamieniami świeci neonami retro bar z lat 50. z okrągłym złotym szyldem bez napisu, a na kamiennym stoliku na pierwszym planie leży hamburger na talerzu obok szklanki koktajlu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a3a2a"/><stop offset="1" stop-color="#4a6a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dżungla -->
+  <g fill="#1a4a2a"><ellipse cx="30" cy="40" rx="30" ry="16"/><ellipse cx="180" cy="44" rx="30" ry="18"/></g>
+  <!-- ruiny -->
+  <g fill="#7a7a6a"><path d="M50 96 V50 L60 40 L70 50 V96Z"/><path d="M150 96 V46 L160 36 L170 46 V96Z"/></g>
+  <g fill="#5a8a4a" opacity=".7"><ellipse cx="60" cy="52" rx="10" ry="3"/><ellipse cx="160" cy="48" rx="10" ry="3"/></g>
+  <!-- bar -->
+  <g transform="translate(110 0)">
+    <rect x="-34" y="58" width="68" height="38" fill="#e8e0d0"/>
+    <rect x="-34" y="58" width="68" height="6" fill="#e83a5a"/>
+    <g fill="#5ac8e8"><rect x="-28" y="68" width="14" height="14"/><rect x="14" y="68" width="14" height="14"/></g>
+    <rect x="-8" y="70" width="16" height="26" fill="#3a2a2a"/>
+    <circle cx="0" cy="46" r="12" fill="none" stroke="#ffd23a" stroke-width="3"/>
+    <circle cx="0" cy="46" r="18" fill="#ffd23a" opacity=".2"/>
+    <path d="M0 58 V52" stroke="#8a8a8a" stroke-width="1.4"/>
+  </g>
+  <!-- stolik -->
+  <path d="M0 96 H200 V200 H0Z" fill="#5a5a4a"/>
+  <rect x="64" y="100" width="80" height="8" fill="#8a8a7a"/>
+  <!-- burger -->
+  <g transform="translate(96 98)"><ellipse cy="2" rx="14" ry="3" fill="#f8f8f0"/><path d="M-8 0 Q-8 -8 0 -8 Q8 -8 8 0Z" fill="#c8883a"/><rect x="-8" y="-2" width="16" height="2" fill="#5aa83a"/><rect x="-8" y="0" width="16" height="2" fill="#5a3a1a"/></g>
+  <!-- koktajl -->
+  <g transform="translate(124 96)"><path d="M-5 -8 L5 -8 L0 -1Z" fill="#ffd23a" opacity=".85"/><path d="M0 -1 V4 M-3 4 H3" stroke="#c8ccd4" stroke-width="1"/><circle cx="3" cy="-8" r="1.4" fill="#c81a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a100a"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jumanji: Przygoda w dżungli: dzika dolina pośród dżungli, nad koronami drzew wznosi się skała w kształcie przyczajonego jaguara z oczami świecącymi zielenią, a na liściach na pierwszym planie leży stara, zakurzona konsola do gier z kartridżem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8a6a"/><stop offset="1" stop-color="#c8e8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- skała jaguar -->
+  <g transform="translate(116 52)" fill="#5a5a4a">
+    <path d="M-30 30 Q-30 6 -10 2 L0 -8 L6 -2 L14 -10 L18 0 Q34 6 34 30Z"/>
+    <path d="M-2 -4 L2 -14 L6 -4Z"/><path d="M10 -6 L14 -16 L18 -6Z"/>
+    <g fill="#3aff6a"><ellipse cx="4" cy="4" rx="2.4" ry="1.4"/><ellipse cx="14" cy="4" rx="2.4" ry="1.4"/></g>
+    <circle cx="9" cy="4" r="12" fill="#3aff6a" opacity=".15"/>
+  </g>
+  <!-- dżungla -->
+  <g fill="#1a6a3a"><ellipse cx="30" cy="80" rx="40" ry="16"/><ellipse cx="100" cy="88" rx="40" ry="12"/><ellipse cx="180" cy="82" rx="30" ry="14"/></g>
+  <g fill="#2a8a4a"><ellipse cx="60" cy="90" rx="26" ry="8"/><ellipse cx="150" cy="92" rx="26" ry="8"/></g>
+  <!-- liście -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a5a2a"/>
+  <g fill="#3a7a3a"><path d="M20 110 Q40 96 60 110 Q40 116 20 110Z"/><path d="M140 112 Q160 98 180 112 Q160 118 140 112Z"/></g>
+  <!-- konsola -->
+  <g transform="translate(104 108)"><rect x="-18" y="-6" width="36" height="12" rx="2" fill="#3a3a3a"/><rect x="-8" y="-14" width="16" height="10" fill="#1a1a1a"/><rect x="-6" y="-12" width="12" height="4" fill="#ffd23a"/><g fill="#c81a1a"><rect x="-14" y="-2" width="4" height="2"/></g><rect x="8" y="-2" width="6" height="3" fill="#5a5a5a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a140a"/>
+</svg>

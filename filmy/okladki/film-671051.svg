@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gwiezdne wojny: Przebudzenie Mocy: pustynna planeta pełna wraków po dawnej bitwie, wśród wydm leży ogromny, przechylony trójkątny wrak gwiezdnego krążownika, nad nim przelatuje mały statek, a na piasku na pierwszym planie leży stary, porysowany hełm pilota i kij zbieracza złomu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d89a5a"/><stop offset="1" stop-color="#f8e0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wrak -->
+  <g transform="translate(116 64)"><path d="M-50 20 L40 -14 L44 20Z" fill="#8a8580"/><path d="M-50 20 L40 -14 L36 -20 L-46 16Z" fill="#a8a49e"/><g stroke="#6a6560" stroke-width=".6"><path d="M-30 12 L30 -10 M-10 18 L36 -4 M0 -2 V18 M20 -8 V20"/></g><rect x="22" y="-22" width="10" height="8" fill="#8a8580"/></g>
+  <!-- statek -->
+  <g transform="translate(70 40)" fill="#5a5a5a"><ellipse rx="5" ry="3"/><path d="M-4 0 H-10 M4 0 H10" stroke="#5a5a5a" stroke-width="1.6"/></g>
+  <!-- wydmy -->
+  <path d="M0 80 Q50 70 100 82 T200 78 V200 H0Z" fill="#e0b880"/>
+  <path d="M0 94 Q60 86 120 96 T200 92 V200 H0Z" fill="#e8c890"/>
+  <!-- hełm -->
+  <g transform="translate(96 108)"><path d="M-10 4 Q-11 -10 0 -10 Q11 -10 10 4Z" fill="#e8e8e0"/><path d="M-10 0 H10 V4 H-10Z" fill="#e85a1a"/><path d="M-6 -2 H6" stroke="#3a3a3a" stroke-width="2"/><path d="M-4 -8 L2 -4" stroke="#8a8a8a" stroke-width=".6"/></g>
+  <!-- kij -->
+  <path d="M120 116 L160 94" stroke="#6a5a4a" stroke-width="2"/><g fill="#5a4a3a"><rect x="126" y="110" width="4" height="3" transform="rotate(-28 128 111)"/><rect x="150" y="97" width="4" height="3" transform="rotate(-28 152 98)"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a140a"/>
+</svg>

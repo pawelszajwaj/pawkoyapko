@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pewnego razu... w Hollywood: wzgórza Hollywood o zachodzie słońca w 1969 roku, przy willi z basenem w kształcie nerki rosną palmy, na podjeździe stoi kremowy kabriolet z odsuniętym dachem, a na krawędzi basenu leży kowbojski kapelusz i różowy dmuchany materac -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a8a"/><stop offset=".55" stop-color="#ff8a6a"/><stop offset="1" stop-color="#ffd890"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wzgórza -->
+  <path d="M0 70 Q40 56 80 64 T160 60 T200 66 V86 H0Z" fill="#5a4a5a"/>
+  <!-- palmy -->
+  <g fill="#1a1a2a"><path d="M60 92 L62 44 L64 92Z"/><path d="M62 44 Q52 38 46 42 Q54 40 62 44 Q70 36 78 40 Q70 40 62 44Z"/><path d="M170 92 L172 40 L174 92Z"/><path d="M172 40 Q162 34 156 38 Q164 36 172 40 Q180 32 188 36 Q180 36 172 40Z"/></g>
+  <!-- willa -->
+  <g transform="translate(120 64)"><rect x="-26" y="0" width="52" height="24" fill="#f0e8d8"/><path d="M-30 0 H30 V-4 H-30Z" fill="#8a6a4a"/><g fill="#ffd890"><rect x="-20" y="6" width="10" height="8"/><rect x="10" y="6" width="10" height="8"/></g><rect x="-4" y="10" width="8" height="14" fill="#5a4a3a"/></g>
+  <!-- basen i trawnik -->
+  <path d="M0 88 H200 V200 H0Z" fill="#6a9a5a"/>
+  <path d="M60 100 Q60 92 80 92 H130 Q150 92 150 102 Q150 112 128 112 H96 Q60 112 60 100Z" fill="#3ac8e8"/>
+  <path d="M60 100 Q60 92 80 92 H130 Q150 92 150 102 Q150 112 128 112 H96 Q60 112 60 100Z" fill="none" stroke="#f8f8f8" stroke-width="2"/>
+  <!-- materac -->
+  <g transform="translate(98 102)"><rect x="-12" y="-3" width="24" height="6" rx="3" fill="#ff7ab0"/><path d="M-8 -3 V3 M-2 -3 V3 M4 -3 V3" stroke="#e85a90" stroke-width=".6"/></g>
+  <!-- kabriolet -->
+  <g transform="translate(166 94)"><path d="M-16 6 V0 L-10 -2 H14 L18 2 V6Z" fill="#f0e4c8"/><path d="M-4 -2 L-2 -6" stroke="#8ac8e8" stroke-width="1"/><circle cx="-10" cy="7" r="2.6" fill="#1a1a1a"/><circle cx="12" cy="7" r="2.6" fill="#1a1a1a"/></g>
+  <!-- kapelusz -->
+  <g transform="translate(136 114)"><ellipse cx="0" cy="2" rx="10" ry="2.4" fill="#8a5a2a"/><path d="M-5 2 Q-6 -5 0 -6 Q6 -5 5 2Z" fill="#8a5a2a"/><path d="M-10 2 Q-13 -1 -11 -3 M10 2 Q13 -1 11 -3" stroke="#8a5a2a" stroke-width="1.2" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14100c"/>
+</svg>
