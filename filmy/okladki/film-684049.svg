@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bóg nie umarł: amfiteatralna sala wykładowa uniwersytetu w porannym słońcu, przez wysokie okna wpadają smugi złotego światła na drewniane rzędy pustych ławek, na katedrze leży czarna książka z czerwoną wstążką, a na tablicy za nią widać tylko starte smugi kredy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a3a"/><stop offset="1" stop-color="#8a6a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okna -->
+  <g fill="#fff0c0"><rect x="150" y="30" width="16" height="40" rx="8"/><rect x="176" y="30" width="16" height="40" rx="8"/></g>
+  <g fill="#fff0c0" opacity=".12"><path d="M150 50 L60 100 H110 L166 50Z"/><path d="M176 50 L110 100 H160 L192 50Z"/></g>
+  <!-- tablica -->
+  <rect x="56" y="34" width="80" height="36" fill="#2a3a30" stroke="#6a4a2a" stroke-width="2"/>
+  <g stroke="#e8f0e8" stroke-width="4" opacity=".15" stroke-linecap="round"><path d="M64 46 Q90 40 120 50 M70 58 Q100 54 126 62"/></g>
+  <!-- katedra -->
+  <rect x="80" y="74" width="40" height="22" fill="#6a4a2a"/>
+  <rect x="76" y="72" width="48" height="4" fill="#8a6a3a"/>
+  <g transform="translate(100 70)"><rect x="-8" y="-3" width="16" height="4" fill="#1a1a1a"/><path d="M4 1 V8" stroke="#c81a1a" stroke-width="1.4"/></g>
+  <!-- ławki -->
+  <path d="M0 96 H200 V200 H0Z" fill="#5a3a20"/>
+  <g fill="#7a5430"><rect x="0" y="100" width="200" height="4"/><rect x="0" y="110" width="200" height="4"/><rect x="0" y="120" width="200" height="4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14100a"/>
+</svg>

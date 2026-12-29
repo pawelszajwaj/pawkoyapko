@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 510 · brakuje: 127**
+**Gotowe: 520 · brakuje: 117**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-33404.svg` | Shrek 2 | 2004 | Familijny, Animacja, Komedia | obejrzane · ★10 |
-| `film-433359.svg` | Epoka lodowcowa 3: Era dinozaurów (Ice Age: Dawn of the Dinosaurs) | 2009 | Komedia, Przygodowy, Animacja | obejrzane · ★7 |
-| `film-33027.svg` | Terminator 3: Bunt maszyn (Terminator 3: Rise of the Machines) | 2003 | Sci-Fi, Akcja | obejrzane · ★5 |
-| `film-7738.svg` | Raport mniejszości (Minority Report) | 2002 | Thriller, Sci-Fi | obejrzane · ★8 |
-| `film-726200.svg` | Las samobójców (The Forest) | 2016 | Horror | obejrzane · ★6 |
-| `film-700711.svg` | Annabelle | 2014 | Horror | obejrzane · ★5 |
-| `film-684049.svg` | Bóg nie umarł (God's Not Dead) | 2014 | Dramat | obejrzane · ★2 |
-| `film-704635.svg` | Vaiana: Skarb oceanu (Moana) | 2016 | Animacja, Familijny, Przygodowy | obejrzane · ★8 |
-| `film-539509.svg` | Sala samobójców | 2011 | Thriller, Romans | obejrzane · ★4 |
-| `film-759367.svg` | Moonlight | 2016 | Dramat | obejrzane · ★7 |
 | `film-660758.svg` | Gdzie jest Dory (Finding Dory) | 2016 | Animacja, Familijny, Komedia, Przygodowy | obejrzane · ★7 |
 | `film-637019.svg` | Miasto 44 | 2014 | Wojenny, Dramat | obejrzane · ★2 |
 | `film-682011.svg` | Kamienie na szaniec | 2014 | Dramat, Wojenny | obejrzane · ★3 |
@@ -336,11 +326,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32698.svg` — Jackie Chan: Pierwsze uderzenie
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
+- `film-33027.svg` — Terminator 3: Bunt maszyn
 - `film-331014.svg` — Jak wytresować smoka
 - `film-33184.svg` — Nieodwracalne
 - `film-33200.svg` — Kill Bill
 - `film-33288.svg` — Spirited Away: W krainie Bogów
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
+- `film-33404.svg` — Shrek 2
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
@@ -371,6 +363,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-425641.svg` — Supersamiec
 - `film-426598.svg` — Liga Sprawiedliwości
 - `film-4292.svg` — Bohater ostatniej akcji
+- `film-433359.svg` — Epoka lodowcowa 3: Era dinozaurów
 - `film-436704.svg` — Odlot
 - `film-441997.svg` — Rock'N'Rolla
 - `film-451244.svg` — Skyfall
@@ -410,6 +403,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5355.svg` — Edward Nożycoręki
 - `film-536242.svg` — Król rozrywki
 - `film-539270.svg` — Jak zostać królem
+- `film-539509.svg` — Sala samobójców
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
 - `film-545895.svg` — Uncharted
@@ -469,6 +463,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
 - `film-682170.svg` — W głowie się nie mieści
+- `film-684049.svg` — Bóg nie umarł
 - `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
@@ -478,8 +473,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-698847.svg` — Whiplash
 - `film-700243.svg` — Sing
+- `film-700711.svg` — Annabelle
 - `film-702998.svg` — Wilk wojny
 - `film-703836.svg` — Zwierzogród
+- `film-704635.svg` — Vaiana: Skarb oceanu
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-711.svg` — Toy Story
@@ -491,6 +488,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-719690.svg` — Hardcore Henry
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
+- `film-726200.svg` — Las samobójców
 - `film-729800.svg` — Minecraft: Film
 - `film-73.svg` — Jackie Brown
 - `film-730659.svg` — Fantastyczne zwierzęta: Zbrodnie Grindelwalda
@@ -518,6 +516,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-754800.svg` — Barbie
 - `film-757778.svg` — Nie czas umierać
 - `film-759.svg` — Gwiezdne wojny: Część IV - Nowa nadzieja
+- `film-759367.svg` — Moonlight
 - `film-760082.svg` — Twoje imię
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-764039.svg` — Zimna wojna
@@ -528,6 +527,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-767406.svg` — Trzy billboardy za Ebbing, Missouri
 - `film-772.svg` — Las Vegas Parano
 - `film-772700.svg` — Najlepszy
+- `film-7738.svg` — Raport mniejszości
 - `film-774267.svg` — The Eleven O'Clock
 - `film-775970.svg` — Kształt wody
 - `film-776316.svg` — Król Lew

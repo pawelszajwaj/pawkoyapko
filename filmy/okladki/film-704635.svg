@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Vaiana: Skarb oceanu: bezkresny Pacyfik w złotym świetle, przy wyspie z zieloną górą płynie dwukadłubowe kanu z czerwono-brązowym żaglem, fala morska unosi się jak żywa w łuk nad wodą, a na plaży na pierwszym planie leży mały zielony kamień ze spiralą świecącą od środka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0e8"/><stop offset=".6" stop-color="#a8e0f0"/><stop offset="1" stop-color="#ffe8b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wyspa -->
+  <path d="M130 74 Q150 34 170 40 Q186 50 200 74Z" fill="#2a8a4a"/>
+  <!-- ocean -->
+  <path d="M0 72 H200 V100 H0Z" fill="#1a8ac8"/>
+  <!-- żywa fala -->
+  <path d="M60 86 Q66 50 92 46 Q110 48 108 62 Q100 54 92 58 Q80 66 78 86Z" fill="#3ac8e8" opacity=".85"/>
+  <path d="M92 46 Q104 48 108 62" stroke="#e8f8ff" stroke-width="1.4" fill="none"/>
+  <!-- kanu -->
+  <g transform="translate(126 82)"><path d="M-16 4 Q0 8 16 4 L18 2 H-18Z" fill="#6a4a2a"/><path d="M-16 0 Q0 4 16 0" stroke="#6a4a2a" stroke-width="1.4" fill="none"/><path d="M0 2 V-24" stroke="#5a3a1a" stroke-width="1.4"/><path d="M0 -24 Q12 -18 10 -2 H0Z" fill="#a8503a"/><g stroke="#e8c890" stroke-width=".6"><path d="M2 -18 L8 -10 M2 -10 L8 -4"/></g></g>
+  <!-- plaża -->
+  <path d="M0 96 Q100 92 200 98 V200 H0Z" fill="#f8e8c0"/>
+  <!-- kamień -->
+  <g transform="translate(96 108)"><ellipse rx="7" ry="5" fill="#2ac86a"/><path d="M0 0 Q2 -1 1 -2 Q-2 -2 -2 1 Q-1 4 3 3 Q5 1 4 -2" stroke="#c8ffe0" stroke-width=".8" fill="none"/><circle r="14" fill="#5affa8" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14140a"/>
+</svg>

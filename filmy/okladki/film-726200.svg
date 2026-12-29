@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Las samobójców: gęsty, mroczny las u podnóża góry Fudżi w szarym zmierzchu, między powykręcanymi drzewami ciągnie się w głąb cienka żółta taśma, na omszałej ziemi stoi porzucony żółty namiot, a na pierwszym planie leży latarka z gasnącym światłem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a3a"/><stop offset="1" stop-color="#4a5a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- mgła -->
+  <rect x="0" y="50" width="200" height="30" fill="#c8d0c8" opacity=".15"/>
+  <!-- drzewa -->
+  <g fill="#1a2220"><path d="M56 100 Q60 70 54 30 H62 Q66 70 64 100Z"/><path d="M90 100 Q86 70 94 28 H100 Q96 70 98 100Z"/><path d="M136 100 Q140 60 132 28 H140 Q146 60 144 100Z"/><path d="M170 100 Q166 70 174 28 H182 Q176 70 178 100Z"/><path d="M20 100 Q24 70 18 28 H26 Q30 70 28 100Z"/></g>
+  <g stroke="#1a2220" stroke-width="1.4" fill="none"><path d="M60 60 Q74 54 84 60 M140 50 Q154 46 164 54 M96 46 Q110 40 120 48"/></g>
+  <!-- taśma -->
+  <path d="M60 70 L94 76 L136 72 L174 78" stroke="#ffd21a" stroke-width="1" fill="none"/>
+  <!-- ziemia z mchem -->
+  <path d="M0 96 Q100 92 200 98 V200 H0Z" fill="#2a3a2a"/>
+  <g fill="#3a5a3a"><ellipse cx="40" cy="104" rx="14" ry="3"/><ellipse cx="160" cy="106" rx="16" ry="3"/></g>
+  <!-- namiot -->
+  <g transform="translate(118 96)"><path d="M-14 6 L0 -10 L14 6Z" fill="#e8b81a"/><path d="M0 -10 L-3 6 H3Z" fill="#8a6a0a"/></g>
+  <!-- latarka -->
+  <g transform="translate(84 112) rotate(-10)"><rect x="-10" y="-2.4" width="16" height="4.8" rx="1" fill="#2a2a2a"/><path d="M6 -3 H10 V3 H6Z" fill="#5a5a5a"/><path d="M10 -2 L30 -8 V8 L10 2Z" fill="#fff8d0" opacity=".15"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#080c0a"/>
+</svg>

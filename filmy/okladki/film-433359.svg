@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Epoka lodowcowa 3: Era dinozaurów: wylot lodowej jaskini otwiera się nagle na ukryty pod lodem, parujący tropikalny świat, ogromne paprocie i palmy rosną pod dymiącym wulkanem, a na krawędzi lodu na pierwszym planie leżą trzy wielkie, nakrapiane jaja -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a050"/><stop offset="1" stop-color="#f8e0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wulkan -->
+  <path d="M90 80 L120 40 H130 L160 80Z" fill="#6a4a3a"/>
+  <path d="M120 40 Q124 26 118 18 Q128 24 132 14 Q134 28 130 40Z" fill="#a8a098" opacity=".7"/>
+  <!-- dżungla -->
+  <path d="M40 90 Q60 70 80 82 Q100 66 120 80 Q140 68 170 82 V96 H40Z" fill="#3a8a3a"/>
+  <g fill="#2a6a2a"><path d="M70 88 Q60 70 50 72 Q62 74 70 88 Q72 68 84 64 Q74 72 70 88Z"/><path d="M150 88 Q140 70 130 72 Q142 74 150 88 Q152 68 164 64 Q154 72 150 88Z"/></g>
+  <!-- lodowa rama jaskini -->
+  <path d="M0 0 H200 V200 H0Z M50 100 Q40 60 64 36 Q100 14 140 30 Q170 50 160 100Z" fill="#c8e8f8" fill-rule="evenodd"/>
+  <g fill="#e8f8ff"><path d="M60 40 L64 54 L68 40Z"/><path d="M100 22 L103 36 L106 22Z"/><path d="M136 30 L139 44 L142 30Z"/></g>
+  <path d="M0 28 H200 V0 H0Z" fill="#a8d8f0"/>
+  <g stroke="#e8f8ff" stroke-width="1" opacity=".7"><path d="M20 40 L30 70 M180 40 L170 80"/></g>
+  <!-- krawędź lodu -->
+  <path d="M0 96 H200 V200 H0Z" fill="#e0f0fa"/>
+  <!-- jaja -->
+  <g transform="translate(104 96)"><g fill="#f8f0e0"><ellipse cx="-12" cy="0" rx="6" ry="8"/><ellipse cx="0" cy="-2" rx="6" ry="8"/><ellipse cx="12" cy="0" rx="6" ry="8"/></g><g fill="#a8885a"><circle cx="-13" cy="-2" r="1"/><circle cx="-10" cy="2" r=".8"/><circle cx="1" cy="-5" r="1"/><circle cx="-2" cy="1" r=".8"/><circle cx="13" cy="-2" r="1"/><circle cx="10" cy="3" r=".8"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e141a"/>
+</svg>

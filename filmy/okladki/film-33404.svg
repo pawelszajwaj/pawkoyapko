@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Shrek 2: bajkowe królestwo Zasiedmiogórogrodu w słońcu, na wzgórzu lśni różowo-złoty pałac z iglicami, do bramy prowadzi droga obsadzona palmami, a na fontannie na pierwszym planie stoi flakonik eliksiru w kształcie serca obok szklanego pantofelka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab8f0"/><stop offset="1" stop-color="#f8e0f0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wzgórze z pałacem -->
+  <path d="M40 90 Q110 50 190 88Z" fill="#8ac85a"/>
+  <g transform="translate(116 36)">
+    <rect x="-24" y="14" width="48" height="24" fill="#f8d8e8"/>
+    <g fill="#f8d8e8"><rect x="-30" y="4" width="10" height="34"/><rect x="20" y="4" width="10" height="34"/><rect x="-6" y="-4" width="12" height="20"/></g>
+    <g fill="#e8b830"><path d="M-31 4 L-25 -8 L-19 4Z"/><path d="M19 4 L25 -8 L31 4Z"/><path d="M-7 -4 L0 -18 L7 -4Z"/></g>
+    <path d="M-6 38 V28 Q0 22 6 28 V38Z" fill="#c8a0c0"/>
+  </g>
+  <!-- palmy -->
+  <g fill="#2a8a3a"><path d="M70 82 Q64 76 58 78 Q64 78 70 82 Q74 74 80 74 Q74 76 70 82Z"/><path d="M166 80 Q160 74 154 76 Q160 76 166 80 Q170 72 176 72 Q170 74 166 80Z"/></g>
+  <path d="M70 82 V92 M166 80 V90" stroke="#8a6a3a" stroke-width="1.4"/>
+  <!-- plac -->
+  <path d="M0 90 H200 V200 H0Z" fill="#e8d0b8"/>
+  <!-- fontanna -->
+  <ellipse cx="104" cy="104" rx="36" ry="8" fill="#c8b8a8"/>
+  <ellipse cx="104" cy="102" rx="32" ry="6" fill="#8ac8f0"/>
+  <!-- eliksir -->
+  <g transform="translate(96 96)"><path d="M0 4 Q-8 -2 -6 -6 Q-4 -9 0 -6 Q4 -9 6 -6 Q8 -2 0 4Z" fill="#ff5ab0" opacity=".9"/><rect x="-1.4" y="-10" width="2.8" height="4" fill="#c8a8e8"/><circle cy="-2" r="10" fill="#ff8ad0" opacity=".2"/></g>
+  <!-- pantofelek -->
+  <g transform="translate(118 98)"><path d="M-8 2 Q-8 -3 -4 -3 L4 -1 L6 -5 L8 -5 L7 2Z" fill="#e8f8ff" opacity=".85" stroke="#a8d8f0" stroke-width=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1418"/>
+</svg>
