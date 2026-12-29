@@ -24,17 +24,20 @@ jobs:
       - name: Pobierz dane z Filmwebu
         run: python3 tools/filmweb_fetch.py
 
+      - name: Spis okładek (gotowe i brakujące)
+        run: python3 tools/okladki_spis.py
+
       - name: Commit, jeśli coś się zmieniło
         id: commit
         run: |
-          git add -A filmy/filmweb/
+          git add -A filmy/filmweb/ filmy/okladki/spis.json filmy/okladki/BRAKUJACE.md
           if git diff --cached --quiet; then
             echo "Bez zmian, nic nie commituję."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Filmweb: aktualizacja filmy/filmweb/dane.json"
+          git commit -m "Filmweb: aktualizacja danych i spisu okładek"
           git pull --rebase   # gdyby w międzyczasie ktoś wypchnął coś na main
           git push
           echo "pushed=1" >> "$GITHUB_OUTPUT"

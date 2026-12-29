@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>podgląd okładek – filmy – pawkoyapko</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/img/jablko-64.png">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/filmy/filmy.css">
+<style>
+  /* podgląd dla okładkarza: okładki w prawdziwych pudełkach, z tytułem i obsadą jak na regale */
+  body{background:#141415}
+  .pg{padding:1.5rem clamp(.75rem,3vw,2rem) 3rem;color:#f1ecea;font:14px system-ui,sans-serif}
+  .pg h1{font:900 1.3rem var(--krzyk);text-transform:uppercase;color:var(--czerwien);margin:0 0 .3rem}
+  .pg p{margin:.2rem 0 1rem;color:#b9b2b0}
+  .pg code{color:#fff;background:#2a2a2d;padding:.05em .3em;border-radius:2px}
+  .siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--w,170px),1fr));gap:1.6rem 1.2rem}
+  .poz{display:flex;flex-direction:column;gap:.4rem}
+  .poz .pudelko{cursor:default}
+  .poz .podpis{font-size:.72rem;color:#b9b2b0;line-height:1.3}
+  .poz .podpis b{color:#fff}
+  .poz.brak .podpis b{color:var(--czerwien)}
+  .rozm{display:flex;gap:.4rem;margin-bottom:1rem}
+</style>
+</head>
+<body>
+<main class="pg">
+  <h1>Podgląd okładek</h1>
+  <p id="opis">Wczytywanie…</p>
+  <div class="rozm"><button class="btn" data-w="120px">małe (telefon)</button><button class="btn" data-w="170px">średnie</button><button class="btn" data-w="300px">duże</button></div>
+  <div class="siatka" id="siatka"></div>
+</main>
+<script>
+// /filmy/okladki/podglad.html            — wszystkie gotowe okładki (ze spis.json)
+// /filmy/okladki/podglad.html?id=film-825,film-4185 — wybrane pliki, także te jeszcze niewpisane do spisu
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rozmiarTytulu = t => {
+  const slowo = Math.max(...t.split(/\s+/).map(w => w.length));
+  return Math.max(10.5, Math.min(19, 150 / slowo, 19 * Math.sqrt(12 / t.length))).toFixed(1);
+};
+(async () => {
+  const [d, spis] = await Promise.all([
+    fetch('/filmy/filmweb/dane.json', {cache: 'no-cache'}).then(r => r.json()),
+    fetch('/filmy/okladki/spis.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({gotowe: []})),
+  ]);
+  const oceny = Object.fromEntries(d.obejrzane.map(o => [`${o.typ}-${o.id}`, o.ocena]));
+  const wybrane = (new URLSearchParams(location.search).get('id') || '').split(',').map(s => s.trim()).filter(Boolean);
+  const ids = wybrane.length ? wybrane : spis.gotowe;
+  document.getElementById('opis').innerHTML = wybrane.length
+    ? `Wybrane: ${ids.length}. <a href="?">pokaż wszystkie gotowe</a>`
+    : `Gotowe okładki: ${ids.length}. Wybrane pliki: <code>?id=film-825,serial-10066117</code>`;
+  const t0 = Date.now();
+  document.getElementById('siatka').innerHTML = ids.map(id => {
+    const fw = id.split('-').pop(), t = d.tytuly[fw] || {tytul: id};
+    const serial = id.startsWith('serial-');
+    return `<div class="poz" data-id="${esc(id)}">
+      <span class="pudelko${serial ? ' box' : ''}"><span class="okladka">
+        <span class="obsada">${(t.obsada || []).slice(0, 2).map(esc).join('<br>')}</span>
+        <img class="art" src="/filmy/okladki/${esc(id)}.svg?t=${t0}" alt="" onerror="this.closest('.poz').classList.add('brak');this.remove()">
+        <span class="dol"><span class="tytul" style="font-size:${rozmiarTytulu(t.tytul)}cqi">${esc(t.tytul)}</span>
+          ${t.oryginalny ? `<span class="pl" style="color:#ffd23f">${esc(t.oryginalny)}</span>` : ''}</span>
+        ${oceny[id] ? `<span class="ocena-tag${oceny[id] >= 9 ? ' hit' : ''}">★ ${oceny[id]}</span>` : ''}
+      </span></span>
+      <span class="podpis"><b>${esc(id)}.svg</b><br>${esc(t.rok || '')} · ${esc((t.gatunki || []).join(', '))}</span>
+    </div>`;
+  }).join('');
+})();
+document.querySelector('.rozm').addEventListener('click', e => {
+  const w = e.target.closest('[data-w]')?.dataset.w; if (w) document.querySelector('.siatka').style.setProperty('--w', w);
+});
+</script>
+</body>
+</html>

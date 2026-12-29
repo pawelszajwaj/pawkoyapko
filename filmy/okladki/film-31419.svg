@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Helikopter w ogniu: miasto w pyle o zachodzie, helikopter nad dachami, dym -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1410"/><stop offset=".45" stop-color="#7a3a16"/><stop offset=".8" stop-color="#d9822b"/><stop offset="1" stop-color="#f0b45a"/></linearGradient>
+    <radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0c0"/><stop offset=".5" stop-color="#ffb347" stop-opacity=".8"/><stop offset="1" stop-color="#ff8a1e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2416" stop-opacity="0"/><stop offset="1" stop-color="#3a2416" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="126" cy="104" r="46" fill="url(#s)"/>
+  <!-- dym z płonącego miasta -->
+  <path d="M58 128 C50 104 66 96 60 78 C72 86 70 70 84 64 C82 80 96 84 88 104 C96 98 100 110 94 128Z" fill="#2a1a12" opacity=".55"/>
+  <!-- helikopter -->
+  <g fill="#120a06" transform="translate(98 58) rotate(-8)">
+    <ellipse cx="0" cy="0" rx="17" ry="7"/>
+    <path d="M12 -3 L44 -5 L47 -12 L51 -12 L49 0 L14 4Z"/>
+    <rect x="-1.5" y="-12" width="3" height="6"/>
+    <path d="M-42 -13 H40" stroke="#120a06" stroke-width="2"/>
+    <path d="M-10 7 L-14 12 H12 M6 7 L4 12" stroke="#120a06" stroke-width="1.6" fill="none"/>
+  </g>
+  <path d="M60 46 L44 44 M150 40 L166 38" stroke="#120a06" stroke-width="1" opacity=".5"/>
+  <!-- dachy, wieża meczetu, anteny -->
+  <path d="M0 132 H22 V118 H40 V126 H52 V112 H58 V104 L62 98 L66 104 V112 H76 V122 H96 V114 H118 V124 H134 V110 H152 V120 H170 V114 H200 V200 H0Z" fill="#2a170d"/>
+  <path d="M0 150 H30 V140 H56 V146 H84 V136 H110 V146 H140 V138 H166 V148 H200 V200 H0Z" fill="#140b06"/>
+  <path d="M144 110 V96 M141 98 H147 M28 118 V106" stroke="#2a170d" stroke-width="1.5"/>
+  <rect y="96" width="200" height="60" fill="url(#d)"/>
+  <!-- ogień w oknach -->
+  <rect x="100" y="140" width="4" height="4" fill="#ff8a1e"/><rect x="38" y="144" width="3" height="3" fill="#ffb347"/><rect x="150" y="142" width="3" height="4" fill="#ff8a1e"/>
+</svg>

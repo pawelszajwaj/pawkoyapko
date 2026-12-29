@@ -28,6 +28,8 @@ let uklad = {cols: 4, rows: 2, cap: 8};
 
 const ZAPLECZE = document.body.dataset.tryb === 'zaplecze';
 let zaplecze = null;      // dane.json z Filmwebu
+let okladki = new Set();  // gotowe okładki z filmy/okladki/spis.json
+let okladkiWersja = '';
 let dzial = 'chce';       // chce | obejrzane | seriale
 const DZIALY = {chce: 'DO OBEJRZENIA', obejrzane: 'OBEJRZANE', seriale: 'SERIALE'};
 // kolor okładki z pierwszego gatunku (dopóki nie ma okładek robionych ręcznie)
@@ -236,7 +238,8 @@ const MOTYWY = {
     <path d="M0 140 H200 V200 H0Z" fill="#12041c"/>
     ${[-120,-80,-40,0,40,80,120].map(d => `<path d="M100 140 L${100 + d*2.2} 200" stroke="${k}" stroke-width=".8" opacity=".7"/>`).join('')}`,
 };
-const obrazek = f => `<svg class="art" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(MOTYWY[f.motyw] || MOTYWY.inny)('g' + (nrSvg++), f.kolor || '#ff3e8a')}</svg>`;
+// okładka narysowana przez okładkarza (filmy/okladki/<typ>-<id>.svg) albo motyw rysowany tutaj
+const obrazek = f => f.okladka ? `<img class="art" src="/filmy/okladki/${esc(f.id)}.svg?v=${okladkiWersja}" alt="" loading="lazy" decoding="async">` : `<svg class="art" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(MOTYWY[f.motyw] || MOTYWY.inny)('g' + (nrSvg++), f.kolor || '#ff3e8a')}</svg>`;
 const nowy = f => f.dodano && (Date.now() - new Date(f.dodano)) < 14 * 864e5;
 
 // ---------- pudełka ----------
@@ -337,7 +340,7 @@ function zbudujZaplecze(){
   const film = (x, chce) => {
     const t = d.tytuly[x.id] || {tytul: '#' + x.id};
     return {
-      id: `${x.typ}-${x.id}`, fw: x.id, typ: x.typ, zaplecze: true, box: x.typ === 'serial',
+      id: `${x.typ}-${x.id}`, fw: x.id, typ: x.typ, zaplecze: true, box: x.typ === 'serial', okladka: okladki.has(`${x.typ}-${x.id}`),
       tytul: t.tytul, pl: t.oryginalny, rok: t.rok,
       rezyser: (t.rezyser || []).join(', '), obsada: t.obsada || [], minuty: t.minuty,
       gatunek: (t.gatunki || []).join(' · '), kraje: t.kraje,
@@ -637,7 +640,13 @@ new ResizeObserver(() => {
 (async () => {
   try {
     if (ZAPLECZE){
-      zaplecze = await (await fetch('/filmy/filmweb/dane.json', {cache: 'no-cache'})).json();
+      const [dane, spis] = await Promise.all([
+        fetch('/filmy/filmweb/dane.json', {cache: 'no-cache'}).then(r => r.json()),
+        fetch('/filmy/okladki/spis.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({gotowe: []})),
+      ]);
+      zaplecze = dane;
+      okladki = new Set(spis.gotowe || []);
+      okladkiWersja = String(okladki.size);  // nowa okładka w spisie → przeglądarka pobierze pliki od nowa
       if (zaplecze.zaktualizowano) $('ile').textContent = `z Filmwebu · ${new Date(zaplecze.zaktualizowano).toLocaleDateString('pl-PL')}`;
     } else {
       const [d, fw] = await Promise.all([
