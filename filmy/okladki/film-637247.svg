@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Avengers: Czas Ultrona: wyrwany z ziemi kawałek wschodnioeuropejskiego miasta z kościołem i kamienicami unosi się wysoko w niebo, spod skalnego spodu sypią się kamienie, wokół krąży rój metalowych dronów, a na kamieniu na pierwszym planie leży oderwana, srebrna płyta pancerza robota ze świecącym czerwonym punktem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a5a8a"/><stop offset="1" stop-color="#c8d8e8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".7"><ellipse cx="40" cy="70" rx="24" ry="5"/><ellipse cx="180" cy="80" rx="20" ry="4"/></g>
+  <!-- latające miasto -->
+  <g transform="translate(110 0)">
+    <path d="M-44 56 H44 L30 68 L10 82 L-6 78 L-24 70Z" fill="#5a4a3a"/>
+    <path d="M-44 56 H44 V52 H-44Z" fill="#4a6a3a"/>
+    <g fill="#c8b8a0"><rect x="-38" y="40" width="12" height="12"/><rect x="-24" y="44" width="10" height="8"/><rect x="18" y="42" width="12" height="10"/><rect x="32" y="46" width="8" height="6"/></g>
+    <g fill="#a83a2a"><path d="M-39 40 L-32 34 L-25 40Z"/><path d="M-25 44 L-19 38 L-13 44Z"/><path d="M17 42 L24 36 L31 42Z"/></g>
+    <rect x="-8" y="34" width="16" height="18" fill="#e8e0d0"/><rect x="-3" y="22" width="6" height="12" fill="#e8e0d0"/><path d="M-4 22 Q0 14 4 22Z" fill="#3a6a5a"/>
+  </g>
+  <g fill="#5a4a3a"><rect x="98" y="88" width="3" height="3"/><rect x="112" y="92" width="2" height="2"/><rect x="104" y="96" width="2" height="2"/></g>
+  <!-- drony -->
+  <g fill="#8a8e96"><path d="M60 40 L64 38 L66 40 L64 42Z"/><path d="M164 36 L168 34 L170 36 L168 38Z"/><path d="M70 74 L73 72 L75 74 L73 76Z"/><path d="M160 72 L163 70 L165 72 L163 74Z"/></g>
+  <!-- grunt -->
+  <path d="M0 96 Q100 90 200 98 V200 H0Z" fill="#5a5a50"/>
+  <!-- płyta pancerza -->
+  <g transform="translate(102 100) rotate(-12)"><path d="M-14 -6 L10 -8 L16 0 L10 6 L-12 6Z" fill="#c8ccd4"/><path d="M-10 -2 H10 M-6 -6 V6" stroke="#8a8e96" stroke-width=".6"/><circle cx="4" cy="0" r="2" fill="#ff2a1a"/><circle cx="4" cy="0" r="6" fill="#ff2a1a" opacity=".25"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e10"/>
+</svg>

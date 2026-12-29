@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Babadook: ciemna sypialnia dziecka w szaroniebieskim półmroku, przy uchylonych drzwiach szafy na wieszaku wisi długi czarny płaszcz z cylindrem rzucający wydłużony cień na ścianę, a na kołdrze na pierwszym planie leży otwarta czerwona książeczka, z której wystają czarne wycinanki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1e28"/><stop offset="1" stop-color="#3a4050"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- szafa -->
+  <rect x="120" y="32" width="48" height="66" fill="#2a2a30"/>
+  <path d="M144 32 V98" stroke="#1a1a20" stroke-width="1"/>
+  <path d="M144 32 L156 36 V94 L144 98Z" fill="#14141a"/>
+  <!-- płaszcz i cylinder na wieszaku -->
+  <g transform="translate(86 0)">
+    <path d="M0 96 V30" stroke="#1a1a1e" stroke-width="2"/>
+    <path d="M-6 30 H6" stroke="#1a1a1e" stroke-width="2"/>
+    <rect x="-7" y="18" width="14" height="10" fill="#0a0a0c"/><rect x="-11" y="27" width="22" height="2" fill="#0a0a0c"/>
+    <path d="M-4 32 L-14 82 H14 L4 32Z" fill="#0a0a0c"/>
+  </g>
+  <path d="M60 96 L64 30 L78 26 L70 96Z" fill="#0a0a0c" opacity=".35"/>
+  <!-- okno z poświatą -->
+  <rect x="24" y="40" width="20" height="28" fill="#5a6a8a" opacity=".6"/><path d="M34 40 V68 M24 54 H44" stroke="#1a1e28" stroke-width="1.4"/>
+  <!-- łóżko -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a2e3a"/>
+  <path d="M40 100 Q100 94 170 100 V124 H40Z" fill="#6a7088"/>
+  <!-- książeczka -->
+  <g transform="translate(104 106)">
+    <path d="M-16 4 L0 0 L16 4 V-6 L0 -10 L-16 -6Z" fill="#a81a1a"/>
+    <path d="M-14 2 L0 -2 L14 2 V-6 L0 -9 L-14 -6Z" fill="#f0ece4"/>
+    <path d="M0 -9 V0" stroke="#8a8a8a" stroke-width=".4"/>
+    <path d="M-10 -4 L-8 -14 L-6 -4Z" fill="#0a0a0c"/><path d="M4 -4 L6 -16 L8 -12 L10 -4Z" fill="#0a0a0c"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060608"/>
+</svg>

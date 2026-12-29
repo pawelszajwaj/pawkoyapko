@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 570 · brakuje: 67**
+**Gotowe: 580 · brakuje: 57**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-736411.svg` | Baby Driver | 2017 | Komedia, Akcja | obejrzane · ★9 |
-| `film-725816.svg` | Legion samobójców (Suicide Squad) | 2016 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-724694.svg` | Wołyń | 2016 | Dramat, Wojenny | obejrzane · ★7 |
-| `film-712595.svg` | Sinister II (Sinister 2) | 2015 | Horror | obejrzane · ★8 |
-| `film-702937.svg` | Carte Blanche | 2015 | Dramat obyczajowy | obejrzane · ★6 |
-| `film-681141.svg` | Dunkierka (Dunkirk) | 2017 | Dramat, Wojenny | obejrzane · ★9 |
-| `film-676364.svg` | Babadook (The Babadook) | 2014 | Horror | obejrzane · ★7 |
-| `film-637247.svg` | Avengers: Czas Ultrona (Avengers: Age of Ultron) | 2015 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-630798.svg` | Blade Runner 2049 | 2017 | Sci-Fi, Thriller | obejrzane · ★10 |
-| `film-620541.svg` | Django (Django Unchained) | 2012 | Western | obejrzane · ★9 |
 | `film-577622.svg` | Na skraju jutra (Edge of Tomorrow) | 2014 | Sci-Fi, Akcja | obejrzane · ★9 |
 | `film-548252.svg` | Jestem Bogiem (Limitless) | 2011 | Thriller, Sci-Fi | obejrzane · ★8 |
 | `film-505976.svg` | Transformers 3 (Transformers: Dark of the Moon) | 2011 | Akcja, Sci-Fi | obejrzane · ★5 |
@@ -407,6 +397,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-615202.svg` — Kapitan Ameryka: Zimowy Żołnierz
 - `film-619201.svg` — Bohemian Rhapsody
 - `film-62.svg` — Gra
+- `film-620541.svg` — Django
 - `film-6223.svg` — Hot Shots!
 - `film-622564.svg` — Thor: Mroczny świat
 - `film-623761.svg` — Iluzja
@@ -417,12 +408,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629224.svg` — Igrzyska śmierci: Kosogłos. Część 2
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
+- `film-630798.svg` — Blade Runner 2049
 - `film-631143.svg` — Sinister
 - `film-632733.svg` — Toy Story 4
 - `film-634314.svg` — The Kick
 - `film-634647.svg` — Rocketman
 - `film-634796.svg` — Linia życia
 - `film-637019.svg` — Miasto 44
+- `film-637247.svg` — Avengers: Czas Ultrona
 - `film-649608.svg` — Snowpiercer: Arka przyszłości
 - `film-650957.svg` — Smoleńsk
 - `film-651932.svg` — Kraina lodu
@@ -442,8 +435,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-671050.svg` — Gwiezdne wojny: Skywalker. Odrodzenie
 - `film-671051.svg` — Gwiezdne wojny: Przebudzenie Mocy
 - `film-6721.svg` — Kevin sam w domu
+- `film-676364.svg` — Babadook
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
+- `film-681141.svg` — Dunkierka
 - `film-682011.svg` — Kamienie na szaniec
 - `film-682170.svg` — W głowie się nie mieści
 - `film-682272.svg` — Kingsman: Tajne służby
@@ -460,6 +455,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-698847.svg` — Whiplash
 - `film-700243.svg` — Sing
 - `film-700711.svg` — Annabelle
+- `film-702937.svg` — Carte Blanche
 - `film-702998.svg` — Wilk wojny
 - `film-703836.svg` — Zwierzogród
 - `film-704635.svg` — Vaiana: Skarb oceanu
@@ -470,6 +466,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-711.svg` — Toy Story
 - `film-711933.svg` — Auta 3
 - `film-712573.svg` — Łotr 1. Gwiezdne wojny - historie
+- `film-712595.svg` — Sinister II
 - `film-712896.svg` — Nowy początek
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
@@ -481,6 +478,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-722146.svg` — Strażnicy Galaktyki vol. 2
+- `film-724694.svg` — Wołyń
+- `film-725816.svg` — Legion samobójców
 - `film-726200.svg` — Las samobójców
 - `film-729800.svg` — Minecraft: Film
 - `film-73.svg` — Jackie Brown
@@ -491,6 +490,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-732548.svg` — Big Short
 - `film-734.svg` — Łowca androidów
 - `film-736182.svg` — Manchester by the Sea
+- `film-736411.svg` — Baby Driver
 - `film-736723.svg` — Kraina lodu II
 - `film-739524.svg` — Pięć koszmarnych nocy
 - `film-740144.svg` — Iniemamocni 2

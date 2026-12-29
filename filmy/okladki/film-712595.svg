@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sinister II: opuszczony drewniany kościółek pośród zeschłych pól kukurydzy na prerii o krwistoczerwonym zmierzchu, obok stoi przechylony wiatrak, a na schodach kościoła na pierwszym planie leżą metalowe pudełko ze szpulą taśmy filmowej i blaszana puszka z rozwiniętym sznurkiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a0a"/><stop offset=".6" stop-color="#8a2a1a"/><stop offset="1" stop-color="#c8603a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wiatrak -->
+  <g transform="translate(160 50) rotate(6)"><path d="M-2 46 L0 0 L2 46" stroke="#1a0e0a" stroke-width="2" fill="none"/><g fill="#1a0e0a"><path d="M0 0 L-12 -4 L-12 0Z"/><path d="M0 0 L4 -12 L0 -12Z"/><path d="M0 0 L12 4 L12 0Z"/><path d="M0 0 L-4 12 L0 12Z"/></g></g>
+  <!-- kościółek -->
+  <g transform="translate(96 0)" fill="#2a1a14">
+    <rect x="-22" y="58" width="44" height="38"/>
+    <path d="M-26 58 L0 40 L26 58Z"/>
+    <rect x="-5" y="28" width="10" height="18"/><path d="M-7 28 L0 18 L7 28Z"/>
+    <path d="M0 18 V12 M-3 14 H3" stroke="#2a1a14" stroke-width="1.2"/>
+  </g>
+  <g fill="#5a1a0a"><rect x="88" y="74" width="16" height="22"/><rect x="78" y="64" width="6" height="8"/><rect x="108" y="64" width="6" height="8"/></g>
+  <!-- kukurydza -->
+  <path d="M0 86 H200 V200 H0Z" fill="#5a3a1e"/>
+  <g stroke="#8a6a3a" stroke-width="1"><path d="M8 96 V78 M16 96 V80 M24 96 V76 M32 96 V80 M40 96 V78 M48 96 V82 M150 96 V80 M158 96 V76 M166 96 V80 M174 96 V78 M182 96 V80 M190 96 V76"/></g>
+  <!-- schody -->
+  <g fill="#3a2a1e"><rect x="72" y="96" width="48" height="5"/><rect x="66" y="101" width="60" height="5"/></g>
+  <!-- pudełko i puszka -->
+  <g transform="translate(88 104)"><circle r="8" fill="#6a6e76"/><circle r="6" fill="#3a3a3e"/><circle r="1.6" fill="#8a8e96"/><g fill="#6a6e76"><circle cx="-3" r="1"/><circle cx="3" r="1"/><circle cy="3" r="1"/></g><path d="M6 4 Q14 10 22 6" stroke="#2a2a2a" stroke-width="1.6" fill="none"/></g>
+  <g transform="translate(118 106)"><rect x="-4" y="-6" width="8" height="10" fill="#a8acb4"/><ellipse cy="-6" rx="4" ry="1.2" fill="#c8ccd4"/><path d="M0 -6 Q10 -14 18 -8" stroke="#c8b898" stroke-width=".6" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0604"/>
+</svg>

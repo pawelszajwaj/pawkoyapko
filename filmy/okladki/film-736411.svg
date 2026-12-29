@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Baby Driver: przydrożny bar w Atlancie nocą, przez szybę świecą czerwone stołki i neonowa lada, przed wejściem z pracującym silnikiem stoi mały czerwony sedan z włączonymi światłami, a na masce na pierwszym planie leżą biały odtwarzacz muzyki ze słuchawkami i ciemne okulary -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14102a"/><stop offset="1" stop-color="#3a2a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- bar -->
+  <rect x="52" y="44" width="140" height="48" fill="#c8c0b0"/>
+  <rect x="52" y="40" width="140" height="6" fill="#e83a5a"/>
+  <rect x="60" y="52" width="80" height="28" fill="#ffe8b0"/>
+  <rect x="60" y="72" width="80" height="4" fill="#3ac8c8"/>
+  <g fill="#c81a2a"><rect x="66" y="76" width="4" height="4"/><rect x="80" y="76" width="4" height="4"/><rect x="94" y="76" width="4" height="4"/><rect x="108" y="76" width="4" height="4"/><rect x="122" y="76" width="4" height="4"/></g>
+  <rect x="150" y="54" width="22" height="38" fill="#3a2a2a"/><rect x="154" y="58" width="14" height="14" fill="#ffe8b0" opacity=".7"/>
+  <g stroke="#ff5ab0" stroke-width="1.2" fill="none"><path d="M150 32 H176 V40"/></g>
+  <!-- parking -->
+  <path d="M0 92 H200 V200 H0Z" fill="#2a2830"/>
+  <g stroke="#e8e4d8" stroke-width="1" opacity=".6"><path d="M40 92 L30 124 M150 92 L160 124"/></g>
+  <!-- samochód -->
+  <g transform="translate(104 84)">
+    <path d="M-28 16 V8 L-22 6 L-14 -2 H12 L20 6 L28 8 V16Z" fill="#c81a1a"/>
+    <path d="M-12 0 H10 L16 6 H-18Z" fill="#3a4a5a"/>
+    <path d="M-1 0 V6" stroke="#a81414" stroke-width="1"/>
+    <circle cx="-17" cy="16" r="4.4" fill="#1a1a1a"/><circle cx="17" cy="16" r="4.4" fill="#1a1a1a"/>
+    <circle cx="27" cy="10" r="1.6" fill="#fff8d0"/>
+    <path d="M28 10 L44 4 V18Z" fill="#fff8d0" opacity=".15"/>
+  </g>
+  <!-- odtwarzacz i okulary -->
+  <g transform="translate(88 112)"><rect x="-4" y="-7" width="8" height="12" rx="1.4" fill="#f8f8f8"/><rect x="-3" y="-6" width="6" height="4" fill="#3a4a5a"/><circle cy="1.6" r="2" fill="none" stroke="#c8c8c8" stroke-width=".8"/><path d="M0 -7 Q-6 -12 -12 -6 Q-14 -2 -10 0 M0 -7 Q4 -12 10 -10" stroke="#f8f8f8" stroke-width=".6" fill="none"/><circle cx="-10" cy="0" r="1.2" fill="#f8f8f8"/><circle cx="10" cy="-10" r="1.2" fill="#f8f8f8"/></g>
+  <g transform="translate(122 112)"><path d="M-10 -2 Q-10 3 -5 3 Q-1 3 -1 -2Z M10 -2 Q10 3 5 3 Q1 3 1 -2Z" fill="#0a0a0a"/><path d="M-10 -2 H10" stroke="#0a0a0a" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#08060e"/>
+</svg>

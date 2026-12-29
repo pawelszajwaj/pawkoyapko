@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Django: zaśnieżona dolina w górach Wyoming o zachodzie słońca, wąskim szlakiem jedzie zakryty wóz dentysty z ogromnym, kołyszącym się na sprężynie drewnianym zębem na dachu, a na śniegu na pierwszym planie leżą okrągłe niebieskie okulary przeciwsłoneczne i ostroga -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a9a"/><stop offset=".6" stop-color="#e8a888"/><stop offset="1" stop-color="#f8d8b8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 74 L30 40 L54 60 L84 30 L116 62 L150 36 L200 70 V86 H0Z" fill="#7a7aa0"/>
+  <g fill="#f8f8ff"><path d="M30 40 L24 48 L36 48Z"/><path d="M84 30 L76 40 L92 40Z"/><path d="M150 36 L142 46 L158 46Z"/></g>
+  <!-- sosny -->
+  <g fill="#2a3a3a"><path d="M14 92 L20 70 L26 92Z"/><path d="M176 92 L182 68 L188 92Z"/><path d="M188 92 L194 74 L200 92Z"/></g>
+  <!-- śnieg -->
+  <path d="M0 84 H200 V200 H0Z" fill="#e8ecf4"/>
+  <path d="M60 92 Q110 86 170 90" stroke="#c8ccd8" stroke-width="4" fill="none"/>
+  <!-- wóz dentysty -->
+  <g transform="translate(114 70)">
+    <rect x="-18" y="0" width="36" height="16" fill="#8a3a2a"/>
+    <path d="M-18 0 H18" stroke="#c8a040" stroke-width="1"/>
+    <circle cx="-10" cy="18" r="5" fill="none" stroke="#3a2a1a" stroke-width="1.4"/><circle cx="12" cy="18" r="5" fill="none" stroke="#3a2a1a" stroke-width="1.4"/>
+    <path d="M0 0 V-6" stroke="#5a5a5a" stroke-width="1" stroke-dasharray="1 1"/>
+    <g transform="rotate(10 0 -10)"><path d="M-6 -20 Q-6 -24 0 -24 Q6 -24 6 -20 Q6 -14 4 -8 L2 -12 L0 -8 L-2 -12 L-4 -8 Q-6 -14 -6 -20Z" fill="#f8f4e8" stroke="#c8c0b0" stroke-width=".6"/></g>
+    <path d="M18 10 H28" stroke="#3a2a1a" stroke-width="1"/>
+  </g>
+  <!-- okulary i ostroga -->
+  <g transform="translate(92 112)"><circle cx="-5" r="4" fill="#3a6ae8" opacity=".8" stroke="#c8a040" stroke-width=".8"/><circle cx="5" r="4" fill="#3a6ae8" opacity=".8" stroke="#c8a040" stroke-width=".8"/><path d="M-1 0 H1" stroke="#c8a040" stroke-width=".8"/></g>
+  <g transform="translate(124 112)"><path d="M-8 0 Q0 -6 8 0" stroke="#8a8e96" stroke-width="1.4" fill="none"/><path d="M0 -3 H6" stroke="#8a8e96" stroke-width="1"/><g transform="translate(8 -3)" fill="#a8acb4"><path d="M0 -3 L.8 -.8 L3 0 L.8 .8 L0 3 L-.8 .8 L-3 0 L-.8 -.8Z"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e14"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dunkierka: długi drewniany falochron wcinający się w szare, wzburzone morze pod zasnutym dymem niebem, ku plaży płyną małe cywilne łodzie i jachty, nad nimi nisko przelatuje myśliwiec, a na mokrym piasku na pierwszym planie leży biało-czerwone koło ratunkowe -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6470"/><stop offset="1" stop-color="#b8c0c4"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dym -->
+  <path d="M0 50 Q30 40 60 48 Q80 30 110 44 L120 56 H0Z" fill="#3a3a40" opacity=".5"/>
+  <!-- myśliwiec -->
+  <g transform="translate(140 42)" fill="#3a4040"><path d="M-14 0 H12 L14 -1 L12 1 H-14Z"/><path d="M-4 -6 Q0 -1 4 -6 L2 0 H-2Z"/><path d="M-4 6 Q0 1 4 6 L2 0 H-2Z"/><path d="M-14 -3 V3 L-12 0Z"/></g>
+  <!-- morze -->
+  <path d="M0 66 H200 V100 H0Z" fill="#4a5a64"/>
+  <g stroke="#c8d0d4" stroke-width=".8" fill="none" opacity=".6"><path d="M10 74 Q20 72 30 74 M150 78 Q160 76 170 78 M60 90 Q70 88 80 90"/></g>
+  <!-- łodzie -->
+  <g fill="#e8e4d8"><path d="M150 70 H164 L162 73 H152Z"/><path d="M170 74 H180 L178 76 H172Z"/><path d="M134 76 H146 L144 79 H136Z"/></g>
+  <g stroke="#3a3a3a" stroke-width=".6"><path d="M157 70 V64 M175 74 V69 M140 76 V71"/></g>
+  <!-- falochron -->
+  <path d="M60 100 L120 66 H126 L76 100Z" fill="#5a4a3a"/>
+  <g stroke="#3a2a1e" stroke-width="1"><path d="M66 100 V104 M82 91 V95 M98 82 V86 M112 74 V77"/></g>
+  <!-- piasek -->
+  <path d="M0 98 H200 V200 H0Z" fill="#a89a80"/>
+  <!-- koło ratunkowe -->
+  <g transform="translate(110 110)"><ellipse rx="12" ry="6" fill="#f8f8f4"/><ellipse rx="5.6" ry="2.8" fill="#a89a80"/><g fill="#c81a1a"><path d="M-12 0 Q-12 -3 -9 -4.4 L-4.6 -2.4 Q-5.6 -1.4 -5.6 0Z"/><path d="M12 0 Q12 3 9 4.4 L4.6 2.4 Q5.6 1.4 5.6 0Z"/><path d="M2 -6 Q8 -5.6 10.4 -3 L5 -1.4 Q3.6 -2.6 2 -2.8Z"/><path d="M-2 6 Q-8 5.6 -10.4 3 L-5 1.4 Q-3.6 2.6 -2 2.8Z"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1012"/>
+</svg>
