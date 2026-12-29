@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wielkie kino: cukierkowy pokój, w środku stara szafa otwarta na zaśnieżoną krainę z latarnią; dokoła lizak, piracki kapelusz i różowe niebo parodii -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7ab8"/><stop offset=".6" stop-color="#ffb0d0"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a6ac8"/><stop offset="1" stop-color="#c8e0ff"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8c0"/><stop offset="1" stop-color="#fff8c0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sz" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a3a1a"/><stop offset=".5" stop-color="#8a5228"/><stop offset="1" stop-color="#5a2e14"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- paski tapety -->
+  <path d="M10 0 V200 M30 0 V200 M170 0 V200 M190 0 V200" stroke="#fff" stroke-width="6" opacity=".25"/>
+  <!-- szafa -->
+  <rect x="62" y="30" width="76" height="104" fill="url(#sz)"/>
+  <path d="M58 30 H142 L138 24 H62Z" fill="#4a2410"/>
+  <!-- wnętrze: zimowa kraina -->
+  <rect x="70" y="38" width="60" height="92" fill="url(#z)"/>
+  <path d="M70 108 Q90 98 110 106 Q120 100 130 104 V130 H70Z" fill="#f4f8ff"/>
+  <path d="M74 106 L82 84 L90 106Z M110 104 L118 80 L126 104Z" fill="#1a3a5a"/>
+  <path d="M74 106 L82 84 L86 94Z M110 104 L118 80 L121 90Z" fill="#fff" opacity=".7"/>
+  <circle cx="100" cy="72" r="12" fill="url(#l)"/>
+  <rect x="99" y="72" width="2" height="34" fill="#1a1a2a"/><path d="M96 66 H104 L102 74 H98Z" fill="#1a1a2a"/><rect x="98" y="68" width="4" height="4" fill="#fff8c0"/>
+  <g fill="#fff"><circle cx="78" cy="50" r="1"/><circle cx="90" cy="60" r=".8"/><circle cx="118" cy="48" r="1"/><circle cx="124" cy="64" r=".8"/><circle cx="84" cy="74" r=".8"/></g>
+  <!-- otwarte drzwi szafy -->
+  <path d="M70 38 L48 44 V128 L70 130Z" fill="#7a4220"/><path d="M130 38 L152 44 V128 L130 130Z" fill="#7a4220"/>
+  <circle cx="64" cy="86" r="1.6" fill="#ffd23a"/><circle cx="136" cy="86" r="1.6" fill="#ffd23a"/>
+  <!-- lizak i piracki kapelusz -->
+  <path d="M150 108 V136" stroke="#fff" stroke-width="2.4"/>
+  <circle cx="150" cy="100" r="9" fill="#ff3a7a"/><path d="M150 100 m0 -6 a6 6 0 1 1 -5 8 a3.5 3.5 0 1 1 5 -4" stroke="#fff" stroke-width="1.8" fill="none"/>
+  <path d="M76 24 Q100 6 124 24 Q100 18 76 24Z M72 24 Q100 30 128 24" fill="#1a1a2a" stroke="#1a1a2a" stroke-width="1.5"/>
+  <path d="M40 116 L46 112 L56 112 L62 116 L56 120 L46 120Z" fill="#7ad0ff"/><path d="M46 112 V120 M56 112 V120" stroke="#3a8ac8" stroke-width="1"/>
+  <!-- podłoga -->
+  <path d="M0 134 H200 V200 H0Z" fill="#5a1a3a"/>
+  <path d="M0 134 H200" stroke="#ff7ab8" stroke-width="1.5"/>
+  <path d="M50 134 L30 200 M100 134 V200 M150 134 L170 200" stroke="#3a0a24" stroke-width="1"/>
+</svg>

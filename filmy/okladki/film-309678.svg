@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Turecki Spiderman: Stambuł nocą, kopuły i minarety pod zielonym księżycem, przez niebo rozpięta pajęczyna, zamaskowany bohater skacze między dachami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060418"/><stop offset=".6" stop-color="#1a1650"/><stop offset="1" stop-color="#5a2a6a"/></linearGradient>
+    <radialGradient id="k" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8ffb0"/><stop offset=".45" stop-color="#9aff5a" stop-opacity=".6"/><stop offset="1" stop-color="#9aff5a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".6"><circle cx="150" cy="30" r=".8"/><circle cx="170" cy="60" r=".6"/><circle cx="40" cy="80" r=".7"/><circle cx="120" cy="44" r=".6"/></g>
+  <circle cx="64" cy="52" r="34" fill="url(#k)"/><circle cx="64" cy="52" r="14" fill="#e8ffc8"/>
+  <!-- pajęczyna z kąta -->
+  <g stroke="#e8e8ff" stroke-width=".7" fill="none" opacity=".75">
+    <path d="M166 34 L110 34 M166 34 L118 60 M166 34 L140 84 M166 34 L168 90"/>
+    <path d="M152 30 Q150 38 155 42 Q160 46 168 46 M136 32 Q134 46 142 54 Q152 62 168 62 M122 33 Q120 54 132 68 Q146 80 168 78"/>
+  </g>
+  <!-- miasto: meczet z kopułami i minaretami -->
+  <g fill="#0c0820">
+    <path d="M30 116 V100 H50 V116Z"/>
+    <path d="M68 116 V96 Q68 82 84 80 Q100 82 100 96 V116Z"/><path d="M84 80 V72" stroke="#0c0820" stroke-width="1.4"/>
+    <path d="M100 116 V92 Q100 70 120 68 Q140 70 140 92 V116Z"/><path d="M120 68 V58" stroke="#0c0820" stroke-width="1.6"/>
+    <path d="M140 116 V100 Q140 92 150 92 Q160 92 160 100 V116Z"/>
+    <path d="M60 116 V56 L62 46 L64 56 V116Z M163 116 V60 L165 50 L167 60 V116Z"/>
+    <rect x="58" y="70" width="8" height="2"/><rect x="161" y="72" width="8" height="2"/>
+  </g>
+  <g fill="#ffd27a" opacity=".8"><rect x="112" y="100" width="2" height="6"/><rect x="118" y="100" width="2" height="6"/><rect x="124" y="100" width="2" height="6"/><rect x="80" y="102" width="2" height="5"/><rect x="86" y="102" width="2" height="5"/></g>
+  <!-- skaczący zamaskowany bohater -->
+  <g fill="#0c0820" transform="translate(-6 26) rotate(-24 96 46)">
+    <circle cx="96" cy="36" r="4"/>
+    <path d="M92 40 H100 L102 54 H90Z"/>
+    <path d="M92 42 L80 34 M100 42 L110 30 M92 54 L84 64 M100 54 L110 60" stroke="#0c0820" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M91 41 Q84 50 86 58 L92 50Z" fill="#c8181a"/>
+  </g>
+  <path d="M112 54 L140 56" stroke="#e8e8ff" stroke-width=".8" opacity=".8"/>
+  <!-- dachy i Bosfor -->
+  <path d="M0 116 H200 V200 H0Z" fill="#06041a"/>
+  <path d="M0 124 Q50 120 100 124 T200 124" stroke="#9aff5a" stroke-width="1" opacity=".35" fill="none"/>
+  <path d="M56 130 H72 M60 138 H68" stroke="#e8ffc8" stroke-width="1" opacity=".4"/>
+</svg>

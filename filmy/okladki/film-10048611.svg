@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Baw się dobrze i przeżyj: całodobowa knajpa w L.A. nocą, ciepłe okna, a nad nią niebo pęka na cyfrowe piksele i patrzy z niego oko maszyny -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050818"/><stop offset=".6" stop-color="#1a1440"/><stop offset="1" stop-color="#3a1a4a"/></linearGradient>
+    <radialGradient id="o" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3a3a"/><stop offset=".3" stop-color="#ff3a3a" stop-opacity=".6"/><stop offset="1" stop-color="#ff3a3a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a0"/><stop offset="1" stop-color="#ff9a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- piksele rozsypujące niebo -->
+  <g fill="#3ae0ff">
+    <rect x="44" y="34" width="6" height="6" opacity=".5"/><rect x="52" y="40" width="4" height="4" opacity=".7"/><rect x="62" y="30" width="5" height="5" opacity=".4"/>
+    <rect x="136" y="36" width="6" height="6" opacity=".6"/><rect x="146" y="28" width="4" height="4" opacity=".5"/><rect x="130" y="48" width="4" height="4" opacity=".8"/>
+    <rect x="152" y="50" width="6" height="6" opacity=".3"/><rect x="40" y="52" width="4" height="4" opacity=".6"/>
+  </g>
+  <path d="M60 64 H140 M70 70 H130" stroke="#3ae0ff" stroke-width=".6" opacity=".5"/>
+  <!-- oko maszyny -->
+  <circle cx="100" cy="46" r="26" fill="url(#o)"/>
+  <path d="M74 46 Q100 26 126 46 Q100 66 74 46Z" fill="#0a0a1a" stroke="#ff5a5a" stroke-width="1.2"/>
+  <circle cx="100" cy="46" r="8" fill="#ff3a3a"/><circle cx="100" cy="46" r="3" fill="#ffe0e0"/>
+  <!-- knajpa -->
+  <path d="M30 120 V90 Q30 82 40 82 H160 Q170 82 170 90 V120Z" fill="#c8c0d0"/>
+  <rect x="30" y="80" width="140" height="6" rx="2" fill="#e83a6a"/>
+  <rect x="36" y="92" width="128" height="20" fill="url(#d)"/>
+  <path d="M52 92 V112 M68 92 V112 M84 92 V112 M116 92 V112 M132 92 V112 M148 92 V112" stroke="#8a6a7a" stroke-width="1.4"/>
+  <rect x="94" y="90" width="12" height="30" fill="#ffe2a0"/><path d="M94 90 H106 V120 H94Z" fill="none" stroke="#5a4a5a" stroke-width="1.4"/>
+  <!-- sylwetki w oknach -->
+  <g fill="#3a2030"><circle cx="60" cy="101" r="2.6"/><path d="M56 112 Q60 104 64 112Z"/><circle cx="124" cy="100" r="2.6"/><path d="M120 112 Q124 103 128 112Z"/><circle cx="140" cy="101" r="2.4"/><path d="M137 112 Q140 104 143 112Z"/></g>
+  <!-- neon na słupie -->
+  <rect x="150" y="58" width="3" height="24" fill="#1a1030"/>
+  <rect x="140" y="50" width="24" height="10" rx="2" fill="none" stroke="#3ae0ff" stroke-width="1.6"/>
+  <path d="M144 55 H160" stroke="#ff5aa0" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <!-- parking -->
+  <path d="M0 120 H200 V200 H0Z" fill="#0c0a18"/>
+  <path d="M36 120 L20 200 M164 120 L180 200" stroke="#ffe2a0" stroke-width=".8" opacity=".3"/>
+  <path d="M36 124 H164" stroke="#ffb060" stroke-width="2" opacity=".35"/>
+</svg>

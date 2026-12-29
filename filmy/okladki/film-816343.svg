@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mutafukaz: zapuszczone miasto w stylu L.A. o zmierzchu, estakady i palmy, nad dachami krążą czarne helikoptery z reflektorami; na dachu sylwetka z wielką okrągłą głową i chudy kumpel -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a28"/><stop offset=".5" stop-color="#8a2a4a"/><stop offset=".85" stop-color="#f0a040"/><stop offset="1" stop-color="#ffd070"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8fff0" stop-opacity=".55"/><stop offset="1" stop-color="#e8fff0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- reflektory helikopterów -->
+  <path d="M62 44 L40 120 H72Z" fill="url(#r)"/>
+  <path d="M146 36 L134 116 H170Z" fill="url(#r)"/>
+  <g fill="#0a0410">
+    <g transform="translate(62 40)"><ellipse rx="9" ry="4"/><path d="M6 -2 L22 -3 L23 -7 L25 -7 L24 1 L7 2Z"/><path d="M-20 -6 H18" stroke="#0a0410" stroke-width="1.3"/></g>
+    <g transform="translate(146 32) scale(-.8 .8)"><ellipse rx="9" ry="4"/><path d="M6 -2 L22 -3 L23 -7 L25 -7 L24 1 L7 2Z"/><path d="M-20 -6 H18" stroke="#0a0410" stroke-width="1.3"/></g>
+  </g>
+  <!-- miasto -->
+  <path d="M0 108 V80 H14 V70 H26 V92 H38 V62 H52 V86 H64 V74 H78 V96 H90 V68 H104 V58 H114 V88 H126 V72 H140 V94 H152 V66 H166 V84 H180 V76 H200 V108Z" fill="#3a1430"/>
+  <g fill="#ffcf5a" opacity=".75"><rect x="42" y="68" width="2" height="2"/><rect x="46" y="76" width="2" height="2"/><rect x="94" y="74" width="2" height="2"/><rect x="108" y="64" width="2" height="2"/><rect x="156" y="72" width="2" height="2"/><rect x="130" y="80" width="2" height="2"/></g>
+  <!-- palmy -->
+  <g stroke="#1a0618" fill="none" stroke-linecap="round" stroke-width="1.4">
+    <path d="M30 110 Q28 80 34 60 M34 60 q-8 -2 -12 4 M34 60 q8 -3 12 2 M34 60 q-3 -7 -10 -7 M34 60 q4 -7 10 -5"/>
+    <path d="M176 110 Q178 86 172 66 M172 66 q-8 -2 -12 4 M172 66 q8 -3 12 2 M172 66 q-3 -7 -10 -7 M172 66 q4 -7 10 -5"/>
+  </g>
+  <!-- estakada -->
+  <path d="M0 104 Q100 92 200 104 V110 Q100 98 0 110Z" fill="#1a0618"/>
+  <!-- dach na pierwszym planie i bohaterowie -->
+  <path d="M40 200 V122 H160 V200Z" fill="#0c0410"/>
+  <path d="M40 122 H160" stroke="#f0a040" stroke-width="1" opacity=".5"/>
+  <rect x="134" y="108" width="14" height="14" fill="#0c0410"/><path d="M136 108 V100 M146 108 V96" stroke="#0c0410" stroke-width="1.4"/>
+  <g fill="#0c0410">
+    <!-- wielka okrągła głowa -->
+    <circle cx="86" cy="98" r="12"/><path d="M80 108 H92 L94 122 H78Z"/>
+    <path d="M80 112 L74 118 M92 112 L98 118" stroke="#0c0410" stroke-width="2.4"/>
+    <!-- chudy kumpel z płonącą głową -->
+    <circle cx="110" cy="100" r="4.4"/><path d="M107 104 H113 L114 122 H106Z"/>
+  </g>
+  <circle cx="82" cy="96" r="2" fill="#fff"/><circle cx="90" cy="96" r="2" fill="#fff"/>
+  <path d="M106 96 Q108 88 110 92 Q112 84 114 94" fill="#ff8a1e"/>
+</svg>

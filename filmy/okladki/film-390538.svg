@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Fehérlófia: psychodeliczna baśń: biała klacz na tle tęczowych kręgów, ogromne drzewo z korzeniami sięgającymi podziemnego świata -->
+  <defs>
+    <radialGradient id="n" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#fff6c0"/><stop offset=".15" stop-color="#ffd23a"/><stop offset=".3" stop-color="#ff7a2a"/><stop offset=".45" stop-color="#e2245a"/><stop offset=".6" stop-color="#8a2ab0"/><stop offset=".75" stop-color="#2a4ac8"/><stop offset=".9" stop-color="#0a8a8a"/><stop offset="1" stop-color="#062a30"/></radialGradient>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a5a3a"/><stop offset="1" stop-color="#06140e"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ozdobne pierścienie -->
+  <g fill="none" stroke="#fff6c0" opacity=".35"><circle cx="100" cy="70" r="30"/><circle cx="100" cy="70" r="46" stroke-dasharray="3 5"/><circle cx="100" cy="70" r="62"/></g>
+  <!-- drzewo świata -->
+  <path d="M94 128 Q96 104 92 90 Q80 84 64 88 Q76 80 90 82 Q86 70 74 62 Q90 66 96 78 Q98 62 92 48 Q104 60 102 78 Q110 66 126 62 Q112 74 106 84 Q120 84 136 90 Q118 90 108 92 Q104 106 106 128Z" fill="#1a0a2a"/>
+  <!-- biała klacz w skoku -->
+  <g fill="#fff8ec">
+    <path d="M70 58 Q76 50 92 52 Q112 52 122 46 Q128 42 132 34 Q134 28 140 28 Q146 30 144 36 L138 44 Q134 54 130 60 Q124 66 114 68 L100 70 Q84 70 76 66Z"/>
+    <path d="M78 64 L62 74 L56 72 M84 66 L74 80 L70 80 M118 66 L132 76 L138 74 M112 68 L118 82 L124 84" stroke="#fff8ec" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M70 58 Q58 54 50 62 Q56 56 64 60 Q56 62 54 70 Q62 62 72 62Z"/>
+  </g>
+  <path d="M132 34 Q126 38 124 46 M136 32 Q130 40 128 48" stroke="#ffd23a" stroke-width="1.6" fill="none"/>
+  <circle cx="139" cy="33" r="1" fill="#2a0a3a"/>
+  <!-- wzgórza i korzenie -->
+  <path d="M0 128 Q50 112 100 124 Q150 112 200 126 V200 H0Z" fill="url(#z)"/>
+  <g stroke="#2a0a3a" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M96 126 Q80 146 52 150 Q40 152 34 164"/><path d="M100 128 Q100 156 92 176"/><path d="M104 126 Q124 146 150 148 Q164 150 170 162"/>
+  </g>
+  <g fill="#ffd23a" opacity=".8"><circle cx="40" cy="168" r="2"/><circle cx="92" cy="180" r="2"/><circle cx="170" cy="166" r="2"/></g>
+  <path d="M0 150 H200 V200 H0Z" fill="#06140e" opacity=".55"/>
+</svg>

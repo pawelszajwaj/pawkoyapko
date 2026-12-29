@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 11 · brakuje: 204**
+**Gotowe: 21 · brakuje: 194**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-10115422.svg` | Misja: Pizza (Pizza Movie) | 2026 | Komedia | do obejrzenia |
-| `film-390538.svg` | Fehérlófia | 1981 | Przygodowy, Animacja, Fantasy | do obejrzenia |
-| `film-10048611.svg` | Baw się dobrze i przeżyj (Good Luck, Have Fun, Don't Die) | 2025 | Sci-Fi, Przygodowy, Akcja | do obejrzenia |
-| `film-816343.svg` | Mutafukaz | 2017 | Akcja, Animacja dla dorosłych, Sci-Fi | do obejrzenia |
-| `film-4181.svg` | Big Bang | 1986 | Sci-Fi, Dramat, Komedia | do obejrzenia |
-| `film-1333.svg` | Cela (The Cell) | 2000 | Thriller, Sci-Fi | do obejrzenia |
-| `film-4292.svg` | Bohater ostatniej akcji (Last Action Hero) | 1993 | Fantasy, Komedia, Akcja | do obejrzenia |
-| `film-335872.svg` | Wielkie kino (Epic Movie) | 2007 | Komedia, Przygodowy | do obejrzenia |
-| `film-31407.svg` | Pieśni z drugiego piętra (Sånger från andra våningen) | 2000 | Komedia, Dramat, Surrealistyczny | do obejrzenia |
-| `film-309678.svg` | Turecki Spiderman (3 Dev Adam) | 1973 | Akcja, Sci-Fi | do obejrzenia |
 | `film-177777.svg` | Swing Girls | 2004 | Dramat, Muzyczny, Komedia | do obejrzenia |
 | `film-94702.svg` | Puls (Kairo) | 2001 | Horror | do obejrzenia |
 | `film-32090.svg` | Byle do jutra (Ying hung boon sik) | 1986 | Sensacyjny | do obejrzenia |
@@ -217,13 +207,23 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 ## Gotowe
 
 - `film-10033704.svg` — Witajcie w Hope
+- `film-10048611.svg` — Baw się dobrze i przeżyj
 - `film-10075493.svg` — Dziki Koń Dziewięć
 - `film-10105493.svg` — Sunlight
 - `film-10107735.svg` — Koniec
+- `film-10115422.svg` — Misja: Pizza
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-1041.svg` — Ben Hur
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
+- `film-1333.svg` — Cela
+- `film-309678.svg` — Turecki Spiderman
+- `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31419.svg` — Helikopter w ogniu
 - `film-31686.svg` — Dzień próby
+- `film-335872.svg` — Wielkie kino
+- `film-390538.svg` — Fehérlófia
+- `film-4181.svg` — Big Bang
+- `film-4292.svg` — Bohater ostatniej akcji
 - `film-596885.svg` — John ginie na końcu
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-816343.svg` — Mutafukaz

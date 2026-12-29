@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pieśni z drugiego piętra: blade, zielonkawo-szare miasto, niekończący się korek, szare figurki w płaszczach z teczkami, a nad nimi niesiony wielki krucyfiks -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8d0c4"/><stop offset=".7" stop-color="#e0e2d4"/><stop offset="1" stop-color="#b8bca8"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eadc" stop-opacity="0"/><stop offset=".5" stop-color="#e8eadc" stop-opacity=".6"/><stop offset="1" stop-color="#e8eadc" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- bloki biurowe -->
+  <g fill="#9aa494">
+    <rect x="28" y="40" width="34" height="74"/><rect x="66" y="56" width="22" height="58"/><rect x="128" y="34" width="44" height="80"/>
+  </g>
+  <g fill="#b8c0b0"><path d="M32 46 H58 M32 54 H58 M32 62 H58 M32 70 H58 M32 78 H58 M132 40 H168 M132 48 H168 M132 56 H168 M132 64 H168 M132 72 H168 M132 80 H168" stroke="#b8c0b0" stroke-width="2.5"/></g>
+  <rect y="60" width="200" height="50" fill="url(#m)"/>
+  <!-- krucyfiks niesiony nad głowami -->
+  <path d="M106 30 V96 M92 44 H120" stroke="#6a5a40" stroke-width="4"/>
+  <path d="M106 96 L96 108 M106 96 L116 108" stroke="#4a4a44" stroke-width="1.2"/>
+  <!-- korek: rząd aut w perspektywie -->
+  <path d="M0 112 H200 V200 H0Z" fill="#7a8274"/>
+  <g fill="#5a6458">
+    <rect x="22" y="104" width="22" height="10" rx="3"/><rect x="48" y="104" width="22" height="10" rx="3"/><rect x="74" y="105" width="20" height="9" rx="3"/>
+    <rect x="126" y="105" width="20" height="9" rx="3"/><rect x="150" y="104" width="22" height="10" rx="3"/><rect x="176" y="104" width="22" height="10" rx="3"/>
+  </g>
+  <g fill="#c4cac0" opacity=".8"><rect x="26" y="106" width="6" height="3"/><rect x="52" y="106" width="6" height="3"/><rect x="154" y="106" width="6" height="3"/></g>
+  <!-- szare postacie w płaszczach -->
+  <g fill="#3a4038">
+    <circle cx="96" cy="98" r="3"/><path d="M92 101 H100 L101 118 H91Z"/>
+    <circle cx="106" cy="100" r="3"/><path d="M102 103 H110 L111 120 H101Z"/>
+    <circle cx="116" cy="98" r="3"/><path d="M112 101 H120 L121 118 H111Z"/>
+    <rect x="86" y="110" width="5" height="4"/><rect x="121" y="110" width="5" height="4"/>
+  </g>
+  <path d="M0 126 H200 V200 H0Z" fill="#4a5046"/>
+  <path d="M0 140 H200 M0 160 H200" stroke="#3a4038" stroke-width="1"/>
+</svg>
