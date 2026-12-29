@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Transformers: Zemsta upadłych: egipska pustynia nocą, na szczycie wielkiej piramidy przycupnęła obca, metalowa maszyna, z której w gwiazdy bije oślepiający snop światła, a na piasku na pierwszym planie leży mały, pęknięty metalowy odłamek, z którego wydobywają się błękitne iskry -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset="1" stop-color="#5a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="20" cy="40" r=".8"/><circle cx="60" cy="50" r=".8"/><circle cx="170" cy="44" r=".8"/><circle cx="186" cy="70" r=".8"/></g>
+  <!-- snop -->
+  <path d="M104 28 H112 L110 52 H106Z" fill="#e8f8ff" opacity=".7"/>
+  <!-- piramidy -->
+  <path d="M56 92 L108 50 L160 92Z" fill="#a8784a"/>
+  <path d="M108 50 L160 92 H124Z" fill="#7a5434"/>
+  <path d="M150 92 L176 70 L200 92Z" fill="#8a6440"/>
+  <path d="M10 92 L30 76 L50 92Z" fill="#8a6440"/>
+  <!-- maszyna -->
+  <g transform="translate(108 50)" fill="#3a3e44"><path d="M-10 2 L-6 -6 H6 L10 2Z"/><path d="M-12 2 L-16 8 M12 2 L16 8 M-6 2 L-8 8 M6 2 L8 8" stroke="#3a3e44" stroke-width="1.4"/><circle cy="-4" r="2.4" fill="#e8f8ff"/></g>
+  <!-- piasek -->
+  <path d="M0 90 Q100 86 200 92 V200 H0Z" fill="#c89a68"/>
+  <!-- odłamek -->
+  <g transform="translate(104 108)"><path d="M-8 4 L-4 -6 L6 -4 L8 4Z" fill="#6a6e76"/><path d="M-2 -5 L0 0 L4 -3" stroke="#3a3e44" stroke-width=".6" fill="none"/><g stroke="#5ae8ff" stroke-width=".8"><path d="M2 -6 L4 -12 M6 -4 L12 -8 M-2 -6 L-4 -12"/></g><circle r="10" fill="#5ae8ff" opacity=".15"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0a0a"/>
+</svg>

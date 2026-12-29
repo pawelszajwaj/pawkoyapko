@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Harry Potter i Zakon Feniksa: niekończąca się sala w podziemiach ministerstwa, wysokie regały ciągną się w głąb ciemności, na półkach rzędami stoją tysiące szklanych kul jarzących się błękitnym światłem, a na posadzce na pierwszym planie leży jedna rozbita kula, z której ulatuje srebrna mgiełka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05080e"/><stop offset="1" stop-color="#141e2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- regały -->
+  <g fill="#1a1e24"><path d="M0 28 L90 56 V90 L0 110Z"/><path d="M200 28 L122 56 V90 L200 110Z"/></g>
+  <g stroke="#2a2e34" stroke-width="1"><path d="M0 46 L90 64 M0 64 L90 72 M0 84 L90 82 M0 102 L90 90 M200 46 L122 64 M200 64 L122 72 M200 84 L122 82 M200 102 L122 90"/></g>
+  <!-- kule -->
+  <g fill="#8ac8ff">
+    <circle cx="10" cy="42" r="2"/><circle cx="24" cy="46" r="2"/><circle cx="38" cy="50" r="1.8"/><circle cx="52" cy="54" r="1.6"/><circle cx="66" cy="57" r="1.4"/><circle cx="80" cy="60" r="1.2"/>
+    <circle cx="10" cy="62" r="2"/><circle cx="26" cy="64" r="2"/><circle cx="42" cy="66" r="1.8"/><circle cx="58" cy="68" r="1.6"/><circle cx="74" cy="70" r="1.4"/>
+    <circle cx="12" cy="82" r="2"/><circle cx="30" cy="82" r="2"/><circle cx="48" cy="82" r="1.8"/><circle cx="66" cy="81" r="1.6"/>
+    <circle cx="190" cy="42" r="2"/><circle cx="176" cy="46" r="2"/><circle cx="162" cy="50" r="1.8"/><circle cx="148" cy="54" r="1.6"/><circle cx="134" cy="57" r="1.4"/>
+    <circle cx="190" cy="62" r="2"/><circle cx="174" cy="64" r="2"/><circle cx="158" cy="66" r="1.8"/><circle cx="142" cy="68" r="1.6"/>
+    <circle cx="188" cy="82" r="2"/><circle cx="170" cy="82" r="2"/><circle cx="152" cy="82" r="1.8"/><circle cx="136" cy="81" r="1.6"/>
+  </g>
+  <g fill="#8ac8ff" opacity=".2"><circle cx="10" cy="42" r="5"/><circle cx="190" cy="42" r="5"/><circle cx="12" cy="82" r="5"/><circle cx="188" cy="82" r="5"/></g>
+  <rect x="90" y="56" width="32" height="34" fill="#0a1018"/>
+  <g fill="#8ac8ff" opacity=".6"><circle cx="100" cy="70" r=".8"/><circle cx="112" cy="72" r=".8"/></g>
+  <!-- posadzka -->
+  <path d="M90 90 H122 L200 124 H0Z" fill="#1a222c"/>
+<g transform="translate(0 -12)">
+  <!-- rozbita kula -->
+  <g transform="translate(104 108)"><path d="M-6 2 Q-6 -4 -2 -5 L-1 -2 L2 -6 Q6 -4 6 2Z" fill="#8ac8ff" opacity=".7"/><g fill="#aae0ff"><path d="M-12 4 L-9 2 L-10 5Z"/><path d="M10 3 L13 2 L12 5Z"/><path d="M-4 5 L-2 4 L-3 6Z"/></g><path d="M0 -4 Q-6 -12 0 -18 Q6 -24 2 -30" stroke="#e8f0ff" stroke-width="3" fill="none" opacity=".35"/></g>
+</g>
+  <path d="M0 124 H200 V200 H0Z" fill="#030508"/>
+</svg>

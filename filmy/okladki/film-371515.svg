@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Avengers: Nowy Jork w słoneczny dzień, nad szczytem nowoczesnego wieżowca otwiera się w niebie czarny portal, z którego wylatują rzędy obcych statków, w dole dymią ulice, a na gruzach na pierwszym planie leży świecący błękitny sześcian -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a8ac8"/><stop offset="1" stop-color="#c8d8e8"/></linearGradient>
+    <radialGradient id="p"><stop offset="0" stop-color="#0a0a1a"/><stop offset=".7" stop-color="#2a2a5a"/><stop offset="1" stop-color="#5a8aff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- portal -->
+  <ellipse cx="110" cy="38" rx="30" ry="12" fill="url(#p)"/>
+  <path d="M110 50 V58" stroke="#8ac8ff" stroke-width="2"/>
+  <!-- statki -->
+  <g fill="#3a3a44"><path d="M80 52 L86 50 L84 53Z"/><path d="M92 58 L98 56 L96 59Z"/><path d="M130 54 L136 52 L134 55Z"/><path d="M146 60 L152 58 L150 61Z"/><path d="M66 62 L71 60 L70 63Z"/></g>
+  <!-- wieżowce -->
+  <g fill="#5a6a7a"><rect x="0" y="54" width="20" height="40"/><rect x="24" y="44" width="16" height="50"/><rect x="164" y="48" width="18" height="46"/><rect x="184" y="60" width="16" height="34"/><rect x="60" y="66" width="20" height="28"/><rect x="136" y="70" width="20" height="24"/></g>
+  <g fill="#8a9aaa"><path d="M100 94 V60 L106 58 H116 L120 62 V94Z"/></g>
+  <rect x="98" y="60" width="24" height="3" fill="#c8ccd4"/>
+  <!-- dym -->
+  <g fill="#5a5a5a" opacity=".5"><ellipse cx="40" cy="70" rx="12" ry="6"/><ellipse cx="160" cy="74" rx="14" ry="6"/></g>
+  <!-- gruzy -->
+  <path d="M0 94 H200 V200 H0Z" fill="#6a6a68"/>
+  <g fill="#5a5a58"><path d="M30 104 L44 96 L56 104Z"/><path d="M140 106 L156 98 L170 106Z"/></g>
+  <!-- sześcian -->
+  <g transform="translate(104 104)"><path d="M0 -8 L8 -4 L8 4 L0 8 L-8 4 L-8 -4Z" fill="#5ac8ff"/><path d="M0 -8 L8 -4 L0 0 L-8 -4Z" fill="#aaeeff"/><path d="M0 0 V8" stroke="#3a8acc" stroke-width=".6"/><circle r="14" fill="#5ac8ff" opacity=".25"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e10"/>
+</svg>

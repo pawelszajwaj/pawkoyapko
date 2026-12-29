@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 580 · brakuje: 57**
+**Gotowe: 590 · brakuje: 47**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-577622.svg` | Na skraju jutra (Edge of Tomorrow) | 2014 | Sci-Fi, Akcja | obejrzane · ★9 |
-| `film-548252.svg` | Jestem Bogiem (Limitless) | 2011 | Thriller, Sci-Fi | obejrzane · ★8 |
-| `film-505976.svg` | Transformers 3 (Transformers: Dark of the Moon) | 2011 | Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-487478.svg` | Tron: Dziedzictwo (TRON: Legacy) | 2010 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-442795.svg` | Transformers: Zemsta upadłych (Transformers: Revenge of the Fallen) | 2009 | Sci-Fi, Akcja | obejrzane · ★5 |
-| `film-426062.svg` | Sherlock Holmes | 2009 | Kryminał, Przygodowy | obejrzane · ★7 |
-| `film-371515.svg` | Avengers (The Avengers) | 2012 | Sci-Fi, Akcja | obejrzane · ★7 |
-| `film-113008.svg` | Harry Potter i Zakon Feniksa (Harry Potter and the Order of the Phoenix) | 2007 | Przygodowy, Familijny, Fantasy | obejrzane · ★8 |
-| `film-95746.svg` | Harry Potter i Czara Ognia (Harry Potter and the Goblet of Fire) | 2005 | Familijny, Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-32302.svg` | Harry Potter i Komnata Tajemnic (Harry Potter and the Chamber of Secrets) | 2002 | Fantasy, Familijny, Przygodowy | obejrzane · ★7 |
 | `film-7603.svg` | Matrix Reaktywacja (The Matrix Reloaded) | 2003 | Akcja, Sci-Fi | obejrzane · ★7 |
 | `film-760429.svg` | Deadpool 2 | 2018 | Komedia, Akcja, Sci-Fi | obejrzane · ★8 |
 | `film-714192.svg` | Nienawistna ósemka (The Hateful Eight) | 2015 | Western | obejrzane · ★9 |
@@ -168,6 +158,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-109978.svg` — O dwóch takich, co poszli w miasto
 - `film-112584.svg` — Sin City - Miasto grzechu
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
+- `film-113008.svg` — Harry Potter i Zakon Feniksa
 - `film-11398.svg` — Upadek
 - `film-1142.svg` — Psy
 - `film-1146.svg` — Vabank
@@ -269,6 +260,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32090.svg` — Byle do jutra
 - `film-32225.svg` — Pianista
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
+- `film-32302.svg` — Harry Potter i Komnata Tajemnic
 - `film-32358.svg` — 8 Mila
 - `film-32375.svg` — Equilibrium
 - `film-32495.svg` — 12 prac Asteriksa
@@ -301,6 +293,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34825.svg` — Dzieci Triady
 - `film-35914.svg` — 28 dni później
 - `film-36447.svg` — Ostatni samuraj
+- `film-371515.svg` — Avengers
 - `film-37511.svg` — Tożsamość
 - `film-375547.svg` — Mamma Mia!
 - `film-375629.svg` — Interstellar
@@ -317,11 +310,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
 - `film-418967.svg` — Kod nieśmiertelności
 - `film-425641.svg` — Supersamiec
+- `film-426062.svg` — Sherlock Holmes
 - `film-426598.svg` — Liga Sprawiedliwości
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-433359.svg` — Epoka lodowcowa 3: Era dinozaurów
 - `film-436704.svg` — Odlot
 - `film-441997.svg` — Rock'N'Rolla
+- `film-442795.svg` — Transformers: Zemsta upadłych
 - `film-451244.svg` — Skyfall
 - `film-453210.svg` — Percy Jackson i Bogowie Olimpijscy: Złodziej Pioruna
 - `film-459974.svg` — Siedem dusz
@@ -341,12 +336,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-4833.svg` — Człowiek z blizną
 - `film-483796.svg` — Merida Waleczna
 - `film-486991.svg` — Zombie SS
+- `film-487478.svg` — Tron: Dziedzictwo
 - `film-489066.svg` — Kick-Ass
 - `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
 - `film-494685.svg` — Madagaskar 3
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
 - `film-504776.svg` — Igrzyska śmierci
+- `film-505976.svg` — Transformers 3
 - `film-506756.svg` — Mroczny Rycerz powstaje
 - `film-506934.svg` — Wielki Gatsby
 - `film-507169.svg` — Labirynt
@@ -368,6 +365,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-545895.svg` — Uncharted
 - `film-547.svg` — Gwiezdne wojny: Część VI - Powrót Jedi
 - `film-547745.svg` — Melancholia
+- `film-548252.svg` — Jestem Bogiem
 - `film-5507.svg` — Faceci w czerni
 - `film-556864.svg` — Sherlock Holmes: Gra cieni
 - `film-556929.svg` — Jurassic World
@@ -377,6 +375,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-565637.svg` — Dziewczyna z tatuażem
 - `film-569908.svg` — Looper - Pętla czasu
 - `film-574322.svg` — Jak wytresować smoka 2
+- `film-577622.svg` — Na skraju jutra
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-586583.svg` — Zjawa
 - `film-59.svg` — Godziny szczytu
@@ -642,6 +641,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-94702.svg` — Puls
 - `film-94738.svg` — W 80 dni dookoła świata
 - `film-95492.svg` — Ja, robot
+- `film-95746.svg` — Harry Potter i Czara Ognia
 - `film-95747.svg` — Mad Max: Na drodze gniewu
 - `film-9695.svg` — Spider-Man
 - `film-971.svg` — Księżniczka Mononoke

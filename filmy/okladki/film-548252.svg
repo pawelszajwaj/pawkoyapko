@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jestem Bogiem: widok z dachu manhattańskiego apartamentowca w ostrym, nienaturalnie wyrazistym świetle, panorama wieżowców rozpada się w nieskończony fraktalny tunel złotych linii, a na szklanym stoliku na pierwszym planie leży maleńka przezroczysta tabletka obok szklanki wody -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6ab8"/><stop offset="1" stop-color="#ffd890"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fraktalny tunel -->
+  <g fill="none" stroke="#ffe8a0" stroke-width="1" opacity=".7">
+    <rect x="66" y="34" width="80" height="56"/><rect x="80" y="44" width="52" height="36"/><rect x="92" y="52" width="28" height="20"/><rect x="100" y="58" width="12" height="8"/>
+    <path d="M66 34 L100 58 M146 34 L112 58 M66 90 L100 66 M146 90 L112 66"/>
+  </g>
+  <!-- wieżowce -->
+  <g fill="#1a2a4a"><rect x="0" y="50" width="16" height="44"/><rect x="18" y="36" width="14" height="58"/><rect x="34" y="58" width="16" height="36"/><rect x="160" y="44" width="14" height="50"/><rect x="176" y="56" width="24" height="38"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="22" y="44" width="2" height="2"/><rect x="26" y="54" width="2" height="2"/><rect x="164" y="52" width="2" height="2"/><rect x="180" y="64" width="2" height="2"/><rect x="4" y="58" width="2" height="2"/></g>
+  <!-- dach -->
+  <path d="M0 92 H200 V200 H0Z" fill="#4a4a54"/>
+  <!-- stolik szklany -->
+  <path d="M60 102 H150 L140 110 H70Z" fill="#c8e8f8" opacity=".5"/>
+  <path d="M60 102 H150" stroke="#e8f8ff" stroke-width="1"/>
+  <path d="M74 110 V122 M136 110 V122" stroke="#8a8e96" stroke-width="1.4"/>
+  <!-- tabletka i szklanka -->
+  <g transform="translate(96 101)"><ellipse rx="3" ry="1.4" fill="#f8ffff"/><ellipse rx="3" ry="1.4" fill="none" stroke="#a8c8d8" stroke-width=".5"/><circle r="8" fill="#fff8d0" opacity=".2"/></g>
+  <g transform="translate(120 96)"><path d="M-5 -10 H5 L4 6 H-4Z" fill="#e8f8ff" opacity=".55"/><path d="M-4.6 -4 H4.6 L4 6 H-4Z" fill="#a8d8f0" opacity=".5"/><path d="M-5 -10 H5" stroke="#f8ffff" stroke-width=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e14"/>
+</svg>

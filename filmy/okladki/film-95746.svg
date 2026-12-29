@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Harry Potter i Czara Ognia: ciemna kamienna sala zamku nocą, na środku na kamiennym postumencie stoi wielki drewniany puchar, z którego buchają wysokie niebieskie płomienie wyrzucające nadpalone skrawki pergaminu, a na posadzce na pierwszym planie leży złote, rzeźbione jajo -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="1" stop-color="#2a2430"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kolumny -->
+  <g fill="#1a1820"><rect x="52" y="28" width="12" height="70"/><rect x="152" y="28" width="12" height="70"/></g>
+  <!-- płomienie -->
+  <g transform="translate(108 0)">
+    <path d="M-12 66 Q-14 48 -6 40 Q-6 50 0 34 Q4 48 8 40 Q14 52 12 66Z" fill="#3a8aff"/>
+    <path d="M-6 66 Q-8 54 -2 48 Q0 54 4 46 Q8 56 6 66Z" fill="#aae0ff"/>
+    <circle cx="0" cy="56" r="28" fill="#3a8aff" opacity=".18"/>
+    <g fill="#e8d8a8"><rect x="-16" y="30" width="5" height="3" transform="rotate(-20 -14 31)"/><rect x="12" y="26" width="5" height="3" transform="rotate(16 14 27)"/></g>
+    <g fill="#ff8a1a"><rect x="-17" y="32" width="1" height="1"/><rect x="16" y="28" width="1" height="1"/></g>
+    <!-- puchar -->
+    <path d="M-14 66 H14 Q12 76 4 78 V86 H8 V90 H-8 V86 H-4 V78 Q-12 76 -14 66Z" fill="#5a3a1e"/>
+    <g stroke="#3a2410" stroke-width=".6"><path d="M-10 70 H10 M-8 74 H8"/></g>
+    <rect x="-14" y="90" width="28" height="6" fill="#4a4450"/>
+  </g>
+  <!-- posadzka -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a2630"/>
+  <g stroke="#1e1a22" stroke-width=".6"><path d="M0 104 H200 M0 114 H200 M40 96 V124 M80 96 V124 M120 96 V124 M160 96 V124"/></g>
+  <!-- jajo -->
+  <g transform="translate(80 110)"><ellipse rx="7" ry="9" fill="#e8b830"/><g stroke="#a8801a" stroke-width=".6" fill="none"><path d="M-6 -2 Q0 1 6 -2 M-5 4 Q0 7 5 4 M0 -9 V9"/></g><ellipse cx="-2" cy="-4" rx="2" ry="3" fill="#ffe890" opacity=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060508"/>
+</svg>
