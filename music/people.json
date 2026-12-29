@@ -92,12 +92,6 @@
        "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
       },
       {
-       "name": "The Wave",
-       "artists": "Jungle",
-       "image": "https://i.scdn.co/image/ab67616d00004851775f28b18db542ae81fafee3",
-       "url": "https://open.spotify.com/track/0T0MpMfY1qUj7dfyLSaIHo"
-      },
-      {
        "name": "Jak żądło",
        "artists": "T.Love",
        "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
@@ -138,6 +132,12 @@
        "artists": "Masayoshi Takanaka",
        "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
        "url": "https://open.spotify.com/track/2aFs8HzRLP6S900nMX38GY"
+      },
+      {
+       "name": "PLUMED BIRD",
+       "artists": "Masayoshi Takanaka",
+       "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
+       "url": "https://open.spotify.com/track/2wASzsSIvWjVifEvgnlVvh"
       }
      ],
      "artists": [
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T09:15:49+00:00"
+   "updated_at": "2026-12-29T10:15:51+00:00"
   }
  ]
 }
