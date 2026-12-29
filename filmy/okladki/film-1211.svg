@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Lista Schindlera: czarno-biały Kraków w 1943 roku, za ceglanym murem stoi fabryka emalii z wysokim, dymiącym kominem, w biurze na pierwszym planie stoi stara maszyna do pisania z bardzo długą kartką pełną równych linijek, a na wieszaku obok wisi jedyny kolorowy przedmiot: mały czerwony płaszczyk -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fabryka -->
+  <g fill="#4a4a4a"><rect x="56" y="54" width="90" height="40"/><path d="M56 54 L71 44 L86 54 L101 44 L116 54 L131 44 L146 54Z"/><rect x="150" y="30" width="10" height="64"/></g>
+  <path d="M155 30 Q150 20 160 12 Q170 6 164 0" stroke="#bababa" stroke-width="6" fill="none" opacity=".5"/>
+  <g fill="#7a7a7a"><rect x="64" y="64" width="8" height="10"/><rect x="80" y="64" width="8" height="10"/><rect x="96" y="64" width="8" height="10"/><rect x="112" y="64" width="8" height="10"/><rect x="128" y="64" width="8" height="10"/></g>
+  <!-- mur -->
+  <rect x="0" y="80" width="200" height="16" fill="#5a5a5a"/>
+  <g stroke="#3a3a3a" stroke-width=".5"><path d="M0 88 H200 M20 80 V88 M50 80 V88 M80 80 V88 M110 80 V88 M140 80 V88 M170 80 V88 M35 88 V96 M65 88 V96 M95 88 V96 M125 88 V96 M155 88 V96"/></g>
+  <!-- biurko -->
+  <path d="M0 96 H200 V200 H0Z" fill="#3a3a3a"/>
+  <!-- maszyna -->
+  <g transform="translate(96 106)">
+    <path d="M-20 8 L-16 -4 H16 L20 8Z" fill="#1a1a1a"/>
+    <rect x="-18" y="-8" width="36" height="4" rx="2" fill="#2a2a2a"/>
+    <path d="M-12 -8 V-40 H12 V-8" fill="#f0f0f0"/>
+    <g stroke="#6a6a6a" stroke-width=".5"><path d="M-9 -36 H9 M-9 -32 H9 M-9 -28 H9 M-9 -24 H9 M-9 -20 H9 M-9 -16 H9 M-9 -12 H9"/></g>
+    <g fill="#5a5a5a"><circle cx="-12" cy="2" r="1.2"/><circle cx="-6" cy="2" r="1.2"/><circle cx="0" cy="2" r="1.2"/><circle cx="6" cy="2" r="1.2"/><circle cx="12" cy="2" r="1.2"/></g>
+  </g>
+  <!-- wieszak z płaszczykiem -->
+  <path d="M148 120 V80 M142 82 H154" stroke="#2a2a2a" stroke-width="1.6"/>
+  <path d="M144 84 H152 L156 106 H140Z" fill="#c81a1a"/>
+  <path d="M148 84 V104" stroke="#8a0a0a" stroke-width=".6"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e0e"/>
+</svg>

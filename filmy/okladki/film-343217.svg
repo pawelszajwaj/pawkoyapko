@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Hobbit: Niezwykła podróż: sielska kraina zielonych pagórków w letnim słońcu, w zbocze wzgórza wbudowane są okrągłe zielone drzwi z mosiężną gałką i okrągłe okienka, przed nimi rośnie ogród z kwiatami, a na ławeczce na pierwszym planie leży rozwinięta stara mapa z rysunkiem góry i fajka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ab8e8"/><stop offset="1" stop-color="#e0f0d0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><ellipse cx="60" cy="40" rx="16" ry="5"/><ellipse cx="170" cy="36" rx="14" ry="4"/></g>
+  <!-- pagórki -->
+  <path d="M0 70 Q40 56 80 66 T160 62 T200 66 V90 H0Z" fill="#7ab84a"/>
+  <!-- wzgórze z drzwiami -->
+  <path d="M50 96 Q60 40 120 40 Q180 40 190 96Z" fill="#5a9a3a"/>
+  <path d="M52 96 Q62 46 120 46" stroke="#4a8a2a" stroke-width="1" fill="none"/>
+  <g transform="translate(118 74)"><circle r="16" fill="#8a6a3a"/><circle r="13" fill="#2a7a3a"/><g stroke="#1a5a2a" stroke-width=".6"><path d="M-13 0 H13 M0 -13 V13"/></g><circle r="2" fill="#e8c040"/></g>
+  <g fill="#ffe8a0" stroke="#8a6a3a" stroke-width="1.4"><circle cx="82" cy="72" r="6"/><circle cx="158" cy="72" r="6"/></g>
+  <path d="M88 96 Q104 86 118 90 T150 96" stroke="#c8a870" stroke-width="5" fill="none"/>
+  <!-- kwiaty -->
+  <g><circle cx="70" cy="92" r="1.6" fill="#ff5a8a"/><circle cx="78" cy="90" r="1.6" fill="#ffd23a"/><circle cx="160" cy="92" r="1.6" fill="#c85aff"/><circle cx="170" cy="90" r="1.6" fill="#ff5a8a"/></g>
+  <!-- trawa -->
+  <path d="M0 94 H200 V200 H0Z" fill="#6aa83a"/>
+  <!-- ławeczka z mapą -->
+  <rect x="70" y="104" width="64" height="3" fill="#8a6a3a"/><path d="M74 107 V116 M130 107 V116" stroke="#6a4a2a" stroke-width="2"/>
+  <g transform="translate(96 102) rotate(-4)"><path d="M-14 -5 H14 V3 H-14Z" fill="#e8d8a8"/><path d="M-4 1 L2 -4 L8 1Z" fill="#8a6a4a"/><path d="M-12 0 Q-8 -3 -4 0" stroke="#8a3a2a" stroke-width=".6" fill="none" stroke-dasharray="1 1"/></g>
+  <g transform="translate(122 102)"><path d="M-6 0 H4" stroke="#5a3a1a" stroke-width="1.2"/><path d="M4 0 Q6 -4 8 -2 V0 Z" fill="#5a3a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#10140a"/>
+</svg>

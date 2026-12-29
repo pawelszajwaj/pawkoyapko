@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Joker: długie, strome betonowe schody wciśnięte między ceglane kamienice Bronxu o pomarańczowym zmierzchu, na murze wisi zardzewiała balustrada, a na najniższym stopniu na pierwszym planie leżą wypalony papieros i otwarte pudełko białej scenicznej szminki do twarzy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a5a"/><stop offset=".6" stop-color="#c87a4a"/><stop offset="1" stop-color="#e8a868"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kamienice -->
+  <path d="M0 28 H66 V100 H0Z" fill="#5a2e22"/>
+  <path d="M146 28 H200 V100 H146Z" fill="#5a2e22"/>
+  <g fill="#3a1a14"><rect x="10" y="40" width="10" height="12"/><rect x="34" y="40" width="10" height="12"/><rect x="10" y="64" width="10" height="12"/><rect x="34" y="64" width="10" height="12"/><rect x="160" y="44" width="10" height="12"/><rect x="180" y="44" width="10" height="12"/><rect x="160" y="70" width="10" height="12"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="180" y="70" width="10" height="12"/></g>
+  <!-- schody -->
+  <g fill="#8a8078"><rect x="66" y="40" width="80" height="6"/><rect x="66" y="48" width="80" height="6"/><rect x="66" y="56" width="80" height="6"/><rect x="66" y="64" width="80" height="6"/><rect x="66" y="72" width="80" height="6"/><rect x="66" y="80" width="80" height="6"/><rect x="66" y="88" width="80" height="6"/></g>
+  <g fill="#6a605a"><rect x="66" y="46" width="80" height="2"/><rect x="66" y="54" width="80" height="2"/><rect x="66" y="62" width="80" height="2"/><rect x="66" y="70" width="80" height="2"/><rect x="66" y="78" width="80" height="2"/><rect x="66" y="86" width="80" height="2"/></g>
+  <!-- balustrada -->
+  <g stroke="#3a2a1e" stroke-width="1.4"><path d="M106 38 V96"/><path d="M104 38 H108"/></g>
+  <!-- ulica -->
+  <path d="M0 96 H200 V200 H0Z" fill="#6a605a"/>
+  <!-- papieros i szminka -->
+  <g transform="translate(86 108)"><rect x="-8" y="-1" width="12" height="2" fill="#f0ece4"/><rect x="4" y="-1" width="3" height="2" fill="#c8883a"/><circle cx="-8" cy="0" r="1" fill="#ff6a1a"/><path d="M-9 -2 Q-12 -8 -8 -12" stroke="#c8c8c8" stroke-width=".8" fill="none" opacity=".6"/></g>
+  <g transform="translate(120 110)"><ellipse rx="8" ry="3" fill="#2a2a2a"/><ellipse cy="-1" rx="6.4" ry="2.2" fill="#f8f8f4"/><path d="M-3 -1 Q0 -3 3 -1" stroke="#c81a1a" stroke-width=".8" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c08"/>
+</svg>

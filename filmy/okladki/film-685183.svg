@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wielka Szóstka: futurystyczne miasto będące połączeniem San Francisco i Tokio o zachodzie, nad zatoką biegnie czerwony most z wieżami w kształcie pagód, na niebie unoszą się turbiny wiatrowe na sterowcach, a na dachu na pierwszym planie leży kupka maleńkich czarnych mikrorobotów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5ab8"/><stop offset=".55" stop-color="#ff9a8a"/><stop offset="1" stop-color="#ffe0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- sterowce -->
+  <g fill="#f8f8f8"><ellipse cx="70" cy="40" rx="10" ry="4"/><ellipse cx="160" cy="34" rx="8" ry="3"/></g>
+  <g stroke="#c8ccd4" stroke-width=".6"><path d="M70 44 V48 M160 37 V40"/></g>
+  <g fill="none" stroke="#e8e8f0" stroke-width=".8"><path d="M66 48 L74 52 M74 48 L66 52"/><path d="M157 40 L163 44 M163 40 L157 44"/></g>
+  <!-- miasto -->
+  <g fill="#5a4a6a"><rect x="0" y="54" width="14" height="36"/><rect x="16" y="44" width="10" height="46"/><rect x="28" y="60" width="12" height="30"/><rect x="176" y="50" width="12" height="40"/><rect x="190" y="58" width="10" height="32"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="4" y="60" width="2" height="2"/><rect x="18" y="52" width="2" height="2"/><rect x="180" y="56" width="2" height="2"/></g>
+  <!-- most -->
+  <g fill="#c83a2a"><rect x="72" y="50" width="6" height="34"/><rect x="146" y="50" width="6" height="34"/><path d="M68 52 H82 L75 46Z"/><path d="M142 52 H156 L149 46Z"/><path d="M68 60 H82 L75 55Z"/><path d="M142 60 H156 L149 55Z"/></g>
+  <path d="M40 80 Q75 56 112 76 Q149 56 186 80" stroke="#c83a2a" stroke-width="1.2" fill="none"/>
+  <path d="M40 80 H186" stroke="#c83a2a" stroke-width="3"/>
+  <!-- zatoka -->
+  <path d="M0 84 H200 V96 H0Z" fill="#3a5a8a"/>
+  <!-- dach -->
+  <path d="M0 94 H200 V200 H0Z" fill="#4a4a5a"/>
+  <!-- mikroroboty -->
+  <g transform="translate(104 108)" fill="#1a1a1a"><path d="M-14 4 Q0 -10 14 4Z"/><g><rect x="-16" y="2" width="3" height="1.4" transform="rotate(20 -14 3)"/><rect x="14" y="2" width="3" height="1.4" transform="rotate(-20 15 3)"/><rect x="-6" y="-6" width="3" height="1.4"/><rect x="4" y="-4" width="3" height="1.4"/></g></g>
+  <g stroke="#3a3a4a" stroke-width=".4"><path d="M96 104 L100 102 M104 106 L108 104 M100 98 L104 96"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e14"/>
+</svg>

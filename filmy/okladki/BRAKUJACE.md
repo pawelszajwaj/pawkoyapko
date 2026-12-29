@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 540 · brakuje: 97**
+**Gotowe: 550 · brakuje: 87**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-469867.svg` | Hobbit: Pustkowie Smauga (The Hobbit: The Desolation of Smaug) | 2013 | Fantasy, Przygodowy | obejrzane · ★7 |
-| `film-343217.svg` | Hobbit: Niezwykła podróż (The Hobbit: An Unexpected Journey) | 2012 | Fantasy, Przygodowy | obejrzane · ★8 |
-| `film-1211.svg` | Lista Schindlera (Schindler's List) | 1993 | Dramat, Wojenny | obejrzane · ★8 |
-| `film-810167.svg` | Joker | 2019 | Kryminał, Dramat, Psychologiczny | obejrzane · ★9 |
-| `film-704946.svg` | Obecność 2 (The Conjuring 2) | 2016 | Horror | obejrzane · ★5 |
-| `film-556929.svg` | Jurassic World | 2015 | Przygodowy, Sci-Fi | obejrzane · ★5 |
-| `film-790350.svg` | Bumblebee | 2018 | Sci-Fi, Akcja | obejrzane · ★6 |
-| `film-712573.svg` | Łotr 1. Gwiezdne wojny - historie (Rogue One: A Star Wars Story) | 2016 | Przygodowy, Sci-Fi | obejrzane · ★7 |
-| `film-685183.svg` | Wielka Szóstka (Big Hero 6) | 2014 | Animacja, Akcja, Komedia, Sci-Fi | obejrzane · ★6 |
-| `film-634796.svg` | Linia życia (Flatliners) | 2017 | Horror, Sci-Fi | obejrzane · ★5 |
 | `film-325418.svg` | Thor | 2011 | Fantasy, Przygodowy | obejrzane · ★6 |
 | `film-298736.svg` | Rings | 2017 | Horror | obejrzane · ★6 |
 | `film-202908.svg` | Labirynt fauna (El laberinto del fauno) | 2006 | Dramat, Fantasy | obejrzane · ★6 |
@@ -223,6 +213,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-120749.svg` — Auta
 - `film-12077.svg` — Ściśle tajne
 - `film-1210.svg` — 12 małp
+- `film-1211.svg` — Lista Schindlera
 - `film-1213.svg` — Indiana Jones i ostatnia krucjata
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-1214.svg` — Indiana Jones i Świątynia Zagłady
@@ -319,6 +310,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34184.svg` — Statek miłości
 - `film-34281.svg` — Spider-Man 2
 - `film-34317.svg` — Jesus Christ Superstar
+- `film-343217.svg` — Hobbit: Niezwykła podróż
 - `film-34359.svg` — Memories
 - `film-34393.svg` — Battle Royale
 - `film-34655.svg` — Grobowiec świetlików
@@ -355,6 +347,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-464256.svg` — Wyspa tajemnic
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-469476.svg` — Diuna
+- `film-469867.svg` — Hobbit: Pustkowie Smauga
 - `film-471852.svg` — W pogoni
 - `film-473111.svg` — Moon
 - `film-476580.svg` — Gran Torino
@@ -394,6 +387,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-547745.svg` — Melancholia
 - `film-5507.svg` — Faceci w czerni
 - `film-556864.svg` — Sherlock Holmes: Gra cieni
+- `film-556929.svg` — Jurassic World
 - `film-558178.svg` — Avatar: Istota wody
 - `film-560109.svg` — Pasażer
 - `film-564527.svg` — Zoolander No. 2
@@ -430,6 +424,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-632733.svg` — Toy Story 4
 - `film-634314.svg` — The Kick
 - `film-634647.svg` — Rocketman
+- `film-634796.svg` — Linia życia
 - `film-637019.svg` — Miasto 44
 - `film-649608.svg` — Snowpiercer: Arka przyszłości
 - `film-650957.svg` — Smoleńsk
@@ -455,6 +450,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-682170.svg` — W głowie się nie mieści
 - `film-682272.svg` — Kingsman: Tajne służby
 - `film-684049.svg` — Bóg nie umarł
+- `film-685183.svg` — Wielka Szóstka
 - `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
@@ -468,11 +464,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-702998.svg` — Wilk wojny
 - `film-703836.svg` — Zwierzogród
 - `film-704635.svg` — Vaiana: Skarb oceanu
+- `film-704946.svg` — Obecność 2
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-707970.svg` — Thor: Ragnarok
 - `film-711.svg` — Toy Story
 - `film-711933.svg` — Auta 3
+- `film-712573.svg` — Łotr 1. Gwiezdne wojny - historie
 - `film-712896.svg` — Nowy początek
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
@@ -535,6 +533,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-7851.svg` — Mortal Kombat
 - `film-786615.svg` — Good Time
 - `film-787414.svg` — Tour de doping
+- `film-790350.svg` — Bumblebee
 - `film-792556.svg` — John Wick 3
 - `film-794077.svg` — Chiński łącznik
 - `film-7947.svg` — Super-bohaterowie
@@ -549,6 +548,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-808437.svg` — Przemytnik
 - `film-808863.svg` — Boże Ciało
 - `film-809630.svg` — Green Book
+- `film-810167.svg` — Joker
 - `film-810402.svg` — Kler
 - `film-8106.svg` — Nienawiść
 - `film-811327.svg` — Nimona
