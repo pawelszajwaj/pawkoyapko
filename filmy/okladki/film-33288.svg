@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Spirited Away: W krainie Bogów: magiczna łaźnia o zmierzchu, wysoki czerwony budynek z wieloma piętrami i zielonymi dachami świeci setkami lampionów, prowadzi do niego długi czerwony most, a na moście na pierwszym planie leży zgubiony dziecięcy trampek i fioletowa gumka do włosów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a6a"/><stop offset=".6" stop-color="#c86a8a"/><stop offset="1" stop-color="#f8b880"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- łaźnia -->
+  <g transform="translate(116 0)">
+    <rect x="-24" y="66" width="48" height="24" fill="#a81a1a"/>
+    <path d="M-30 66 L0 58 L30 66Z" fill="#2a6a4a"/>
+    <rect x="-18" y="44" width="36" height="16" fill="#b8201a"/>
+    <path d="M-24 44 L0 36 L24 44Z" fill="#2a6a4a"/>
+    <rect x="-10" y="26" width="20" height="12" fill="#b8201a"/>
+    <path d="M-14 28 L0 20 L14 28Z" fill="#2a6a4a"/>
+    <g fill="#ffd890"><rect x="-20" y="72" width="4" height="5"/><rect x="-10" y="72" width="4" height="5"/><rect x="0" y="72" width="4" height="5"/><rect x="10" y="72" width="4" height="5"/><rect x="-14" y="48" width="4" height="5"/><rect x="-4" y="48" width="4" height="5"/><rect x="6" y="48" width="4" height="5"/><rect x="-6" y="30" width="3" height="4"/><rect x="3" y="30" width="3" height="4"/></g>
+    <g fill="#ffb84a"><circle cx="-28" cy="70" r="2"/><circle cx="28" cy="70" r="2"/><circle cx="-22" cy="48" r="2"/><circle cx="22" cy="48" r="2"/></g>
+  </g>
+  <!-- woda -->
+  <path d="M0 88 H200 V100 H0Z" fill="#3a4a8a"/>
+  <!-- most -->
+  <path d="M0 96 H200 V200 H0Z" fill="#c82a1a"/>
+  <path d="M0 98 H200" stroke="#8a1a10" stroke-width="2"/>
+  <g stroke="#8a1a10" stroke-width="2"><path d="M30 86 V98 M80 86 V98 M150 86 V98"/></g>
+  <path d="M0 86 H200" stroke="#e83a1a" stroke-width="2"/>
+  <g fill="#ffd890"><circle cx="30" cy="84" r="2.4"/><circle cx="80" cy="84" r="2.4"/><circle cx="150" cy="84" r="2.4"/></g>
+  <!-- trampek i gumka -->
+  <g transform="translate(92 110)"><path d="M-10 2 Q-10 -4 -4 -4 L2 -2 Q8 0 8 2Z" fill="#f0f0e8"/><path d="M-10 2 H8" stroke="#ff5a8a" stroke-width="1.4"/><path d="M-4 -3 L0 -1" stroke="#5a5a8a" stroke-width=".6"/></g>
+  <g transform="translate(122 112)"><ellipse rx="4" ry="2" fill="none" stroke="#a85ae8" stroke-width="1.4"/><circle cx="3" cy="-1" r="1" fill="#c8a8ff"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0808"/>
+</svg>

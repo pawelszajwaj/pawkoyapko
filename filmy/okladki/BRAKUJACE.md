@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 460 · brakuje: 177**
+**Gotowe: 470 · brakuje: 167**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-33288.svg` | Spirited Away: W krainie Bogów (Sen to Chihiro no Kamikakushi) | 2001 | Przygodowy, Fantasy, Anime | obejrzane · ★8 |
-| `film-519906.svg` | Venom | 2018 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-730659.svg` | Fantastyczne zwierzęta: Zbrodnie Grindelwalda (Fantastic Beasts: The Crimes of Grindelwald) | 2018 | Familijny, Przygodowy, Fantasy | obejrzane · ★6 |
-| `film-741135.svg` | John Wick 2 (John Wick: Chapter 2) | 2017 | Thriller, Akcja | obejrzane · ★7 |
-| `film-34656.svg` | Mój sąsiad Totoro (Tonari no Totoro) | 1988 | Anime, Familijny | obejrzane · ★8 |
-| `film-73.svg` | Jackie Brown | 1997 | Thriller, Kryminał | obejrzane · ★5 |
-| `film-105575.svg` | Kill Bill 2 (Kill Bill: Vol. 2) | 2004 | Thriller, Akcja | obejrzane · ★6 |
-| `film-33200.svg` | Kill Bill (Kill Bill: Vol. 1) | 2003 | Thriller, Akcja | obejrzane · ★7 |
-| `film-816980.svg` | 1917 | 2019 | Dramat, Wojenny | obejrzane · ★8 |
-| `film-816979.svg` | Na noże (Knives Out) | 2019 | Komedia, Dramat, Kryminał | obejrzane · ★8 |
 | `film-718819.svg` | La La Land | 2016 | Musical, Romans | obejrzane · ★10 |
 | `film-697720.svg` | Fantastyczne zwierzęta i jak je znaleźć (Fantastic Beasts and Where to Find Them) | 2016 | Przygodowy, Familijny, Fantasy | obejrzane · ★6 |
 | `film-775970.svg` | Kształt wody (The Shape of Water) | 2017 | Fantasy | obejrzane · ★3 |
@@ -267,6 +257,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
 - `film-1046.svg` — Taksówkarz
+- `film-105575.svg` — Kill Bill 2
 - `film-106269.svg` — Interstella 5555
 - `film-1063.svg` — Nagi instynkt
 - `film-106414.svg` — Zakładnik
@@ -370,6 +361,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-33006.svg` — Shaolin Soccer
 - `film-331014.svg` — Jak wytresować smoka
 - `film-33184.svg` — Nieodwracalne
+- `film-33200.svg` — Kill Bill
+- `film-33288.svg` — Spirited Away: W krainie Bogów
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
@@ -378,6 +371,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34359.svg` — Memories
 - `film-34393.svg` — Battle Royale
 - `film-34655.svg` — Grobowiec świetlików
+- `film-34656.svg` — Mój sąsiad Totoro
 - `film-34658.svg` — Szkarłatny pilot
 - `film-346814.svg` — Paprika
 - `film-34825.svg` — Dzieci Triady
@@ -424,6 +418,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-507169.svg` — Labirynt
 - `film-5103.svg` — Dobry, zły i brzydki
 - `film-513794.svg` — Irlandczyk
+- `film-519906.svg` — Venom
 - `film-522.svg` — Herkules
 - `film-525.svg` — Gwiezdne wojny: Część V - Imperium kontratakuje
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
@@ -510,6 +505,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
+- `film-73.svg` — Jackie Brown
+- `film-730659.svg` — Fantastyczne zwierzęta: Zbrodnie Grindelwalda
 - `film-731322.svg` — Rekiny wojny
 - `film-731541.svg` — Pokój
 - `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
@@ -518,6 +515,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-736182.svg` — Manchester by the Sea
 - `film-736723.svg` — Kraina lodu II
 - `film-739524.svg` — Pięć koszmarnych nocy
+- `film-741135.svg` — John Wick 2
 - `film-748224.svg` — Okja
 - `film-748302.svg` — Człowiek-scyzoryk
 - `film-748690.svg` — Oślizgły dusiciel
@@ -560,6 +558,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-811327.svg` — Nimona
 - `film-816099.svg` — Kłamstewko
 - `film-816343.svg` — Mutafukaz
+- `film-816979.svg` — Na noże
+- `film-816980.svg` — 1917
 - `film-817417.svg` — Jojo Rabbit
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-817420.svg` — Dżentelmeni

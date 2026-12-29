@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Venom: San Francisco nocą, z dachu wieżowca nad miastem spływa gęsta, czarna, błyszcząca maź z mackami sięgającymi w dół, w tle most w mgle, a na asfalcie na pierwszym planie leży przewrócony motocykl i porysowany kask -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a1a"/><stop offset="1" stop-color="#2a3048"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- most w mgle -->
+  <g stroke="#8a3a2a" stroke-width="2" opacity=".6"><path d="M150 40 V80 M180 40 V80"/><path d="M130 76 Q150 50 165 60 Q180 50 200 76" fill="none" stroke-width="1"/></g>
+  <rect x="120" y="70" width="80" height="10" fill="#8a9aaa" opacity=".2"/>
+  <!-- wieżowiec -->
+  <rect x="64" y="34" width="44" height="66" fill="#1a2030"/>
+  <g fill="#5a7aa8" opacity=".5"><rect x="70" y="60" width="5" height="4"/><rect x="82" y="68" width="5" height="4"/><rect x="96" y="60" width="5" height="4"/><rect x="70" y="80" width="5" height="4"/><rect x="96" y="84" width="5" height="4"/></g>
+  <!-- maź -->
+  <path d="M60 30 Q86 24 112 30 Q114 40 108 46 Q104 60 100 50 Q96 70 92 52 Q88 62 84 48 Q78 66 74 46 Q68 54 64 42 Q58 38 60 30Z" fill="#0a0a0e"/>
+  <g fill="#e8f0ff" opacity=".5"><ellipse cx="74" cy="32" rx="6" ry="1.4"/><ellipse cx="98" cy="34" rx="4" ry="1"/></g>
+  <path d="M100 50 Q104 62 98 74" stroke="#0a0a0e" stroke-width="2.4" fill="none"/>
+  <path d="M74 46 Q70 58 76 66" stroke="#0a0a0e" stroke-width="2" fill="none"/>
+  <!-- ulica -->
+  <path d="M0 98 H200 V200 H0Z" fill="#1a1e28"/>
+  <!-- motocykl -->
+  <g transform="translate(120 108) rotate(-6)"><circle cx="-14" cy="2" r="7" fill="none" stroke="#1a1a1a" stroke-width="2.4"/><circle cx="14" cy="2" r="7" fill="none" stroke="#1a1a1a" stroke-width="2.4"/><path d="M-14 2 L-4 -6 H8 L14 2" stroke="#3a3a3a" stroke-width="2.4" fill="none"/><path d="M-6 -6 H4 L6 -10 H-4Z" fill="#5a5a5a"/></g>
+  <g transform="translate(80 112)"><path d="M-8 4 Q-8 -8 2 -8 Q10 -6 10 4Z" fill="#3a3a3a"/><path d="M0 -3 H10 V1 H2Z" fill="#0a0a0a"/><path d="M-6 -4 L2 0" stroke="#8a8a8a" stroke-width=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06060c"/>
+</svg>

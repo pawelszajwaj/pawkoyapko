@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- John Wick 2: rzymskie katakumby oświetlone setkami świec, kamienne korytarze z pustymi niszami w ścianach rozchodzą się w ciemność, na kamiennym bloku na pierwszym planie leży złota moneta i okrągły medalion z krwawym odciskiem kciuka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0e08"/><stop offset="1" stop-color="#4a2e18"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- korytarz -->
+  <path d="M80 100 V50 Q102 30 124 50 V100Z" fill="#0a0604"/>
+  <path d="M90 100 V60 Q102 48 114 60 V100Z" fill="#1a0e06"/>
+  <!-- nisze -->
+  <g fill="#0e0804"><rect x="54" y="40" width="16" height="8" rx="2"/><rect x="54" y="56" width="16" height="8" rx="2"/><rect x="54" y="72" width="16" height="8" rx="2"/><rect x="134" y="40" width="16" height="8" rx="2"/><rect x="134" y="56" width="16" height="8" rx="2"/><rect x="134" y="72" width="16" height="8" rx="2"/><rect x="162" y="48" width="16" height="8" rx="2"/><rect x="162" y="64" width="16" height="8" rx="2"/></g>
+  <!-- świece -->
+  <g fill="#f0e0c0"><rect x="58" y="44" width="2" height="4"/><rect x="64" y="60" width="2" height="4"/><rect x="60" y="76" width="2" height="4"/><rect x="138" y="44" width="2" height="4"/><rect x="144" y="60" width="2" height="4"/><rect x="140" y="76" width="2" height="4"/><rect x="168" y="52" width="2" height="4"/><rect x="100" y="80" width="2" height="6"/><rect x="106" y="84" width="2" height="4"/></g>
+  <g fill="#ffd23a"><circle cx="59" cy="43" r="1"/><circle cx="65" cy="59" r="1"/><circle cx="61" cy="75" r="1"/><circle cx="139" cy="43" r="1"/><circle cx="145" cy="59" r="1"/><circle cx="141" cy="75" r="1"/><circle cx="169" cy="51" r="1"/><circle cx="101" cy="79" r="1"/><circle cx="107" cy="83" r="1"/></g>
+  <g fill="#ffb84a" opacity=".15"><circle cx="62" cy="60" r="14"/><circle cx="142" cy="60" r="14"/><circle cx="104" cy="82" r="12"/></g>
+  <!-- blok -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a2414"/>
+  <rect x="64" y="102" width="80" height="22" fill="#5a3a24"/>
+  <path d="M64 102 H144" stroke="#7a5a3a" stroke-width="1.4"/>
+  <!-- moneta i medalion -->
+  <g transform="translate(92 108)"><ellipse rx="6" ry="2.4" fill="#e8c040" stroke="#a8802a" stroke-width=".6"/><ellipse rx="3" ry="1.2" fill="none" stroke="#a8802a" stroke-width=".4"/></g>
+  <g transform="translate(118 110)"><ellipse rx="8" ry="3.4" fill="#a8a8a0" stroke="#5a5a5a" stroke-width=".6"/><ellipse cx="0" cy="-.4" rx="3" ry="1.4" fill="#a81a1a"/><g stroke="#6a0a0a" stroke-width=".3" fill="none"><ellipse cx="0" cy="-.4" rx="2" ry=".8"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0804"/>
+</svg>
