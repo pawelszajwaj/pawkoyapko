@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Chip i Dale: Brygada RR: Los Angeles w słońcu, w tle na wzgórzach rząd dużych liter zastąpiony pustymi tablicami, na pierwszym planie na murku stoi miniaturowy samolot zbudowany z puszki, łyżek i gumek, a obok leży żołądź z kapturkiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab8f0"/><stop offset="1" stop-color="#d8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wzgórza z pustymi tablicami -->
+  <path d="M0 70 Q50 44 100 58 Q150 40 200 62 V100 H0Z" fill="#8a9a5a"/>
+  <g fill="#f4f4f0"><rect x="60" y="50" width="6" height="8"/><rect x="70" y="48" width="6" height="8"/><rect x="80" y="48" width="6" height="8"/><rect x="90" y="50" width="6" height="8"/><rect x="100" y="52" width="6" height="8"/></g>
+  <!-- palmy -->
+  <g stroke="#5a3a2a" stroke-width="2"><path d="M30 100 Q28 80 32 66 M174 100 Q176 80 170 64"/></g>
+  <g fill="#3a7a3a"><path d="M32 66 Q20 62 14 70 Q24 64 32 66 Q40 58 48 62 Q40 62 32 66Z"/><path d="M170 64 Q158 60 152 68 Q162 62 170 64 Q178 56 186 60 Q178 60 170 64Z"/></g>
+  <!-- murek -->
+  <path d="M0 96 H200 V200 H0Z" fill="#c8a080"/>
+  <path d="M0 100 H200" stroke="#a88060" stroke-width="1"/>
+  <!-- samolot z puszki -->
+  <g transform="translate(96 86)">
+    <rect x="-16" y="-5" width="32" height="10" rx="5" fill="#c8ccd4"/>
+    <rect x="-8" y="-5" width="10" height="10" fill="#e82a2a"/>
+    <path d="M-6 -1 L-24 -10 L-22 -5 L-6 2Z M-6 1 L-24 10 L-22 5 L-6 -2Z" fill="#a8acb4"/>
+    <ellipse cx="18" cy="0" rx="2" ry="8" fill="#a8acb4"/>
+    <path d="M-16 0 L-24 -4 V4Z" fill="#e8c01a"/>
+    <path d="M0 5 L-2 10 M6 5 L8 10" stroke="#3a3a3a" stroke-width="1"/>
+  </g>
+  <!-- żołądź -->
+  <g transform="translate(138 104)"><ellipse cx="0" cy="2" rx="3.4" ry="4.6" fill="#c8883a"/><path d="M-4 -1 Q0 -5 4 -1Z" fill="#6a4a2a"/><path d="M0 -4 V-6" stroke="#6a4a2a" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1e14"/>
+</svg>

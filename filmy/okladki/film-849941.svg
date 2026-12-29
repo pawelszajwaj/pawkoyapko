@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Hamilton: teatralna scena z drewnianymi rusztowaniami i schodami w ciepłym świetle świec, na środku sceny pod złotym snopem leży gęsie pióro na stosie zapisanych kartek bez czytelnego tekstu, obok kałamarz, a w tle wisi biało-niebieska flaga z gwiazdami w kręgu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a120a"/><stop offset="1" stop-color="#4a3420"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- rusztowania -->
+  <g stroke="#6a4a2a" stroke-width="3"><path d="M20 30 V110 M60 30 V110 M140 30 V110 M180 30 V110 M20 60 H60 M140 60 H180"/></g>
+  <g stroke="#6a4a2a" stroke-width="2"><path d="M60 60 L80 110 M140 60 L120 110"/></g>
+  <g stroke="#5a3a1a" stroke-width="1"><path d="M64 70 H68 M68 80 H72 M72 90 H76 M136 70 H132 M132 80 H128 M128 90 H124"/></g>
+  <!-- flaga -->
+  <rect x="80" y="30" width="40" height="26" fill="#1a3a6a"/>
+  <g fill="#fff"><circle cx="100" cy="36" r="1"/><circle cx="106" cy="38" r="1"/><circle cx="108" cy="43" r="1"/><circle cx="106" cy="48" r="1"/><circle cx="100" cy="50" r="1"/><circle cx="94" cy="48" r="1"/><circle cx="92" cy="43" r="1"/><circle cx="94" cy="38" r="1"/></g>
+  <!-- snop -->
+  <path d="M90 24 H110 L134 110 H66Z" fill="#ffd890" opacity=".12"/>
+  <!-- świece -->
+  <g fill="#f4ecd8"><rect x="30" y="94" width="3" height="10"/><rect x="167" y="94" width="3" height="10"/></g>
+  <g fill="#ffb03a"><ellipse cx="31.5" cy="92" rx="1.4" ry="2.4"/><ellipse cx="168.5" cy="92" rx="1.4" ry="2.4"/></g>
+  <!-- scena -->
+  <path d="M0 104 H200 V200 H0Z" fill="#5a3a20"/>
+  <g stroke="#4a2a14" stroke-width=".6"><path d="M0 110 H200 M0 116 H200"/></g>
+  <!-- kartki i pióro -->
+  <g transform="translate(100 106)"><rect x="-14" y="-4" width="26" height="6" fill="#f0e8d0" transform="rotate(-4)"/><rect x="-12" y="-6" width="26" height="6" fill="#f8f0dc" transform="rotate(3)"/><g stroke="#8a7a60" stroke-width=".5"><path d="M-8 -5 H8 M-8 -3 H6"/></g><path d="M6 -6 Q16 -20 24 -24 Q18 -14 8 -5Z" fill="#f8f8f4"/><rect x="-24" y="-6" width="6" height="6" fill="#1a1a2a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c06"/>
+</svg>

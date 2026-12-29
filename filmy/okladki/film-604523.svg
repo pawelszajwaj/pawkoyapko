@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kochankowie z Księżyca: symetryczny letni krajobraz wyspy w ciepłych żółciach i zieleniach, na skraju zatoczki stoi mały namiot harcerski, obok przenośny gramofon na baterie, walizka i lornetka, a nad wodą latarnia morska w paski -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8d08a"/><stop offset="1" stop-color="#f8ecc0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- latarnia -->
+  <g transform="translate(150 40)"><path d="M-6 50 L-4 0 H4 L6 50Z" fill="#f4f0e8"/><g fill="#c82a1a"><path d="M-5.4 10 H5.4 L5.6 18 H-5.6Z"/><path d="M-5.8 28 H5.8 L6 36 H-6Z"/></g><rect x="-5" y="-6" width="10" height="6" fill="#ffd23a"/><path d="M-6 -6 L0 -12 L6 -6Z" fill="#c82a1a"/></g>
+  <!-- woda -->
+  <path d="M0 80 H200 V96 H0Z" fill="#5aa8b0"/>
+  <!-- trawa -->
+  <path d="M0 92 Q100 84 200 94 V200 H0Z" fill="#a8b04a"/>
+  <!-- namiot -->
+  <path d="M60 106 L80 74 L100 106Z" fill="#c8a03a"/><path d="M80 74 L86 106 H74Z" fill="#5a3a1a"/><path d="M80 74 V68" stroke="#5a3a1a" stroke-width="1"/>
+  <!-- gramofon -->
+  <g transform="translate(118 100)"><rect x="0" y="0" width="22" height="10" fill="#3a6a9a"/><ellipse cx="10" cy="0" rx="8" ry="2" fill="#1a1a1a"/><path d="M18 -2 L14 1" stroke="#c8c8c8" stroke-width="1"/></g>
+  <!-- walizka i lornetka -->
+  <g transform="translate(36 102)"><rect x="0" y="0" width="16" height="11" fill="#8a3a2a"/><path d="M5 0 V-2 H11 V0" stroke="#5a2a1a" stroke-width="1" fill="none"/></g>
+  <g transform="translate(150 108)"><rect x="-6" y="-3" width="5" height="7" rx="1" fill="#2a2a2a"/><rect x="1" y="-3" width="5" height="7" rx="1" fill="#2a2a2a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a2410"/>
+</svg>

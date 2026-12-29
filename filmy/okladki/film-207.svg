@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Żołnierze kosmosu: pomarańczowa pustynia obcej planety, na horyzoncie wyrasta ogromny kopiec owadziego gniazda, z nieba opadają kapsuły desantowe z ogniem dysz, a na pierwszym planie z piasku wystaje ostry, chitynowy odnóż ogromnego pająka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a6a"/><stop offset=".6" stop-color="#e8805a"/><stop offset="1" stop-color="#ffc88a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kapsuły -->
+  <g><path d="M50 20 L54 34 H46Z" fill="#5a5a6a"/><path d="M46 34 L50 46 L54 34Z" fill="#ffb03a"/><path d="M120 14 L124 28 H116Z" fill="#5a5a6a"/><path d="M116 28 L120 40 L124 28Z" fill="#ffb03a"/><path d="M160 30 L163 40 H157Z" fill="#5a5a6a"/><path d="M157 40 L160 48 L163 40Z" fill="#ffb03a"/></g>
+  <!-- kopiec -->
+  <g transform="translate(-40 0)">
+  <path d="M96 88 Q110 40 130 36 Q150 40 164 88Z" fill="#8a4a2a"/>
+  <g fill="#3a1a0a"><ellipse cx="124" cy="62" rx="4" ry="6"/><ellipse cx="140" cy="76" rx="3" ry="4"/><ellipse cx="114" cy="80" rx="3" ry="4"/></g>
+  </g>
+  <!-- pustynia -->
+  <path d="M0 86 Q100 80 200 88 V200 H0Z" fill="#c8784a"/>
+  <path d="M0 100 Q100 94 200 102" stroke="#a8603a" stroke-width="1" fill="none"/>
+  <!-- odnóże pająka -->
+  <g transform="translate(200 0) scale(-1 1)">
+  <path d="M30 124 L46 92 L60 70 L68 54" stroke="#3a2a1a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M46 92 L60 70 L68 54 L70 46" stroke="#6a4a2a" stroke-width="2" fill="none"/>
+  <circle cx="46" cy="92" r="3.4" fill="#3a2a1a"/><circle cx="60" cy="70" r="2.8" fill="#3a2a1a"/>
+  <path d="M68 54 L72 42" stroke="#2a1a0a" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1408"/>
+</svg>

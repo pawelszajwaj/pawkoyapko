@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Thor: Miłość i grom: kosmiczne niebo w neonowych kolorach lat 80., nad skalistym księżycem płynie złota łódź ciągnięta przez dwie ogromne, wrzeszczące kozy, z obłoków bije błyskawica, a na skałach leży kamienny młot z krótką rękojeścią -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a5a"/><stop offset=".6" stop-color="#c83a9a"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="20" cy="40" r=".8"/><circle cx="180" cy="36" r=".8"/><circle cx="60" cy="70" r=".7"/></g>
+  <!-- błyskawica -->
+  <path d="M160 24 L150 44 L160 46 L146 70" stroke="#8ae8ff" stroke-width="2.4" fill="none"/>
+  <!-- łódź z kozami -->
+  <g transform="translate(86 56)">
+    <path d="M-20 4 Q0 14 20 4 L24 -2 H-24Z" fill="#e8b83a"/>
+    <path d="M-24 -2 Q-28 -8 -24 -10 M24 -2 Q28 -8 24 -10" stroke="#e8b83a" stroke-width="2" fill="none"/>
+    <path d="M24 0 L40 -4 M24 2 L40 4" stroke="#f0e0c0" stroke-width=".6"/>
+    <g fill="#e8e0d0"><ellipse cx="48" cy="-6" rx="8" ry="4"/><ellipse cx="48" cy="6" rx="8" ry="4"/><circle cx="56" cy="-9" r="3"/><circle cx="56" cy="3" r="3"/></g>
+    <path d="M57 -12 Q62 -16 58 -18 M57 0 Q62 -4 58 -6" stroke="#8a7a5a" stroke-width="1.4" fill="none"/>
+    <path d="M44 -2 V2 M52 -2 V2 M44 10 V12 M52 10 V12" stroke="#e8e0d0" stroke-width="1.4"/>
+  </g>
+  <!-- księżyc skały -->
+  <path d="M0 96 Q40 84 80 92 Q130 82 200 94 V200 H0Z" fill="#4a3a5a"/>
+  <g fill="#3a2a4a"><ellipse cx="40" cy="104" rx="10" ry="2.4"/><ellipse cx="160" cy="106" rx="8" ry="2"/></g>
+  <!-- młot -->
+  <g transform="translate(120 106) rotate(-20)"><rect x="-10" y="-6" width="20" height="10" fill="#6a6a74"/><rect x="-1.6" y="4" width="3.2" height="10" fill="#5a3a2a"/><path d="M-10 -1 H10" stroke="#8a8a94" stroke-width=".8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140a1e"/>
+</svg>

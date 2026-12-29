@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Minionki: Wejście Gru: przedmieścia lat 70. w ciepłym zachodzie słońca, przed domem z ciemną bramą garażu stoi pomarańczowy dziecięcy rower z wysoką kierownicą, a na trawniku leży winylowa płyta, plastikowe gogle i rozsypane banany -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a3a"/><stop offset=".6" stop-color="#ffc85a"/><stop offset="1" stop-color="#fff0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dom -->
+  <path d="M90 96 V58 L130 38 L170 58 V96Z" fill="#3a3a3e"/>
+  <path d="M84 60 L130 34 L176 60" stroke="#1a1a1e" stroke-width="4" fill="none"/>
+  <rect x="104" y="70" width="38" height="26" fill="#1a1a1e"/>
+  <g stroke="#3a3a3e" stroke-width="1"><path d="M104 76 H142 M104 82 H142 M104 88 H142"/></g>
+  <rect x="150" y="66" width="12" height="10" fill="#ffd890"/>
+  <!-- trawnik -->
+  <path d="M0 96 H200 V200 H0Z" fill="#6a9a3a"/>
+  <path d="M0 96 H90" stroke="#5a8a2a" stroke-width="1"/>
+  <!-- rower -->
+  <g transform="translate(52 96)" fill="none" stroke="#ff7a1a" stroke-width="2"><circle cx="-12" cy="8" r="6" stroke="#1a1a1a"/><circle cx="14" cy="8" r="6" stroke="#1a1a1a"/><path d="M-12 8 L0 0 L14 8 M0 0 L-4 -6 M10 -10 L12 -2 L14 8 M6 -10 H14"/><path d="M-8 -6 H0" stroke="#3a3a3a" stroke-width="3"/></g>
+  <!-- winyl, gogle, banany -->
+  <ellipse cx="120" cy="112" rx="9" ry="3" fill="#1a1a1a"/><ellipse cx="120" cy="112" rx="3" ry="1" fill="#ff3a3a"/>
+  <g transform="translate(150 108)"><circle cx="-4" cy="0" r="3.4" fill="#c8ccd4" stroke="#6a6e74" stroke-width="1"/><circle cx="4" cy="0" r="3.4" fill="#c8ccd4" stroke="#6a6e74" stroke-width="1"/><path d="M-7 0 Q-12 2 -14 0 M7 0 Q12 2 14 0" stroke="#3a3a3a" stroke-width="1.2" fill="none"/></g>
+  <g fill="#ffe03a"><path d="M86 114 Q92 118 98 112 Q92 116 86 114Z"/><path d="M94 118 Q100 122 106 116 Q100 120 94 118Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e2a10"/>
+</svg>

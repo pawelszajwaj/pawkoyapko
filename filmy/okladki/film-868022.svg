@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pan Wilk i spółka: słoneczne Los Angeles w ilustracyjnym stylu, na pustej ulicy stoi czarny sportowy samochód ucieczkowy z otwartymi drzwiami, z budynku muzeum wystaje ogromny złoty posążek delfina, a w powietrzu fruwają banknoty i rozsypane babeczki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa8e8"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- muzeum -->
+  <g fill="#f0e8d8"><rect x="110" y="56" width="70" height="44"/><path d="M106 56 L145 38 L184 56Z"/></g>
+  <g fill="#d8d0c0"><rect x="116" y="62" width="5" height="38"/><rect x="130" y="62" width="5" height="38"/><rect x="156" y="62" width="5" height="38"/><rect x="170" y="62" width="5" height="38"/></g>
+  <!-- złoty delfin -->
+  <path d="M138 52 Q146 34 160 38 Q152 40 150 48 L156 54 L148 52 Q144 58 138 52Z" fill="#ffc81a"/>
+  <!-- palma -->
+  <path d="M40 100 Q36 76 42 58" stroke="#5a3a2a" stroke-width="2.4" fill="none"/>
+  <path d="M42 58 Q30 54 24 62 Q34 56 42 58 Q52 50 60 54 Q50 54 42 58Z" fill="#2a8a3a"/>
+  <!-- ulica -->
+  <path d="M0 98 H200 V200 H0Z" fill="#5a5a64"/>
+  <path d="M0 112 H40 M70 112 H110 M140 112 H180" stroke="#ffd23a" stroke-width="1.4"/>
+  <!-- samochód -->
+  <g transform="translate(56 94)"><path d="M0 12 V6 L10 4 L16 -2 H40 L48 4 L60 6 V12Z" fill="#1a1a1e"/><path d="M18 0 H38 L44 4 H14Z" fill="#5a8ab0"/><path d="M28 4 L34 -6 L36 4Z" fill="#2a2a2e"/><circle cx="12" cy="13" r="4.4" fill="#0a0a0a"/><circle cx="48" cy="13" r="4.4" fill="#0a0a0a"/></g>
+  <!-- banknoty i babeczki -->
+  <g fill="#6ac86a"><rect x="80" y="62" width="10" height="5" transform="rotate(-20 85 64)"/><rect x="96" y="48" width="10" height="5" transform="rotate(30 101 50)"/><rect x="70" y="40" width="10" height="5" transform="rotate(10 75 42)"/></g>
+  <g transform="translate(150 112)"><path d="M-4 0 L-3 5 H3 L4 0Z" fill="#c8883a"/><path d="M-5 0 Q0 -6 5 0Z" fill="#ff8ab8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1a20"/>
+</svg>

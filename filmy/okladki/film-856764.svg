@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Elvis: scena w Las Vegas w blasku setek żarówek, na środku pusty stojak mikrofonu w snopie światła, na podłodze sceny leży biała peleryna wyszywana złotymi cekinami i różowe okulary, w tle różowy cadillac na kurtynie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a1a"/><stop offset="1" stop-color="#5a1a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kurtyna -->
+  <g fill="#8a1a2a"><path d="M0 24 Q10 60 0 110Z"/><path d="M200 24 Q190 60 200 110Z"/></g>
+  <!-- żarówki -->
+  <g fill="#ffe8a0"><circle cx="30" cy="32" r="2"/><circle cx="44" cy="32" r="2"/><circle cx="58" cy="32" r="2"/><circle cx="72" cy="32" r="2"/><circle cx="86" cy="32" r="2"/><circle cx="100" cy="32" r="2"/><circle cx="114" cy="32" r="2"/><circle cx="128" cy="32" r="2"/><circle cx="142" cy="32" r="2"/><circle cx="156" cy="32" r="2"/><circle cx="170" cy="32" r="2"/></g>
+  <g fill="#ffe8a0"><circle cx="24" cy="44" r="2"/><circle cx="24" cy="58" r="2"/><circle cx="24" cy="72" r="2"/><circle cx="176" cy="44" r="2"/><circle cx="176" cy="58" r="2"/><circle cx="176" cy="72" r="2"/></g>
+  <!-- cadillac w tle -->
+  <g transform="translate(130 60)" fill="#ff8ab8" opacity=".5"><path d="M0 10 V4 L8 2 L14 -2 H30 L36 2 L44 4 V10Z"/><path d="M44 4 L48 0 V6Z"/></g>
+  <!-- snop światła -->
+  <path d="M88 24 H112 L130 104 H70Z" fill="#fff8e0" opacity=".15"/>
+  <!-- scena -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a1a1a"/>
+  <ellipse cx="100" cy="100" rx="32" ry="5" fill="#fff8e0" opacity=".3"/>
+  <!-- mikrofon -->
+  <path d="M100 100 V56 M96 100 H104" stroke="#c8c8c8" stroke-width="1.6"/>
+  <rect x="97.6" y="50" width="4.8" height="8" rx="2" fill="#d8d8d8"/>
+  <!-- peleryna -->
+  <path d="M120 110 Q130 100 150 104 Q166 106 172 116 Q150 120 124 118Z" fill="#f8f4ec"/>
+  <g fill="#ffd23a"><circle cx="134" cy="108" r="1"/><circle cx="144" cy="110" r="1"/><circle cx="156" cy="110" r="1"/><circle cx="164" cy="114" r="1"/><circle cx="140" cy="114" r="1"/></g>
+  <!-- okulary -->
+  <g transform="translate(68 112)"><ellipse cx="-5" cy="0" rx="4.6" ry="3" fill="#ff7ab0" opacity=".8"/><ellipse cx="5" cy="0" rx="4.6" ry="3" fill="#ff7ab0" opacity=".8"/><path d="M-1 0 H1 M-10 -1 L-14 -3 M10 -1 L14 -3" stroke="#ffd23a" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e060a"/>
+</svg>

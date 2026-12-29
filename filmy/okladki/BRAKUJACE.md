@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 230 · brakuje: 407**
+**Gotowe: 240 · brakuje: 397**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-778537.svg` | Minionki: Wejście Gru (Minions: The Rise of Gru) | 2022 | Animacja, Przygodowy, Komedia | obejrzane · ★6 |
-| `film-836441.svg` | Thor: Miłość i grom (Thor: Love and Thunder) | 2022 | Fantasy, Przygodowy | obejrzane · ★5 |
-| `film-856764.svg` | Elvis | 2022 | Muzyczny, Biograficzny, Dramat | obejrzane · ★5 |
-| `film-5450.svg` | Ucieczka z Nowego Jorku (Escape from New York) | 1981 | Sci-Fi, Akcja | obejrzane · ★4 |
-| `film-604523.svg` | Kochankowie z Księżyca. Moonrise Kingdom (Moonrise Kingdom) | 2012 | Romans, Komedia, Dramat | obejrzane · ★7 |
-| `film-705328.svg` | Chip i Dale: Brygada RR (Chip 'n' Dale Rescue Rangers) | 2022 | Animacja, Przygodowy, Komedia | obejrzane · ★7 |
-| `film-849941.svg` | Hamilton | 2020 | Musical, Biograficzny | obejrzane · ★9 |
-| `film-11668.svg` | Wspaniała przygoda Billa i Teda (Bill & Ted's Excellent Adventure) | 1989 | Komedia, Przygodowy, Sci-Fi | obejrzane · ★7 |
-| `film-868022.svg` | Pan Wilk i spółka. Bad Guys (The Bad Guys) | 2022 | Animacja, Familijny, Komedia | obejrzane · ★7 |
-| `film-207.svg` | Żołnierze kosmosu (Starship Troopers) | 1997 | Akcja, Sci-Fi | obejrzane · ★5 |
 | `film-660.svg` | Gorączka (Heat) | 1995 | Sensacyjny | obejrzane · ★8 |
 | `film-1038.svg` | Dawno temu w Ameryce (Once Upon a Time in America) | 1984 | Dramat, Gangsterski | obejrzane · ★8 |
 | `film-687674.svg` | Wolny strzelec (Nightcrawler) | 2014 | Dramat, Kryminał | obejrzane · ★7 |
@@ -496,6 +486,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
 - `film-114802.svg` — Playtime
 - `film-1163.svg` — Seksmisja
+- `film-11668.svg` — Wspaniała przygoda Billa i Teda
 - `film-11815.svg` — Wykidajło
 - `film-119215.svg` — Szybcy i wściekli: Tokio Drift
 - `film-12032.svg` — Zoolander
@@ -516,6 +507,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-191345.svg` — Zodiak
 - `film-192246.svg` — Pingwiny: przygoda na wyspie
 - `film-196558.svg` — Na fali
+- `film-207.svg` — Żołnierze kosmosu
 - `film-219794.svg` — Flash
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
@@ -564,12 +556,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-528258.svg` — The Social Network
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
+- `film-5450.svg` — Ucieczka z Nowego Jorku
 - `film-558178.svg` — Avatar: Istota wody
 - `film-564527.svg` — Zoolander No. 2
 - `film-569908.svg` — Looper - Pętla czasu
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-596885.svg` — John ginie na końcu
 - `film-603930.svg` — Pod skórą
+- `film-604523.svg` — Kochankowie z Księżyca. Moonrise Kingdom
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
 - `film-6223.svg` — Hot Shots!
@@ -580,6 +574,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-681.svg` — Nic śmiesznego
 - `film-6938.svg` — Kłamca, kłamca
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
+- `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-719690.svg` — Hardcore Henry
@@ -597,6 +592,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-765124.svg` — Mama i tata
 - `film-777.svg` — Cube
+- `film-778537.svg` — Minionki: Wejście Gru
 - `film-7851.svg` — Mortal Kombat
 - `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
@@ -617,20 +613,24 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-831520.svg` — John Wick 4
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
+- `film-836441.svg` — Thor: Miłość i grom
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
 - `film-849788.svg` — Furiosa: Saga Mad Max
+- `film-849941.svg` — Hamilton
 - `film-850581.svg` — Super Mario Bros. Film
 - `film-854369.svg` — Demon Slayer: Mugen Train
 - `film-856701.svg` — Bullet Train
+- `film-856764.svg` — Elvis
 - `film-856901.svg` — Duchy Inisherin
 - `film-857724.svg` — Luca
 - `film-862.svg` — Zielona mila
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
 - `film-866841.svg` — To nie wypanda
+- `film-868022.svg` — Pan Wilk i spółka. Bad Guys
 - `film-868478.svg` — Wieloryb
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-869679.svg` — Nie!
