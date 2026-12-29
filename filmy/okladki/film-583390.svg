@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nietykalni: słoneczne alpejskie szczyty pod błękitnym niebem, wysoko nad doliną szybują obok siebie dwie kolorowe paralotnie, a na tarasie paryskiej kamienicy na pierwszym planie stoi oparty o balustradę obraz z jednym wielkim czerwonym chlapnięciem farby -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7ad8"/><stop offset="1" stop-color="#c8e4f8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- paralotnie -->
+  <g transform="translate(86 44)"><path d="M-14 0 Q0 -8 14 0 Q0 -4 -14 0Z" fill="#ff5a3a"/><path d="M-12 0 L0 16 L12 0" stroke="#3a3a3a" stroke-width=".4" fill="none"/><rect x="-1.4" y="16" width="2.8" height="3" fill="#3a3a3a"/></g>
+  <g transform="translate(130 56) scale(.8)"><path d="M-14 0 Q0 -8 14 0 Q0 -4 -14 0Z" fill="#ffd23a"/><path d="M-12 0 L0 16 L12 0" stroke="#3a3a3a" stroke-width=".4" fill="none"/><rect x="-1.4" y="16" width="2.8" height="3" fill="#3a3a3a"/></g>
+  <!-- góry -->
+  <path d="M0 80 L30 50 L60 72 L100 40 L140 70 L176 46 L200 62 V92 H0Z" fill="#8aa0b8"/>
+  <g fill="#f8fcff"><path d="M30 50 L22 60 L38 60Z"/><path d="M100 40 L90 52 L110 52Z"/><path d="M176 46 L168 56 L184 56Z"/></g>
+  <path d="M0 86 Q50 78 100 88 T200 84 V96 H0Z" fill="#5a8a5a"/>
+  <!-- taras -->
+  <path d="M0 94 H200 V200 H0Z" fill="#c8b8a0"/>
+  <g stroke="#3a3a3a" stroke-width="1.2"><path d="M0 96 H200"/><path d="M10 96 V124 M30 96 V124 M50 96 V124 M150 96 V124 M170 96 V124 M190 96 V124"/></g>
+  <!-- obraz -->
+  <g transform="translate(104 92) rotate(-4)"><rect x="-20" y="-14" width="40" height="30" fill="#5a3a1e"/><rect x="-18" y="-12" width="36" height="26" fill="#f8f4ec"/><path d="M-6 -2 Q-2 -10 6 -4 Q12 0 4 6 Q-4 10 -8 4 Q-12 0 -6 -2Z" fill="#d81a1a"/><g fill="#d81a1a"><circle cx="10" cy="-8" r="1.4"/><circle cx="-12" cy="8" r="1"/><circle cx="12" cy="8" r="1.2"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14100c"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Logan: Wolverine: wypalona słońcem pustynia przy granicy z Meksykiem, przy zardzewiałej wieży ciśnień i uschniętym drzewie stoi zakurzona czarna limuzyna, a na rozgrzanym piasku na pierwszym planie leżą zniszczony zeszyt komiksu i buteleczka z tabletkami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8a878"/><stop offset="1" stop-color="#f8e0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="60" cy="44" r="10" fill="#fff8e0"/>
+  <!-- wieża ciśnień -->
+  <g transform="translate(156 40)"><rect x="-12" y="0" width="24" height="16" fill="#8a4a2a"/><path d="M-12 0 L0 -8 L12 0Z" fill="#6a3a1e"/><path d="M-10 16 L-14 52 M10 16 L14 52 M-12 30 H12 M-13 42 L13 42" stroke="#5a3a1e" stroke-width="1.4"/></g>
+  <!-- drzewo -->
+  <g stroke="#5a4a3a" stroke-width="2" fill="none"><path d="M40 92 V64 L30 52 M40 72 L52 60 M40 64 L36 56"/></g>
+  <!-- pustynia -->
+  <path d="M0 84 Q100 78 200 86 V200 H0Z" fill="#d8b480"/>
+  <!-- limuzyna -->
+  <g transform="translate(104 84)">
+    <path d="M-34 8 V2 L-26 0 L-20 -6 H18 L24 0 L34 2 V8Z" fill="#14141a"/>
+    <path d="M-18 -4 H16 L20 0 H-22Z" fill="#3a4a5a"/>
+    <path d="M-34 4 H34" stroke="#c8a878" stroke-width=".6" opacity=".6"/>
+    <circle cx="-24" cy="9" r="3.6" fill="#0a0a0a"/><circle cx="24" cy="9" r="3.6" fill="#0a0a0a"/>
+    <path d="M-34 0 H34" stroke="#c8b898" stroke-width="2" opacity=".3"/>
+  </g>
+  <!-- komiks i tabletki -->
+  <g transform="translate(90 110) rotate(-8)"><rect x="-10" y="-7" width="20" height="14" fill="#e8c040"/><rect x="-8" y="-5" width="16" height="6" fill="#3a6ac8"/><rect x="-8" y="2" width="9" height="3" fill="#c83a3a"/><path d="M10 -7 L6 -4" stroke="#a88a2a" stroke-width=".6"/></g>
+  <g transform="translate(122 110)"><rect x="-3" y="-6" width="6" height="10" fill="#e8883a" opacity=".85"/><rect x="-3.4" y="-8" width="6.8" height="3" fill="#f8f8f8"/><g fill="#f8f8f8"><ellipse cx="7" cy="3" rx="1.4" ry=".8"/><ellipse cx="9" cy="1" rx="1.4" ry=".8"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1208"/>
+</svg>

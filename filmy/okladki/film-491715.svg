@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Iron Man 3: nowoczesna willa na skalnym klifie w Malibu o zmierzchu, jej taras osuwa się do wzburzonego oceanu, nad nią krążą helikoptery, a na plaży na pierwszym planie, wyrzucona przez fale, leży błyszcząca czerwona bombka choinkowa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a6a"/><stop offset=".6" stop-color="#e88a6a"/><stop offset="1" stop-color="#ffd0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- helikoptery -->
+  <g fill="#1a1a24"><g transform="translate(70 40)"><ellipse rx="6" ry="3"/><path d="M-12 -4 H12 M6 0 L14 2" stroke="#1a1a24" stroke-width="1"/></g><g transform="translate(166 34)"><ellipse rx="5" ry="2.4"/><path d="M-10 -3 H10 M5 0 L12 2" stroke="#1a1a24" stroke-width="1"/></g></g>
+  <!-- klif -->
+  <path d="M110 96 L120 64 L200 58 V96Z" fill="#5a4a3a"/>
+  <!-- willa -->
+  <g transform="translate(150 58)"><rect x="-26" y="-14" width="52" height="14" fill="#e8e4dc"/><rect x="-20" y="-24" width="30" height="10" fill="#e8e4dc"/><g fill="#ffd890"><rect x="-22" y="-10" width="44" height="6"/><rect x="-16" y="-21" width="22" height="4"/></g></g>
+  <!-- osuwający się taras -->
+  <g transform="translate(116 70) rotate(30)"><rect x="-14" y="-2" width="20" height="4" fill="#d8d4cc"/><rect x="-14" y="2" width="4" height="8" fill="#c8c4bc"/></g>
+  <g fill="#c8c4bc"><rect x="104" y="82" width="4" height="3" transform="rotate(20 106 83)"/><rect x="98" y="88" width="3" height="2"/></g>
+  <!-- ocean -->
+  <path d="M0 78 H200 V100 H0Z" fill="#2a4a6a" opacity=".9"/>
+  <path d="M90 92 Q100 82 112 90 Q120 80 130 92" fill="#f8f8f8" opacity=".7"/>
+  <!-- plaża -->
+  <path d="M0 98 Q100 94 200 100 V200 H0Z" fill="#d8c0a0"/>
+  <!-- bombka -->
+  <g transform="translate(98 110)"><circle r="6" fill="#d81a1a"/><rect x="-2" y="-8.4" width="4" height="3" fill="#c8a040"/><path d="M0 -8.4 Q-2 -11 0 -12 Q2 -11 0 -8.4" stroke="#c8a040" stroke-width=".6" fill="none"/><ellipse cx="-2" cy="-2" rx="1.6" ry="2.4" fill="#ff8a8a" opacity=".6"/><path d="M-6 0 Q0 3 6 0" stroke="#f8e8a0" stroke-width=".6" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#100c0a"/>
+</svg>

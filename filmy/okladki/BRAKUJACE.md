@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 590 · brakuje: 47**
+**Gotowe: 600 · brakuje: 37**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-7603.svg` | Matrix Reaktywacja (The Matrix Reloaded) | 2003 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-760429.svg` | Deadpool 2 | 2018 | Komedia, Akcja, Sci-Fi | obejrzane · ★8 |
-| `film-714192.svg` | Nienawistna ósemka (The Hateful Eight) | 2015 | Western | obejrzane · ★9 |
-| `film-713552.svg` | Logan: Wolverine (Logan) | 2017 | Dramat, Sci-Fi, Akcja | obejrzane · ★9 |
-| `film-706209.svg` | Kapitan Ameryka: Wojna bohaterów (Captain America: Civil War) | 2016 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-659676.svg` | Spider-Man: Homecoming | 2017 | Sci-Fi, Akcja | obejrzane · ★7 |
-| `film-627100.svg` | Obecność (The Conjuring) | 2013 | Horror | obejrzane · ★8 |
-| `film-583390.svg` | Nietykalni (Intouchables) | 2011 | Biograficzny, Dramat, Komedia | obejrzane · ★7 |
-| `film-514675.svg` | Deadpool | 2016 | Komedia, Sci-Fi, Akcja | obejrzane · ★7 |
-| `film-491715.svg` | Iron Man 3 | 2013 | Akcja, Sci-Fi | obejrzane · ★6 |
 | `film-476021.svg` | Harry Potter i Insygnia Śmierci: Część II (Harry Potter and the Deathly Hallows: Part 2) | 2011 | Familijny, Przygodowy, Fantasy | obejrzane · ★7 |
 | `film-426597.svg` | Wilk z Wall Street (The Wolf of Wall Street) | 2013 | Biograficzny, Komedia kryminalna | obejrzane · ★8 |
 | `film-399328.svg` | WALL·E | 2008 | Animacja, Familijny, Sci-Fi | obejrzane · ★9 |
@@ -339,6 +329,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-487478.svg` — Tron: Dziedzictwo
 - `film-489066.svg` — Kick-Ass
 - `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
+- `film-491715.svg` — Iron Man 3
 - `film-494685.svg` — Madagaskar 3
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
@@ -349,6 +340,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-507169.svg` — Labirynt
 - `film-5103.svg` — Dobry, zły i brzydki
 - `film-513794.svg` — Irlandczyk
+- `film-514675.svg` — Deadpool
 - `film-519906.svg` — Venom
 - `film-522.svg` — Herkules
 - `film-525.svg` — Gwiezdne wojny: Część V - Imperium kontratakuje
@@ -376,6 +368,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-569908.svg` — Looper - Pętla czasu
 - `film-574322.svg` — Jak wytresować smoka 2
 - `film-577622.svg` — Na skraju jutra
+- `film-583390.svg` — Nietykalni
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-586583.svg` — Zjawa
 - `film-59.svg` — Godziny szczytu
@@ -403,6 +396,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-624.svg` — Zagubiona autostrada
 - `film-626318.svg` — Batman
 - `film-626983.svg` — Igrzyska śmierci: Kosogłos. Część 1
+- `film-627100.svg` — Obecność
 - `film-627599.svg` — Igrzyska śmierci: W pierścieniu ognia
 - `film-629224.svg` — Igrzyska śmierci: Kosogłos. Część 2
 - `film-629688.svg` — Raid
@@ -422,6 +416,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-656595.svg` — Przeznaczenie
 - `film-657859.svg` — Witaj w klubie
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-659676.svg` — Spider-Man: Homecoming
 - `film-659803.svg` — Assassin's Creed
 - `film-660.svg` — Gorączka
 - `film-660758.svg` — Gdzie jest Dory
@@ -461,13 +456,16 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-704946.svg` — Obecność 2
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
+- `film-706209.svg` — Kapitan Ameryka: Wojna bohaterów
 - `film-707970.svg` — Thor: Ragnarok
 - `film-711.svg` — Toy Story
 - `film-711933.svg` — Auta 3
 - `film-712573.svg` — Łotr 1. Gwiezdne wojny - historie
 - `film-712595.svg` — Sinister II
 - `film-712896.svg` — Nowy początek
+- `film-713552.svg` — Logan: Wolverine
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
+- `film-714192.svg` — Nienawistna ósemka
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-714538.svg` — The Disaster Artist
 - `film-717250.svg` — Jumanji: Przygoda w dżungli
@@ -512,6 +510,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-759.svg` — Gwiezdne wojny: Część IV - Nowa nadzieja
 - `film-759367.svg` — Moonlight
 - `film-760082.svg` — Twoje imię
+- `film-7603.svg` — Matrix Reaktywacja
+- `film-760429.svg` — Deadpool 2
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-764039.svg` — Zimna wojna
 - `film-764224.svg` — Sonic: Szybki jak błyskawica

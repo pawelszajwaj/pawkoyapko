@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Matrix Reaktywacja: nieskończenie długi, biały korytarz pełen identycznych drzwi ciągnących się po obu stronach w perspektywie, jedne z nich są uchylone i sączy się zza nich zielone światło, a na podłodze na pierwszym planie leży pęk kluczy na kółku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ece8"/><stop offset="1" stop-color="#c8d0c8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany -->
+  <path d="M0 28 L92 60 V76 L0 110Z" fill="#d8ddd8"/>
+  <path d="M200 28 L118 60 V76 L200 110Z" fill="#d8ddd8"/>
+  <rect x="92" y="60" width="26" height="16" fill="#f8fcf8"/>
+  <!-- drzwi lewe -->
+  <g fill="#b8c0b8"><path d="M10 40 L26 46 V100 L10 104Z"/><path d="M38 50 L50 54 V94 L38 96Z"/><path d="M58 56 L66 58 V88 L58 90Z"/><path d="M72 60 L78 62 V84 L72 85Z"/><path d="M82 63 L86 64 V80 L82 81Z"/></g>
+  <!-- drzwi prawe -->
+  <g fill="#b8c0b8"><path d="M190 40 L174 46 V100 L190 104Z"/><path d="M162 50 L150 54 V94 L162 96Z"/><path d="M134 58 L128 60 V86 L134 87Z"/><path d="M122 63 L120 64 V80 L122 81Z"/></g>
+  <!-- uchylone drzwi z zielonym światłem -->
+  <path d="M142 56 L136 58 V90 L142 91Z" fill="#3aff6a"/>
+  <path d="M142 56 L148 52 V94 L142 91Z" fill="#a8b0a8"/>
+  <path d="M136 90 L120 110 H150 L142 91Z" fill="#3aff6a" opacity=".2"/>
+  <!-- podłoga -->
+  <path d="M92 76 H118 L200 124 H0Z" fill="#b8beb8"/>
+  <!-- klucze -->
+  <g transform="translate(96 110)"><circle r="5" fill="none" stroke="#8a8e86" stroke-width="1.2"/><g stroke="#c8a040" stroke-width="1.4"><path d="M4 2 L14 4 M12 4 V6"/><path d="M3 4 L10 10 M8 8 L9 11"/></g><g stroke="#a8acb4" stroke-width="1.4"><path d="M-4 3 L-12 8 M-10 7 V10"/><path d="M-5 -1 L-14 -2 M-12 -2 L-12 1"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0e0a"/>
+</svg>
