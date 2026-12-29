@@ -1,0 +1,48 @@
+# Raz dziennie pobiera moje oceny i „Chce zobaczyć” z Filmwebu do filmy/filmweb/dane.json.
+# Nie potrzebuje żadnych sekretów: Filmweb pokazuje te dane publicznie.
+name: Filmweb – moje filmy
+
+on:
+  schedule:
+    - cron: "23 4 * * *"   # codziennie ok. 5–6 rano czasu polskiego
+  workflow_dispatch:       # przycisk "Run workflow" w zakładce Actions
+
+permissions:
+  contents: write   # commit filmy/filmweb/dane.json
+  pages: write      # ręczne odpalenie przebudowy GitHub Pages
+
+concurrency:
+  group: filmweb
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Pobierz dane z Filmwebu
+        run: python3 tools/filmweb_fetch.py
+
+      - name: Commit, jeśli coś się zmieniło
+        id: commit
+        run: |
+          git add -A filmy/filmweb/
+          if git diff --cached --quiet; then
+            echo "Bez zmian, nic nie commituję."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Filmweb: aktualizacja filmy/filmweb/dane.json"
+          git pull --rebase   # gdyby w międzyczasie ktoś wypchnął coś na main
+          git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+
+      # Push zrobiony tokenem GITHUB_TOKEN może nie uruchomić budowania Pages,
+      # więc prosimy o nie wprost.
+      - name: Przebuduj GitHub Pages
+        if: steps.commit.outputs.pushed == '1'
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Nie udało się poprosić o build Pages (strona zaktualizuje się przy następnym pushu)."
+        env:
+          GH_TOKEN: ${{ github.token }}

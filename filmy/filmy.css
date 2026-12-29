@@ -144,6 +144,35 @@ body.przeciaganie{cursor:grabbing}
 body.przeciaganie .strzalka:not(:disabled){outline:2px dashed var(--czerwien)}
 
 .hold{margin:.35rem 0 0;font-size:.68rem;color:rgba(241,236,234,.38);text-align:center}
+.hold a{color:rgba(241,236,234,.75);text-decoration:none;font-weight:700}
+.hold a:hover{color:#fff;text-decoration:underline}
+
+/* ---------- zaplecze (/filmy/filmweb/) ---------- */
+.szyld-rzad{display:flex;align-items:center;gap:clamp(.6rem,2vw,1.4rem);margin-bottom:.8rem}
+.szyld-rzad .szyld{margin:0}
+.tabliczka{font:900 clamp(.7rem,1.6vw,.95rem)/1 var(--krzyk);letter-spacing:.12em;color:#111;background:#e9e6e6;padding:.45em .7em;
+  border-radius:2px;transform:rotate(2deg);box-shadow:0 6px 14px rgba(0,0,0,.6);text-align:center}
+.tabliczka small{display:block;margin-top:.35em;font:700 .62em system-ui,sans-serif;letter-spacing:.04em;color:var(--czerwien)}
+.dzialy{display:flex;gap:.35rem;flex-wrap:wrap}
+button.dzial{border:0;cursor:pointer}
+.dzial small{font-size:.8em;opacity:.75;margin-left:.2em}
+.dzial.inny-dzial{background:#2c2c2f;color:#b9b2b0}
+.dzial.inny-dzial:hover{background:#3a3a3e;color:#fff}
+.ocena-tag{position:absolute;z-index:3;top:42cqi;left:-2cqi;padding:1.5cqi 4cqi 1.5cqi 5cqi;font:900 8cqi var(--krzyk);
+  color:#111;background:#f3efe6;box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.ocena-tag.hit{color:#fff;background:var(--czerwien)}
+/* serial = grubsze pudełko z sezonami (box set) */
+.pudelko.box{padding-left:11px;background:linear-gradient(90deg,#000,#3a3a3d 10%,#0b0b0c 16%,#262628 22%,#0b0b0c 30%,#141416)}
+.pudelko.box::after{content:"SERIAL";position:absolute;left:1px;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:center;
+  width:0;display:flex;justify-content:center;font:900 6.5cqi var(--krzyk);letter-spacing:.2em;color:var(--czerwien);white-space:nowrap}
+.okno-link{margin:.9rem 0 0;padding-top:.8rem;border-top:1px solid #2a2a2d}
+.okno-link a{font:900 .78rem var(--krzyk);letter-spacing:.05em;text-transform:uppercase;color:#fff;text-decoration:none;
+  background:var(--czerwien);padding:.55rem .8rem;border-radius:3px;display:inline-block}
+.okno-link a:hover{background:#e3202a}
+@media (max-width:560px){
+  .tabliczka{display:none}
+  .dzialy .dzial{font-size:.7rem;padding:.35rem .45rem}
+}
 
 /* ---------- okna ---------- */
 .okno{width:min(620px,calc(100% - 1.5rem));max-height:calc(100dvh - 2rem);padding:0;border:0;border-radius:4px;overflow:auto;
@@ -160,6 +189,11 @@ body.przeciaganie .strzalka:not(:disabled){outline:2px dashed var(--czerwien)}
 .okno-pl{font:900 .9rem var(--krzyk);margin-top:.35rem !important;letter-spacing:.06em;text-transform:uppercase;color:var(--k)}
 .okno-tresc{padding:.5rem 1.25rem 1.25rem}
 .opis{margin:0 0 1rem;font-size:1rem;line-height:1.55;color:#e4dedc}
+/* karteczka od właściciela, jak „polecamy” przyklejone w wypożyczalni */
+.od-wlasciciela{margin:0 0 1.1rem;padding:.8rem 1rem .9rem;background:#fff3a8;color:#1d2a6b;transform:rotate(-1deg);
+  box-shadow:0 6px 14px rgba(0,0,0,.5);border-radius:1px;max-width:30rem}
+.od-wlasciciela figcaption{font:900 .62rem var(--krzyk);letter-spacing:.1em;text-transform:uppercase;color:var(--czerwien);margin-bottom:.35rem}
+.od-wlasciciela blockquote{margin:0;font:700 1.05rem/1.35 var(--reka)}
 .dane{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:0 0 .5rem;font-size:.92rem}
 .dane dt{font:900 .66rem var(--krzyk);letter-spacing:.08em;text-transform:uppercase;color:#a29a98;padding-top:.15rem}
 .dane dd{margin:0}

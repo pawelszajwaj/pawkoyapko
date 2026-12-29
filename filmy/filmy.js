@@ -1,6 +1,8 @@
 // Strona /filmy: regał z filmami do obejrzenia w środku wypożyczalni.
 // Oficjalne filmy: /filmy/filmy.json (dopisywane w repo).
 // W przeglądarce (localStorage): kolejność pudełek i filmy dodane ze strony (puste pudełka z naklejką).
+// Ten sam plik obsługuje /filmy/filmweb/ („zaplecze”: moje oceny i „Chce zobaczyć” z Filmwebu,
+// dane z /filmy/filmweb/dane.json, który codziennie odświeża tools/filmweb_fetch.py).
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -15,12 +17,28 @@ const wczytaj = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? 
 const zapisz = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
 let oficjalne = [];       // z filmy.json
+let komentarzeFw = new Map();  // „tytuł|rok” → mój komentarz z Filmwebu (tylko tekst, status filmu się nie zmienia)
+const kluczFilmu = (t, rok) => norm(t) + '|' + (rok || '');
 let moje = wczytaj(KLUCZ_MOJE, []);   // dodane ze strony
 let obejrzaneTu = wczytaj(KLUCZ_OBEJRZANE, {});
 let kolejnosc = [];       // id w kolejności na regałach
 let filmy = new Map();    // id → film
 let strona = 0;
 let uklad = {cols: 4, rows: 2, cap: 8};
+
+const ZAPLECZE = document.body.dataset.tryb === 'zaplecze';
+let zaplecze = null;      // dane.json z Filmwebu
+let dzial = 'chce';       // chce | obejrzane | seriale
+const DZIALY = {chce: 'DO OBEJRZENIA', obejrzane: 'OBEJRZANE', seriale: 'SERIALE'};
+// kolor okładki z pierwszego gatunku (dopóki nie ma okładek robionych ręcznie)
+const KOLOR_GATUNKU = {
+  'Akcja': '#ff5a1f', 'Sci-Fi': '#36c6ff', 'Horror': '#b3131b', 'Thriller': '#7f8cff', 'Komedia': '#ffd23f',
+  'Dramat': '#d98b5f', 'Kryminał': '#e8e8e8', 'Fantasy': '#a46bff', 'Przygodowy': '#3fbf6a', 'Animacja': '#ff7ab8',
+  'Familijny': '#ffb36b', 'Wojenny': '#9fae6a', 'Western': '#e0a45a', 'Romans': '#ff5f8f', 'Dokumentalny': '#9ac8c8',
+  'Biograficzny': '#c9a46a', 'Psychologiczny': '#8f9bb3', 'Sensacyjny': '#ff8a1e', 'Komedia kryminalna': '#ffcf5a',
+  'Dramat obyczajowy': '#d0a080', 'Mystery': '#6b7dff', 'Muzyczny': '#ff6ad5', 'Sportowy': '#5ad1a0',
+};
+const kolorZ = t => { let h = 0; for (const c of String(t)) h = (h * 31 + c.charCodeAt(0)) % 360; return `hsl(${h} 80% 60%)`; };
 
 // ---------- tło: wnętrze wypożyczalni (SVG, potem rozmyte w CSS) ----------
 function scena(){
@@ -232,8 +250,8 @@ function pudelko(f){
       <span class="plastik"><span class="piasta"></span>
         <span class="naklejka-reczna">${esc(f.tytul)}${f.rok ? `<small>${esc(f.rok)}</small>` : ''}</span>
         <span class="wypozyczony${f.status === 'obejrzane' ? ' widziany' : ''}">${f.status === 'obejrzane' ? 'OBEJRZANY' : 'WYPOŻYCZONY'}</span></span></button>`;
-  const obejrzany = f.status === 'obejrzane';
-  return `<button class="pudelko${obejrzany ? ' obejrzany' : ''}" data-id="${esc(f.id)}" style="--k:${esc(f.kolor || '#ff3e8a')}" aria-label="${esc(f.tytul)} (${f.rok}) – pokaż tył okładki">
+  const obejrzany = f.status === 'obejrzane' && !f.zaplecze;
+  return `<button class="pudelko${obejrzany ? ' obejrzany' : ''}${f.box ? ' box' : ''}" data-id="${esc(f.id)}" style="--k:${esc(f.kolor || '#ff3e8a')}" aria-label="${esc(f.tytul)} (${f.rok}) – pokaż tył okładki">
     <span class="okladka">
       <span class="obsada">${(f.obsada || []).slice(0, 2).map(esc).join('<br>')}</span>
       ${obrazek(f)}
@@ -242,7 +260,8 @@ function pudelko(f){
         ${f.pl ? `<span class="pl">${esc(f.pl)}</span>` : ''}
       </span>
       ${f.kategoria ? `<span class="wiek">${esc(f.kategoria)}</span>` : ''}
-      ${obejrzany ? `<span class="obejrzany-tag">OBEJRZANY${f.ocena ? ` ${esc(f.ocena)}/10` : ''}</span>`
+      ${f.zaplecze && f.ocena ? `<span class="ocena-tag${f.ocena >= 9 ? ' hit' : ''}">★ ${esc(f.ocena)}</span>`
+        : obejrzany ? `<span class="obejrzany-tag">OBEJRZANY${f.ocena ? ` ${esc(f.ocena)}/10` : ''}</span>`
         : nowy(f) ? '<span class="nowosc">NOWOŚĆ</span>' : ''}
       <span class="blysk"></span>
     </span></button>`;
@@ -269,7 +288,7 @@ function policzUklad(){
 function ileStron(){
   const n = kolejnosc.length;
   // pełny ostatni regał → doklej pusty, żeby było gdzie postawić kolejne
-  return Math.max(1, Math.ceil(n / uklad.cap) + (n > 0 && n % uklad.cap === 0 ? 1 : 0));
+  return Math.max(1, Math.ceil(n / uklad.cap) + (!ZAPLECZE && n > 0 && n % uklad.cap === 0 ? 1 : 0));
 }
 
 function rysuj(){
@@ -291,6 +310,7 @@ function rysuj(){
       const f = filmy.get(kolejnosc[i]);
       html += f
         ? `<div class="slot" data-i="${i}">${pudelko(f)}<span class="cenowka">${esc(f.tytul)}${f.rok ? ` · ${esc(f.rok)}` : ''}</span></div>`
+        : ZAPLECZE ? `<div class="slot pusty" data-i="${i}"><span class="wolne"></span><span class="cenowka"></span></div>`
         : `<div class="slot pusty" data-i="${i}"><button class="wolne" aria-label="Wolne miejsce – dodaj film"><span>+</span></button><span class="cenowka"></span></div>`;
     }
     html += '</div>';
@@ -299,6 +319,12 @@ function rysuj(){
   $('strona').textContent = `regał ${strona + 1} z ${strony}`;
   $('wstecz').disabled = strona === 0;
   $('dalej').disabled = strona >= strony - 1;
+  if (ZAPLECZE){
+    rysujDzialy();
+    $('losuj').hidden = dzial !== 'chce';
+    $('losuj').disabled = !kolejnosc.length;
+    return;
+  }
   const doObejrzenia = [...filmy.values()].filter(f => f.status !== 'obejrzane').length;
   $('ile').textContent = `${doObejrzenia} do obejrzenia`;
   $('losuj').disabled = doObejrzenia === 0;
@@ -306,7 +332,38 @@ function rysuj(){
 const naStrone = s => { strona = s; rysuj(); };
 
 // ---------- dane ----------
+function zbudujZaplecze(){
+  const d = zaplecze || {obejrzane: [], chce: [], tytuly: {}};
+  const film = (x, chce) => {
+    const t = d.tytuly[x.id] || {tytul: '#' + x.id};
+    return {
+      id: `${x.typ}-${x.id}`, fw: x.id, typ: x.typ, zaplecze: true, box: x.typ === 'serial',
+      tytul: t.tytul, pl: t.oryginalny, rok: t.rok,
+      rezyser: (t.rezyser || []).join(', '), obsada: t.obsada || [], minuty: t.minuty,
+      gatunek: (t.gatunki || []).join(' · '), kraje: t.kraje,
+      kolor: KOLOR_GATUNKU[(t.gatunki || [])[0]] || kolorZ(t.tytul),
+      status: chce ? 'do-obejrzenia' : 'obejrzane', ocena: x.ocena, obejrzano: x.obejrzano, notatka: x.komentarz,
+      dodano: chce && x.ts ? new Date(x.ts).toISOString().slice(0, 10) : undefined,
+    };
+  };
+  const wszystkie = [...d.chce.map(x => film(x, true)), ...d.obejrzane.map(x => film(x, false))];
+  filmy = new Map(wszystkie.map(f => [f.id, f]));
+  const wDziale = {
+    chce: wszystkie.filter(f => f.typ === 'film' && f.status !== 'obejrzane'),
+    obejrzane: wszystkie.filter(f => f.typ === 'film' && f.status === 'obejrzane'),
+    seriale: wszystkie.filter(f => f.typ === 'serial'),
+  };
+  liczby = Object.fromEntries(Object.entries(wDziale).map(([k, v]) => [k, v.length]));
+  kolejnosc = wDziale[dzial].map(f => f.id);
+}
+let liczby = {};
+function rysujDzialy(){
+  $('dzialy').innerHTML = Object.entries(DZIALY).map(([k, n]) =>
+    `<button class="dzial${k === dzial ? '' : ' inny-dzial'}" data-dzial="${k}" aria-pressed="${k === dzial}">${n} <small>${liczby[k] ?? 0}</small></button>`).join('');
+}
+
 function zbuduj(){
+  if (ZAPLECZE) return zbudujZaplecze();
   // pudełko ze strony znika, gdy ten sam tytuł pojawi się w filmy.json (i oddaje mu swoje miejsce)
   const tytuly = new Map();
   for (const f of oficjalne){ tytuly.set(norm(f.tytul), f.id); if (f.pl) tytuly.set(norm(f.pl), f.id); }
@@ -320,6 +377,8 @@ function zbuduj(){
 
   filmy = new Map([...oficjalne, ...moje.map(m => ({...m, wlasny: true}))].map(f => {
     if (obejrzaneTu[f.id] && f.status !== 'obejrzane') f = {...f, status: 'obejrzane', obejrzano: obejrzaneTu[f.id], lokalnie: true};
+    const odWlasciciela = f.komentarz || [f.tytul, f.pl].map(t => t && komentarzeFw.get(kluczFilmu(t, f.rok))).find(Boolean);
+    if (odWlasciciela) f = {...f, odWlasciciela};
     return [f.id, f];
   }));
   const zapisana = wczytaj(KLUCZ_KOLEJNOSC, []).map(id => zamiana.get(id) || id);
@@ -339,7 +398,8 @@ function pokazFilm(f){
     <div class="okno-gora" style="--k:${esc(f.kolor || '#ff3e8a')}">${obrazek(f)}
       <h2>${esc(f.tytul)}</h2>${f.pl ? `<p class="okno-pl">${esc(f.pl)}</p>` : ''}</div>
     <div class="okno-tresc">
-      <p class="opis">${esc(f.opis || '')}</p>
+      ${f.opis ? `<p class="opis">${esc(f.opis)}</p>` : ''}
+      ${f.odWlasciciela ? `<figure class="od-wlasciciela"><figcaption>od właściciela wypożyczalni</figcaption><blockquote>${esc(f.odWlasciciela)}</blockquote></figure>` : ''}
       <dl class="dane">
         ${f.rezyser ? `<dt>reżyseria</dt><dd>${esc(f.rezyser)}</dd>` : ''}
         ${f.obsada?.length ? `<dt>obsada</dt><dd>${f.obsada.map(esc).join(', ')}</dd>` : ''}
@@ -347,9 +407,11 @@ function pokazFilm(f){
         ${czas ? `<dt>czas</dt><dd>${czas} (${f.minuty} min)</dd>` : ''}
         ${f.gatunek ? `<dt>gatunek</dt><dd>${esc(f.gatunek)}</dd>` : ''}
         ${f.status === 'obejrzane' ? `<dt>obejrzany</dt><dd>${f.obejrzano ? esc(f.obejrzano) : 'tak'}${f.ocena ? ` · ocena ${esc(f.ocena)}/10` : ''}</dd>` : ''}
-        ${f.notatka ? `<dt>notatka</dt><dd>${esc(f.notatka)}</dd>` : ''}
+        ${f.zaplecze && f.status !== 'obejrzane' && f.dodano ? `<dt>chcę zobaczyć</dt><dd>od ${esc(f.dodano)}</dd>` : ''}
+        ${f.kraje?.length ? `<dt>kraj</dt><dd>${f.kraje.map(esc).join(', ')}</dd>` : ''}
+        ${f.notatka ? `<dt>${f.zaplecze ? 'mój komentarz' : 'notatka'}</dt><dd>${esc(f.notatka)}</dd>` : ''}
       </dl>
-      ${przyciskObejrzany(f)}
+      ${f.zaplecze ? `<p class="okno-link"><a href="https://www.filmweb.pl/${f.typ === 'serial' ? 'serial' : 'film'}/x-${f.rok || 0}-${f.fw}" target="_blank" rel="noopener">zobacz na Filmwebie ›</a></p>` : przyciskObejrzany(f)}
     </div>`;
   podepnijObejrzany(f);
   if (!$('okno').open) $('okno').showModal();
@@ -386,6 +448,7 @@ function pokazWlasny(f){
       <div class="naklejka-reczna duza">${esc(f.tytul)}${f.rok ? `<small>${esc(f.rok)}</small>` : ''}</div>
       <p class="pomoc">Puste pudełko: kaseta wypożyczona. Ten film widać tylko w tej przeglądarce.<br>Chcesz, żeby twój film stał tu naprawdę? Skontaktuj się z właścicielem wypożyczalni.</p>
       ${f.notatka ? `<p class="opis">${esc(f.notatka)}</p>` : ''}
+      ${f.odWlasciciela ? `<figure class="od-wlasciciela"><figcaption>od właściciela wypożyczalni</figcaption><blockquote>${esc(f.odWlasciciela)}</blockquote></figure>` : ''}
       <dl class="dane"><dt>dodano</dt><dd>${esc(f.dodano)}</dd>${f.obejrzano ? `<dt>obejrzany</dt><dd>${esc(f.obejrzano)}</dd>` : ''}</dl>
       ${przyciskObejrzany(f)}
       <div class="formularz-dol">
@@ -414,8 +477,8 @@ function otworzDodawanie(i = null){
   $('nowy').returnValue = '';
   $('nowy').showModal();
 }
-$('anuluj').addEventListener('click', () => $('nowy').close('anuluj'));
-$('nowy').addEventListener('close', () => {
+$('anuluj')?.addEventListener('click', () => $('nowy').close('anuluj'));
+$('nowy')?.addEventListener('close', () => {
   if ($('nowy').returnValue !== 'ok') return;
   const d = new FormData($('nowyForm'));
   const tytul = String(d.get('tytul') || '').trim();
@@ -432,7 +495,7 @@ $('nowy').addEventListener('close', () => {
   const el = document.querySelector(`.pudelko[data-id="${f.id}"]`);
   el?.classList.add('blyska'); setTimeout(() => el?.classList.remove('blyska'), 1600);
 });
-for (const d of [$('okno'), $('nowy')]) d.addEventListener('click', e => { if (e.target === d) d.close(); }); // klik w tło zamyka
+for (const d of [$('okno'), $('nowy')].filter(Boolean)) d.addEventListener('click', e => { if (e.target === d) d.close(); }); // klik w tło zamyka
 
 // ---------- przestawianie (przeciągnij pudełko) i przewijanie regałów (przesuń palcem) ----------
 let gest = null, bezKliku = false;
@@ -486,7 +549,8 @@ polki.addEventListener('pointerdown', e => {
   if (e.button !== 0 || gest) return;
   const el = e.target.closest('.pudelko');
   gest = {el, id: el?.dataset.id, x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, tryb: 'czeka', mysz: e.pointerType === 'mouse', pid: e.pointerId};
-  if (el && !gest.mysz) gest.timer = setTimeout(() => gest?.tryb === 'czeka' && startPrzeciagania(), 380);
+  if (ZAPLECZE) gest.el = null;   // na zapleczu kolejność ustala Filmweb
+  if (gest.el && !gest.mysz) gest.timer = setTimeout(() => gest?.tryb === 'czeka' && startPrzeciagania(), 380);
 });
 addEventListener('pointermove', e => {
   if (!gest || e.pointerId !== gest.pid) return;
@@ -494,6 +558,7 @@ addEventListener('pointermove', e => {
   const dx = gest.x - gest.x0, dy = gest.y - gest.y0, d = Math.hypot(dx, dy);
   if (gest.tryb === 'czeka'){
     if (gest.el && gest.mysz && d > 6) startPrzeciagania();
+    else if (!gest.el && gest.mysz && d > 6) gest.tryb = 'nic';
     else if (!gest.mysz && d > 10){ clearTimeout(gest.timer); gest.tryb = Math.abs(dx) > Math.abs(dy) ? 'swipe' : 'nic'; }
   } else if (gest.tryb === 'drag') ruszDucha(gest.x, gest.y);
 });
@@ -515,13 +580,19 @@ polki.addEventListener('click', e => {
   if (bezKliku) return;
   const p = e.target.closest('.pudelko');
   if (p) return pokazFilm(filmy.get(p.dataset.id));
+  if (ZAPLECZE) return;
   const w = e.target.closest('.wolne');
   if (w) otworzDodawanie(+w.closest('.slot').dataset.i);
 });
 
 $('wstecz').addEventListener('click', () => naStrone(strona - 1));
 $('dalej').addEventListener('click', () => naStrone(strona + 1));
-$('dodaj').addEventListener('click', () => otworzDodawanie());
+$('dodaj')?.addEventListener('click', () => otworzDodawanie());
+$('dzialy')?.addEventListener('click', e => {
+  const b = e.target.closest('[data-dzial]'); if (!b || b.dataset.dzial === dzial) return;
+  dzial = b.dataset.dzial; strona = 0;
+  zbuduj(); rysuj();
+});
 addEventListener('keydown', e => {
   if (document.querySelector('dialog[open]') || e.target.closest('input,textarea')) return;
   if (e.key === 'ArrowRight' && !$('dalej').disabled) naStrone(strona + 1);
@@ -565,10 +636,23 @@ new ResizeObserver(() => {
 
 (async () => {
   try {
-    const d = await (await fetch('/filmy/filmy.json', {cache: 'no-cache'})).json();
-    oficjalne = d.filmy || [];
+    if (ZAPLECZE){
+      zaplecze = await (await fetch('/filmy/filmweb/dane.json', {cache: 'no-cache'})).json();
+      if (zaplecze.zaktualizowano) $('ile').textContent = `z Filmwebu · ${new Date(zaplecze.zaktualizowano).toLocaleDateString('pl-PL')}`;
+    } else {
+      const [d, fw] = await Promise.all([
+        fetch('/filmy/filmy.json', {cache: 'no-cache'}).then(r => r.json()),
+        fetch('/filmy/filmweb/dane.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => null),
+      ]);
+      oficjalne = d.filmy || [];
+      for (const o of fw?.obejrzane || []){
+        const t = o.komentarz && fw.tytuly[o.id];
+        if (!t) continue;
+        for (const tytul of [t.tytul, t.oryginalny]) if (tytul) komentarzeFw.set(kluczFilmu(tytul, t.rok), o.komentarz);
+      }
+    }
   } catch {
-    $('ile').textContent = 'nie udało się wczytać filmy.json';
+    $('ile').textContent = ZAPLECZE ? 'nie udało się wczytać danych z Filmwebu' : 'nie udało się wczytać filmy.json';
   }
   zbuduj();
   rysuj();

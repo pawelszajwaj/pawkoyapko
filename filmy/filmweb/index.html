@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zaplecze – filmy – pawkoyapko</title>
+<link rel="icon" type="image/png" href="/img/jablko-64.png">
+<link rel="apple-touch-icon" href="/img/jablko-180.png">
+<link rel="stylesheet" href="/css/base.css?v=5ae850be">
+<link rel="stylesheet" href="/filmy/filmy.css?v=cb603168">
+</head>
+<body data-tryb="zaplecze">
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko-64.png" alt=""><span>pawkoyapko</span></a>
+  <nav class="nav"><a href="/music/">music</a><a href="/rckik/">rckik</a><a href="/nightreign/">nightreign</a><a href="/mfds/">mfds</a><a href="/filmy/" aria-current="page">filmy</a></nav>
+</header>
+
+<!-- wnętrze wypożyczalni za regałem (rysowane w filmy.js, rozmyte) -->
+<div class="tlo" id="tlo" aria-hidden="true"></div>
+
+<main class="sklep">
+  <div class="szyld-rzad">
+    <h1 class="szyld" aria-label="Beverly Hills – zaplecze"><span>BEVERLY</span><span>HILLS</span></h1>
+    <span class="tabliczka">ZAPLECZE<small>tylko dla personelu</small></span>
+  </div>
+
+  <div class="miejsce" id="miejsce">
+  <section class="regal" aria-label="Moje filmy z Filmwebu">
+    <div class="regal-gora">
+      <span class="dzialy" id="dzialy" role="group" aria-label="Dział"></span>
+      <span class="ile" id="ile"></span>
+      <span class="przyciski">
+        <button class="btn" id="losuj">co dziś oglądamy?</button>
+      </span>
+    </div>
+    <div class="polki" id="polki"></div>
+    <div class="regal-dol">
+      <button class="strzalka" id="wstecz" aria-label="Poprzedni regał">‹</button>
+      <span class="strona" id="strona"></span>
+      <button class="strzalka" id="dalej" aria-label="Następny regał">›</button>
+    </div>
+  </section>
+  </div>
+
+  <p class="hold"><a href="/filmy/">‹ wróć na salę</a> · moje oceny i „Chce zobaczyć” z <a href="https://www.filmweb.pl/user/PaFt" target="_blank" rel="noopener">Filmwebu</a></p>
+</main>
+
+<dialog class="okno" id="okno">
+  <form method="dialog"><button class="zamknij" aria-label="Zamknij">✕</button></form>
+  <div id="oknoTresc"></div>
+</dialog>
+
+<script src="/filmy/filmy.js?v=ed51dd83"></script>
+</body>
+</html>
