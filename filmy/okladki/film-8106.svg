@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nienawiść: czarno-białe przedmieście Paryża o świcie po nocy zamieszek, betonowe wieżowce z talerzami anten satelitarnych, na dachu jednego stoi zabłąkana krowa, a na pustym placu dymi wypalony wrak samochodu i leży porzucony gaz łzawiący -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieżowce -->
+  <g fill="#4a4a4a"><rect x="66" y="30" width="40" height="70"/><rect x="120" y="40" width="50" height="60"/><rect x="176" y="50" width="24" height="50"/></g>
+  <g fill="#2a2a2a"><rect x="70" y="36" width="6" height="4"/><rect x="82" y="36" width="6" height="4"/><rect x="94" y="36" width="6" height="4"/><rect x="70" y="48" width="6" height="4"/><rect x="94" y="48" width="6" height="4"/><rect x="82" y="60" width="6" height="4"/><rect x="70" y="72" width="6" height="4"/><rect x="94" y="72" width="6" height="4"/><rect x="126" y="48" width="6" height="4"/><rect x="140" y="48" width="6" height="4"/><rect x="154" y="48" width="6" height="4"/><rect x="126" y="62" width="6" height="4"/><rect x="154" y="62" width="6" height="4"/><rect x="140" y="76" width="6" height="4"/></g>
+  <g fill="#c8c8c8"><rect x="82" y="48" width="6" height="4"/><rect x="140" y="62" width="6" height="4"/></g>
+  <g fill="#8a8a8a"><path d="M78 56 a3 3 0 0 1 6 0Z"/><path d="M134 70 a3 3 0 0 1 6 0Z"/><path d="M160 56 a3 3 0 0 1 6 0Z"/></g>
+  <!-- krowa na dachu -->
+  <g transform="translate(140 34)"><rect x="-8" y="-4" width="14" height="6" rx="2" fill="#e8e8e8"/><circle cx="-2" cy="-2" r="1.6" fill="#1a1a1a"/><circle cx="3" cy="0" r="1.2" fill="#1a1a1a"/><rect x="6" y="-6" width="4" height="4" fill="#e8e8e8"/><path d="M-6 2 V6 M-2 2 V6 M2 2 V6 M5 2 V6" stroke="#e8e8e8" stroke-width="1"/></g>
+  <!-- plac -->
+  <path d="M0 100 H200 V200 H0Z" fill="#5a5a5a"/>
+  <!-- wrak -->
+  <g transform="translate(96 100)"><path d="M0 12 V6 L8 4 L14 -2 H38 L44 4 L52 6 V12Z" fill="#2a2a2a"/><path d="M16 0 H36 L40 4 H12Z" fill="#0a0a0a"/><circle cx="12" cy="13" r="3.4" fill="#3a3a3a"/><circle cx="42" cy="13" r="3.4" fill="#3a3a3a"/></g>
+  <path d="M118 96 Q112 80 122 70 Q132 60 124 46" stroke="#c8c8c8" stroke-width="5" fill="none" opacity=".4"/>
+  <g transform="translate(170 116) rotate(70)"><rect x="-2.4" y="-6" width="4.8" height="12" fill="#a8a8a8"/><rect x="-1.4" y="-8" width="2.8" height="2" fill="#5a5a5a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e0e"/>
+</svg>

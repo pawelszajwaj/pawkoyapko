@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kraina lodu II: zaczarowany jesienny las na północy, wśród złotych i czerwonych brzóz wisi gęsta, połyskująca ściana mgły, wiatr unosi wirujące liście w spiralę, a w oddali za lasem wzburzone ciemne morze bije o skały, nad którymi świeci zorza -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a6a"/><stop offset=".6" stop-color="#8a6aa8"/><stop offset="1" stop-color="#e8b8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zorza -->
+  <path d="M60 40 Q100 20 140 44 T200 36" stroke="#5affc8" stroke-width="6" fill="none" opacity=".35"/>
+  <path d="M80 50 Q120 34 170 52" stroke="#c88aff" stroke-width="4" fill="none" opacity=".3"/>
+  <!-- morze ze skałami -->
+  <path d="M0 64 H200 V76 H0Z" fill="#1a2a4a"/>
+  <path d="M120 64 Q126 54 130 64 M150 66 Q158 52 164 66" stroke="#e8f0ff" stroke-width="1.4" fill="none"/>
+  <!-- mgła -->
+  <rect x="0" y="70" width="200" height="24" fill="#f0f0ff" opacity=".35"/>
+  <!-- brzozy -->
+  <g fill="#f0ece4"><rect x="70" y="56" width="4" height="50"/><rect x="100" y="50" width="4" height="56"/><rect x="150" y="54" width="4" height="52"/><rect x="180" y="58" width="4" height="48"/></g>
+  <g fill="#2a2a2a"><rect x="70" y="66" width="4" height="1"/><rect x="100" y="70" width="4" height="1"/><rect x="150" y="62" width="4" height="1"/><rect x="180" y="74" width="4" height="1"/></g>
+  <g fill="#ffb02a"><circle cx="72" cy="54" r="10"/><circle cx="182" cy="56" r="10"/></g>
+  <g fill="#e84a2a"><circle cx="102" cy="48" r="11"/><circle cx="152" cy="52" r="9"/></g>
+  <!-- ziemia -->
+  <path d="M0 104 H200 V200 H0Z" fill="#8a4a2a"/>
+  <!-- spirala liści -->
+  <path d="M120 112 Q100 104 110 92 Q124 84 130 96 Q132 104 122 102" stroke="#fff" stroke-width=".8" fill="none" opacity=".6"/>
+  <g fill="#ffd23a"><path d="M110 92 l3 -2 l1 3Z"/><path d="M130 96 l3 -1 l-1 3Z"/></g><g fill="#e84a2a"><path d="M118 104 l3 -2 l1 3Z"/><path d="M124 86 l3 -1 l-1 3Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e0e08"/>
+</svg>

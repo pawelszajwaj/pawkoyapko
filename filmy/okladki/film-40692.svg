@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pijany smok: dziedziniec szkoły kung-fu w starych Chinach w złotym popołudniowym świetle, pod wygiętym dachem wisi na sznurku tykwa z winem, obok stoi stojak z bambusowymi kijami, a na kamiennej posadzce stoją dwie miseczki i rozlana kałuża wina -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a05a"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry w oddali -->
+  <path d="M0 70 Q30 46 60 66 Q90 40 120 64 Q160 44 200 66 V80 H0Z" fill="#c8805a" opacity=".6"/>
+  <!-- dach -->
+  <path d="M60 30 Q120 40 196 26 L190 40 Q120 50 66 40Z" fill="#3a2a2a"/>
+  <path d="M190 40 V104 M70 40 V104" stroke="#8a2a1a" stroke-width="4"/>
+  <!-- tykwa -->
+  <path d="M130 44 V60" stroke="#5a3a1a" stroke-width=".8"/>
+  <g transform="translate(130 74)"><circle cx="0" cy="-9" r="5" fill="#c89a3a"/><circle cx="0" cy="4" r="9" fill="#c89a3a"/><rect x="-1.6" y="-16" width="3.2" height="3" fill="#5a3a1a"/><path d="M-5 -6 Q0 -3 5 -6" stroke="#c82a1a" stroke-width="1.6" fill="none"/></g>
+  <!-- stojak z kijami -->
+  <g transform="translate(164 68)"><rect x="-10" y="30" width="20" height="4" fill="#5a3a1a"/><g stroke="#c8b060" stroke-width="2"><path d="M-6 30 L-8 -10 M0 30 V-12 M6 30 L8 -10"/></g><rect x="-12" y="4" width="24" height="3" fill="#5a3a1a"/></g>
+  <!-- posadzka -->
+  <path d="M0 102 H200 V200 H0Z" fill="#a8988a"/>
+  <g stroke="#8a7a6a" stroke-width=".6"><path d="M0 110 H200 M0 118 H200 M50 102 V110 M100 110 V118 M150 102 V110"/></g>
+  <g transform="translate(96 112)"><ellipse cx="0" cy="0" rx="5" ry="2" fill="#f0ece0"/><path d="M-5 0 Q0 4 5 0" fill="#e8e0d0"/><path d="M-1 -1 Q-2 -4 0 -6" stroke="#3a6ab0" stroke-width=".6" fill="none"/></g>
+  <g transform="translate(116 116) rotate(70)"><ellipse cx="0" cy="0" rx="5" ry="2" fill="#f0ece0"/></g>
+  <ellipse cx="128" cy="117" rx="10" ry="2" fill="#a86a2a" opacity=".6"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e140c"/>
+</svg>

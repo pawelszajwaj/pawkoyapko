@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 330 · brakuje: 307**
+**Gotowe: 340 · brakuje: 297**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-867501.svg` | Wiedźmin: Zmora Wilka (The Witcher: Nightmare of the Wolf) | 2021 | Fantasy, Przygodowy, Animacja dla dorosłych | obejrzane · ★6 |
-| `film-818017.svg` | Sala samobójców. Hejter | 2020 | Thriller | obejrzane · ★5 |
-| `film-736723.svg` | Kraina lodu II (Frozen II) | 2019 | Animacja, Familijny, Przygodowy, Musical | obejrzane · ★5 |
-| `film-8106.svg` | Nienawiść (La haine) | 1995 | Dramat | obejrzane · ★8 |
-| `film-40692.svg` | Pijany smok (Jui Kuen) | 1978 | Sztuki walki, Komedia | obejrzane · ★8 |
-| `film-451244.svg` | Skyfall | 2012 | Sensacyjny | obejrzane · ★9 |
-| `film-1267.svg` | Missisipi w ogniu (Mississippi Burning) | 1988 | Dramat, Kryminał, Thriller | obejrzane · ★8 |
-| `film-239166.svg` | Aż poleje się krew (There Will Be Blood) | 2007 | Dramat obyczajowy | obejrzane · ★9 |
-| `film-666735.svg` | Stulatek, który wyskoczył przez okno i zniknął (Hundraåringen som klev ut genom fönstret och försvann) | 2013 | Czarna komedia, Przygodowy | obejrzane · ★3 |
-| `film-1008.svg` | Rain Man | 1988 | Dramat, Komedia | obejrzane · ★7 |
 | `film-653.svg` | Festen | 1998 | Dramat, Psychologiczny, Czarna komedia | obejrzane · ★7 |
 | `film-32698.svg` | Jackie Chan: Pierwsze uderzenie (Jing cha gu shi IV: Jian dan ren wu) | 1996 | Komedia, Sensacyjny | obejrzane · ★8 |
 | `film-133588.svg` | 13. dzielnica (Banlieue 13) | 2004 | Akcja | obejrzane · ★6 |
@@ -373,6 +363,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10075493.svg` — Dziki Koń Dziewięć
 - `film-10075964.svg` — Tajny agent
 - `film-10078600.svg` — Exit 8
+- `film-1008.svg` — Rain Man
 - `film-10080273.svg` — K-popowe łowczynie demonów
 - `film-10090550.svg` — Normal
 - `film-10093937.svg` — Super Mario Galaxy Film
@@ -417,6 +408,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
+- `film-1267.svg` — Missisipi w ogniu
 - `film-127025.svg` — Wojna światów
 - `film-1289.svg` — Okręt
 - `film-130394.svg` — Dom
@@ -435,6 +427,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
 - `film-219794.svg` — Flash
+- `film-239166.svg` — Aż poleje się krew
 - `film-247603.svg` — Nacho Libre
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
@@ -477,12 +470,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-3980.svg` — Avalon
 - `film-399746.svg` — Drive
 - `film-40252.svg` — Efekt motyla
+- `film-40692.svg` — Pijany smok
 - `film-4181.svg` — Big Bang
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
 - `film-418967.svg` — Kod nieśmiertelności
 - `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-441997.svg` — Rock'N'Rolla
+- `film-451244.svg` — Skyfall
 - `film-461946.svg` — Zapaśnik
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-469476.svg` — Diuna
@@ -529,6 +524,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-660.svg` — Gorączka
+- `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
 - `film-687674.svg` — Wolny strzelec
@@ -549,6 +545,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
 - `film-732548.svg` — Big Short
 - `film-736182.svg` — Manchester by the Sea
+- `film-736723.svg` — Kraina lodu II
 - `film-739524.svg` — Pięć koszmarnych nocy
 - `film-748224.svg` — Okja
 - `film-748302.svg` — Człowiek-scyzoryk
@@ -575,11 +572,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-801191.svg` — SNAFU
 - `film-805204.svg` — Czas krwawego księżyca
 - `film-806077.svg` — Strażnicy Galaktyki: Volume 3
+- `film-8106.svg` — Nienawiść
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
 - `film-817417.svg` — Jojo Rabbit
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-817420.svg` — Dżentelmeni
+- `film-818017.svg` — Sala samobójców. Hejter
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
 - `film-824938.svg` — Poziom mistrza
@@ -622,6 +621,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
 - `film-866841.svg` — To nie wypanda
+- `film-867501.svg` — Wiedźmin: Zmora Wilka
 - `film-868.svg` — Być jak John Malkovich
 - `film-868022.svg` — Pan Wilk i spółka. Bad Guys
 - `film-868478.svg` — Wieloryb

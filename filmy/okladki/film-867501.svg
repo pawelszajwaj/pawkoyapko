@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wiedźmin: Zmora Wilka: mroźna górska dolina w zimnym świetle księżyca, na urwisku wznosi się kamienna twierdza z basztami, z mgły między świerkami świecą żółte oczy wilka, a na pierwszym planie z zaspy wystaje srebrny miecz z owiniętą rękojeścią -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1a2e"/><stop offset="1" stop-color="#3a4a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="60" cy="40" r="9" fill="#e8eef8"/>
+  <!-- góry i twierdza -->
+  <path d="M60 90 L100 40 L130 62 L160 34 L200 74 V100 H60Z" fill="#2a3448"/>
+  <path d="M100 40 L108 50 L94 52Z M160 34 L170 46 L152 46Z" fill="#c8d4e8"/>
+  <g transform="translate(130 46)" fill="#1a2232"><rect x="0" y="10" width="40" height="20"/><rect x="-4" y="0" width="10" height="30"/><rect x="32" y="-4" width="10" height="34"/><path d="M-4 0 L1 -8 L6 0Z M32 -4 L37 -12 L42 -4Z"/></g>
+  <g fill="#ffb84a"><rect x="138" y="62" width="2" height="3"/><rect x="164" y="54" width="2" height="3"/></g>
+  <!-- mgła i świerki -->
+  <rect x="0" y="80" width="200" height="16" fill="#8a9ab8" opacity=".3"/>
+  <g fill="#0e1622"><path d="M70 100 L78 70 L86 100Z M84 100 L94 64 L104 100Z M150 100 L160 72 L170 100Z M170 100 L180 66 L190 100Z"/></g>
+  <g fill="#ffd23a"><circle cx="118" cy="88" r="1.4"/><circle cx="124" cy="88" r="1.4"/></g>
+  <!-- śnieg -->
+  <path d="M0 98 Q100 92 200 100 V200 H0Z" fill="#c8d4e4"/>
+  <!-- miecz -->
+  <g transform="translate(110 96) rotate(8)"><path d="M-1.6 22 V-10 L0 -14 L1.6 -10 V22Z" fill="#e8eef8"/><rect x="-8" y="-12" width="16" height="2.4" fill="#5a5a6a"/><rect x="-1.4" y="-24" width="2.8" height="12" fill="#3a2a1a"/><g stroke="#6a4a2a" stroke-width=".6"><path d="M-1.4 -22 L1.4 -20 M-1.4 -18 L1.4 -16"/></g><circle cx="0" cy="-25" r="2" fill="#5a5a6a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0e16"/>
+</svg>
