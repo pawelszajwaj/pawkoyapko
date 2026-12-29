@@ -322,6 +322,129 @@ const MOTYWY = {
     ${golab(150, 36, 1, -12)}${golab(48, 44, .8, 14)}${golab(116, 92, .9, -4)}${golab(168, 76, .6, 20)}${golab(26, 64, .55, -18)}
     <rect y="140" width="200" height="60" fill="#05080a"/>`;
   },
+  // Armia ciemności: burzowe niebo, zamek na wzgórzu, bohater ze strzelbą w górze i piłą zamiast dłoni, szeregi czaszek
+  szkielety: p => {
+    const czaszka = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-6 0 C-6 -8 6 -8 6 0 L4 4 H-4Z" fill="#e9e2c8"/><circle cx="-2.3" cy="-1" r="1.6" fill="#120a06"/><circle cx="2.3" cy="-1" r="1.6" fill="#120a06"/><path d="M-3 4 V7 M0 4 V7 M3 4 V7" stroke="#e9e2c8" stroke-width="1.4"/></g>`;
+    return `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0b22"/><stop offset=".55" stop-color="#6a2a2a"/><stop offset="1" stop-color="#ffb23a"/></linearGradient>
+      <radialGradient id="${p}K" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c0" stop-opacity=".9"/><stop offset="1" stop-color="#ffb23a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="100" cy="98" r="40" fill="url(#${p}K)"/>
+    <path d="M30 30 L52 54 L44 56 L66 82" stroke="#e8d8ff" stroke-width="1.6" fill="none" opacity=".8"/>
+    <path d="M118 96 V74 H124 V68 H130 V74 H136 V60 L141 52 L146 60 V74 H152 V68 H158 V74 H164 V96Z" fill="#2a1420"/>
+    <rect x="143" y="64" width="3" height="5" fill="#ffd27a"/>
+    <path d="M0 112 C40 100 80 104 120 96 C150 92 180 98 200 96 V200 H0Z" fill="#1a0e10"/>
+    <g fill="#0b0506">
+      <circle cx="84" cy="60" r="7"/>
+      <path d="M76 68 C80 66 90 66 94 70 L96 102 L102 132 H90 L86 108 L80 132 H68 L72 102 C70 90 72 76 76 68Z"/>
+      <path d="M78 72 L66 52 L62 30 L67 29 L72 50 L84 70Z"/><path d="M60 22 L66 20 L70 34 L64 36Z"/>
+      <path d="M92 74 L112 86 L110 90 L90 80Z"/>
+    </g>
+    <g transform="translate(110 88) rotate(24)"><rect x="0" y="-5" width="12" height="10" rx="2" fill="#2a2a2a"/><rect x="11" y="-3" width="22" height="6" rx="3" fill="#8a8a90"/>
+      ${[0, 1, 2, 3, 4, 5].map(i => `<rect x="${12 + i * 3.6}" y="-4.2" width="1.6" height="1.4" fill="#d0d0d4"/>`).join('')}</g>
+    <path d="M58 22 L72 18" stroke="#ffd23f" stroke-width="1.4" opacity=".9"/>
+    ${[[20,122,1],[40,118,.9],[120,124,1],[140,118,.9],[160,122,1],[180,118,.85],[30,136,1.2],[150,136,1.2],[176,140,1.1],[12,140,1.1]].map(([x, y, k]) => czaszka(x, y, k)).join('')}
+    <rect y="146" width="200" height="54" fill="#0b0506"/>`;
+  },
+
+  // Rambo III: afgańskie góry o zmierzchu, forteca na grani, jeździec w galopie, helikopter ciągnący dym
+  pustynia: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1630"/><stop offset=".5" stop-color="#b8502a"/><stop offset="1" stop-color="#ffcf7a"/></linearGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="70" cy="92" r="20" fill="#ffe2a0" opacity=".9"/>
+    <path d="M0 100 L30 70 L52 88 L84 56 L112 84 L140 62 L170 86 L200 70 V200 H0Z" fill="#8a4028" opacity=".75"/>
+    <path d="M118 70 H158 V62 H164 V70 H170 V78 H118Z" fill="#4a2018"/><rect x="134" y="58" width="6" height="12" fill="#4a2018"/>
+    <path d="M0 118 L40 96 L74 112 L110 92 L150 110 L200 96 V200 H0Z" fill="#5a2616"/>
+    <g fill="#1a0a06" transform="translate(140 44) rotate(6)">
+      <path d="M-14 -2 C-14 -8 -4 -10 6 -8 L30 -6 L34 -12 L37 -12 L35 0 L6 3 C-4 4 -14 4 -14 -2Z"/>
+      <path d="M-30 -12 H30" stroke="#1a0a06" stroke-width="1.6"/><rect x="-1" y="-12" width="2.4" height="4"/>
+      <path d="M-6 4 L-8 8 H10" stroke="#1a0a06" stroke-width="1.2" fill="none"/>
+    </g>
+    <path d="M176 40 C186 34 196 40 200 34" stroke="#2a1a14" stroke-width="5" fill="none" opacity=".5"/>
+    <g fill="#0d0503">
+      <path d="M50 132 C56 122 70 118 84 120 C90 116 96 112 100 104 L104 106 C102 114 98 120 92 124 C96 130 96 138 92 146 L88 146 L90 136 L84 132 L74 134 L66 146 L62 146 L66 132 C60 134 56 140 50 146 L46 144 C48 138 50 136 50 132Z"/>
+      <path d="M100 104 L108 100 L110 106 L102 108Z"/>
+      <path d="M70 120 C70 112 76 106 80 104 C84 106 84 112 82 118Z"/><circle cx="80" cy="99" r="4"/>
+      <path d="M82 104 L98 92" stroke="#0d0503" stroke-width="2.4"/>
+    </g>
+    <path d="M40 146 C60 140 80 150 110 142" stroke="#ffcf7a" stroke-width="1" opacity=".4" fill="none"/>
+    <rect y="146" width="200" height="54" fill="#1a0a06"/>`,
+
+  // Coś: polarna noc, baza badawcza w śniegu, pies idący przez zamieć, czerwona flara
+  antarktyda: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030812"/><stop offset=".7" stop-color="#0e2a44"/><stop offset="1" stop-color="#3a6a8a"/></linearGradient>
+      <linearGradient id="${p}Z" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fd4ff" stop-opacity="0"/><stop offset=".5" stop-color="#7fd4ff" stop-opacity=".35"/><stop offset="1" stop-color="#7fd4ff" stop-opacity="0"/></linearGradient>
+      <radialGradient id="${p}F" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd0c0"/><stop offset=".4" stop-color="#ff3a2a" stop-opacity=".7"/><stop offset="1" stop-color="#ff3a2a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <path d="M20 40 C60 24 110 52 180 30" stroke="url(#${p}Z)" stroke-width="10" fill="none"/>
+    ${[[30,22],[60,14],[150,18],[176,46],[100,30],[124,10]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r=".9" fill="#dff4ff"/>`).join('')}
+    <path d="M0 106 C50 96 120 102 200 94 V200 H0Z" fill="#c8e4f4"/>
+    <path d="M56 100 V86 H96 V100Z M100 98 V80 H140 V98Z" fill="#1a2a38"/>
+    <path d="M54 86 H98 L94 82 H58Z M98 80 H142 L138 76 H102Z" fill="#e8f4fc"/>
+    ${[64, 76, 108, 120, 130].map((x, i) => `<rect x="${x}" y="${i < 2 ? 90 : 84}" width="6" height="5" fill="#ffd27a"/>`).join('')}
+    <path d="M150 96 V64 M146 66 H154 M144 72 H156" stroke="#1a2a38" stroke-width="1.6"/>
+    <circle cx="38" cy="72" r="16" fill="url(#${p}F)"/><circle cx="38" cy="72" r="2.4" fill="#fff"/>
+    <path d="M38 74 C40 86 36 96 38 104" stroke="#ff6a5a" stroke-width="1" opacity=".5" fill="none"/>
+    <g fill="#0a1018">
+      <path d="M80 124 C84 118 98 116 112 118 L118 112 L124 110 L128 114 L124 118 L120 124 L118 134 H114 L114 126 C106 128 96 128 90 126 L88 134 H84 L84 126 C80 128 76 126 74 122 L70 118 L74 116 Z"/>
+      <path d="M118 112 L120 106 L122 112Z"/>
+    </g>
+    ${[...Array(26)].map((_, i) => `<path d="M${(i * 37) % 200} ${(i * 53) % 140} l6 3" stroke="#e8f6ff" stroke-width="1" opacity=".55"/>`).join('')}
+    <rect y="134" width="200" height="66" fill="#9cc4dc"/>
+    <rect y="140" width="200" height="60" fill="#0e2232" opacity=".75"/>`,
+
+  // W paszczy szaleństwa: czerwone niebo, otwarta książka, z której wypełzają czarne macki, w oddali wieża kościoła
+  ksiazka: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14040a"/><stop offset=".6" stop-color="#6a0e16"/><stop offset="1" stop-color="#c43a3a"/></linearGradient>
+      <radialGradient id="${p}S" cx=".5" cy=".6" r=".5"><stop offset="0" stop-color="#fff2d0"/><stop offset=".5" stop-color="#ffcf8a" stop-opacity=".6"/><stop offset="1" stop-color="#c43a3a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <path d="M0 104 H40 V96 H52 V104 H70 V98 H80 V104 H122 V90 L127 70 L132 90 V104 H156 V96 H170 V104 H200 V200 H0Z" fill="#20060a"/>
+    <path d="M127 64 V60 M125 62 H129" stroke="#20060a" stroke-width="1.4"/>
+    <circle cx="100" cy="100" r="46" fill="url(#${p}S)"/>
+    <path d="M48 122 C70 112 90 114 100 120 C110 114 130 112 152 122 L148 132 C128 124 110 126 100 132 C90 126 72 124 52 132Z" fill="#3a0e10"/>
+    <path d="M52 118 C72 108 90 110 100 116 V128 C90 122 72 120 54 128Z" fill="#f4ead2"/>
+    <path d="M148 118 C128 108 110 110 100 116 V128 C110 122 128 120 146 128Z" fill="#e8dcbe"/>
+    ${[0, 1, 2, 3].map(i => `<path d="M${60 + i} ${118 - i * 2 + 4} C74 ${110 - i * 2 + 4} 88 ${112 - i * 2 + 4} 96 ${116 - i + 4}" stroke="#8a7a60" stroke-width=".6" fill="none"/><path d="M${140 - i} ${118 - i * 2 + 4} C126 ${110 - i * 2 + 4} 112 ${112 - i * 2 + 4} 104 ${116 - i + 4}" stroke="#8a7a60" stroke-width=".6" fill="none"/>`).join('')}
+    <g fill="none" stroke="#0a0204" stroke-linecap="round">
+      <path d="M96 118 C90 100 70 92 66 70 C64 58 72 50 80 54" stroke-width="5"/>
+      <path d="M102 118 C108 96 130 88 132 64 C133 52 124 46 118 52" stroke-width="5"/>
+      <path d="M100 116 C98 96 104 76 96 56 C92 46 98 38 104 42" stroke-width="4"/>
+      <path d="M94 120 C80 110 58 112 46 96" stroke-width="3.4"/>
+      <path d="M106 120 C122 112 144 114 156 98" stroke-width="3.4"/>
+    </g>
+    ${[[80,54],[118,52],[104,42]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="#ff5a4a"/>`).join('')}
+    <rect y="138" width="200" height="62" fill="#0a0204"/>`,
+
+  // Teksańska masakra: rozgrzane niebo, biały dom na wzgórzu, wiatrak, furgonetka, piła wbita w pień
+  farma: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf5a"/><stop offset=".6" stop-color="#ff8a2a"/><stop offset="1" stop-color="#c2301a"/></linearGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="140" cy="54" r="22" fill="#fff4c0"/>
+    <path d="M0 108 C40 96 90 100 130 94 C160 90 180 96 200 92 V200 H0Z" fill="#a8501e"/>
+    <path d="M70 100 V78 L96 60 L122 78 V100Z" fill="#f2ead6"/>
+    <path d="M66 80 L96 58 L126 80" stroke="#3a1a10" stroke-width="3" fill="none"/>
+    <path d="M70 88 H122" stroke="#d8ccb0" stroke-width="1"/>
+    <rect x="80" y="82" width="8" height="9" fill="#2a1208"/><rect x="104" y="82" width="8" height="9" fill="#2a1208"/><rect x="92" y="88" width="8" height="12" fill="#2a1208"/>
+    <path d="M42 102 V60" stroke="#3a1a10" stroke-width="2"/>
+    ${[0, 60, 120, 180, 240, 300].map(a => `<path d="M42 60 L${42 + 14 * Math.cos(a * Math.PI / 180)} ${60 + 14 * Math.sin(a * Math.PI / 180)}" stroke="#3a1a10" stroke-width="2"/>`).join('')}
+    <path d="M150 104 V96 C150 92 152 90 156 90 H176 C180 90 182 94 182 98 V104Z" fill="#3a2a20"/><rect x="154" y="93" width="10" height="5" fill="#ffcf8a" opacity=".6"/>
+    <circle cx="158" cy="105" r="3" fill="#1a0a06"/><circle cx="176" cy="105" r="3" fill="#1a0a06"/>
+    <path d="M24 130 V112 C24 106 34 104 44 106 C50 104 56 108 56 112 V130Z" fill="#3a1a0e"/>
+    <path d="M40 106 C36 96 30 92 22 90" stroke="#2a1208" stroke-width="3" fill="none"/>
+    <g transform="translate(40 104) rotate(-118)"><rect x="-4" y="-5" width="13" height="10" rx="2" fill="#2a2a2a"/><rect x="8" y="-3" width="24" height="6" rx="3" fill="#9a9aa0"/>
+      ${[0, 1, 2, 3, 4, 5].map(i => `<rect x="${9 + i * 3.8}" y="-4.2" width="1.6" height="1.4" fill="#e0e0e4"/>`).join('')}</g>
+    ${[...Array(14)].map((_, i) => `<path d="M${8 + i * 14} 140 l${(i % 3) - 1} -${6 + (i % 4) * 3}" stroke="#5a2a10" stroke-width="1.2"/>`).join('')}
+    <rect y="140" width="200" height="60" fill="#2a0e06"/>`,
   inny: (p, k) => `
     <defs>
       <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a0b4a"/><stop offset="1" stop-color="${k}"/></linearGradient>

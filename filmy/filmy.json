@@ -1,5 +1,5 @@
 {
- "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
  "filmy": [
   {
    "id": "total-recall",
@@ -177,6 +177,101 @@
    "opis": "Inspektor z Hongkongu, który gra jazz w wolnych chwilach, poluje na gang przemytników broni, odpowiedzialny za śmierć jego partnera. Po drodze trafia na tajniaka po drugiej stronie, a wszystko kończy się jedną z najdłuższych strzelanin w historii kina.",
    "motyw": "golebie",
    "kolor": "#ff4a3a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "army-of-darkness",
+   "tytul": "Army of Darkness",
+   "pl": "Armia ciemności",
+   "rok": 1992,
+   "rezyser": "Sam Raimi",
+   "obsada": [
+    "Bruce Campbell",
+    "Embeth Davidtz"
+   ],
+   "minuty": 81,
+   "gatunek": "horror · komedia · fantasy",
+   "kategoria": 16,
+   "opis": "Ash ląduje w średniowieczu: z piłą łańcuchową zamiast dłoni, strzelbą i samochodem z bagażnikiem pełnym podręczników chemii. Żeby wrócić do domu, musi zdobyć Necronomicon, a przy okazji poprowadzić zamek do bitwy z armią szkieletów.",
+   "motyw": "szkielety",
+   "kolor": "#ffb23a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "rambo-3",
+   "tytul": "Rambo III",
+   "rok": 1988,
+   "rezyser": "Peter MacDonald",
+   "obsada": [
+    "Sylvester Stallone",
+    "Richard Crenna"
+   ],
+   "minuty": 101,
+   "gatunek": "akcja · wojenny",
+   "kategoria": 18,
+   "opis": "Rambo chce spokoju w tajskim klasztorze, ale pułkownik Trautman wpada w ręce Sowietów w Afganistanie. Rambo rusza po niego sam, przez góry i pustynię, prosto na fortecę pełną helikopterów i czołgów.",
+   "motyw": "pustynia",
+   "kolor": "#ff8a3a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "the-thing",
+   "tytul": "The Thing",
+   "pl": "Coś",
+   "rok": 1982,
+   "rezyser": "John Carpenter",
+   "obsada": [
+    "Kurt Russell",
+    "Wilford Brimley",
+    "Keith David"
+   ],
+   "minuty": 109,
+   "gatunek": "horror · sci-fi",
+   "kategoria": 18,
+   "opis": "Amerykańska stacja badawcza na Antarktydzie, zima, zero kontaktu ze światem. Do bazy przybiega pies uciekający przed norweskim helikopterem, a z nim coś, co potrafi udawać każdego. Nikt już nie wie, kto jest człowiekiem.",
+   "motyw": "antarktyda",
+   "kolor": "#7fd4ff",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "in-the-mouth-of-madness",
+   "tytul": "In the Mouth of Madness",
+   "pl": "W paszczy szaleństwa",
+   "rok": 1994,
+   "rezyser": "John Carpenter",
+   "obsada": [
+    "Sam Neill",
+    "Jürgen Prochnow"
+   ],
+   "minuty": 95,
+   "gatunek": "horror",
+   "kategoria": 18,
+   "opis": "Detektyw ubezpieczeniowy szuka zaginionego autora horrorów, którego książki podobno doprowadzają czytelników do szaleństwa. Trop prowadzi do miasteczka, którego nie ma na żadnej mapie, i coraz trudniej odróżnić, co jest prawdą, a co powieścią.",
+   "motyw": "ksiazka",
+   "kolor": "#c43a3a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "texas-chain-saw-massacre",
+   "tytul": "The Texas Chain Saw Massacre",
+   "pl": "Teksańska masakra piłą mechaniczną",
+   "rok": 1974,
+   "rezyser": "Tobe Hooper",
+   "obsada": [
+    "Marilyn Burns",
+    "Allen Danziger"
+   ],
+   "minuty": 83,
+   "gatunek": "horror",
+   "kategoria": 18,
+   "opis": "Upalne lato w Teksasie. Piątka przyjaciół jedzie furgonetką na stare rodzinne gospodarstwo, zabiera po drodze dziwnego autostopowicza i zagląda do sąsiedniego domu. To był bardzo zły pomysł.",
+   "motyw": "farma",
+   "kolor": "#ff5a2a",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   }
