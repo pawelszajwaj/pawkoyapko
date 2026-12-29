@@ -1,5 +1,5 @@
 {
- "zapis_z": "2026-11-29T19:53",
+ "zapis_z": "2026-12-29T22:55",
  "slowa": [
   {
    "id": -1,
@@ -122,7 +122,7 @@
   },
   {
    "id": -30,
-   "nazwa": "AND"
+   "nazwa": "&"
   },
   {
    "id": -31,
@@ -675,7 +675,7 @@
   },
   {
    "id": -164,
-   "nazwa": "STATE_OF_MATTER"
+   "nazwa": "HEAT"
   },
   {
    "id": -165,
@@ -868,7 +868,7 @@
   },
   {
    "id": -212,
-   "nazwa": "PHILOSOPHY_ONE"
+   "nazwa": "PHILOSPOHY_ONE"
   },
   {
    "id": -213,
@@ -892,7 +892,7 @@
   },
   {
    "id": -218,
-   "nazwa": "MOVMENT_TALK"
+   "nazwa": "MOVEMENT_TALK"
   },
   {
    "id": -219,
@@ -908,7 +908,105 @@
   },
   {
    "id": -222,
-   "nazwa": "MOVEMENT_CAP"
+   "nazwa": "MOVEMENT_ABILITY"
+  },
+  {
+   "id": -223,
+   "nazwa": "DIFFERENT"
+  },
+  {
+   "id": -224,
+   "nazwa": "PASSION",
+   "notatka": "talented?"
+  },
+  {
+   "id": -225,
+   "nazwa": "COMPETE",
+   "notatka": "talented?"
+  },
+  {
+   "id": -226,
+   "nazwa": "EXPRESSION"
+  },
+  {
+   "id": -227,
+   "nazwa": "INDIVIDUALISTIC"
+  },
+  {
+   "id": -228,
+   "nazwa": "TRAIN",
+   "notatka": "study? Learn? get_better?"
+  },
+  {
+   "id": -229,
+   "nazwa": "COLLECTIVISTIC"
+  },
+  {
+   "id": -230,
+   "nazwa": "SAD_INDIVIDUAL"
+  },
+  {
+   "id": -231,
+   "nazwa": "SMALL_ALIENLESS"
+  },
+  {
+   "id": -232,
+   "nazwa": "LARGE_ALIENLESS"
+  },
+  {
+   "id": -233,
+   "nazwa": "MOURN"
+  },
+  {
+   "id": -234,
+   "nazwa": "MIND",
+   "notatka": "depressed?"
+  },
+  {
+   "id": -235,
+   "nazwa": "LEGACY"
+  },
+  {
+   "id": -236,
+   "nazwa": "LACKING"
+  },
+  {
+   "id": -237,
+   "nazwa": "INFORMATION"
+  },
+  {
+   "id": -238,
+   "nazwa": "ADVANCING"
+  },
+  {
+   "id": -239,
+   "nazwa": "SPACE"
+  },
+  {
+   "id": -240,
+   "nazwa": "ENERGY"
+  },
+  {
+   "id": -241,
+   "nazwa": "COMPUTER",
+   "notatka": "robot, chip? app? Żappka????"
+  },
+  {
+   "id": -242,
+   "nazwa": "FUSION_REACTOR"
+  },
+  {
+   "id": -243,
+   "nazwa": "GOODBYE"
+  },
+  {
+   "id": -244,
+   "nazwa": "HELLO"
+  },
+  {
+   "id": -245,
+   "nazwa": "MAKE_FEEL_GOOD",
+   "notatka": "joke?"
   }
  ]
 }
