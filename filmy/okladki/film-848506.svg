@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zaułek koszmarów: wędrowne wesołe miasteczko lat 30. nocą w deszczu, rozświetlony namiot z pasiastym dachem, nad wejściem wielkie malowane oko na płótnie, w kałuży odbijają się żarówki, a na pierwszym planie stoi pusty słój z mętnym płynem na drewnianej skrzyni -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#2a2a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- deszcz -->
+  <g stroke="#a8b0b8" stroke-width=".6" opacity=".5"><path d="M20 20 L16 40 M60 24 L56 44 M110 16 L106 36 M160 22 L156 42 M190 34 L186 54"/></g>
+  <!-- namiot -->
+  <path d="M40 100 V60 L100 30 L160 60 V100Z" fill="#a82a1a"/>
+  <g fill="#e8d8b0"><path d="M100 30 L52 54 L60 58 L100 34Z"/><path d="M100 30 L76 46 L84 50 L100 36Z"/><path d="M100 30 L148 54 L140 58 L100 34Z"/><path d="M100 30 L124 46 L116 50 L100 36Z"/></g>
+  <rect x="40" y="60" width="120" height="40" fill="#e8d8b0"/>
+  <!-- oko na płótnie -->
+  <g transform="translate(100 74)"><path d="M-22 0 Q0 -14 22 0 Q0 14 -22 0Z" fill="#fff8e0" stroke="#1a1a1a" stroke-width="1.4"/><circle r="7" fill="#3a8a5a"/><circle r="3" fill="#0a0a0a"/></g>
+  <rect x="90" y="86" width="20" height="14" fill="#1a0a06"/>
+  <!-- żarówki -->
+  <g fill="#ffd890"><circle cx="44" cy="62" r="1.6"/><circle cx="58" cy="54" r="1.6"/><circle cx="72" cy="46" r="1.6"/><circle cx="86" cy="38" r="1.6"/><circle cx="114" cy="38" r="1.6"/><circle cx="128" cy="46" r="1.6"/><circle cx="142" cy="54" r="1.6"/><circle cx="156" cy="62" r="1.6"/></g>
+  <!-- błoto z kałużą -->
+  <path d="M0 100 H200 V200 H0Z" fill="#2a2420"/>
+  <ellipse cx="100" cy="112" rx="40" ry="5" fill="#3a3a44"/>
+  <g fill="#ffd890" opacity=".5"><circle cx="76" cy="112" r="1"/><circle cx="96" cy="113" r="1"/><circle cx="120" cy="112" r="1"/></g>
+  <!-- słój -->
+  <g transform="translate(160 104)"><rect x="-10" y="6" width="22" height="12" fill="#5a3a1a"/><path d="M-7 6 V-10 Q-7 -14 -3 -14 H5 Q9 -14 9 -10 V6Z" fill="#c8c8a0" opacity=".5" stroke="#d8d8c0" stroke-width=".8"/><rect x="-6" y="-17" width="14" height="3" fill="#6a6a6a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0806"/>
+</svg>

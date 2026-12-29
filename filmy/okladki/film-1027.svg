@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Chinatown: rozprażone Los Angeles lat 30. w złocie i sepii, wyschnięte koryto rzeki z betonowym kanałem, nad nim tama z rurą spuszczającą wodę nocą, a na pierwszym planie na murku leży kapelusz fedora i para okularów z jednym pękniętym szkłem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8783a"/><stop offset=".6" stop-color="#e8b070"/><stop offset="1" stop-color="#f8e0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wzgórza -->
+  <path d="M0 64 Q50 46 100 56 Q150 44 200 60 V80 H0Z" fill="#a8784a"/>
+  <!-- tama -->
+  <path d="M60 80 L70 50 H150 L160 80Z" fill="#c8b8a0"/>
+  <g stroke="#a8987a" stroke-width=".8"><path d="M72 58 H148 M70 66 H150 M66 74 H154"/></g>
+  <rect x="104" y="72" width="12" height="8" fill="#5a4a3a"/>
+  <path d="M110 80 Q112 92 108 100" stroke="#8ac8e8" stroke-width="5" fill="none" opacity=".8"/>
+  <!-- koryto -->
+  <path d="M0 80 H200 V200 H0Z" fill="#d8c0a0"/>
+  <path d="M70 80 L40 124 H170 L140 80Z" fill="#b8a080"/>
+  <path d="M100 100 Q106 110 102 124" stroke="#6a9ab0" stroke-width="2" fill="none" opacity=".6"/>
+  <!-- murek -->
+  <path d="M0 106 H60 V124 H0Z" fill="#8a6a4a"/>
+  <g transform="translate(30 102)"><ellipse cx="0" cy="0" rx="14" ry="3" fill="#4a3a2a"/><path d="M-7 0 Q-7 -9 0 -9 Q7 -9 7 0Z" fill="#4a3a2a"/><path d="M-7 -2 H7" stroke="#2a1a0a" stroke-width="1.4"/></g>
+  <g transform="translate(160 112)"><circle cx="-6" cy="0" r="5" fill="#e8f0f8" opacity=".5" stroke="#3a2a1a" stroke-width="1"/><circle cx="6" cy="0" r="5" fill="#e8f0f8" opacity=".5" stroke="#3a2a1a" stroke-width="1"/><path d="M-1 0 H1" stroke="#3a2a1a"/><path d="M3 -3 L7 1 L5 4 M7 1 L10 -2" stroke="#3a2a1a" stroke-width=".6" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1a0e"/>
+</svg>

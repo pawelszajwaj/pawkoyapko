@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Tick, Tick... Boom!: ciasne nowojorskie mieszkanie w kamienicy lat 90., przy oknie z widokiem na schody przeciwpożarowe stoi pianino elektryczne zasypane nutami, obok tyka budzik, a nad nim wisi lampka z żarówką przypominającą bombę z lontem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a4a"/><stop offset="1" stop-color="#4a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno ze schodami -->
+  <rect x="110" y="30" width="60" height="60" fill="#5a6ab0"/>
+  <g stroke="#1a1a2a" stroke-width="1.4"><path d="M110 60 H170 M140 30 V90"/></g>
+  <g stroke="#2a2a3a" stroke-width="1.2"><path d="M112 76 H168 M118 76 L130 56 M136 56 H168 M140 56 L152 36"/></g>
+  <!-- lampka-bomba -->
+  <g transform="translate(26 4)">
+  <path d="M60 24 V40" stroke="#1a1a1a" stroke-width=".8"/>
+  <circle cx="60" cy="48" r="8" fill="#1a1a1e"/><rect x="57" y="38" width="6" height="3" fill="#3a3a3e"/>
+  <path d="M63 38 Q68 32 66 28" stroke="#c8a050" stroke-width="1" fill="none"/><circle cx="66" cy="28" r="2" fill="#ffb03a"/><circle cx="66" cy="28" r="5" fill="#ffd890" opacity=".3"/>
+  </g>
+  <!-- pianino -->
+  <g transform="translate(30 76)"><rect x="0" y="0" width="70" height="8" fill="#1a1a1a"/><g fill="#f8f8f4"><rect x="2" y="2" width="66" height="5"/></g><g fill="#1a1a1a"><rect x="6" y="2" width="2" height="3"/><rect x="12" y="2" width="2" height="3"/><rect x="22" y="2" width="2" height="3"/><rect x="28" y="2" width="2" height="3"/><rect x="34" y="2" width="2" height="3"/><rect x="44" y="2" width="2" height="3"/><rect x="50" y="2" width="2" height="3"/><rect x="60" y="2" width="2" height="3"/></g><path d="M8 8 V28 M62 8 V28" stroke="#1a1a1a" stroke-width="2"/></g>
+  <g fill="#f0ece0"><rect x="34" y="66" width="14" height="10" transform="rotate(-8 41 71)"/><rect x="52" y="64" width="14" height="10" transform="rotate(6 59 69)"/></g>
+  <!-- budzik -->
+  <g transform="translate(90 70)"><circle r="6" fill="#c82a2a"/><circle r="4.6" fill="#f8f4e8"/><path d="M0 0 V-3 M0 0 L2 1" stroke="#1a1a1a" stroke-width=".6"/><circle cx="-4" cy="-6" r="2" fill="#c82a2a"/><circle cx="4" cy="-6" r="2" fill="#c82a2a"/></g>
+  <!-- podłoga -->
+  <path d="M0 104 H200 V200 H0Z" fill="#5a3a2a"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c08"/>
+</svg>

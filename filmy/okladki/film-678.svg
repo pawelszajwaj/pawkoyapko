@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mumia (1999): egipska pustynia o zachodzie, nad wydmami ogromna burza piaskowa przybiera kształt rozwartej paszczy, na piasku stoją ruiny Hamunaptry z kolumnami, a na pierwszym planie leży otwarta czarna księga ze złotym zamkiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3a1a"/><stop offset=".6" stop-color="#e8904a"/><stop offset="1" stop-color="#ffd89a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- burza-paszcza -->
+  <path d="M40 80 Q40 30 100 24 Q160 30 160 80 L140 60 L130 76 L118 58 L108 76 L96 58 L86 76 L74 58 L64 76 L56 60Z" fill="#c8884a" opacity=".85"/>
+  <path d="M40 80 Q60 90 100 88 Q140 90 160 80 L146 86 L136 80 L124 88 L112 80 L100 88 L88 80 L76 88 L64 80 L54 86Z" fill="#c8884a" opacity=".85"/>
+  <g fill="#5a2a0a"><ellipse cx="78" cy="44" rx="6" ry="4"/><ellipse cx="122" cy="44" rx="6" ry="4"/></g>
+  <!-- ruiny -->
+  <g fill="#c8a070"><rect x="20" y="78" width="6" height="22"/><rect x="34" y="72" width="6" height="28"/><rect x="164" y="74" width="6" height="26"/><rect x="178" y="80" width="6" height="20"/><rect x="16" y="76" width="28" height="3"/><rect x="160" y="72" width="28" height="3"/></g>
+  <!-- piasek -->
+  <path d="M0 96 Q100 88 200 98 V200 H0Z" fill="#e8b870"/>
+  <!-- księga -->
+  <g transform="translate(100 112)"><path d="M-22 -4 L0 -2 L22 -4 V6 L0 8 L-22 6Z" fill="#1a1a1a"/><path d="M0 -2 V8" stroke="#3a3a3a" stroke-width="1"/><g stroke="#c8a050" stroke-width=".7" fill="none"><path d="M-18 0 H-4 M-18 3 H-6 M4 0 H18 M6 3 H18"/></g><rect x="-3" y="-4" width="6" height="4" fill="#d8b050"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1608"/>
+</svg>

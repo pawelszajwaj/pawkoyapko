@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nasze magiczne Encanto: kolorowy kolumbijski dom w dolinie wśród zielonych gór, w oknach świecą złote drzwi, przez ścianę biegnie świetlista pęknięta rysa, nad dachem wirują żółte motyle, a na progu stoi płonąca świeca -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0e8"/><stop offset="1" stop-color="#e8f8d0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 70 L30 30 L60 60 L100 22 L140 60 L170 34 L200 60 V100 H0Z" fill="#3a8a4a"/>
+  <path d="M0 80 L40 56 L80 76 L120 52 L160 74 L200 60 V100 H0Z" fill="#5aa85a"/>
+  <!-- dom -->
+  <g transform="translate(56 54)">
+    <rect x="0" y="16" width="88" height="40" fill="#f8ecd0"/>
+    <path d="M-6 18 L44 0 L94 18Z" fill="#d85a3a"/>
+    <g fill="#ffd23a"><rect x="10" y="24" width="10" height="14" rx="5"/><rect x="28" y="24" width="10" height="14" rx="5"/><rect x="50" y="24" width="10" height="14" rx="5"/><rect x="68" y="24" width="10" height="14" rx="5"/></g>
+    <rect x="38" y="40" width="12" height="16" fill="#3a8a6a"/>
+    <path d="M60 16 L56 26 L62 32 L56 42 L60 56" stroke="#ffe86a" stroke-width="1.6" fill="none"/>
+    <g fill="#e85ab0"><circle cx="4" cy="54" r="2.4"/><circle cx="84" cy="54" r="2.4"/></g>
+  </g>
+  <!-- motyle -->
+  <g fill="#ffd23a"><path d="M100 40 l-4 -3 0 5Z M100 40 l4 -3 0 5Z"/><path d="M120 32 l-3 -2 0 4Z M120 32 l3 -2 0 4Z"/><path d="M80 34 l-3 -2 0 4Z M80 34 l3 -2 0 4Z"/></g>
+  <!-- ziemia -->
+  <path d="M0 108 H200 V200 H0Z" fill="#8a6a3a"/>
+  <!-- świeca -->
+  <g transform="translate(100 116)"><rect x="-3" y="-8" width="6" height="10" fill="#f8f0e0"/><ellipse cx="0" cy="2" rx="6" ry="2" fill="#c8a050"/><path d="M0 -8 Q-3 -12 0 -18 Q3 -12 0 -8Z" fill="#ffa01a"/><circle cx="0" cy="-12" r="8" fill="#ffd890" opacity=".3"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1e0e"/>
+</svg>

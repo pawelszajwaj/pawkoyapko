@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 270 · brakuje: 367**
+**Gotowe: 280 · brakuje: 357**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-626318.svg` | Batman (The Batman) | 2022 | Kryminał, Akcja, Dramat, Sci-Fi | obejrzane · ★9 |
-| `film-1027.svg` | Chinatown | 1974 | Film-Noir, Kryminał | obejrzane · ★7 |
-| `film-859721.svg` | Nasze magiczne Encanto (Encanto) | 2021 | Musical, Animacja, Przygodowy, Familijny | obejrzane · ★6 |
-| `film-94738.svg` | W 80 dni dookoła świata (Around the World in 80 Days) | 2004 | Komedia, Przygodowy | obejrzane · ★7 |
-| `film-678.svg` | Mumia (The Mummy) | 1999 | Fantasy, Przygodowy | obejrzane · ★7 |
-| `film-545895.svg` | Uncharted | 2022 | Przygodowy | obejrzane · ★7 |
-| `film-698847.svg` | Whiplash | 2014 | Dramat, Muzyczny, Psychologiczny | obejrzane · ★5 |
-| `film-1289.svg` | Okręt (Das Boot) | 1981 | Dramat, Wojenny | obejrzane · ★9 |
-| `film-848506.svg` | Zaułek koszmarów (Nightmare Alley) | 2021 | Dramat, Thriller, Kryminał | obejrzane · ★7 |
-| `film-847413.svg` | Tick, Tick... Boom! | 2021 | Dramat, Biograficzny, Musical | obejrzane · ★6 |
 | `film-32599.svg` | Telefon (Phone Booth) | 2002 | Thriller | obejrzane · ★8 |
 | `film-136005.svg` | Infiltracja (The Departed) | 2006 | Kryminał, Thriller | obejrzane · ★9 |
 | `film-712896.svg` | Nowy początek (Arrival) | 2016 | Thriller, Sci-Fi | obejrzane · ★8 |
@@ -446,6 +436,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-10133825.svg` — Zobaczysz wszystko
 - `film-10213.svg` — Święci z Bostonu
+- `film-1027.svg` — Chinatown
 - `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
@@ -471,6 +462,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
 - `film-127025.svg` — Wojna światów
+- `film-1289.svg` — Okręt
 - `film-130394.svg` — Dom
 - `film-1326.svg` — Przekręt
 - `film-1333.svg` — Cela
@@ -536,6 +528,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
+- `film-545895.svg` — Uncharted
 - `film-558178.svg` — Avatar: Istota wody
 - `film-564527.svg` — Zoolander No. 2
 - `film-569908.svg` — Looper - Pętla czasu
@@ -548,15 +541,18 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
 - `film-6223.svg` — Hot Shots!
+- `film-626318.svg` — Batman
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-660.svg` — Gorączka
+- `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
 - `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
+- `film-698847.svg` — Whiplash
 - `film-702998.svg` — Wilk wojny
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
@@ -611,7 +607,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-841602.svg` — Wiking
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
+- `film-847413.svg` — Tick, Tick... Boom!
 - `film-848389.svg` — Nieznośny ciężar wielkiego talentu
+- `film-848506.svg` — Zaułek koszmarów
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-849941.svg` — Hamilton
 - `film-850581.svg` — Super Mario Bros. Film
@@ -622,6 +620,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-856901.svg` — Duchy Inisherin
 - `film-857170.svg` — Sonic 2: Szybki jak błyskawica
 - `film-857724.svg` — Luca
+- `film-859721.svg` — Nasze magiczne Encanto
 - `film-862.svg` — Zielona mila
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
@@ -647,5 +646,6 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-9190.svg` — Rocky
 - `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls
+- `film-94738.svg` — W 80 dni dookoła świata
 - `film-95747.svg` — Mad Max: Na drodze gniewu
 - `film-9877.svg` — Super Mario Bros.
