@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Ride",
+     "artists": "Twenty One Pilots",
+     "image": "https://i.scdn.co/image/ab67616d000048512df0d98a423025032d0db1f7",
+     "url": "https://open.spotify.com/track/2Z8WuEywRWYTKe1NybPQEW",
+     "played_at": "2026-12-29T11:14:30.696Z"
+    },
+    {
+     "name": "Holiday",
+     "artists": "Green Day",
+     "image": "https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354",
+     "url": "https://open.spotify.com/track/0lvhEsN1zkMzfp2M1o17yy",
+     "played_at": "2026-12-29T11:10:55.700Z"
+    },
+    {
+     "name": "Heartbeat",
+     "artists": "Childish Gambino",
+     "image": "https://i.scdn.co/image/ab67616d000048516182cfe2e2a090d125c81dc0",
+     "url": "https://open.spotify.com/track/5AGQSF0ytihJyt96K5vW9d",
+     "played_at": "2026-12-29T11:07:02.338Z"
+    },
+    {
+     "name": "Freedom",
+     "artists": "Pharrell Williams",
+     "image": "https://i.scdn.co/image/ab67616d00004851b735229aa4113204d4f05833",
+     "url": "https://open.spotify.com/track/6RB9YvNyP0RZfCUcMtZELH",
+     "played_at": "2026-12-29T11:02:32.001Z"
+    },
+    {
      "name": "Follow God",
      "artists": "Kanye West",
      "image": "https://i.scdn.co/image/ab67616d000048511bb797bbfe2480650b6c2964",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048511dacfbc31cc873d132958af9",
      "url": "https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4",
      "played_at": "2026-12-29T10:39:32.589Z"
-    },
-    {
-     "name": "BURN IT DOWN",
-     "artists": "Linkin Park",
-     "image": "https://i.scdn.co/image/ab67616d00004851987fb4c5ec8790e9f637a4a4",
-     "url": "https://open.spotify.com/track/7oVEtyuv9NBmnytsCIsY5I",
-     "played_at": "2026-12-29T10:36:24.103Z"
-    },
-    {
-     "name": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
-     "artists": "A$AP Rocky, Rod Stewart, Miguel, Mark Ronson",
-     "image": "https://i.scdn.co/image/ab67616d0000485149efdc44d0733042f8b99d57",
-     "url": "https://open.spotify.com/track/2N3U8uTYhjX2KwGT0pf5x0",
-     "played_at": "2026-12-29T10:32:33.291Z"
-    },
-    {
-     "name": "All Caps",
-     "artists": "Madvillain, Madlib, MF DOOM",
-     "image": "https://i.scdn.co/image/ab67616d000048513e3bb917af94bd82074c5d47",
-     "url": "https://open.spotify.com/track/21O0XXPEWPtePt5RMY93Ob",
-     "played_at": "2026-12-29T10:28:11.799Z"
-    },
-    {
-     "name": "Doomsday",
-     "artists": "MF DOOM, Pebbles The Invisible Girl",
-     "image": "https://i.scdn.co/image/ab67616d000048516ce90ec627a0198a8efd127f",
-     "url": "https://open.spotify.com/track/7EQvdUJqZ2i7SWvSB2VqGA",
-     "played_at": "2026-12-29T10:26:00.792Z"
     }
    ],
    "top": {
@@ -182,9 +182,9 @@
        "url": "https://open.spotify.com/artist/4HVmeVTQBgvTuvjB1JYwaf"
       },
       {
-       "name": "Neil Sedaka",
-       "image": "https://i.scdn.co/image/21f3544ff17435fb877ecaf81904b3c0a8d4e7d8",
-       "url": "https://open.spotify.com/artist/5N6GwJzOcOY5kv8p0NjhYL"
+       "name": "Kanye West",
+       "image": "https://i.scdn.co/image/ab6761610000f1786e835a500e791bf9c27a422a",
+       "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T11:01:24+00:00"
+   "updated_at": "2026-12-29T11:15:50+00:00"
   }
  ]
 }
