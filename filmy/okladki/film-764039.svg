@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zimna wojna: czarno-biały Paryż lat 50. nocą, z kamiennego mostu nad Sekwaną widać oświetlone okna kamienic i latarnie odbite w wodzie, a po rzece powoli dryfuje polski ludowy wianek z kwiatów i wstążek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0e0e"/><stop offset="1" stop-color="#4a4a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kamienice -->
+  <g fill="#2a2a2a"><rect x="0" y="40" width="40" height="40"/><rect x="40" y="34" width="30" height="46"/><rect x="70" y="44" width="40" height="36"/><rect x="110" y="38" width="34" height="42"/><rect x="144" y="46" width="56" height="34"/></g>
+  <g fill="#1a1a1a"><path d="M0 40 L20 32 L40 40Z M40 34 L55 26 L70 34Z M110 38 L127 30 L144 38Z"/></g>
+  <g fill="#d8d8d8" opacity=".7"><rect x="8" y="50" width="4" height="6"/><rect x="48" y="44" width="4" height="6"/><rect x="58" y="56" width="4" height="6"/><rect x="80" y="52" width="4" height="6"/><rect x="96" y="60" width="4" height="6"/><rect x="118" y="48" width="4" height="6"/><rect x="134" y="58" width="4" height="6"/><rect x="156" y="54" width="4" height="6"/><rect x="180" y="62" width="4" height="6"/></g>
+  <!-- latarnie -->
+  <g><path d="M60 80 V66" stroke="#5a5a5a" stroke-width="1"/><circle cx="60" cy="64" r="2" fill="#f0f0f0"/><path d="M150 80 V66" stroke="#5a5a5a" stroke-width="1"/><circle cx="150" cy="64" r="2" fill="#f0f0f0"/></g>
+  <!-- rzeka -->
+  <path d="M0 80 H200 V124 H0Z" fill="#1a1a1a"/>
+  <g stroke="#d8d8d8" stroke-width="1" opacity=".4"><path d="M58 86 V100 M62 92 V104 M148 86 V100 M152 92 V104 M50 90 V96 M120 88 V98"/></g>
+  <!-- wianek -->
+  <g transform="translate(104 104)">
+    <ellipse rx="10" ry="3.4" fill="none" stroke="#5a5a5a" stroke-width="2"/>
+    <g fill="#f0f0f0"><circle cx="-8" cy="-1" r="1.8"/><circle cx="-2" cy="-3" r="1.8"/><circle cx="6" cy="-2" r="1.8"/><circle cx="9" cy="1" r="1.8"/></g>
+    <g fill="#a8a8a8"><circle cx="-5" cy="-2.4" r="1.6"/><circle cx="2" cy="-3.4" r="1.6"/><circle cx="-9" cy="2" r="1.4"/></g>
+    <path d="M10 2 Q18 6 24 4 M10 3 Q16 10 22 10" stroke="#c8c8c8" stroke-width=".8" fill="none"/>
+  </g>
+  <path d="M88 110 Q104 114 120 110" stroke="#5a5a5a" stroke-width=".6" fill="none"/>
+  <!-- balustrada mostu na dole -->
+  <path d="M0 116 H200" stroke="#3a3a3a" stroke-width="3"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#060606"/>
+</svg>

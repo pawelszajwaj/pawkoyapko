@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 400 · brakuje: 237**
+**Gotowe: 410 · brakuje: 227**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-734.svg` | Łowca androidów (Blade Runner) | 1982 | Thriller, Sci-Fi | obejrzane · ★6 |
-| `film-574322.svg` | Jak wytresować smoka 2 (How to Train Your Dragon 2) | 2014 | Animacja, Przygodowy, Familijny, Fantasy | obejrzane · ★6 |
-| `film-36447.svg` | Ostatni samuraj (The Last Samurai) | 2003 | Dramat historyczny | obejrzane · ★7 |
-| `film-760082.svg` | Twoje imię (Kimi no Na wa.) | 2016 | Fantasy, Anime, Melodramat | obejrzane · ★6 |
-| `film-836.svg` | American Beauty | 1999 | Dramat, Komedia | obejrzane · ★7 |
-| `film-556864.svg` | Sherlock Holmes: Gra cieni (Sherlock Holmes: A Game of Shadows ) | 2011 | Kryminał, Przygodowy | obejrzane · ★6 |
-| `film-5982.svg` | Gwiezdne wojny: Część III - Zemsta Sithów (Star Wars: Episode III - Revenge of the Sith) | 2005 | Przygodowy, Sci-Fi | obejrzane · ★6 |
-| `film-122832.svg` | Zaplątani (Tangled) | 2010 | Musical, Animacja, Familijny, Komedia | obejrzane · ★6 |
-| `film-779394.svg` | Tamte dni, tamte noce (Call Me by Your Name) | 2017 | Melodramat | obejrzane · ★5 |
-| `film-764039.svg` | Zimna wojna | 2018 | Melodramat | obejrzane · ★8 |
 | `film-259289.svg` | To nie jest kraj dla starych ludzi (No Country for Old Men) | 2007 | Thriller, Dramat | obejrzane · ★5 |
 | `film-651932.svg` | Kraina lodu (Frozen) | 2013 | Animacja, Familijny, Musical, Przygodowy | obejrzane · ★7 |
 | `film-1270.svg` | Szklana pułapka (Die Hard) | 1988 | Świąteczny, Sensacyjny | obejrzane · ★7 |
@@ -353,6 +343,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-121760.svg` — Piraci z Karaibów: Na krańcu świata
 - `film-121881.svg` — Wysyp żywych trupów
+- `film-122832.svg` — Zaplątani
 - `film-124382.svg` — John Carter
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
@@ -419,6 +410,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-346814.svg` — Paprika
 - `film-34825.svg` — Dzieci Triady
 - `film-35914.svg` — 28 dni później
+- `film-36447.svg` — Ostatni samuraj
 - `film-37511.svg` — Tożsamość
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
@@ -467,13 +459,16 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-545895.svg` — Uncharted
 - `film-547745.svg` — Melancholia
 - `film-5507.svg` — Faceci w czerni
+- `film-556864.svg` — Sherlock Holmes: Gra cieni
 - `film-558178.svg` — Avatar: Istota wody
 - `film-560109.svg` — Pasażer
 - `film-564527.svg` — Zoolander No. 2
 - `film-569908.svg` — Looper - Pętla czasu
+- `film-574322.svg` — Jak wytresować smoka 2
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-59.svg` — Godziny szczytu
 - `film-596885.svg` — John ginie na końcu
+- `film-5982.svg` — Gwiezdne wojny: Część III - Zemsta Sithów
 - `film-600964.svg` — Szef
 - `film-602101.svg` — Top Gun: Maverick
 - `film-603930.svg` — Pod skórą
@@ -530,6 +525,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-731322.svg` — Rekiny wojny
 - `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
 - `film-732548.svg` — Big Short
+- `film-734.svg` — Łowca androidów
 - `film-736182.svg` — Manchester by the Sea
 - `film-736723.svg` — Kraina lodu II
 - `film-739524.svg` — Pięć koszmarnych nocy
@@ -542,7 +538,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-751753.svg` — Legion samobójców: The Suicide Squad
 - `film-754800.svg` — Barbie
 - `film-757778.svg` — Nie czas umierać
+- `film-760082.svg` — Twoje imię
 - `film-763722.svg` — Szybcy i wściekli 10
+- `film-764039.svg` — Zimna wojna
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
 - `film-772.svg` — Las Vegas Parano
@@ -550,6 +548,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-776316.svg` — Król Lew
 - `film-777.svg` — Cube
 - `film-778537.svg` — Minionki: Wejście Gru
+- `film-779394.svg` — Tamte dni, tamte noce
 - `film-781226.svg` — Coma
 - `film-7851.svg` — Mortal Kombat
 - `film-786615.svg` — Good Time
@@ -584,6 +583,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-835469.svg` — Ojciec
+- `film-836.svg` — American Beauty
 - `film-836440.svg` — Doktor Strange w multiwersum obłędu
 - `film-836441.svg` — Thor: Miłość i grom
 - `film-836649.svg` — Najmro. Kocha, kradnie, szanuje

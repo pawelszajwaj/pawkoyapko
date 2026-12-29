@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- American Beauty: idealne amerykańskie przedmieście jesienią, biały dom z czerwonymi drzwiami i krzakami czerwonych róż przed werandą, na wietrze nad trawnikiem tańczy biała foliowa torebka wirująca wśród liści, a na podjeździe stoi czerwony samochód sportowy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ab0d0"/><stop offset="1" stop-color="#e8e0d0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dom -->
+  <rect x="64" y="50" width="80" height="48" fill="#f8f8f4"/>
+  <path d="M58 52 L104 30 L150 52Z" fill="#5a5a6a"/>
+  <g fill="#5a7a9a"><rect x="72" y="60" width="14" height="12"/><rect x="122" y="60" width="14" height="12"/></g>
+  <rect x="98" y="70" width="12" height="28" fill="#c81a1a"/>
+  <g stroke="#e8e8e0" stroke-width="1.2"><path d="M72 66 H86 M79 60 V72 M122 66 H136 M129 60 V72"/></g>
+  <!-- róże -->
+  <g fill="#2a5a2a"><ellipse cx="78" cy="96" rx="10" ry="5"/><ellipse cx="130" cy="96" rx="10" ry="5"/></g>
+  <g fill="#e81a2a"><circle cx="72" cy="94" r="2"/><circle cx="80" cy="92" r="2"/><circle cx="84" cy="96" r="2"/><circle cx="124" cy="94" r="2"/><circle cx="132" cy="92" r="2"/><circle cx="136" cy="96" r="2"/></g>
+  <!-- trawnik -->
+  <path d="M0 98 H200 V200 H0Z" fill="#6a9a4a"/>
+  <!-- torebka -->
+  <g transform="translate(120 42) rotate(-14)"><path d="M-6 -4 Q-8 4 -4 8 H4 Q8 4 6 -4 L4 -6 L2 -3 L-2 -3 L-4 -6Z" fill="#f8f8f8" opacity=".85" stroke="#d8d8d8" stroke-width=".5"/></g>
+  <path d="M100 50 Q110 40 120 48 Q132 56 140 44" stroke="#fff" stroke-width=".6" fill="none" stroke-dasharray="2 2"/>
+  <g fill="#e8801a"><path d="M140 40 l3 -2 l1 3Z"/><path d="M96 56 l3 -2 l1 3Z"/></g>
+  <!-- samochód -->
+  <g transform="translate(150 100)"><path d="M0 10 V4 L8 2 L14 -2 H30 L36 2 L44 4 V10Z" fill="#c81a1a"/><path d="M15 0 H29 L32 2 H12Z" fill="#2a3a4a"/><circle cx="10" cy="11" r="3.4" fill="#1a1a1a"/><circle cx="36" cy="11" r="3.4" fill="#1a1a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141a0e"/>
+</svg>

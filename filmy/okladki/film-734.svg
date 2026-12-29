@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Łowca androidów: Los Angeles 2019 nocą w wiecznym deszczu, nad przemysłowym horyzontem wznosi się ogromna złota piramida korporacji, z kominów rafinerii buchają w niebo kule ognia, nad miastem przelatuje latający radiowóz, a na mokrym chodniku leży maleńkie origami w kształcie kurczaka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="1" stop-color="#2a1a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- piramida -->
+  <path d="M90 96 L124 40 L158 96Z" fill="#4a3a1a"/>
+  <path d="M124 40 L158 96 H124Z" fill="#3a2a10"/>
+  <g fill="#ffd890" opacity=".7"><rect x="110" y="70" width="2" height="2"/><rect x="118" y="60" width="2" height="2"/><rect x="128" y="78" width="2" height="2"/><rect x="136" y="66" width="2" height="2"/><rect x="104" y="84" width="2" height="2"/><rect x="144" y="86" width="2" height="2"/></g>
+  <!-- kominy z ogniem -->
+  <g fill="#1a1414"><rect x="66" y="60" width="4" height="40"/><rect x="172" y="56" width="4" height="44"/></g>
+  <g fill="#ff8a1a"><path d="M64 60 Q68 44 72 60Z"/><path d="M170 56 Q174 38 178 56Z"/></g>
+  <g fill="#ff8a1a" opacity=".2"><circle cx="68" cy="52" r="10"/><circle cx="174" cy="48" r="10"/></g>
+  <!-- latający radiowóz -->
+  <g transform="translate(96 40)"><path d="M-10 2 L-6 -3 H6 L10 2 L6 4 H-6Z" fill="#3a3a44"/><rect x="-3" y="-5" width="6" height="2" fill="#3ae8ff"/><circle cx="-8" cy="4" r="1" fill="#ff3a3a"/><circle cx="8" cy="4" r="1" fill="#3a8aff"/></g>
+  <path d="M86 44 L60 54" stroke="#3ae8ff" stroke-width=".6" opacity=".6"/>
+  <!-- deszcz -->
+  <g stroke="#8a9ab8" stroke-width=".5" opacity=".5"><path d="M20 20 L18 40 M40 60 L38 80 M80 20 L78 40 M150 26 L148 46 M190 70 L188 90"/></g>
+  <!-- chodnik -->
+  <path d="M0 98 H200 V200 H0Z" fill="#1a1620"/>
+  <path d="M90 100 L80 124 H170 L158 100Z" fill="#ffb84a" opacity=".08"/>
+  <!-- origami -->
+  <g transform="translate(112 112)" fill="#e8e0c8" stroke="#a8a090" stroke-width=".4"><path d="M-6 2 L0 -4 L6 2Z"/><path d="M0 -4 L3 -8 L4 -5Z"/><path d="M-6 2 L-9 -2 L-4 0Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06040a"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jak wytresować smoka 2: lodowe morze północy w zimnym słońcu, z wody wyrastają gigantyczne lodowe kolce jak kryształowy las, wśród nich ukryta jest skalna jaskinia z ciepłym światłem, a na pierwszym planie na krze unosi się porzucona skórzana proteza nogi i tarcza wikinga -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8ac8"/><stop offset="1" stop-color="#d8eef8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- lodowe kolce -->
+  <g fill="#c8f0ff" stroke="#8ac8e8" stroke-width=".6">
+    <path d="M70 96 L80 40 L88 96Z"/><path d="M84 96 L100 24 L112 96Z"/><path d="M108 96 L124 46 L132 96Z"/><path d="M128 96 L150 30 L160 96Z"/><path d="M156 96 L170 54 L178 96Z"/><path d="M60 96 L66 62 L74 96Z"/>
+  </g>
+  <g fill="#fff" opacity=".6"><path d="M100 24 L104 60 L100 96Z"/><path d="M150 30 L154 60 L150 96Z"/></g>
+  <!-- jaskinia -->
+  <path d="M114 96 Q122 80 130 96Z" fill="#ffb84a"/>
+  <circle cx="122" cy="90" r="10" fill="#ffb84a" opacity=".2"/>
+  <!-- morze -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a5a8a"/>
+  <path d="M0 100 Q50 96 100 100 T200 100" stroke="#c8e8f8" stroke-width=".8" fill="none" opacity=".6"/>
+  <!-- kra -->
+  <path d="M70 112 L80 104 H130 L140 112 L130 118 H80Z" fill="#e8f4fc"/>
+  <g transform="translate(92 106)"><circle r="7" fill="#8a5a2a"/><circle r="5" fill="#6a4a1a"/><path d="M-5 0 H5 M0 -5 V5" stroke="#c8a050" stroke-width="1.2"/><circle r="1.4" fill="#c8a050"/></g>
+  <g transform="translate(118 108) rotate(-20)"><rect x="-1" y="-8" width="2" height="10" fill="#6a6a70"/><path d="M-4 2 Q0 6 6 2 L4 0 H-3Z" fill="#5a3a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a1424"/>
+</svg>
