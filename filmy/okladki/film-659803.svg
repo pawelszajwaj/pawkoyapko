@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Assassin's Creed: dachy XV-wiecznego Toledo w złocistym pyle, nad dzwonnicą katedry krąży orzeł, w dole na placu płonie stos inkwizycji, a pod murem stoi wóz wypełniony sianem, do którego można skoczyć z wysokości -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8804a"/><stop offset="1" stop-color="#f0d0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- orzeł -->
+  <path d="M100 38 Q92 30 82 34 Q90 36 96 42 L104 42 Q110 36 118 34 Q108 30 100 38Z" fill="#3a2a1a"/>
+  <!-- dzwonnica i dachy -->
+  <g fill="#a87850"><rect x="120" y="40" width="16" height="60"/><path d="M118 40 L128 24 L138 40Z"/></g>
+  <rect x="124" y="50" width="8" height="10" fill="#3a2a1a"/>
+  <g fill="#b8885a"><rect x="62" y="64" width="40" height="36"/><rect x="146" y="60" width="54" height="40"/></g>
+  <g fill="#8a4a2a"><path d="M58 66 L82 54 L106 66Z"/><path d="M142 62 L172 50 L200 62Z"/></g>
+  <g fill="#3a2a1a"><rect x="70" y="72" width="5" height="7"/><rect x="88" y="72" width="5" height="7"/><rect x="156" y="70" width="5" height="7"/><rect x="180" y="70" width="5" height="7"/></g>
+  <!-- plac -->
+  <path d="M0 98 H200 V200 H0Z" fill="#a88a6a"/>
+  <!-- stos -->
+  <g transform="translate(150 106)"><path d="M-12 6 L0 -2 L12 6Z" fill="#5a3a1a"/><rect x="-1" y="-16" width="2" height="16" fill="#3a2a1a"/><path d="M-8 2 Q-8 -10 0 -16 Q4 -6 8 -10 Q10 0 8 2Z" fill="#ff7a1a"/><circle cx="0" cy="-4" r="16" fill="#ff7a1a" opacity=".15"/></g>
+  <!-- wóz z sianem -->
+  <g transform="translate(96 104)"><path d="M-20 0 H20 L18 6 H-18Z" fill="#6a4a2a"/><path d="M-18 0 Q-14 -14 0 -14 Q14 -14 18 0Z" fill="#e8c860"/><g stroke="#c8a040" stroke-width=".6"><path d="M-10 -6 L-12 -10 M0 -10 L2 -14 M8 -6 L12 -10"/></g><circle cx="-12" cy="8" r="4" fill="none" stroke="#3a2a1a" stroke-width="1.2"/><circle cx="12" cy="8" r="4" fill="none" stroke="#3a2a1a" stroke-width="1.2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#20140a"/>
+</svg>

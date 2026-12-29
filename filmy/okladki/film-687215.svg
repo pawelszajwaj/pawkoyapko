@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Batman v Superman: Świt sprawiedliwości: zrujnowana, zalana deszczem posiadłość za miastem nocą, z ciemnych chmur bije błyskawica, na mokrych kamiennych schodach leży rozdarta czerwona peleryna, a obok w szczelinie posadzki tkwi włócznia z grotem świecącym zielenią -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0c14"/><stop offset="1" stop-color="#2a3040"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- błyskawica -->
+  <path d="M150 24 L140 44 L148 46 L134 70" stroke="#e8f0ff" stroke-width="1.6" fill="none"/>
+  <circle cx="142" cy="48" r="20" fill="#c8d8ff" opacity=".12"/>
+  <!-- ruiny posiadłości -->
+  <g fill="#2a2e38"><path d="M62 100 V50 L70 44 V36 H78 V44 L90 52 V100Z"/><path d="M96 100 V60 L110 56 L116 62 L124 58 V100Z"/><path d="M160 100 V66 L176 60 V100Z"/></g>
+  <g fill="#14161e"><rect x="68" y="60" width="6" height="10"/><rect x="80" y="60" width="6" height="10"/><rect x="102" y="70" width="6" height="10"/><path d="M112 66 L118 74 L114 82Z"/></g>
+  <!-- deszcz -->
+  <g stroke="#8a9ab8" stroke-width=".5" opacity=".5"><path d="M20 30 L16 50 M60 20 L56 40 M110 30 L106 50 M170 20 L166 40 M190 70 L186 90"/></g>
+  <!-- schody -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a3e48"/>
+  <g stroke="#2a2e38" stroke-width="1"><path d="M0 106 H200 M0 114 H200"/></g>
+  <!-- peleryna -->
+  <path d="M70 100 Q84 96 98 102 Q110 108 104 116 L92 112 L84 118 L76 110 Q66 106 70 100Z" fill="#a81a1a"/>
+  <path d="M74 102 Q86 100 96 106" stroke="#7a0a0a" stroke-width="1" fill="none"/>
+  <!-- włócznia -->
+  <g transform="translate(140 110) rotate(-16)"><rect x="-1.2" y="-30" width="2.4" height="34" fill="#5a5a60"/><path d="M-4 -30 L0 -42 L4 -30Z" fill="#5aff6a"/><circle cx="0" cy="-34" r="8" fill="#5aff6a" opacity=".25"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06070a"/>
+</svg>

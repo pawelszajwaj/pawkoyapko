@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 390 · brakuje: 247**
+**Gotowe: 400 · brakuje: 237**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-629224.svg` | Igrzyska śmierci: Kosogłos. Część 2 (The Hunger Games: Mockingjay - Part 2) | 2015 | Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-626983.svg` | Igrzyska śmierci: Kosogłos. Część 1 (The Hunger Games: Mockingjay - Part 1) | 2014 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-659803.svg` | Assassin's Creed | 2016 | Przygodowy | obejrzane · ★5 |
-| `film-687215.svg` | Batman v Superman: Świt sprawiedliwości (Batman v Superman: Dawn of Justice) | 2016 | Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-121760.svg` | Piraci z Karaibów: Na krańcu świata (Pirates of the Caribbean: At World's End) | 2007 | Fantasy, Przygodowy | obejrzane · ★7 |
-| `film-992.svg` | Terminator 2: Dzień sądu (Terminator 2: Judgment Day) | 1991 | Sci-Fi, Akcja | obejrzane · ★8 |
-| `film-436704.svg` | Odlot (Up) | 2009 | Animacja, Familijny, Komedia, Przygodowy | obejrzane · ★7 |
-| `film-682170.svg` | W głowie się nie mieści (Inside Out) | 2015 | Komedia, Animacja | obejrzane · ★8 |
-| `film-843.svg` | Chłopaki nie płaczą | 2000 | Sensacyjny, Komedia | obejrzane · ★9 |
-| `film-1213.svg` | Indiana Jones i ostatnia krucjata (Indiana Jones and the Last Crusade) | 1989 | Przygodowy | obejrzane · ★8 |
 | `film-734.svg` | Łowca androidów (Blade Runner) | 1982 | Thriller, Sci-Fi | obejrzane · ★6 |
 | `film-574322.svg` | Jak wytresować smoka 2 (How to Train Your Dragon 2) | 2014 | Animacja, Przygodowy, Familijny, Fantasy | obejrzane · ★6 |
 | `film-36447.svg` | Ostatni samuraj (The Last Samurai) | 2003 | Dramat historyczny | obejrzane · ★7 |
@@ -359,7 +349,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-12032.svg` — Zoolander
 - `film-12077.svg` — Ściśle tajne
 - `film-1210.svg` — 12 małp
+- `film-1213.svg` — Indiana Jones i ostatnia krucjata
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
+- `film-121760.svg` — Piraci z Karaibów: Na krańcu świata
 - `film-121881.svg` — Wysyp żywych trupów
 - `film-124382.svg` — John Carter
 - `film-124613.svg` — Kod da Vinci
@@ -441,6 +433,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-425641.svg` — Supersamiec
 - `film-426598.svg` — Liga Sprawiedliwości
 - `film-4292.svg` — Bohater ostatniej akcji
+- `film-436704.svg` — Odlot
 - `film-441997.svg` — Rock'N'Rolla
 - `film-451244.svg` — Skyfall
 - `film-453210.svg` — Percy Jackson i Bogowie Olimpijscy: Złodziej Pioruna
@@ -495,7 +488,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-623761.svg` — Iluzja
 - `film-624.svg` — Zagubiona autostrada
 - `film-626318.svg` — Batman
+- `film-626983.svg` — Igrzyska śmierci: Kosogłos. Część 1
 - `film-627599.svg` — Igrzyska śmierci: W pierścieniu ognia
+- `film-629224.svg` — Igrzyska śmierci: Kosogłos. Część 2
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-632733.svg` — Toy Story 4
@@ -506,6 +501,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-653.svg` — Festen
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-659803.svg` — Assassin's Creed
 - `film-660.svg` — Gorączka
 - `film-661817.svg` — Grand Budapest Hotel
 - `film-665.svg` — Jumanji
@@ -514,6 +510,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-6721.svg` — Kevin sam w domu
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
+- `film-682170.svg` — W głowie się nie mieści
+- `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
@@ -598,6 +596,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-841602.svg` — Wiking
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
+- `film-843.svg` — Chłopaki nie płaczą
 - `film-843869.svg` — Świnia
 - `film-846413.svg` — O wszystko zadbam
 - `film-847413.svg` — Tick, Tick... Boom!
@@ -649,3 +648,4 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-94738.svg` — W 80 dni dookoła świata
 - `film-95747.svg` — Mad Max: Na drodze gniewu
 - `film-9877.svg` — Super Mario Bros.
+- `film-992.svg` — Terminator 2: Dzień sądu

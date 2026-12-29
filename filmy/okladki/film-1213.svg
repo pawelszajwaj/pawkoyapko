@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Indiana Jones i ostatnia krucjata: wąski skalny wąwóz pustyni o zachodzie, na jego końcu wyłania się wykuta w różowej skale monumentalna fasada świątyni z kolumnami, przed nią stoi koń, a na kamieniu na pierwszym planie leży prosty gliniany kielich obok starego notesu ze szkicami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e87a4a"/><stop offset="1" stop-color="#ffd0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany wąwozu -->
+  <path d="M0 24 H70 Q66 60 72 100 H0Z" fill="#8a3a2a"/>
+  <path d="M200 24 H150 Q156 60 148 100 H200Z" fill="#8a3a2a"/>
+  <!-- fasada -->
+  <g transform="translate(110 36)">
+    <rect x="-34" y="0" width="68" height="64" fill="#e8907a"/>
+    <path d="M-30 20 L0 8 L30 20Z" fill="#d8806a"/>
+    <g fill="#c8705a"><rect x="-28" y="22" width="5" height="34"/><rect x="-16" y="22" width="5" height="34"/><rect x="11" y="22" width="5" height="34"/><rect x="23" y="22" width="5" height="34"/></g>
+    <rect x="-6" y="32" width="12" height="24" fill="#2a1410"/>
+    <g fill="#d8806a"><rect x="-10" y="-8" width="20" height="10"/><path d="M-10 -8 L0 -16 L10 -8Z"/></g>
+    <rect x="-34" y="56" width="68" height="4" fill="#c8705a"/>
+  </g>
+  <!-- koń -->
+  <g transform="translate(140 96)" fill="#3a1e10"><ellipse cx="0" cy="-6" rx="9" ry="4"/><path d="M7 -8 L12 -16 L15 -14 L11 -6Z"/><path d="M-7 -4 V4 M-3 -4 V4 M4 -4 V4 M7 -4 V4" stroke="#3a1e10" stroke-width="1.4"/><path d="M-9 -6 Q-13 -2 -12 2" stroke="#3a1e10" stroke-width="1" fill="none"/></g>
+  <!-- piasek -->
+  <path d="M0 98 H200 V200 H0Z" fill="#d8a070"/>
+  <!-- kamień z kielichem i notesem -->
+  <path d="M74 120 L80 106 H124 L130 120Z" fill="#a86a4a"/>
+  <g transform="translate(92 102)"><path d="M-4 -8 Q-4 -2 0 -2 Q4 -2 4 -8Z" fill="#8a5a3a"/><rect x="-.8" y="-2" width="1.6" height="3" fill="#8a5a3a"/><ellipse cx="0" cy="1.4" rx="3" ry="1" fill="#8a5a3a"/></g>
+  <g transform="translate(112 102) rotate(-8)"><rect x="-8" y="-4" width="16" height="8" fill="#6a4a2a"/><rect x="-7" y="-3" width="7" height="6" fill="#e8d8b0"/><path d="M-6 -1 L-2 1 M-6 1 L-3 -1" stroke="#5a3a1a" stroke-width=".4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#24120a"/>
+</svg>

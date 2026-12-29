@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Igrzyska śmierci: Kosogłos. Część 2: wyludniona aleja stolicy w zimowym świetle, monumentalne białe gmachy z kolumnami i podziurawionymi oknami, w bruku błyszczą płytki-pułapki z czerwonymi diodami, ulica zalana czarną mazią, a na stopniu leży jedna biała róża -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a7a"/><stop offset="1" stop-color="#c8ccd0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- gmachy -->
+  <g fill="#e8e8e4"><rect x="62" y="34" width="40" height="66"/><rect x="110" y="40" width="50" height="60"/><rect x="166" y="30" width="34" height="70"/></g>
+  <g fill="#c8c8c4"><rect x="66" y="40" width="3" height="56"/><rect x="74" y="40" width="3" height="56"/><rect x="82" y="40" width="3" height="56"/><rect x="90" y="40" width="3" height="56"/><rect x="98" y="40" width="2" height="56"/></g>
+  <g fill="#3a3a44"><rect x="116" y="48" width="8" height="8"/><rect x="130" y="48" width="8" height="8"/><rect x="144" y="48" width="8" height="8"/><rect x="116" y="64" width="8" height="8"/><rect x="144" y="64" width="8" height="8"/><rect x="130" y="80" width="8" height="8"/><rect x="172" y="40" width="8" height="8"/><rect x="186" y="56" width="8" height="8"/></g>
+  <!-- bruk -->
+  <path d="M0 98 H200 V200 H0Z" fill="#a8a8a8"/>
+  <g stroke="#8a8a8a" stroke-width=".6"><path d="M0 104 H200 M0 110 H200 M0 116 H200 M40 98 V124 M80 98 V124 M120 98 V124 M160 98 V124"/></g>
+  <g fill="#e81a1a"><circle cx="60" cy="101" r="1.2"/><circle cx="100" cy="107" r="1.2"/><circle cx="140" cy="101" r="1.2"/><circle cx="180" cy="113" r="1.2"/></g>
+  <!-- czarna maź -->
+  <path d="M0 108 Q30 100 60 110 Q80 118 50 124 H0Z" fill="#0a0a0a"/>
+  <path d="M160 124 Q170 112 200 110 V124Z" fill="#0a0a0a"/>
+  <!-- róża -->
+  <g transform="translate(110 112) rotate(-10)"><path d="M-14 0 H4" stroke="#2a4a2a" stroke-width="1.2"/><circle cx="6" cy="0" r="4" fill="#f8f8f8"/><path d="M4 -1 Q6 -3 8 -1 M5 1 Q6 2 7 1" stroke="#c8c8c8" stroke-width=".6" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14161a"/>
+</svg>

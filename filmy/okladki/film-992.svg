@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Terminator 2: Dzień sądu: betonowy kanał burzowy w Los Angeles w ostrym słońcu, na dnie kanału stoi ciężki motocykl, na jego siedzeniu leży otwarte długie kartonowe pudło na kwiaty z różą, a z góry nad krawędzią kanału wisi rozbity, przechylony ciągnik siodłowy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8ab0"/><stop offset="1" stop-color="#d8e0e0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kanał -->
+  <path d="M0 50 L60 84 H140 L200 50 V124 H0Z" fill="#b8b0a0"/>
+  <path d="M60 84 H140 L150 124 H50Z" fill="#a8a090"/>
+  <g stroke="#8a8478" stroke-width=".8"><path d="M0 70 L60 92 M200 70 L140 92 M100 84 V124"/></g>
+  <path d="M0 50 L60 84 M200 50 L140 84" stroke="#e8e0d0" stroke-width="2"/>
+  <!-- ciężarówka przechylona -->
+  <g transform="translate(150 50) rotate(22)"><rect x="-20" y="-14" width="30" height="20" fill="#3a3a3a"/><rect x="10" y="-10" width="16" height="16" fill="#5a5a5a"/><rect x="14" y="-6" width="8" height="5" fill="#3a4a5a"/><circle cx="-12" cy="8" r="4" fill="#1a1a1a"/><circle cx="18" cy="8" r="4" fill="#1a1a1a"/></g>
+  <!-- motocykl -->
+  <g transform="translate(92 100)">
+    <circle cx="-16" cy="8" r="7" fill="none" stroke="#1a1a1a" stroke-width="2.4"/><circle cx="16" cy="8" r="7" fill="none" stroke="#1a1a1a" stroke-width="2.4"/>
+    <path d="M-16 8 L-4 0 H8 L16 8 M8 0 L12 -8 H16" stroke="#2a2a2a" stroke-width="2" fill="none"/>
+    <rect x="-8" y="-4" width="14" height="5" rx="2" fill="#1a1a1a"/>
+    <ellipse cx="0" cy="4" rx="5" ry="3" fill="#8a8e94"/>
+  </g>
+  <!-- pudło na kwiaty -->
+  <g transform="translate(92 92) rotate(-6)"><rect x="-18" y="-4" width="36" height="6" fill="#f0e8e0"/><path d="M-18 -4 L-14 -8 H22 L18 -4Z" fill="#e8dcd0"/><path d="M-8 -6 H10" stroke="#3a5a2a" stroke-width="1"/><circle cx="12" cy="-6" r="2.4" fill="#c81a2a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14140e"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Igrzyska śmierci: Kosogłos. Część 1: zbombardowany dystrykt górniczy pod popielatym niebem, sterczące kominy spalonych domów, opalone szkielety drzew, wszędzie leży szary popiół, na pierwszym planie w popiele leży łuk z jedną strzałą, a nad wszystkim przelatuje stado ptaków -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a40"/><stop offset="1" stop-color="#8a8480"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ptaki -->
+  <g stroke="#1a1a1a" stroke-width="1" fill="none"><path d="M90 40 l4 -3 l4 3 M106 34 l4 -3 l4 3 M120 44 l3 -2 l3 2 M140 36 l3 -2 l3 2"/></g>
+  <!-- kominy i ruiny -->
+  <g fill="#2a2420"><rect x="64" y="56" width="8" height="44"/><rect x="104" y="62" width="7" height="38"/><rect x="150" y="50" width="9" height="50"/></g>
+  <g fill="#3a3430"><path d="M60 100 L64 80 L80 84 L86 100Z"/><path d="M98 100 L102 86 L120 88 L124 100Z"/><path d="M140 100 L146 76 L168 80 L172 100Z"/></g>
+  <!-- drzewo -->
+  <g stroke="#1a1410" stroke-width="2" fill="none"><path d="M180 100 V60 M180 74 L170 62 M180 68 L190 56"/></g>
+  <!-- dym -->
+  <path d="M68 56 Q62 40 72 30 M154 50 Q160 36 150 24" stroke="#5a5a5a" stroke-width="5" fill="none" opacity=".4"/>
+  <!-- popiół -->
+  <path d="M0 98 Q100 92 200 100 V200 H0Z" fill="#9a948e"/>
+  <g fill="#7a746e"><ellipse cx="80" cy="110" rx="18" ry="3"/><ellipse cx="160" cy="114" rx="14" ry="2.4"/></g>
+  <!-- łuk -->
+  <g transform="translate(110 110) rotate(-6)"><path d="M-22 0 Q0 -12 22 0" stroke="#3a3a3a" stroke-width="2.2" fill="none"/><path d="M-22 0 H22" stroke="#c8c8c8" stroke-width=".5"/><path d="M-16 4 H20" stroke="#5a4a3a" stroke-width="1"/><path d="M20 4 L24 2.6 V5.4Z" fill="#5a5a5a"/><path d="M-16 4 L-19 2 M-16 4 L-19 6" stroke="#2a2a2a" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141210"/>
+</svg>

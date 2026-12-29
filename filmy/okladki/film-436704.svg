@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Odlot: płaskowyż w Ameryce Południowej z rajskim wodospadem spadającym z krawędzi w mgłę, nad nim w czystym niebie unosi się luźna wiązka kolorowych balonów, a na skale na pierwszym planie leży okrągła plakietka z kapsla po napoju i zeszyt z przygodami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0e8"/><stop offset="1" stop-color="#d8f0f8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- balony -->
+  <g><circle cx="120" cy="40" r="5" fill="#e82a3a"/><circle cx="128" cy="36" r="5" fill="#ffd23a"/><circle cx="114" cy="34" r="5" fill="#3a8aff"/><circle cx="124" cy="30" r="5" fill="#3ad84a"/><circle cx="132" cy="44" r="5" fill="#ff8a1a"/><circle cx="118" cy="46" r="5" fill="#c83aff"/></g>
+  <g stroke="#5a5a5a" stroke-width=".4"><path d="M120 45 L124 62 M128 41 L124 62 M114 39 L124 62 M124 35 L124 62 M132 49 L124 62 M118 51 L124 62"/></g>
+  <!-- płaskowyż -->
+  <path d="M60 100 L66 60 Q80 52 110 54 Q150 52 166 60 L176 100Z" fill="#6a8a4a"/>
+  <path d="M66 60 Q80 52 110 54 Q150 52 166 60 L166 66 Q140 58 110 60 Q80 58 66 66Z" fill="#3a7a3a"/>
+  <!-- wodospad -->
+  <path d="M106 58 L104 100 H116 L114 58Z" fill="#e8f8ff" opacity=".9"/>
+  <g stroke="#a8d8f0" stroke-width=".6"><path d="M108 60 V98 M112 60 V98"/></g>
+  <ellipse cx="110" cy="98" rx="16" ry="5" fill="#fff" opacity=".7"/>
+  <!-- mgła i dżungla -->
+  <path d="M0 96 Q100 88 200 98 V200 H0Z" fill="#4a7a4a"/>
+  <rect x="0" y="92" width="200" height="8" fill="#fff" opacity=".3"/>
+  <!-- plakietka i zeszyt -->
+  <g transform="translate(86 112)"><circle r="5" fill="#ffd23a"/><circle r="3.6" fill="#7a2a8a"/><circle r="1.4" fill="#ffd23a"/></g>
+  <g transform="translate(132 112) rotate(-8)"><rect x="-12" y="-6" width="24" height="12" fill="#8a5a2a"/><rect x="-11" y="-5" width="10" height="10" fill="#c8b890"/><path d="M0 -6 V6" stroke="#5a3a1a" stroke-width=".8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1a0e"/>
+</svg>
