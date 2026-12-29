@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Crazy In Love (feat. JAŸ-Z)",
+     "artists": "Beyoncé, JAŸ-Z",
+     "image": "https://i.scdn.co/image/ab67616d00004851a9fd4a0405945cd51e8de130",
+     "url": "https://open.spotify.com/track/0TwBtDAWpkpM3srywFVOV5",
+     "played_at": "2026-12-29T13:51:01.219Z"
+    },
+    {
      "name": "Lay All Your Love On Me",
      "artists": "ABBA",
      "image": "https://i.scdn.co/image/ab67616d000048514d08fc99eff4ed52dfce91fa",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851ff5f1a2a5f5bbf7ebdf280c5",
      "url": "https://open.spotify.com/track/4FRqM1mahmNdLOT9OQOr8q",
      "played_at": "2026-12-29T12:43:41.197Z"
-    },
-    {
-     "name": "Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]",
-     "artists": "Daft Punk, Pharrell Williams, Nile Rodgers",
-     "image": "https://i.scdn.co/image/ab67616d0000485119a88dd5c7118e87d7b1619e",
-     "url": "https://open.spotify.com/track/2Foc5Q5nqNiosCNqttzHof",
-     "played_at": "2026-12-29T12:37:16.795Z"
     }
    ],
    "top": {
@@ -177,14 +177,14 @@
        "url": "https://open.spotify.com/artist/3AmHkRVrEoFkfdWJZgch7a"
       },
       {
+       "name": "Lady Gaga",
+       "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6",
+       "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
        "name": "Polo & Pan",
        "image": "https://i.scdn.co/image/ab6761610000f178b3a1dfb61289ad814c46d564",
        "url": "https://open.spotify.com/artist/45yEuthJ9yq1rNXAOpBnqM"
-      },
-      {
-       "name": "Gilbert O'Sullivan",
-       "image": "https://i.scdn.co/image/ab6761610000f178dcbe7d200b5dc26bd0f3305f",
-       "url": "https://open.spotify.com/artist/4HVmeVTQBgvTuvjB1JYwaf"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T13:31:07+00:00"
+   "updated_at": "2026-12-29T14:31:06+00:00"
   }
  ]
 }
