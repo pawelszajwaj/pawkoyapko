@@ -1,5 +1,5 @@
 {
- "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma, eden, lustro albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma, eden, lustro, pejzaz albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
  "filmy": [
   {
    "id": "total-recall",
@@ -312,6 +312,24 @@
    "opis": "Agent FBI od lat poluje na terrorystę, który zabił mu syna. Kiedy wreszcie go łapie, okazuje się, że gdzieś w mieście tyka bomba, a jedyny sposób, żeby się dowiedzieć gdzie, to dosłownie przyjąć twarz wroga i pójść za niego do więzienia. Wszystko gra, dopóki wróg się nie obudzi.",
    "motyw": "lustro",
    "kolor": "#4ab8ff",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "barry-lyndon",
+   "tytul": "Barry Lyndon",
+   "rok": 1975,
+   "rezyser": "Stanley Kubrick",
+   "obsada": [
+    "Ryan O'Neal",
+    "Marisa Berenson"
+   ],
+   "minuty": 184,
+   "gatunek": "dramat · kostiumowy",
+   "kategoria": 12,
+   "opis": "Osiemnasty wiek. Młody Irlandczyk bez grosza, za to z ambicjami, wędruje przez wojny, armie i salony Europy, wspinając się po drabinie społecznej sprytem, szczęściem i małżeństwem. Kubrick nakręcił to jak ożywione obrazy z epoki, a sceny wnętrz oświetlił samymi świecami.",
+   "motyw": "pejzaz",
+   "kolor": "#e8c070",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   }

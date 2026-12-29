@@ -499,6 +499,34 @@ const MOTYWY = {
     ${[[30,30],[18,90],[76,24]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1" fill="#ffcf8a" opacity=".7"/>`).join('')}
     ${[[170,30],[182,90],[124,24]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1" fill="#dff4ff" opacity=".7"/>`).join('')}
     <rect y="140" width="200" height="60" fill="#040406"/>`,
+  // Barry Lyndon: pejzaż jak obraz z XVIII wieku, mgliste wzgórza, wielki dąb, dwór w oddali, jeździec w trójgraniastym kapeluszu
+  pejzaz: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a7a8a"/><stop offset=".5" stop-color="#d8c8a0"/><stop offset="1" stop-color="#f0dca8"/></linearGradient>
+      <linearGradient id="${p}M" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4ead0" stop-opacity="0"/><stop offset=".5" stop-color="#f4ead0" stop-opacity=".55"/><stop offset="1" stop-color="#f4ead0" stop-opacity="0"/></linearGradient>
+      <radialGradient id="${p}W" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#1a1006" stop-opacity=".75"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <path d="M0 70 C20 62 40 66 60 58 C80 52 100 60 124 56 C150 52 176 60 200 54" stroke="#f4ead0" stroke-width="8" fill="none" opacity=".35"/>
+    <path d="M0 96 C30 84 60 90 90 82 C120 76 160 86 200 78 V200 H0Z" fill="#8a9a78" opacity=".75"/>
+    <path d="M122 84 V72 H128 V66 L134 60 L140 66 V72 H162 V84Z" fill="#a8a090"/>
+    <path d="M128 72 H162 M134 76 H136 M144 76 H146 M154 76 H156" stroke="#7a7262" stroke-width="1"/>
+    <rect y="80" width="200" height="22" fill="url(#${p}M)"/>
+    <path d="M0 112 C40 100 90 108 130 100 C160 94 180 100 200 98 V200 H0Z" fill="#5a6a3a"/>
+    <path d="M58 116 C56 98 60 86 54 72" stroke="#2a2014" stroke-width="5" fill="none"/>
+    <path d="M56 84 C46 78 40 80 32 74 M56 92 C66 86 74 88 80 82" stroke="#2a2014" stroke-width="2.4" fill="none"/>
+    <g fill="#3a4a26">
+      <circle cx="54" cy="60" r="18"/><circle cx="36" cy="70" r="14"/><circle cx="74" cy="68" r="15"/><circle cx="46" cy="48" r="12"/><circle cx="66" cy="50" r="11"/>
+    </g>
+    <g fill="#4a5a30" opacity=".8"><circle cx="58" cy="54" r="9"/><circle cx="42" cy="64" r="7"/></g>
+    <g fill="#1e1a12" transform="translate(110 106)">
+      <path d="M-14 0 C-12 -6 -2 -8 8 -7 C11 -10 13 -13 15 -16 L18 -15 C17 -11 15 -7 12 -4 C14 0 14 6 12 12 L10 12 L11 4 L6 2 L-2 3 L-6 12 H-8 L-6 2 C-10 4 -12 8 -14 12 H-16 C-15 6 -15 3 -14 0Z"/>
+      <path d="M-4 -7 C-4 -14 0 -18 3 -20 C6 -18 6 -12 4 -7Z"/><circle cx="3" cy="-23" r="2.6"/>
+      <path d="M-2 -25 L3 -28 L8 -25 L3 -24Z"/>
+    </g>
+    <path d="M104 99 V103" stroke="#b81e1e" stroke-width="3"/>
+    <rect width="200" height="200" fill="url(#${p}W)"/>
+    <rect y="140" width="200" height="60" fill="#1a1608" opacity=".7"/>`,
   inny: (p, k) => `
     <defs>
       <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a0b4a"/><stop offset="1" stop-color="${k}"/></linearGradient>
