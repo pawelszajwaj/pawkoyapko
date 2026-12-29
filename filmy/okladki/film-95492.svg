@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ja, robot: futurystyczne Chicago w 2035 roku, wnętrze ogromnego magazynu, w którym w idealnych rzędach stoją setki identycznych, białych robotów z półprzezroczystymi twarzami świecącymi niebieskim światłem, a na posadzce na pierwszym planie leży stary, zniszczony trampek z 2004 roku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1428"/><stop offset="1" stop-color="#2a3a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- belki -->
+  <g stroke="#1a2a40" stroke-width="2"><path d="M0 34 H200 M40 28 V100 M160 28 V100"/></g>
+  <!-- rzędy robotów -->
+  <g id="r">
+    <g fill="#c8d0d8"><ellipse cx="0" cy="0" rx="3" ry="4"/><rect x="-3" y="4" width="6" height="12" rx="2"/></g>
+    <circle cx="0" cy="0" r="1.4" fill="#5ac8ff"/>
+  </g>
+  <g transform="translate(60 50) scale(.6)"><use href="#r"/><use href="#r" x="20"/><use href="#r" x="40"/><use href="#r" x="60"/><use href="#r" x="80"/><use href="#r" x="100"/><use href="#r" x="120"/><use href="#r" x="140"/></g>
+  <g transform="translate(56 60) scale(.8)"><use href="#r"/><use href="#r" x="20"/><use href="#r" x="40"/><use href="#r" x="60"/><use href="#r" x="80"/><use href="#r" x="100"/><use href="#r" x="120"/></g>
+  <g transform="translate(64 74)"><use href="#r"/><use href="#r" x="20"/><use href="#r" x="40"/><use href="#r" x="60"/><use href="#r" x="80"/></g>
+  <g fill="#5ac8ff" opacity=".1"><rect x="50" y="40" width="110" height="56"/></g>
+  <!-- posadzka -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a3448"/>
+  <g stroke="#3a4a60" stroke-width=".6"><path d="M0 104 H200 M0 114 H200 M50 96 L30 124 M100 96 V124 M150 96 L170 124"/></g>
+  <!-- trampek -->
+  <g transform="translate(110 110)"><path d="M-12 3 Q-12 -4 -6 -5 L2 -3 Q8 -1 8 3Z" fill="#3a3a3a"/><path d="M-12 3 H8" stroke="#f8f8f0" stroke-width="2"/><path d="M-12 1 Q-12 -4 -8 -4" fill="#f8f8f0"/><g stroke="#f8f8f0" stroke-width=".5"><path d="M-4 -4 L0 -2 M-2 -5 L2 -3"/></g><circle cx="-8" cy="-1" r="1.4" fill="#e83a3a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060a12"/>
+</svg>

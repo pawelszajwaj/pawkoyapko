@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mr. Nobody: pusty peron małej stacji o świcie pod surrealistycznym, pastelowym niebem, z jednego miejsca tory rozchodzą się wachlarzem w wiele różnych kierunków ku horyzontowi, a na krawędzi peronu leży samotny jesienny liść i kartka do gry w kółko i krzyżyk -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ac8e8"/><stop offset=".6" stop-color="#e8c8e8"/><stop offset="1" stop-color="#fff0d0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- planeta/księżyc -->
+  <circle cx="60" cy="44" r="10" fill="#f8e8f0" opacity=".8"/>
+  <!-- horyzont -->
+  <path d="M0 70 H200 V100 H0Z" fill="#a8b8a0"/>
+  <!-- tory w wachlarzu -->
+  <g stroke="#5a5048" stroke-width="1.2" fill="none">
+    <path d="M100 100 L40 70 M106 100 L46 70"/>
+    <path d="M100 100 L80 70 M106 100 L86 70"/>
+    <path d="M100 100 L118 70 M106 100 L124 70"/>
+    <path d="M100 100 L156 70 M106 100 L162 70"/>
+    <path d="M100 100 L196 72 M106 100 L200 76"/>
+  </g>
+  <!-- peron -->
+  <path d="M0 98 H200 V200 H0Z" fill="#c8c0b0"/>
+  <path d="M0 98 H200 V101 H0Z" fill="#f0e8c8"/>
+  <!-- liść -->
+  <g transform="translate(90 108) rotate(30)"><path d="M0 -6 Q6 -2 4 4 Q0 6 -4 4 Q-6 -2 0 -6Z" fill="#e8701a"/><path d="M0 -6 V6" stroke="#a84a0a" stroke-width=".6"/></g>
+  <!-- kartka -->
+  <g transform="translate(128 110) rotate(-8)"><rect x="-8" y="-8" width="16" height="16" fill="#f8f8f0"/><g stroke="#5a6a8a" stroke-width=".6"><path d="M-3 -7 V7 M3 -7 V7 M-7 -3 H7 M-7 3 H7"/></g><g stroke="#c81a1a" stroke-width=".8" fill="none"><path d="M-7 -7 L-4 -4 M-4 -7 L-7 -4"/><circle cx="0" cy="0" r="1.6"/><path d="M4 4 L7 7 M7 4 L4 7"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14120e"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Spider-Man 3: stara kamienna dzwonnica kościoła w Nowym Jorku nocą w deszczu, z wielkiego spiżowego dzwonu kapie gęsta, czarna, lśniąca maź, a na dachu pod wieżą na pierwszym planie wiatr usypał dziwną wydmę z drobnego piasku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#2a3040"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- deszcz -->
+  <g stroke="#6a7a9a" stroke-width=".5" opacity=".5"><path d="M20 30 L16 50 M50 60 L46 80 M160 30 L156 50 M180 70 L176 90 M30 80 L26 100 M190 40 L186 60"/></g>
+  <!-- wieża -->
+  <g transform="translate(108 0)">
+    <path d="M-26 100 V44 H26 V100Z" fill="#4a4a50"/>
+    <path d="M-30 44 L0 24 L30 44Z" fill="#2a2a30"/>
+    <path d="M-16 82 V56 Q0 44 16 56 V82Z" fill="#0a0a10"/>
+    <!-- dzwon -->
+    <path d="M-10 74 Q-10 58 0 56 Q10 58 10 74 L12 76 H-12Z" fill="#a8803a"/>
+    <path d="M-8 76 Q-6 86 -8 92 M0 76 Q2 88 0 96 M6 76 Q8 84 6 88" stroke="#0a0a0e" stroke-width="2.4" fill="none"/>
+    <path d="M-10 64 Q-4 60 0 66 Q4 60 10 64 L10 72 H-10Z" fill="#0a0a0e"/>
+    <g fill="#c8d8ff" opacity=".5"><ellipse cx="-4" cy="66" rx="2" ry=".8"/></g>
+    <g stroke="#2a2a30" stroke-width=".6"><path d="M-26 60 H-16 M16 60 H26 M-26 76 H-16 M16 76 H26"/></g>
+  </g>
+  <!-- dach -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a3a40"/>
+  <!-- wydma piasku -->
+  <path d="M60 116 Q90 100 120 108 Q140 104 156 116Z" fill="#c8a870"/>
+  <g fill="#e8c890" opacity=".7"><circle cx="70" cy="104" r=".8"/><circle cx="96" cy="98" r=".8"/><circle cx="130" cy="100" r=".8"/><circle cx="150" cy="104" r=".8"/></g>
+  <path d="M80 112 Q100 104 120 110" stroke="#a8884a" stroke-width=".6" fill="none"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#06080c"/>
+</svg>

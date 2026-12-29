@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 500 · brakuje: 137**
+**Gotowe: 510 · brakuje: 127**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-138713.svg` | Spider-Man 3 | 2007 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-30588.svg` | Szybcy i wściekli (The Fast and the Furious) | 2001 | Akcja | obejrzane · ★8 |
-| `film-95492.svg` | Ja, robot (I, Robot) | 2004 | Thriller, Sci-Fi | obejrzane · ★8 |
-| `film-219972.svg` | Kot w butach (Puss in Boots) | 2011 | Animacja, Przygodowy, Komedia | obejrzane · ★6 |
-| `film-99403.svg` | Mój brat niedźwiedź (Brother Bear) | 2003 | Familijny, Animacja, Przygodowy | obejrzane · ★7 |
-| `film-269102.svg` | Mr. Nobody | 2009 | Dramat, Sci-Fi | obejrzane · ★8 |
-| `film-120749.svg` | Auta (Cars) | 2006 | Animacja, Komedia | obejrzane · ★8 |
-| `film-133925.svg` | Shrek Forever (Shrek Forever After) | 2010 | Animacja, Komedia, Familijny | obejrzane · ★5 |
-| `film-106112.svg` | Epoka lodowcowa 2: Odwilż (Ice Age 2: The Meltdown) | 2006 | Komedia, Animacja, Przygodowy | obejrzane · ★7 |
-| `film-255725.svg` | Madagaskar 2 (Madagascar: Escape 2 Africa) | 2008 | Familijny, Animacja, Przygodowy, Komedia | obejrzane · ★8 |
 | `film-33404.svg` | Shrek 2 | 2004 | Familijny, Animacja, Komedia | obejrzane · ★10 |
 | `film-433359.svg` | Epoka lodowcowa 3: Era dinozaurów (Ice Age: Dawn of the Dinosaurs) | 2009 | Komedia, Przygodowy, Animacja | obejrzane · ★7 |
 | `film-33027.svg` | Terminator 3: Bunt maszyn (Terminator 3: Rise of the Machines) | 2003 | Sci-Fi, Akcja | obejrzane · ★5 |
@@ -228,6 +218,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1041.svg` — Ben Hur
 - `film-1046.svg` — Taksówkarz
 - `film-105575.svg` — Kill Bill 2
+- `film-106112.svg` — Epoka lodowcowa 2: Odwilż
 - `film-106269.svg` — Interstella 5555
 - `film-1063.svg` — Nagi instynkt
 - `film-106414.svg` — Zakładnik
@@ -259,6 +250,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-11841.svg` — Władca Pierścieni: Powrót króla
 - `film-119215.svg` — Szybcy i wściekli: Tokio Drift
 - `film-12032.svg` — Zoolander
+- `film-120749.svg` — Auta
 - `film-12077.svg` — Ściśle tajne
 - `film-1210.svg` — 12 małp
 - `film-1213.svg` — Indiana Jones i ostatnia krucjata
@@ -285,7 +277,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1326.svg` — Przekręt
 - `film-1333.svg` — Cela
 - `film-133588.svg` — 13. dzielnica
+- `film-133925.svg` — Shrek Forever
 - `film-136005.svg` — Infiltracja
+- `film-138713.svg` — Spider-Man 3
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-142402.svg` — Harry Potter i Książę Półkrwi
 - `film-144.svg` — Piąty element
@@ -304,13 +298,17 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-207.svg` — Żołnierze kosmosu
 - `film-21.svg` — Buntownik z wyboru
 - `film-219794.svg` — Flash
+- `film-219972.svg` — Kot w butach
 - `film-220748.svg` — Scott Pilgrim kontra świat
 - `film-227672.svg` — Hot Fuzz - Ostre psy
 - `film-239166.svg` — Aż poleje się krew
 - `film-247603.svg` — Nacho Libre
+- `film-255725.svg` — Madagaskar 2
 - `film-259289.svg` — To nie jest kraj dla starych ludzi
+- `film-269102.svg` — Mr. Nobody
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
+- `film-30588.svg` — Szybcy i wściekli
 - `film-30630.svg` — Mulholland Drive
 - `film-30701.svg` — Dwunastu gniewnych ludzi
 - `film-30710.svg` — Martwe zło 2
@@ -643,9 +641,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls
 - `film-94738.svg` — W 80 dni dookoła świata
+- `film-95492.svg` — Ja, robot
 - `film-95747.svg` — Mad Max: Na drodze gniewu
 - `film-9695.svg` — Spider-Man
 - `film-971.svg` — Księżniczka Mononoke
 - `film-9877.svg` — Super Mario Bros.
 - `film-99027.svg` — Skazany na bluesa
 - `film-992.svg` — Terminator 2: Dzień sądu
+- `film-99403.svg` — Mój brat niedźwiedź

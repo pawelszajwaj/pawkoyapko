@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mój brat niedźwiedź: dziki pradawny las na północy Ameryki nocą, nad górskim jeziorem tańczy zielono-fioletowa zorza polarna, z kaskady wodospadu wyskakują łososie, a na kamieniu przy brzegu leży naszyjnik z rzemienia z rzeźbionym kamiennym wisiorem w kształcie niedźwiedzia -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1428"/><stop offset="1" stop-color="#1a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zorza -->
+  <path d="M30 60 Q60 20 100 40 T180 30" stroke="#5affb8" stroke-width="10" fill="none" opacity=".35"/>
+  <path d="M40 66 Q80 36 120 50 T200 44" stroke="#c85aff" stroke-width="6" fill="none" opacity=".3"/>
+  <!-- góry -->
+  <path d="M0 80 L40 50 L70 70 L110 44 L150 70 L200 56 V90 H0Z" fill="#1a2a3a"/>
+  <!-- las -->
+  <g fill="#0a1a1a"><path d="M10 88 L16 66 L22 88Z"/><path d="M24 88 L30 70 L36 88Z"/><path d="M164 88 L170 64 L176 88Z"/><path d="M178 88 L184 68 L190 88Z"/></g>
+  <!-- wodospad -->
+  <path d="M96 64 H112 V90 H96Z" fill="#8ac8e8" opacity=".7"/>
+  <g fill="#e88a6a"><path d="M86 70 Q92 66 96 70 Q92 72 86 70Z"/><path d="M114 76 Q120 72 124 76 Q120 78 114 76Z"/></g>
+  <!-- jezioro -->
+  <path d="M0 88 H200 V100 H0Z" fill="#1a4a5a"/>
+  <path d="M40 92 Q60 88 80 92" stroke="#5affb8" stroke-width=".8" fill="none" opacity=".5"/>
+  <!-- brzeg -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a3a2a"/>
+  <ellipse cx="108" cy="108" rx="24" ry="6" fill="#4a5a5a"/>
+  <!-- naszyjnik -->
+  <g transform="translate(108 104)"><path d="M-12 -2 Q0 8 12 -2" stroke="#8a5a2a" stroke-width="1" fill="none"/><g transform="translate(0 4)"><path d="M-4 -2 Q-4 -5 -2 -4 Q0 -6 2 -4 Q4 -5 4 -2 Q5 2 0 3 Q-5 2 -4 -2Z" fill="#c8e8f0"/><g fill="#5a8a9a"><circle cx="-2" cy="-1" r=".6"/><circle cx="2" cy="-1" r=".6"/></g></g><circle cy="4" r="8" fill="#c8e8f0" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060c0a"/>
+</svg>

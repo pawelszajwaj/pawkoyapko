@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kot w butach: magiczna fasola wyrosła w ogromną, skręconą łodygę sięgającą chmur, na szczycie wśród obłoków stoi zamek olbrzyma, a na pierwszym planie w gnieździe ze słomy lśni złote jajo, obok leży kapelusz z długim piórem i para małych skórzanych butów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8804a"/><stop offset="1" stop-color="#ffd8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmury z zamkiem -->
+  <g fill="#fff0e0"><ellipse cx="130" cy="44" rx="40" ry="10"/><ellipse cx="104" cy="48" rx="20" ry="6"/></g>
+  <g transform="translate(140 24)" fill="#8a7a8a"><rect x="-12" y="4" width="24" height="16"/><rect x="-16" y="-4" width="8" height="24"/><rect x="8" y="-4" width="8" height="24"/><path d="M-18 -4 L-12 -12 L-6 -4Z"/><path d="M6 -4 L12 -12 L18 -4Z"/></g>
+  <!-- łodyga -->
+  <path d="M90 100 Q70 80 92 64 Q114 50 96 40 Q86 32 104 26" stroke="#3a8a2a" stroke-width="6" fill="none"/>
+  <path d="M98 100 Q80 82 100 66 Q120 52 104 42" stroke="#5aa83a" stroke-width="2" fill="none"/>
+  <g fill="#4a9a2a"><ellipse cx="78" cy="80" rx="8" ry="4" transform="rotate(-30 78 80)"/><ellipse cx="112" cy="60" rx="8" ry="4" transform="rotate(30 112 60)"/><ellipse cx="88" cy="44" rx="6" ry="3" transform="rotate(-20 88 44)"/></g>
+  <!-- ziemia -->
+  <path d="M0 96 Q100 90 200 98 V200 H0Z" fill="#6a8a3a"/>
+  <!-- gniazdo z jajem -->
+  <g transform="translate(110 108)"><ellipse cx="0" cy="2" rx="12" ry="5" fill="#c8a050"/><g stroke="#a8803a" stroke-width=".6" fill="none"><path d="M-10 0 Q0 4 10 0 M-8 3 Q0 6 8 3"/></g><ellipse cx="0" cy="-3" rx="5" ry="7" fill="#ffd23a"/><ellipse cx="-2" cy="-5" rx="1.4" ry="2.4" fill="#fff8c0"/><circle cy="-3" r="14" fill="#ffd23a" opacity=".2"/></g>
+  <!-- kapelusz i buty -->
+  <g transform="translate(70 104)"><ellipse cx="0" cy="2" rx="10" ry="2.4" fill="#5a3a1a"/><path d="M-5 2 Q-5 -5 0 -5 Q5 -5 5 2Z" fill="#5a3a1a"/><path d="M2 -4 Q10 -14 16 -10" stroke="#f8f0e0" stroke-width="2" fill="none"/></g>
+  <g transform="translate(146 106)" fill="#6a4a2a"><path d="M-6 6 V-4 H-2 V3 H2 V6Z"/><path d="M2 6 V-4 H6 V3 H10 V6Z"/><g fill="#8a6a3a"><rect x="-7" y="-6" width="6" height="2"/><rect x="1" y="-6" width="6" height="2"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a140a"/>
+</svg>

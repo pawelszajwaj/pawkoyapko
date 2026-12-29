@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Epoka lodowcowa 2: Odwilż: dolina pod topniejącym lodowcem w ciepłym słońcu, ogromna ściana lodu niczym tama pęka i sączy się z niej woda, wszędzie spływają strumienie i kapią sople, a na małej krze na pierwszym planie leży samotny żołądź -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0e8"/><stop offset="1" stop-color="#e0f4ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="40" cy="40" r="10" fill="#fff8d0"/>
+  <!-- ściana lodu -->
+  <path d="M56 30 H200 V92 H56Z" fill="#c8e8f8"/>
+  <g fill="#a8d8f0"><path d="M56 30 L70 40 L84 32 L100 42 L120 30 L140 40 L160 30 L180 42 L200 34 V30Z"/></g>
+  <g stroke="#e8f8ff" stroke-width="1"><path d="M70 50 V80 M100 46 V84 M140 50 V80 M170 48 V82"/></g>
+  <path d="M110 44 L104 60 L114 70 L106 90" stroke="#3a6a8a" stroke-width="1.4" fill="none"/>
+  <path d="M106 90 Q104 94 100 100" stroke="#5ab0e8" stroke-width="2" fill="none"/>
+  <g fill="#e8f8ff"><path d="M76 92 L78 100 L80 92Z"/><path d="M130 92 L132 102 L134 92Z"/><path d="M160 92 L162 98 L164 92Z"/></g>
+  <!-- woda -->
+  <path d="M0 92 H200 V200 H0Z" fill="#5aa8d8"/>
+  <g stroke="#e8f8ff" stroke-width=".8" fill="none"><path d="M20 100 Q30 96 40 100 M140 104 Q150 100 160 104"/></g>
+<g transform="translate(0 -8)">
+  <!-- kra z żołędziem -->
+  <path d="M76 110 L90 102 H124 L136 108 L120 116 H86Z" fill="#f0f8ff"/>
+  <g transform="translate(106 104)"><ellipse cx="0" cy="2" rx="4" ry="5" fill="#a8703a"/><path d="M-5 -2 Q0 -6 5 -2 Q0 0 -5 -2Z" fill="#6a4a2a"/><path d="M0 -5 V-8" stroke="#5a3a1a" stroke-width="1"/></g>
+</g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a141c"/>
+</svg>
