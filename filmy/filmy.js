@@ -10,11 +10,13 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 const KLUCZ_KOLEJNOSC = 'filmy-kolejnosc';
 const KLUCZ_MOJE = 'filmy-moje';
+const KLUCZ_OBEJRZANE = 'filmy-obejrzane';   // id → data, zaznaczone w tej przeglądarce
 const wczytaj = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const zapisz = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
 let oficjalne = [];       // z filmy.json
 let moje = wczytaj(KLUCZ_MOJE, []);   // dodane ze strony
+let obejrzaneTu = wczytaj(KLUCZ_OBEJRZANE, {});
 let kolejnosc = [];       // id w kolejności na regałach
 let filmy = new Map();    // id → film
 let strona = 0;
@@ -114,6 +116,97 @@ const MOTYWY = {
     <path d="M0 150 H200 V200 H0Z" fill="#06101e"/>
     <path d="M0 154 H200 M10 162 H160 M40 172 H200 M0 184 H120" stroke="#2c5a86" stroke-width="1" opacity=".6"/>
     <rect y="132" width="200" height="34" fill="url(#${p}M)"/>`,
+  // Rambo I: mokry, mglisty las w górach, deszcz, pod spodem łuna ognia
+  las: p => {
+    const sosny = (y, h, kol, krok, ziarno) => {
+      let s = ziarno, o = '';
+      const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+      for (let x = -10; x < 210; x += krok * (.7 + r() * .6)){
+        const hh = h * (.75 + r() * .5), w = hh * .32;
+        o += `<path d="M${x} ${y - hh} L${x + w} ${y} H${x - w}Z" fill="${kol}"/>`;
+      }
+      return o + `<rect x="0" y="${y - 1}" width="200" height="${200 - y}" fill="${kol}"/>`;
+    };
+    return `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2629"/><stop offset=".6" stop-color="#5d6f6b"/><stop offset="1" stop-color="#8b9a90"/></linearGradient>
+      <linearGradient id="${p}M" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d3cc" stop-opacity="0"/><stop offset=".5" stop-color="#c9d3cc" stop-opacity=".45"/><stop offset="1" stop-color="#c9d3cc" stop-opacity="0"/></linearGradient>
+      <radialGradient id="${p}O" cx=".5" cy="1" r=".6"><stop offset="0" stop-color="#ff7a1a" stop-opacity=".9"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <path d="M0 110 L40 70 L70 92 L110 52 L150 88 L180 66 L200 80 V200 H0Z" fill="#3d4b49"/>
+    ${sosny(128, 46, '#2c3a36', 14, 5)}
+    <rect y="104" width="200" height="40" fill="url(#${p}M)"/>
+    ${sosny(160, 64, '#18231f', 20, 9)}
+    <rect y="138" width="200" height="34" fill="url(#${p}M)" opacity=".7"/>
+    <ellipse cx="60" cy="200" rx="90" ry="46" fill="url(#${p}O)"/>
+    ${sosny(200, 90, '#070c0a', 34, 2)}
+    <path d="${Array.from({length: 40}, (_, i) => `M${(i * 37) % 210} ${(i * 53) % 190} l-6 16`).join('')}" stroke="#d9e4dd" stroke-width=".7" opacity=".45"/>`;
+  },
+
+  // Rambo II: dżungla o zachodzie słońca, palmy, helikopter na tle słońca, rzeka
+  dzungla: p => {
+    const palma = (x, y, k) => `<g fill="#120806" stroke="#120806">
+      <path d="M${x} ${y} Q${x + 4*k} ${y - 40*k} ${x - 2*k} ${y - 78*k}" fill="none" stroke-width="${3*k}"/>
+      ${[[-34,-6],[-26,10],[30,-4],[26,12],[-6,-22],[12,-20]].map(([dx, dy]) =>
+        `<path d="M${x - 2*k} ${y - 78*k} q${dx*.5*k} ${(dy - 14)*k} ${dx*k} ${(dy + 10)*k} q${-dx*.35*k} ${-6*k} ${-dx*k} ${-(dy + 10)*k}Z" stroke-width=".5"/>`).join('')}</g>`;
+    return `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a12"/><stop offset=".45" stop-color="#c2381a"/><stop offset=".75" stop-color="#ffa23a"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+      <radialGradient id="${p}S" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4"/><stop offset=".6" stop-color="#ffcf5a"/><stop offset="1" stop-color="#ff8a1e"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="110" cy="96" r="44" fill="url(#${p}S)"/>
+    <g fill="#1a0a08" transform="translate(96 66)">
+      <ellipse cx="0" cy="0" rx="14" ry="6"/><path d="M10 -2 L36 -4 L38 -9 L41 -9 L40 0 L12 3Z"/>
+      <rect x="-1" y="-9" width="2" height="4"/><path d="M-30 -10 H30" stroke="#1a0a08" stroke-width="1.6"/>
+      <path d="M-8 6 L-12 10 H10 M6 6 L4 10" stroke="#1a0a08" stroke-width="1.2" fill="none"/>
+    </g>
+    <path d="M0 138 Q30 120 60 132 Q90 116 120 130 Q160 112 200 128 V200 H0Z" fill="#2a0f0a"/>
+    <path d="M0 160 Q100 150 200 162 V176 Q100 168 0 178Z" fill="#ffb24a" opacity=".55"/>
+    <path d="M0 176 Q100 168 200 176 V200 H0Z" fill="#160705"/>
+    ${palma(28, 176, 1.15)}${palma(172, 172, 1)}${palma(150, 182, .7)}`;
+  },
+
+  // Wielka draka: nocna uliczka chińskiej dzielnicy, lampiony, neony i błyskawica
+  chinatown: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05030d"/><stop offset=".7" stop-color="#2a0a3a"/><stop offset="1" stop-color="#5a0f2e"/></linearGradient>
+      <radialGradient id="${p}L" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a"/><stop offset=".55" stop-color="#e2241c"/><stop offset="1" stop-color="#e2241c" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <path d="M118 0 L104 34 L116 36 L96 78 L110 80 L86 128" fill="none" stroke="#bff4ff" stroke-width="2.2"/>
+    <path d="M118 0 L104 34 L116 36 L96 78 L110 80 L86 128" fill="none" stroke="#36e0ff" stroke-width="7" opacity=".35"/>
+    <path d="M0 70 H44 V60 L22 50 L0 60Z M156 60 L178 48 L200 58 V70 H156Z" fill="#12060f"/>
+    <rect x="0" y="70" width="52" height="130" fill="#0f0610"/><rect x="150" y="70" width="50" height="130" fill="#0f0610"/>
+    <path d="M-4 72 H56 M146 72 H204" stroke="#e2241c" stroke-width="3"/>
+    <rect x="10" y="84" width="9" height="40" fill="#ff2e63" opacity=".85"/><rect x="164" y="92" width="9" height="34" fill="#2ee6a0" opacity=".85"/>
+    ${[[40,98],[70,108],[100,104],[130,110],[160,100]].map(([x, y]) =>
+      `<path d="M${x - 30} ${y - 12} Q${x} ${y + 4} ${x + 30} ${y - 12}" stroke="#2a0a1a" fill="none"/><circle cx="${x}" cy="${y}" r="16" fill="url(#${p}L)"/><ellipse cx="${x}" cy="${y}" rx="6" ry="7" fill="#e2241c"/>`).join('')}
+    <path d="M52 200 L84 140 H116 L150 200Z" fill="#1a0c18"/>
+    <path d="M84 140 H116" stroke="#ff2e63" stroke-width="1" opacity=".6"/>
+    <g fill="#05030a"><circle cx="100" cy="150" r="5"/><path d="M92 158 Q100 152 108 158 L106 186 H94Z"/></g>`,
+  // Mortal Kombat: turniej na wyspie, burzowe niebo, świątynia na skale, pochodnie i dwóch wojowników naprzeciw siebie
+  turniej: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07040c"/><stop offset=".55" stop-color="#3b1030"/><stop offset="1" stop-color="#b8361a"/></linearGradient>
+      <radialGradient id="${p}K" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".5" stop-color="#ffb21e"/><stop offset="1" stop-color="#ffb21e" stop-opacity="0"/></radialGradient>
+      <radialGradient id="${p}P" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="100" cy="62" r="40" fill="url(#${p}K)"/>
+    <circle cx="100" cy="62" r="24" fill="none" stroke="#ffcf5a" stroke-width="2" opacity=".9"/>
+    <path d="M32 14 L44 36 L38 38 L52 62" fill="none" stroke="#e3c8ff" stroke-width="1.6" opacity=".8"/>
+    <path d="M60 118 L100 92 L140 118Z M70 118 H130 V128 H70Z M64 106 L100 84 L136 106" fill="#12060c"/>
+    <path d="M78 128 H122 V146 H78Z" fill="#12060c"/>
+    <path d="M0 150 L30 136 L60 146 L80 140 H120 L140 146 L170 134 L200 148 V200 H0Z" fill="#1a0810"/>
+    ${[[82,130],[118,130]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="10" fill="url(#${p}P)"/><rect x="${x - 1}" y="${y}" width="2" height="16" fill="#12060c"/>`).join('')}
+    <g fill="#05020a" transform="translate(-14 -40) scale(1.15)">
+      <circle cx="62" cy="150" r="5.5"/><path d="M56 158 L68 158 L74 170 L82 162 L84 165 L72 178 L70 196 H64 L62 182 L58 196 H52 L56 176 L50 168Z"/>
+      <circle cx="140" cy="150" r="5.5"/><path d="M134 158 H146 L150 176 L154 196 H148 L142 180 L138 196 H132 L134 174 L124 166 L126 163 L134 168Z"/>
+      <path d="M40 196 H170" stroke="#05020a" stroke-width="3"/>
+    </g>
+    <path d="M0 196 H200 V200 H0Z" fill="#05020a"/>`,
   inny: (p, k) => `
     <defs>
       <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a0b4a"/><stop offset="1" stop-color="${k}"/></linearGradient>
@@ -129,18 +222,23 @@ const obrazek = f => `<svg class="art" viewBox="0 0 200 200" preserveAspectRatio
 const nowy = f => f.dodano && (Date.now() - new Date(f.dodano)) < 14 * 864e5;
 
 // ---------- pudełka ----------
+// długi tytuł mniejszą czcionką, żeby nie zasłaniał obrazka; najdłuższe słowo musi się zmieścić w linijce
+const rozmiarTytulu = t => {
+  const slowo = Math.max(...t.split(/\s+/).map(w => w.length));
+  return Math.max(10.5, Math.min(19, 150 / slowo, 19 * Math.sqrt(12 / t.length))).toFixed(1);
+};
 function pudelko(f){
   if (f.wlasny) return `<button class="pudelko wlasny" data-id="${esc(f.id)}" aria-label="${esc(f.tytul)} – puste pudełko, kaseta wypożyczona">
       <span class="plastik"><span class="piasta"></span>
         <span class="naklejka-reczna">${esc(f.tytul)}${f.rok ? `<small>${esc(f.rok)}</small>` : ''}</span>
-        <span class="wypozyczony">WYPOŻYCZONY</span></span></button>`;
+        <span class="wypozyczony${f.status === 'obejrzane' ? ' widziany' : ''}">${f.status === 'obejrzane' ? 'OBEJRZANY' : 'WYPOŻYCZONY'}</span></span></button>`;
   const obejrzany = f.status === 'obejrzane';
   return `<button class="pudelko${obejrzany ? ' obejrzany' : ''}" data-id="${esc(f.id)}" style="--k:${esc(f.kolor || '#ff3e8a')}" aria-label="${esc(f.tytul)} (${f.rok}) – pokaż tył okładki">
     <span class="okladka">
       <span class="obsada">${(f.obsada || []).slice(0, 2).map(esc).join('<br>')}</span>
       ${obrazek(f)}
       <span class="dol">
-        <span class="tytul">${esc(f.tytul)}</span>
+        <span class="tytul" style="font-size:${rozmiarTytulu(f.tytul)}cqi">${esc(f.tytul)}</span>
         ${f.pl ? `<span class="pl">${esc(f.pl)}</span>` : ''}
       </span>
       ${f.kategoria ? `<span class="wiek">${esc(f.kategoria)}</span>` : ''}
@@ -220,7 +318,10 @@ function zbuduj(){
   }
   if (zostaja.length !== moje.length){ moje = zostaja; zapisz(KLUCZ_MOJE, moje); }
 
-  filmy = new Map([...oficjalne, ...moje.map(m => ({...m, wlasny: true}))].map(f => [f.id, f]));
+  filmy = new Map([...oficjalne, ...moje.map(m => ({...m, wlasny: true}))].map(f => {
+    if (obejrzaneTu[f.id] && f.status !== 'obejrzane') f = {...f, status: 'obejrzane', obejrzano: obejrzaneTu[f.id], lokalnie: true};
+    return [f.id, f];
+  }));
   const zapisana = wczytaj(KLUCZ_KOLEJNOSC, []).map(id => zamiana.get(id) || id);
   const widziane = new Set();
   kolejnosc = [];
@@ -245,13 +346,32 @@ function pokazFilm(f){
         <dt>rok</dt><dd>${f.rok}</dd>
         ${czas ? `<dt>czas</dt><dd>${czas} (${f.minuty} min)</dd>` : ''}
         ${f.gatunek ? `<dt>gatunek</dt><dd>${esc(f.gatunek)}</dd>` : ''}
-        <dt>status</dt><dd>${f.status === 'obejrzane'
-          ? `obejrzany${f.obejrzano ? ` ${esc(f.obejrzano)}` : ''}${f.ocena ? ` · ocena ${esc(f.ocena)}/10` : ''}`
-          : `czeka na półce${f.dodano ? ` od ${esc(f.dodano)}` : ''}`}</dd>
+        ${f.status === 'obejrzane' ? `<dt>obejrzany</dt><dd>${f.obejrzano ? esc(f.obejrzano) : 'tak'}${f.ocena ? ` · ocena ${esc(f.ocena)}/10` : ''}</dd>` : ''}
         ${f.notatka ? `<dt>notatka</dt><dd>${esc(f.notatka)}</dd>` : ''}
       </dl>
+      ${przyciskObejrzany(f)}
     </div>`;
-  $('okno').showModal();
+  podepnijObejrzany(f);
+  if (!$('okno').open) $('okno').showModal();
+}
+
+// „obejrzany” zaznaczony tutaj zapisuje się tylko w tej przeglądarce;
+// filmy oznaczone jako obejrzane w filmy.json zostają obejrzane wszędzie
+function przyciskObejrzany(f){
+  if (f.status === 'obejrzane' && !f.lokalnie) return '';
+  return `<div class="obejrzany-pasek">
+    <button class="btn${f.lokalnie ? '' : ' czerwony'}" id="obejrzany">${f.lokalnie ? 'cofnij: jeszcze nie obejrzany' : '✓ obejrzany'}</button>
+    <span class="pomoc">zapisuje się tylko w tej przeglądarce</span></div>`;
+}
+function podepnijObejrzany(f){
+  const b = $('obejrzany'); if (!b) return;
+  b.onclick = () => {
+    if (f.lokalnie) delete obejrzaneTu[f.id];
+    else obejrzaneTu[f.id] = new Date().toISOString().slice(0, 10);
+    zapisz(KLUCZ_OBEJRZANE, obejrzaneTu);
+    zbuduj(); rysuj();
+    pokazFilm(filmy.get(f.id));   // odśwież okno z nowym statusem
+  };
 }
 
 function jsonDoRepo(f){
@@ -264,14 +384,16 @@ function pokazWlasny(f){
   $('oknoTresc').innerHTML = `
     <div class="okno-tresc wlasny-okno">
       <div class="naklejka-reczna duza">${esc(f.tytul)}${f.rok ? `<small>${esc(f.rok)}</small>` : ''}</div>
-      <p class="pomoc">Puste pudełko: kaseta wypożyczona. Ten film jest zapisany tylko w tej przeglądarce. Dopisz go do <code>filmy/filmy.json</code> w repo, a w tym miejscu stanie prawdziwa okładka (a to pudełko samo zniknie).</p>
+      <p class="pomoc">Puste pudełko: kaseta wypożyczona. Ten film widać tylko w tej przeglądarce.<br>Chcesz, żeby twój film stał tu naprawdę? Skontaktuj się z właścicielem wypożyczalni.</p>
       ${f.notatka ? `<p class="opis">${esc(f.notatka)}</p>` : ''}
-      <dl class="dane"><dt>dodano</dt><dd>${esc(f.dodano)}</dd></dl>
+      <dl class="dane"><dt>dodano</dt><dd>${esc(f.dodano)}</dd>${f.obejrzano ? `<dt>obejrzany</dt><dd>${esc(f.obejrzano)}</dd>` : ''}</dl>
+      ${przyciskObejrzany(f)}
       <div class="formularz-dol">
         <button class="btn" id="usun">zdejmij z półki</button>
-        <button class="btn czerwony" id="kopiuj">skopiuj wpis do filmy.json</button>
+        <button class="btn" id="kopiuj">skopiuj wpis dla właściciela</button>
       </div>
     </div>`;
+  podepnijObejrzany(f);
   $('kopiuj').onclick = async () => {
     try { await navigator.clipboard.writeText(jsonDoRepo(f)); $('kopiuj').textContent = 'skopiowane ✓'; }
     catch { prompt('Skopiuj ręcznie:', jsonDoRepo(f).replace(/\s*\n\s*/g, ' ')); }
@@ -282,7 +404,7 @@ function pokazWlasny(f){
     kolejnosc = kolejnosc.filter(id => id !== f.id); zapiszKolejnosc();
     zbuduj(); rysuj(); $('okno').close();
   };
-  $('okno').showModal();
+  if (!$('okno').open) $('okno').showModal();
 }
 
 let wstawNa = null; // gdzie postawić nowe pudełko (indeks), null = na końcu

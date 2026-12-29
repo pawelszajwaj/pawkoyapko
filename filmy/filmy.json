@@ -1,5 +1,5 @@
 {
- "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce.",
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce.",
  "filmy": [
   {
    "id": "total-recall",
@@ -7,7 +7,12 @@
    "pl": "Pamięć absolutna",
    "rok": 1990,
    "rezyser": "Paul Verhoeven",
-   "obsada": ["Arnold Schwarzenegger", "Sharon Stone", "Michael Ironside", "Rachel Ticotin"],
+   "obsada": [
+    "Arnold Schwarzenegger",
+    "Sharon Stone",
+    "Michael Ironside",
+    "Rachel Ticotin"
+   ],
    "minuty": 113,
    "gatunek": "sci-fi · akcja",
    "kategoria": 18,
@@ -23,13 +28,101 @@
    "pl": "Twierdza",
    "rok": 1996,
    "rezyser": "Michael Bay",
-   "obsada": ["Sean Connery", "Nicolas Cage", "Ed Harris", "Michael Biehn"],
+   "obsada": [
+    "Sean Connery",
+    "Nicolas Cage",
+    "Ed Harris",
+    "Michael Biehn"
+   ],
    "minuty": 136,
    "gatunek": "akcja · thriller",
    "kategoria": 18,
    "opis": "Zbuntowany generał zajmuje Alcatraz z zakładnikami i rakietami z trującym gazem wycelowanymi w San Francisco. Do środka idą chemik z FBI, który dotąd strzelał tylko na strzelnicy, i jedyny człowiek, któremu udało się z tej wyspy uciec.",
    "motyw": "wyspa",
    "kolor": "#38e07a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "rambo-first-blood",
+   "tytul": "Rambo: First Blood",
+   "pl": "Rambo: Pierwsza krew",
+   "rok": 1982,
+   "rezyser": "Ted Kotcheff",
+   "obsada": [
+    "Sylvester Stallone",
+    "Richard Crenna",
+    "Brian Dennehy",
+    "David Caruso"
+   ],
+   "minuty": 93,
+   "gatunek": "akcja · dramat",
+   "kategoria": 18,
+   "opis": "Weteran z Wietnamu John Rambo przychodzi do małego miasteczka odwiedzić kolegę z oddziału i trafia na szeryfa, który nie chce go tu widzieć. Po brutalnym zatrzymaniu ucieka w zalesione góry i zaczyna wojnę, której miasteczko nie ma szans wygrać.",
+   "motyw": "las",
+   "kolor": "#9fc28a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "rambo-2",
+   "tytul": "Rambo: First Blood Part II",
+   "pl": "Rambo II",
+   "rok": 1985,
+   "rezyser": "George P. Cosmatos",
+   "obsada": [
+    "Sylvester Stallone",
+    "Richard Crenna",
+    "Charles Napier",
+    "Julia Nickson"
+   ],
+   "minuty": 96,
+   "gatunek": "akcja · wojenny",
+   "kategoria": 18,
+   "opis": "Rambo dostaje szansę wyjścia z więzienia: ma wrócić do Wietnamu i sfotografować obóz, w którym podobno wciąż siedzą amerykańscy jeńcy. Na miejscu okazuje się, że ci, którzy go wysłali, wcale nie chcieli, żeby ich znalazł.",
+   "motyw": "dzungla",
+   "kolor": "#ff8a1e",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "big-trouble-in-little-china",
+   "tytul": "Big Trouble in Little China",
+   "pl": "Wielka draka w chińskiej dzielnicy",
+   "rok": 1986,
+   "rezyser": "John Carpenter",
+   "obsada": [
+    "Kurt Russell",
+    "Kim Cattrall",
+    "Dennis Dun",
+    "James Hong"
+   ],
+   "minuty": 99,
+   "gatunek": "akcja · komedia · fantasy",
+   "kategoria": 12,
+   "opis": "Kierowca ciężarówki Jack Burton pomaga kumplowi odbić porwaną narzeczoną i ląduje w podziemiach chińskiej dzielnicy San Francisco. Tam czekają na nich duchy, mistrzowie sztuk walki i dwutysiącletni czarownik, który szuka sposobu, żeby znów mieć ciało.",
+   "motyw": "chinatown",
+   "kolor": "#36e0ff",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "mortal-kombat",
+   "tytul": "Mortal Kombat",
+   "rok": 1995,
+   "rezyser": "Paul W. S. Anderson",
+   "obsada": [
+    "Robin Shou",
+    "Linden Ashby",
+    "Bridgette Wilson",
+    "Christopher Lambert"
+   ],
+   "minuty": 101,
+   "gatunek": "akcja · fantasy · sztuki walki",
+   "kategoria": 12,
+   "opis": "Mistrz sztuk walki, gwiazdor filmów akcji i policjantka trafiają na tajemniczą wyspę, na turniej, od którego zależą losy Ziemi. Jeśli przegrają, Ziemię przejmie władca innego wymiaru, a całości pilnuje bóg piorunów, który dużo wie, ale niewiele mówi.",
+   "motyw": "turniej",
+   "kolor": "#ffb21e",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   }

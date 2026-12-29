@@ -124,6 +124,11 @@ body{color:#f1ecea;overflow-x:hidden}
 .naklejka-reczna small{display:block;font-size:.7em;opacity:.75}
 .wypozyczony{position:absolute;left:0;right:0;bottom:12%;z-index:2;text-align:center;font:900 7.5cqi var(--krzyk);letter-spacing:.08em;
   color:var(--czerwien);transform:rotate(-8deg)}
+.wypozyczony.widziany{color:#3fbf6a}
+.wypozyczony.widziany::before{border-color:#3fbf6a}
+.pudelko.wlasny:has(.widziany) .naklejka-reczna{opacity:.7}
+.obejrzany-pasek{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin-top:1rem;padding-top:.9rem;border-top:1px solid #2a2a2d}
+.obejrzany-pasek .pomoc{margin:0;font-size:.78rem}
 .wypozyczony::before{content:"";position:absolute;inset:-2cqi 12%;border:2px solid var(--czerwien);border-radius:3px;opacity:.85}
 
 /* losowanie i nowe pudełko */
