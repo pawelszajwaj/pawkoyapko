@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Obłędny rycerz: turniej rycerski w słońcu, dwóch jeźdźców pędzi na siebie wzdłuż płotu, kopie trzaskają w drzazgi, w tle pasiaste namioty i proporce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8ae0"/><stop offset=".7" stop-color="#a8d8f8"/><stop offset="1" stop-color="#f8f0d0"/></linearGradient>
+    <radialGradient id="b" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffbe0"/><stop offset=".4" stop-color="#ffe680" stop-opacity=".7"/><stop offset="1" stop-color="#ffe680" stop-opacity="0"/></radialGradient>
+    <g id="k">
+      <path d="M-14 -4 Q-16 -8 -10 -8 L6 -8 Q12 -9 15 -14 L20 -22 Q23 -24 26 -22 L30 -16 Q31 -14 28 -14 L23 -16 L19 -8 Q17 -2 12 2 L8 4 Q0 6 -8 4 Q-14 2 -14 -4Z"/>
+      <path d="M10 2 L20 6 L24 3 M8 3 L14 11 L19 12 M-8 3 L-18 8 L-22 12 M-10 2 L-8 12 L-12 14 M-14 -4 Q-22 -6 -26 0" stroke-width="2" fill="none"/>
+      <path d="M-12 -9 H12 L14 5 H-14Z" fill="currentColor" stroke="none"/>
+      <path d="M-2 -8 V-20 Q2 -24 6 -20 V-8Z"/><circle cx="2" cy="-24" r="3.6"/><path d="M2 -27 Q-4 -34 -10 -30" stroke-width="1.6" fill="none"/>
+      <path d="M-6 -20 H2 V-10 Q-2 -6 -6 -10Z" fill="currentColor" stroke-width=".8"/>
+    </g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- namioty i proporce -->
+  <g>
+    <path d="M30 100 L44 74 L58 100Z" fill="#e83a3a"/><path d="M36 100 L44 74 L40 100 M48 100 L44 74 L52 100" stroke="#fff" stroke-width="3"/>
+    <path d="M142 100 L158 72 L174 100Z" fill="#2a5ac8"/><path d="M150 100 L158 72 L154 100 M162 100 L158 72 L166 100" stroke="#ffd23a" stroke-width="3"/>
+    <path d="M44 74 V64 M158 72 V62" stroke="#5a3a1a" stroke-width="1"/><path d="M44 64 L52 66 L44 68Z" fill="#ffd23a"/><path d="M158 62 L166 64 L158 66Z" fill="#e83a3a"/>
+  </g>
+  <path d="M0 100 H200 V120 H0Z" fill="#5aa83a"/>
+  <!-- trybuna z tłumem -->
+  <path d="M70 100 V88 H130 V100Z" fill="#8a5a2a"/><path d="M70 88 L76 80 H124 L130 88Z" fill="#c8302a"/>
+  <g fill="#3a2a1a"><circle cx="78" cy="93" r="2"/><circle cx="86" cy="93" r="2"/><circle cx="94" cy="93" r="2"/><circle cx="102" cy="93" r="2"/><circle cx="110" cy="93" r="2"/><circle cx="118" cy="93" r="2"/></g>
+  <!-- trzask kopii -->
+  <circle cx="100" cy="76" r="26" fill="url(#b)"/>
+  <g stroke="#8a5a2a" stroke-width="1.8" stroke-linecap="round"><path d="M98 70 L88 60 M102 70 L110 58 M100 76 L94 86 M104 74 L116 78 M96 72 L84 74"/></g>
+  <!-- jeźdźcy -->
+  <g fill="#1a1410" stroke="#1a1410">
+    <use href="#k" transform="translate(64 110) scale(1.2)" color="#e83a3a"/>
+    <use href="#k" transform="translate(136 110) scale(-1.2 1.2)" color="#2a5ac8"/>
+  </g>
+  <path d="M70 92 L98 76 M130 92 L102 76" stroke="#5a3a1a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- płot szranków -->
+  <path d="M20 122 H180" stroke="#f8f0d0" stroke-width="3"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#2a4a1a"/>
+</svg>

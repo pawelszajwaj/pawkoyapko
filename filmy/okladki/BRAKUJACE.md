@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 31 · brakuje: 184**
+**Gotowe: 41 · brakuje: 174**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-114802.svg` | Playtime | 1967 | Komedia | do obejrzenia |
-| `film-11815.svg` | Wykidajło (Road House) | 1989 | Akcja | do obejrzenia |
-| `film-10011435.svg` | Morska bestia (The Sea Beast) | 2022 | Animacja, Przygodowy | do obejrzenia |
-| `film-817418.svg` | Kurier Francuski z Liberty, Kansas Evening Sun (The French Dispatch) | 2021 | Dramat, Romans, Komedia | do obejrzenia |
-| `film-31041.svg` | Obłędny rycerz (A Knight's Tale) | 2001 | Przygodowy, Komedia | do obejrzenia |
-| `film-106269.svg` | Interstella 5555 (Interstella 5555: The 5tory of the 5ecret 5tar 5ystem) | 2003 | Przygodowy, Anime, Sci-Fi, Muzyczny | do obejrzenia |
-| `film-736182.svg` | Manchester by the Sea | 2016 | Dramat | do obejrzenia |
-| `film-32023.svg` | Taśma (Tape) | 2001 | Dramat obyczajowy | do obejrzenia |
-| `film-748224.svg` | Okja | 2017 | Przygodowy, Dramat, Sci-Fi | do obejrzenia |
-| `film-144.svg` | Piąty element (The Fifth Element) | 1997 | Akcja, Sci-Fi | do obejrzenia |
 | `film-544545.svg` | Jesteś Bogiem | 2012 | Biograficzny, Dramat, Muzyczny | do obejrzenia |
 | `film-506934.svg` | Wielki Gatsby (The Great Gatsby) | 2013 | Melodramat | do obejrzenia |
 | `film-31831.svg` | K-PAX | 2001 | Dramat | do obejrzenia |
@@ -196,6 +186,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 
 ## Gotowe
 
+- `film-10011435.svg` — Morska bestia
 - `film-10019588.svg` — Hipnoza
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10048611.svg` — Baw się dobrze i przeżyj
@@ -205,15 +196,21 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10115422.svg` — Misja: Pizza
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-1041.svg` — Ben Hur
+- `film-106269.svg` — Interstella 5555
+- `film-114802.svg` — Playtime
+- `film-11815.svg` — Wykidajło
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-1333.svg` — Cela
+- `film-144.svg` — Piąty element
 - `film-177777.svg` — Swing Girls
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-309678.svg` — Turecki Spiderman
+- `film-31041.svg` — Obłędny rycerz
 - `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31419.svg` — Helikopter w ogniu
 - `film-31686.svg` — Dzień próby
+- `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-335872.svg` — Wielkie kino
 - `film-390538.svg` — Fehérlófia
@@ -222,8 +219,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-596885.svg` — John ginie na końcu
 - `film-614165.svg` — Operacja Argo
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-736182.svg` — Manchester by the Sea
+- `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-795349.svg` — Shrek 5
 - `film-816343.svg` — Mutafukaz
+- `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-94702.svg` — Puls

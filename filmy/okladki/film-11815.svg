@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wykidajło: przydrożny bar w Missouri nocą, czerwony neon z gwiazdą na dachu, pikapy na żwirze, w drzwiach sylwetka wykidajły w świetle -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050510"/><stop offset=".7" stop-color="#1a1a3a"/><stop offset="1" stop-color="#3a1a2a"/></linearGradient>
+    <radialGradient id="r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5a4a" stop-opacity=".8"/><stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0a0"/><stop offset="1" stop-color="#ff9a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".6"><circle cx="40" cy="36" r=".7"/><circle cx="70" cy="50" r=".6"/><circle cx="150" cy="40" r=".8"/><circle cx="170" cy="60" r=".6"/></g>
+  <!-- drzewa -->
+  <path d="M0 100 Q10 70 24 84 Q30 64 44 80 V110 H0Z M200 100 Q190 74 176 86 Q170 68 158 82 V110 H200Z" fill="#0a0a18"/>
+  <!-- neon z gwiazdą -->
+  <circle cx="100" cy="52" r="34" fill="url(#r)"/>
+  <rect x="98" y="64" width="4" height="16" fill="#120a14"/>
+  <rect x="72" y="36" width="56" height="28" rx="3" fill="#120a14" stroke="#ff3a3a" stroke-width="2"/>
+  <path d="M100 40 L103 48 L111 48 L105 53 L107 61 L100 56 L93 61 L95 53 L89 48 L97 48Z" fill="#ffd23a"/>
+  <path d="M78 44 H86 M78 50 H86 M78 56 H86 M114 44 H122 M114 50 H122 M114 56 H122" stroke="#ff5a4a" stroke-width="2" stroke-linecap="round"/>
+  <!-- budynek baru -->
+  <path d="M34 120 V84 H166 V120Z" fill="#2a1a18"/>
+  <path d="M30 84 H170 L164 78 H36Z" fill="#1a0e0e"/>
+  <path d="M34 92 H166 M34 100 H166 M34 108 H166" stroke="#1a0e0e" stroke-width="1"/>
+  <rect x="44" y="92" width="18" height="12" fill="url(#d)" opacity=".85"/><rect x="138" y="92" width="18" height="12" fill="url(#d)" opacity=".85"/>
+  <!-- drzwi i wykidajło -->
+  <rect x="88" y="94" width="24" height="26" fill="url(#d)"/>
+  <g fill="#0a0606"><circle cx="100" cy="100" r="3.6"/><path d="M94 104 H106 L108 120 H92Z"/><path d="M94 106 L90 114 M106 106 L110 114" stroke="#0a0606" stroke-width="2.6" stroke-linecap="round"/></g>
+  <!-- żwir i pikapy -->
+  <path d="M0 120 H200 V200 H0Z" fill="#14101a"/>
+  <path d="M100 120 L80 200 H120Z" fill="#ffb060" opacity=".12"/>
+  <g fill="#06060c">
+    <path d="M20 132 V122 L28 120 L32 112 H46 L48 120 H62 V132Z"/><circle cx="28" cy="132" r="4"/><circle cx="54" cy="132" r="4"/>
+    <path d="M180 132 V122 L172 120 L168 112 H154 L152 120 H138 V132Z"/><circle cx="172" cy="132" r="4"/><circle cx="146" cy="132" r="4"/>
+  </g>
+  <path d="M0 150 H200" stroke="#2a1a28" stroke-width="12" opacity=".5"/>
+</svg>

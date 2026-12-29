@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Interstella 5555: kosmiczny koncert, planeta z pierścieniem z płyty winylowej, gitara dryfuje wśród gwiazd, za nią smuga statku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0420"/><stop offset=".6" stop-color="#3a0a6a"/><stop offset="1" stop-color="#0a2a6a"/></linearGradient>
+    <radialGradient id="p" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#9af0ff"/><stop offset=".5" stop-color="#3a7ae0"/><stop offset="1" stop-color="#1a1a6a"/></radialGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff3ac8" stop-opacity="0"/><stop offset="1" stop-color="#ff3ac8" stop-opacity=".8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="40" cy="40" r="1"/><circle cx="62" cy="88" r=".7"/><circle cx="150" cy="34" r="1.2"/><circle cx="166" cy="96" r=".8"/><circle cx="96" cy="34" r=".7"/><circle cx="44" cy="110" r=".8"/><circle cx="130" cy="110" r=".6"/><circle cx="78" cy="56" r=".6"/></g>
+  <path d="M150 34 l0 -5 M150 34 l0 5 M150 34 l-5 0 M150 34 l5 0" stroke="#fff" stroke-width=".6"/>
+  <!-- planeta z płytą -->
+  <ellipse cx="120" cy="70" rx="44" ry="12" fill="#0a0a14" transform="rotate(-16 120 70)"/>
+  <ellipse cx="120" cy="70" rx="44" ry="12" fill="none" stroke="#3a3a4a" stroke-width=".6" transform="rotate(-16 120 70)"/>
+  <ellipse cx="120" cy="70" rx="36" ry="9.6" fill="none" stroke="#3a3a4a" stroke-width=".6" transform="rotate(-16 120 70)"/>
+  <circle cx="120" cy="70" r="22" fill="url(#p)"/>
+  <path d="M98 66 Q120 74 142 66" stroke="#ff8ad8" stroke-width="1.6" fill="none" opacity=".6"/>
+  <path d="M80 86 Q120 84 160 60" stroke="#0a0a14" stroke-width="4" fill="none"/>
+  <path d="M80 86 Q120 84 160 60" stroke="#e83a8a" stroke-width="1" fill="none" opacity=".7"/>
+  <!-- smuga statku -->
+  <path d="M30 120 L84 100 L86 104 L32 124Z" fill="url(#t)"/>
+  <path d="M84 98 L96 100 L86 106Z" fill="#e8e8ff"/>
+  <!-- gitara dryfująca -->
+  <g transform="rotate(-36 70 64)">
+    <path d="M60 64 Q50 64 50 72 Q50 80 58 80 Q62 86 70 84 Q78 82 76 74 Q80 68 74 64 Q68 60 60 64Z" fill="#ff3a5a"/>
+    <rect x="74" y="70" width="34" height="4" fill="#2a1a14"/><rect x="106" y="68" width="8" height="8" rx="1" fill="#2a1a14"/>
+    <circle cx="64" cy="72" r="3" fill="#1a0a14"/><path d="M54 72 H112" stroke="#e8e8ff" stroke-width=".4"/>
+  </g>
+  <path d="M0 140 Q100 128 200 140 V200 H0Z" fill="#05021a"/>
+</svg>

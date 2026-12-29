@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Taśma: ciasny pokój motelowy nocą, na łóżku kaseta i magnetofon, puszki po piwie, przez żaluzje wpada zielony neon -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a14"/><stop offset="1" stop-color="#5a3a24"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe0a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffb060" stop-opacity="0"/></radialGradient>
+    <linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a40"/><stop offset="1" stop-color="#1a1a1e"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- żaluzje z neonem -->
+  <rect x="104" y="32" width="60" height="52" fill="#0a1a14"/>
+  <g stroke="#3aff9a" stroke-width="3" opacity=".7"><path d="M104 38 H164 M104 46 H164 M104 54 H164 M104 62 H164 M104 70 H164 M104 78 H164"/></g>
+  <path d="M104 84 L70 150 H128 L164 84Z" fill="#3aff9a" opacity=".07"/>
+  <!-- lampka -->
+  <circle cx="54" cy="60" r="30" fill="url(#l)"/>
+  <path d="M44 52 H64 L60 40 H48Z" fill="#e8c890"/><rect x="53" y="52" width="2" height="30" fill="#1a1008"/><rect x="46" y="82" width="16" height="4" fill="#1a1008"/>
+  <!-- łóżko -->
+  <path d="M0 110 H200 V200 H0Z" fill="#7a2a24"/>
+  <path d="M0 110 Q100 100 200 110" stroke="#9a3a30" stroke-width="4" fill="none"/>
+  <!-- kaseta -->
+  <g transform="rotate(-8 100 104)">
+    <rect x="66" y="84" width="68" height="44" rx="4" fill="url(#k)"/>
+    <rect x="74" y="90" width="52" height="16" rx="2" fill="#e8dcc0"/>
+    <rect x="82" y="108" width="36" height="14" rx="3" fill="#0a0a0c"/>
+    <circle cx="90" cy="115" r="5" fill="#e8dcc0"/><circle cx="110" cy="115" r="5" fill="#e8dcc0"/>
+    <circle cx="90" cy="115" r="2" fill="#3a3a40"/><circle cx="110" cy="115" r="2" fill="#3a3a40"/>
+    <path d="M95 115 H105" stroke="#5a3a24" stroke-width="2"/>
+  </g>
+  <!-- wysunięta taśma -->
+  <path d="M120 122 Q140 132 128 146 Q116 158 140 166" stroke="#3a2010" stroke-width="2" fill="none"/>
+  <!-- puszki -->
+  <g><rect x="146" y="96" width="12" height="20" rx="2" fill="#c8c8d0"/><rect x="146" y="100" width="12" height="8" fill="#c83a2a"/>
+    <path d="M36 120 L52 112 L56 120 L40 128Z" fill="#c8c8d0"/><path d="M42 117 L48 114 L52 122 L46 125Z" fill="#2a5ac8"/></g>
+  <path d="M0 150 H200 V200 H0Z" fill="#3a1410" opacity=".7"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Okja: mgliste zielone góry Korei, w lesie ogromne łagodne zwierzę jak świnia-hipopotam, obok mała dziewczynka; drzewo kaki z pomarańczowymi owocami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8e8d0"/><stop offset=".6" stop-color="#a8c8a0"/><stop offset="1" stop-color="#6a9a5a"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0f4ec" stop-opacity="0"/><stop offset=".5" stop-color="#f0f4ec" stop-opacity=".6"/><stop offset="1" stop-color="#f0f4ec" stop-opacity="0"/></linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8a090"/><stop offset="1" stop-color="#7a6050"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry warstwami -->
+  <path d="M0 70 L30 48 L60 64 L96 38 L130 60 L164 44 L200 62 V200 H0Z" fill="#8ab08a"/>
+  <rect y="58" width="200" height="24" fill="url(#m)"/>
+  <path d="M0 92 L24 76 L50 88 L84 68 L120 86 L150 72 L200 90 V200 H0Z" fill="#5a8a50"/>
+  <rect y="82" width="200" height="22" fill="url(#m)"/>
+  <!-- drzewo kaki -->
+  <path d="M150 124 Q152 100 146 84" stroke="#3a2a1a" stroke-width="3" fill="none"/>
+  <path d="M146 84 Q134 76 126 80 M146 84 Q158 72 168 76 M148 96 Q160 92 166 96" stroke="#3a2a1a" stroke-width="1.6" fill="none"/>
+  <circle cx="148" cy="78" r="16" fill="#4a7a3a" opacity=".85"/>
+  <g fill="#ff8a1e"><circle cx="138" cy="78" r="2.4"/><circle cx="152" cy="72" r="2.4"/><circle cx="160" cy="82" r="2.4"/><circle cx="146" cy="88" r="2.2"/><circle cx="132" cy="86" r="2"/></g>
+  <!-- wielkie zwierzę -->
+  <path d="M46 122 Q40 92 66 84 Q90 78 112 86 Q128 92 128 110 L126 124 H116 L114 114 H62 L60 124 H50Z" fill="url(#o)"/>
+  <path d="M112 86 Q130 84 136 96 Q140 106 132 110 Q126 112 124 104Z" fill="#8a7060"/>
+  <ellipse cx="134" cy="104" rx="4" ry="3" fill="#5a4030"/>
+  <circle cx="122" cy="94" r="1.8" fill="#1a1410"/>
+  <path d="M112 84 Q114 78 118 82" fill="#8a7060"/>
+  <!-- dziewczynka -->
+  <g fill="#3a2a2a"><circle cx="86" cy="102" r="3"/><path d="M83 105 H89 L91 118 H81Z"/><path d="M84 118 V124 M88 118 V124" stroke="#3a2a2a" stroke-width="1.6"/></g>
+  <path d="M83 105 H89 L91 112 H81Z" fill="#c83a3a"/>
+  <!-- trawa pierwszego planu -->
+  <path d="M0 120 Q50 112 100 122 Q150 112 200 120 V200 H0Z" fill="#2a4a1e"/>
+  <path d="M30 126 l2 -8 l2 8 M60 124 l2 -6 l2 6 M140 124 l2 -8 l2 8 M170 126 l2 -6 l2 6" stroke="#4a7a3a" stroke-width="1" fill="none"/>
+</svg>

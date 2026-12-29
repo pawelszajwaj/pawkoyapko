@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Manchester by the Sea: zimowy port w Nowej Anglii, szaroniebieskie niebo, mała łódź rybacka przy zaśnieżonym pomoście, drewniany dom na brzegu, mewy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a7a"/><stop offset=".7" stop-color="#b8c4cc"/><stop offset="1" stop-color="#dfe4e6"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6e7c"/><stop offset="1" stop-color="#1a2630"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- mewy -->
+  <path d="M60 44 q4 -4 8 0 q4 -4 8 0 M124 36 q3 -3 6 0 q3 -3 6 0 M140 52 q3 -3 6 0 q3 -3 6 0" stroke="#2a3440" stroke-width="1" fill="none"/>
+  <!-- przeciwległy brzeg z domami i kościołem -->
+  <path d="M0 96 H30 V90 L36 86 L42 90 V96 H56 V88 H66 V96 H130 V92 L136 88 L142 92 V96 H200 V104 H0Z" fill="#7a8894"/>
+  <path d="M60 88 V74 L61 70 L62 74 V88" fill="#7a8894"/>
+  <!-- woda -->
+  <rect y="104" width="200" height="96" fill="url(#w)"/>
+  <path d="M30 112 H80 M110 118 H170 M50 126 H100" stroke="#b8c4cc" stroke-width="1" opacity=".5"/>
+  <!-- dom na brzegu po prawej -->
+  <path d="M120 100 V74 L140 60 L160 74 V100Z" fill="#c8bca8"/><path d="M116 76 L140 58 L164 76 L160 76 L140 62 L120 76Z" fill="#f4f6f8"/>
+  <rect x="128" y="80" width="8" height="8" fill="#ffd890"/><rect x="144" y="80" width="8" height="8" fill="#3a4a58"/>
+  <path d="M116 100 H170 V104 H116Z" fill="#f4f6f8"/>
+  <!-- pomost w śniegu -->
+  <path d="M28 112 H96 V116 H28Z" fill="#4a3a30"/><path d="M28 111 H96" stroke="#f4f6f8" stroke-width="2"/>
+  <path d="M34 116 V134 M52 116 V134 M70 116 V134 M90 116 V134" stroke="#2a2018" stroke-width="2.4"/>
+  <!-- łódź rybacka -->
+  <path d="M96 120 H146 L140 132 H102Z" fill="#e8e8e4"/>
+  <path d="M96 120 H146" stroke="#2a5a8a" stroke-width="2"/>
+  <rect x="122" y="108" width="14" height="12" fill="#e8e8e4"/><rect x="125" y="111" width="4" height="4" fill="#3a4a58"/>
+  <path d="M112 120 V96 M112 98 L128 108" stroke="#2a3440" stroke-width="1.2"/>
+  <path d="M96 132 Q120 136 146 132" stroke="#1a2630" stroke-width="2" fill="none" opacity=".6"/>
+  <!-- płatki śniegu -->
+  <g fill="#fff" opacity=".85"><circle cx="44" cy="70" r=".9"/><circle cx="90" cy="60" r=".8"/><circle cx="160" cy="44" r=".9"/><circle cx="104" cy="84" r=".8"/><circle cx="70" cy="96" r=".7"/></g>
+</svg>

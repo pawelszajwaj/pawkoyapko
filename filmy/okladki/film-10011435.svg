@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Morska bestia: wielka czerwona bestia wynurza się z fal obok żaglowca łowców, burzowe turkusowe niebo, pióropusze piany -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2a3a"/><stop offset=".6" stop-color="#2a7a8a"/><stop offset="1" stop-color="#8ad0c8"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a4a"/><stop offset=".6" stop-color="#c82a2a"/><stop offset="1" stop-color="#6a0a14"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a5a6a"/><stop offset="1" stop-color="#05141c"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <path d="M0 40 Q40 28 80 40 Q120 52 160 36 Q180 30 200 34 V0 H0Z" fill="#05141c" opacity=".6"/>
+  <path d="M120 0 L112 22 L120 22 L108 46" stroke="#e8ffff" stroke-width="1.4" fill="none" opacity=".7"/>
+  <!-- bestia -->
+  <path d="M50 120 Q44 76 70 54 Q90 38 112 46 Q130 52 136 70 Q140 86 134 120Z" fill="url(#b)"/>
+  <path d="M66 58 Q60 44 68 34 Q70 46 76 52Z M92 44 Q90 30 100 22 Q100 36 104 44Z M118 50 Q122 36 134 32 Q128 44 128 54Z" fill="#c82a2a"/>
+  <path d="M74 82 Q96 96 126 82 Q100 104 74 82Z" fill="#3a0a10"/>
+  <path d="M80 85 L82 90 L84 86 M92 89 L94 94 L96 89 M106 89 L108 94 L110 89 M118 86 L120 90 L121 85" fill="#fff8e8"/>
+  <circle cx="82" cy="68" r="4" fill="#ffe060"/><circle cx="82" cy="68" r="1.6" fill="#1a0a08"/>
+  <circle cx="118" cy="66" r="4" fill="#ffe060"/><circle cx="118" cy="66" r="1.6" fill="#1a0a08"/>
+  <path d="M60 96 Q66 92 72 98 M126 98 Q132 92 138 98" stroke="#ff8a6a" stroke-width="1.4" fill="none"/>
+  <!-- żaglowiec -->
+  <g fill="#1a1410">
+    <path d="M140 114 H184 L178 124 H146Z"/>
+    <path d="M152 114 V70 M168 114 V76" stroke="#1a1410" stroke-width="1.6"/>
+  </g>
+  <path d="M154 74 Q164 82 154 96Z M154 98 Q164 104 154 112Z M170 80 Q178 86 170 98Z" fill="#e8dcc0"/>
+  <!-- fale i piana -->
+  <path d="M0 116 Q20 108 40 116 T80 116 T120 116 T160 116 T200 116 V200 H0Z" fill="url(#m)"/>
+  <path d="M44 118 Q50 108 58 116 Q64 104 72 114 M126 116 Q132 106 140 114" stroke="#e8ffff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M0 140 Q30 132 60 140 T120 140 T200 140" stroke="#8ad0c8" stroke-width="1" fill="none" opacity=".5"/>
+</svg>
