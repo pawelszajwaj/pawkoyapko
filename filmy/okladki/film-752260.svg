@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Coco: meksykańskie miasteczko w Dzień Zmarłych nocą, z cmentarza ku niebu prowadzi świecący most z pomarańczowych płatków aksamitek do kolorowego, piętrowego miasta pełnego świateł, a na domowym ołtarzu na pierwszym planie leży biała gitara wśród świec i pustych ramek na zdjęcia -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a3a"/><stop offset="1" stop-color="#4a2a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- miasto w niebie -->
+  <g transform="translate(140 30)">
+    <g fill="#e84a8a"><rect x="-20" y="10" width="12" height="20"/><rect x="10" y="6" width="10" height="24"/></g>
+    <g fill="#3aa8e8"><rect x="-8" y="0" width="14" height="30"/><rect x="20" y="16" width="10" height="14"/></g>
+    <g fill="#ffd23a"><rect x="-30" y="18" width="10" height="12"/></g>
+    <g fill="#fff8d0"><circle cx="-14" cy="16" r=".8"/><circle cx="-2" cy="8" r=".8"/><circle cx="14" cy="12" r=".8"/><circle cx="2" cy="20" r=".8"/><circle cx="24" cy="22" r=".8"/></g>
+  </g>
+  <!-- most z płatków -->
+  <path d="M60 96 Q90 60 120 60" stroke="#ff8a1a" stroke-width="7" fill="none"/>
+  <path d="M60 96 Q90 60 120 60" stroke="#ffc84a" stroke-width="2" fill="none"/>
+  <g fill="#ffb84a"><circle cx="70" cy="80" r="1"/><circle cx="84" cy="70" r="1"/><circle cx="100" cy="62" r="1"/><circle cx="76" cy="86" r="1"/></g>
+  <!-- cmentarz -->
+  <g fill="#2a1a3a"><rect x="150" y="82" width="6" height="12"/><path d="M148 86 H158 M153 80 V84" stroke="#2a1a3a" stroke-width="2"/><rect x="170" y="84" width="8" height="10" rx="3"/></g>
+  <!-- ołtarz -->
+  <path d="M0 94 H200 V200 H0Z" fill="#5a2a2a"/>
+  <path d="M0 94 H200 V98 H0Z" fill="#e84a8a"/>
+  <g fill="#ffd23a"><path d="M0 98 L6 104 L12 98 L18 104 L24 98 L30 104 L36 98 L42 104 L48 98 L54 104 L60 98 L66 104 L72 98 L78 104 L84 98 L90 104 L96 98 L102 104 L108 98 L114 104 L120 98 L126 104 L132 98 L138 104 L144 98 L150 104 L156 98 L162 104 L168 98 L174 104 L180 98 L186 104 L192 98 L198 104 L200 98Z" opacity=".6"/></g>
+  <!-- gitara -->
+  <g transform="translate(104 100) rotate(-10)"><path d="M-14 0 Q-18 -6 -12 -7 Q-8 -8 -6 -4 Q-2 -8 2 -6 Q6 -4 4 0 Q6 4 2 6 Q-2 8 -6 4 Q-8 8 -12 7 Q-18 6 -14 0Z" fill="#f8f4ec"/><circle cx="-4" cy="0" r="2" fill="#3a2a1a"/><rect x="4" y="-1" width="20" height="2" fill="#3a2a1a"/><rect x="24" y="-2" width="5" height="4" fill="#f8f4ec"/></g>
+  <!-- świece i ramki -->
+  <g fill="#f8f0e0"><rect x="66" y="102" width="3" height="8"/><rect x="146" y="100" width="3" height="10"/></g>
+  <g fill="#ffd23a"><circle cx="67.5" cy="101" r="1.2"/><circle cx="147.5" cy="99" r="1.2"/></g>
+  <rect x="152" y="104" width="12" height="10" fill="#3a2a1a" stroke="#c8a050" stroke-width="1"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#14060e"/>
+</svg>

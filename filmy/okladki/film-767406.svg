@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Trzy billboardy za Ebbing, Missouri: wąska wiejska droga w mglisty poranek, wśród pól stoją trzy wielkie, puste, krwistoczerwone billboardy na drewnianych słupach, z mgły na poboczu wychodzi sarna, a na trawie stoi wiadro z klejem i szczotka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa8b0"/><stop offset="1" stop-color="#d8dcd0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- las w mgle -->
+  <g fill="#7a8a80" opacity=".6"><path d="M0 76 L10 56 L20 76Z"/><path d="M14 76 L24 52 L34 76Z"/><path d="M170 76 L180 54 L190 76Z"/><path d="M184 76 L194 58 L200 76Z"/></g>
+  <!-- billboardy -->
+  <g>
+    <rect x="56" y="40" width="40" height="22" fill="#c81a1a"/><path d="M64 62 V84 M88 62 V84" stroke="#5a3a2a" stroke-width="2"/>
+    <rect x="102" y="44" width="34" height="18" fill="#b81818"/><path d="M108 62 V82 M130 62 V82" stroke="#5a3a2a" stroke-width="1.6"/>
+    <rect x="142" y="48" width="28" height="15" fill="#a81616"/><path d="M147 63 V80 M165 63 V80" stroke="#5a3a2a" stroke-width="1.4"/>
+  </g>
+  <rect x="0" y="66" width="200" height="16" fill="#e8ece8" opacity=".4"/>
+  <!-- pole -->
+  <path d="M0 80 H200 V200 H0Z" fill="#8a9a6a"/>
+  <!-- droga -->
+  <path d="M98 80 H106 L150 124 H54Z" fill="#6a6a60"/>
+  <!-- sarna -->
+  <g transform="translate(150 92)" fill="#6a4a2a"><ellipse rx="8" ry="4"/><path d="M6 -2 L9 -10 L12 -9 L10 -2Z"/><path d="M10 -10 L9 -14 M11 -10 L13 -13" stroke="#6a4a2a" stroke-width=".8"/><path d="M-6 2 V10 M-3 2 V10 M4 2 V10 M7 2 V10" stroke="#6a4a2a" stroke-width="1.2"/></g>
+  <!-- wiadro -->
+  <g transform="translate(78 110)"><path d="M-6 -6 H6 L5 6 H-5Z" fill="#a8a8a0"/><path d="M-6 -6 Q0 -12 6 -6" stroke="#5a5a5a" stroke-width=".6" fill="none"/><path d="M2 -6 L10 -18" stroke="#8a6a3a" stroke-width="1.4"/><rect x="8" y="-22" width="6" height="4" fill="#5a4a3a" transform="rotate(30 11 -20)"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14140e"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Król rozrywki: wielki cyrkowy namiot w czerwono-białe pasy pod rozgwieżdżonym niebem XIX-wiecznego Nowego Jorku, nad nim girlandy żarówek i powiewające chorągiewki, w oddali sylwetka słonia, a na trawie przed wejściem leżą cylinder i laska ze złotą gałką -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset="1" stop-color="#3a2a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff8d0"><circle cx="30" cy="40" r=".8"/><circle cx="70" cy="34" r=".8"/><circle cx="170" cy="38" r=".8"/><circle cx="186" cy="60" r=".8"/></g>
+  <!-- namiot -->
+  <g transform="translate(110 0)">
+    <path d="M-50 94 L-40 56 L0 34 L40 56 L50 94Z" fill="#f8f0e0"/>
+    <g fill="#c81a2a"><path d="M-40 56 L-30 51 L-34 94 H-44Z"/><path d="M-20 45 L-10 40 L-12 94 H-24Z"/><path d="M0 34 L10 40 L12 94 H0Z"/><path d="M20 45 L30 51 L34 94 H24Z"/></g>
+    <path d="M0 34 V24" stroke="#c8a050" stroke-width="1"/><path d="M0 24 L8 27 L0 30Z" fill="#ffd23a"/>
+    <path d="M-8 94 V74 Q0 66 8 74 V94Z" fill="#2a0a0a"/>
+    <path d="M-8 94 V74 Q0 66 8 74 V94Z" fill="#ffc860" opacity=".4"/>
+  </g>
+  <!-- girlandy -->
+  <path d="M40 50 Q75 64 110 34 Q145 64 186 50" stroke="#3a2a1a" stroke-width=".6" fill="none"/>
+  <g fill="#ffe08a"><circle cx="54" cy="56" r="1.4"/><circle cx="70" cy="58" r="1.4"/><circle cx="86" cy="52" r="1.4"/><circle cx="100" cy="42" r="1.4"/><circle cx="122" cy="44" r="1.4"/><circle cx="138" cy="54" r="1.4"/><circle cx="156" cy="58" r="1.4"/><circle cx="172" cy="55" r="1.4"/></g>
+  <!-- słoń -->
+  <g transform="translate(180 86)" fill="#1a1a2a"><ellipse rx="10" ry="6"/><circle cx="-10" cy="-2" r="4"/><path d="M-13 0 Q-16 6 -14 10" stroke="#1a1a2a" stroke-width="2" fill="none"/><path d="M-6 4 V10 M6 4 V10" stroke="#1a1a2a" stroke-width="3"/></g>
+  <!-- trawa -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a3a2a"/>
+  <!-- cylinder i laska -->
+  <g transform="translate(96 110)"><rect x="-6" y="-12" width="12" height="12" fill="#0a0a0a"/><ellipse cx="0" cy="0" rx="10" ry="2.4" fill="#0a0a0a"/><rect x="-6" y="-4" width="12" height="2" fill="#c81a2a"/></g>
+  <g transform="translate(132 112) rotate(-20)"><path d="M-14 0 H12" stroke="#0a0a0a" stroke-width="2"/><circle cx="13" cy="0" r="2.4" fill="#e8c040"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0a10"/>
+</svg>

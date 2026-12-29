@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Spider-Man Uniwersum: nocny Brooklyn w stylu komiksu, niebo pokryte rastrowymi kropkami w różu i fiolecie, przy opuszczonej stacji metra ściana pokryta jest kolorowym, abstrakcyjnym graffiti bez liter, a z linii przewodów nad ulicą zwisają związane sznurówkami czerwone trampki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a4a"/><stop offset="1" stop-color="#c82a6a"/></linearGradient>
+    <pattern id="k" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#ff5ab0" opacity=".5"/></pattern>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <rect width="200" height="100" fill="url(#k)"/>
+  <!-- wieżowce -->
+  <g fill="#1a0a2a"><rect x="140" y="36" width="20" height="60"/><rect x="164" y="50" width="16" height="46"/><rect x="184" y="30" width="16" height="66"/></g>
+  <g fill="#3ae8ff" opacity=".6"><rect x="144" y="44" width="3" height="3"/><rect x="152" y="56" width="3" height="3"/><rect x="168" y="60" width="3" height="3"/><rect x="188" y="40" width="3" height="3"/></g>
+  <!-- przewody z trampkami -->
+  <path d="M0 40 Q100 54 200 42" stroke="#0a0a14" stroke-width="1" fill="none"/>
+  <g transform="translate(104 50)"><path d="M0 0 L-4 10 M0 0 L4 12" stroke="#f8f8f8" stroke-width=".6"/><g transform="translate(-4 12)"><path d="M-4 0 Q-4 -4 -1 -4 L2 -2 Q4 0 4 1 H-4Z" fill="#e82a2a"/><path d="M-4 1 H4" stroke="#f8f8f8" stroke-width="1"/></g><g transform="translate(4 14)"><path d="M-4 0 Q-4 -4 -1 -4 L2 -2 Q4 0 4 1 H-4Z" fill="#e82a2a"/><path d="M-4 1 H4" stroke="#f8f8f8" stroke-width="1"/></g></g>
+  <!-- ściana z graffiti -->
+  <rect x="50" y="66" width="88" height="34" fill="#3a3a4a"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round"><path d="M58 90 Q66 72 76 86 T96 80" stroke="#ffd23a"/><path d="M90 92 Q100 70 112 88" stroke="#3ae8ff"/><path d="M110 78 Q122 72 130 86" stroke="#ff3a8a"/></g>
+  <g fill="#3ad84a"><circle cx="70" cy="76" r="3"/><circle cx="122" cy="92" r="2.4"/></g>
+  <!-- wejście do metra -->
+  <path d="M140 100 V80 H160 V100" fill="#0a0a14" stroke="#3ad84a" stroke-width="1.4"/>
+  <!-- chodnik -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a1a3a"/>
+  <g fill="#ffd23a" opacity=".5"><rect x="0" y="104" width="200" height="1"/></g>
+  <g transform="translate(96 112)"><rect x="-4" y="-8" width="8" height="12" rx="1.4" fill="#c8ccd4"/><rect x="-2" y="-11" width="4" height="3" fill="#3a3a3a"/><rect x="-4" y="-4" width="8" height="3" fill="#ff3a8a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0616"/>
+</svg>

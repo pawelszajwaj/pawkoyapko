@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kształt wody: tajne rządowe laboratorium w Baltimore w latach 60., w zielonkawym, wodnym świetle stoi wielki metalowy zbiornik z okrągłym bulajem pełnym bąbelków, na jego krawędzi leży rząd obranych jajek na twardo, a obok na wózku stoi przenośny gramofon -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2a2a"/><stop offset="1" stop-color="#2a5a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- rury -->
+  <g stroke="#3a5a5a" stroke-width="3"><path d="M0 36 H200 M30 36 V100 M180 36 V100"/></g>
+  <!-- zbiornik -->
+  <g transform="translate(108 64)">
+    <rect x="-30" y="-30" width="60" height="64" rx="6" fill="#4a6a6a"/>
+    <g fill="#2a4a4a"><circle cx="-24" cy="-24" r="1.4"/><circle cx="24" cy="-24" r="1.4"/><circle cx="-24" cy="28" r="1.4"/><circle cx="24" cy="28" r="1.4"/></g>
+    <circle r="18" fill="#3aa8a0"/>
+    <circle r="18" fill="none" stroke="#8a9a9a" stroke-width="3"/>
+    <g fill="#c8fff0" opacity=".7"><circle cx="-6" cy="6" r="2"/><circle cx="2" cy="-2" r="1.4"/><circle cx="-2" cy="-10" r="1"/><circle cx="8" cy="4" r="1.6"/></g>
+    <circle r="26" fill="#3aa8a0" opacity=".15"/>
+    <g fill="#f8f4e8"><ellipse cx="-14" cy="-32" rx="2" ry="2.6"/><ellipse cx="-6" cy="-32" rx="2" ry="2.6"/><ellipse cx="2" cy="-32" rx="2" ry="2.6"/></g>
+  </g>
+  <!-- posadzka -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a3a3a"/>
+  <g fill="#3a8a8a" opacity=".3"><ellipse cx="108" cy="104" rx="40" ry="4"/></g>
+  <!-- gramofon -->
+  <g transform="translate(156 106)"><rect x="-14" y="-4" width="28" height="10" fill="#8a3a2a"/><ellipse cx="-2" cy="-5" rx="9" ry="2.4" fill="#1a1a1a"/><circle cx="-2" cy="-5" r="1.4" fill="#c8a050"/><path d="M10 -6 L4 -4" stroke="#c8ccd4" stroke-width="1"/><path d="M-12 6 V14 M12 6 V14" stroke="#5a5a5a" stroke-width="1.4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#061010"/>
+</svg>

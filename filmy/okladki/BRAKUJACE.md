@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 470 · brakuje: 167**
+**Gotowe: 480 · brakuje: 157**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-718819.svg` | La La Land | 2016 | Musical, Romans | obejrzane · ★10 |
-| `film-697720.svg` | Fantastyczne zwierzęta i jak je znaleźć (Fantastic Beasts and Where to Find Them) | 2016 | Przygodowy, Familijny, Fantasy | obejrzane · ★6 |
-| `film-775970.svg` | Kształt wody (The Shape of Water) | 2017 | Fantasy | obejrzane · ★3 |
-| `film-767406.svg` | Trzy billboardy za Ebbing, Missouri (Three Billboards Outside Ebbing, Missouri) | 2017 | Dramat, Kryminał | obejrzane · ★8 |
-| `film-752260.svg` | Coco | 2017 | Familijny, Animacja, Przygodowy | obejrzane · ★8 |
-| `film-750704.svg` | Uciekaj! (Get Out) | 2017 | Horror | obejrzane · ★7 |
-| `film-743233.svg` | Spider-Man Uniwersum (Spider-Man: Into the Spider-Verse) | 2018 | Sci-Fi, Animacja, Akcja | obejrzane · ★8 |
-| `film-740144.svg` | Iniemamocni 2 (Incredibles 2) | 2018 | Przygodowy, Animacja | obejrzane · ★7 |
-| `film-631143.svg` | Sinister | 2012 | Horror | obejrzane · ★8 |
-| `film-536242.svg` | Król rozrywki (The Greatest Showman) | 2017 | Biograficzny, Musical | obejrzane · ★8 |
 | `film-1175.svg` | Znachor | 1981 | Obyczajowy | obejrzane · ★6 |
 | `film-700243.svg` | Sing | 2016 | Animacja, Komedia, Musical | obejrzane · ★7 |
 | `film-818016.svg` | Czarne lustro: Bandersnatch (Black Mirror: Bandersnatch) | 2018 | Thriller, Sci-Fi | obejrzane · ★8 |
@@ -426,6 +416,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-529.svg` — Kiler
 - `film-5293.svg` — Dzień świstaka
 - `film-5355.svg` — Edward Nożycoręki
+- `film-536242.svg` — Król rozrywki
 - `film-539270.svg` — Jak zostać królem
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
@@ -464,6 +455,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629224.svg` — Igrzyska śmierci: Kosogłos. Część 2
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
+- `film-631143.svg` — Sinister
 - `film-632733.svg` — Toy Story 4
 - `film-634314.svg` — The Kick
 - `film-634647.svg` — Rocketman
@@ -489,6 +481,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
 - `film-694378.svg` — Bogowie
+- `film-697720.svg` — Fantastyczne zwierzęta i jak je znaleźć
 - `film-698207.svg` — Twój Vincent
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-698847.svg` — Whiplash
@@ -501,6 +494,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-717736.svg` — Dureń
+- `film-718819.svg` — La La Land
 - `film-719690.svg` — Hardcore Henry
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
@@ -515,14 +509,18 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-736182.svg` — Manchester by the Sea
 - `film-736723.svg` — Kraina lodu II
 - `film-739524.svg` — Pięć koszmarnych nocy
+- `film-740144.svg` — Iniemamocni 2
 - `film-741135.svg` — John Wick 2
+- `film-743233.svg` — Spider-Man Uniwersum
 - `film-748224.svg` — Okja
 - `film-748302.svg` — Człowiek-scyzoryk
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
+- `film-750704.svg` — Uciekaj!
 - `film-751.svg` — Rejs
 - `film-751495.svg` — Dungeons & Dragons: Złodziejski honor
 - `film-751753.svg` — Legion samobójców: The Suicide Squad
+- `film-752260.svg` — Coco
 - `film-754800.svg` — Barbie
 - `film-757778.svg` — Nie czas umierać
 - `film-759.svg` — Gwiezdne wojny: Część IV - Nowa nadzieja
@@ -532,9 +530,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
 - `film-7656.svg` — Memento
+- `film-767406.svg` — Trzy billboardy za Ebbing, Missouri
 - `film-772.svg` — Las Vegas Parano
 - `film-772700.svg` — Najlepszy
 - `film-774267.svg` — The Eleven O'Clock
+- `film-775970.svg` — Kształt wody
 - `film-776316.svg` — Król Lew
 - `film-777.svg` — Cube
 - `film-778537.svg` — Minionki: Wejście Gru

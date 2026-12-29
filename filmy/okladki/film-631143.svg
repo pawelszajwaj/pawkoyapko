@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sinister: ciemny strych domu na przedmieściach, stary projektor filmowy Super 8 na skrzyni rzuca smugę białego światła na pustą ścianę, gdzie widnieje tylko migoczący prostokąt z zarysowaną klatką filmu, a obok leży kartonowe pudło ze szpulami taśmy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a08"/><stop offset="1" stop-color="#2a2418"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- belki strychu -->
+  <path d="M0 50 L100 20 L200 50" stroke="#2a2014" stroke-width="5" fill="none"/>
+  <g stroke="#1a140c" stroke-width="2"><path d="M40 38 V100 M160 38 V100"/></g>
+  <!-- ekran na ścianie -->
+  <rect x="104" y="40" width="48" height="34" fill="#e8e4d4" opacity=".85"/>
+  <rect x="104" y="40" width="48" height="34" fill="none" stroke="#1a1a14" stroke-width="3" stroke-dasharray="3 3"/>
+  <g fill="#8a8670" opacity=".5"><rect x="118" y="52" width="20" height="12"/></g>
+  <!-- smuga -->
+  <path d="M70 82 L104 40 V74Z" fill="#f8f4e0" opacity=".2"/>
+  <!-- projektor -->
+  <g transform="translate(70 84)"><rect x="-14" y="-6" width="20" height="12" fill="#3a3a3a"/><circle cx="-12" cy="-12" r="6" fill="none" stroke="#5a5a5a" stroke-width="1.4"/><circle cx="2" cy="-12" r="6" fill="none" stroke="#5a5a5a" stroke-width="1.4"/><circle cx="-12" cy="-12" r="1.4" fill="#5a5a5a"/><circle cx="2" cy="-12" r="1.4" fill="#5a5a5a"/><rect x="6" y="-3" width="4" height="5" fill="#f8f4e0"/></g>
+  <rect x="52" y="90" width="36" height="10" fill="#4a3a24"/>
+  <!-- podłoga -->
+  <path d="M0 98 H200 V200 H0Z" fill="#1e1810"/>
+  <g stroke="#14100a" stroke-width="1"><path d="M0 106 H200 M0 114 H200"/></g>
+  <!-- pudło -->
+  <g transform="translate(124 106)"><rect x="-14" y="-8" width="28" height="16" fill="#8a6a40"/><path d="M-14 -8 L-18 -14 H10 L14 -8" fill="#9a7a4a"/><g fill="#5a5a5a"><ellipse cx="-6" cy="-9" rx="5" ry="2"/><ellipse cx="6" cy="-10" rx="5" ry="2"/></g><g fill="#1a1a1a"><circle cx="-6" cy="-9" r="1"/><circle cx="6" cy="-10" r="1"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060402"/>
+</svg>
