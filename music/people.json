@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Through The Wire",
+     "artists": "Kanye West",
+     "image": "https://i.scdn.co/image/ab67616d0000485125b055377757b3cdd6f26b78",
+     "url": "https://open.spotify.com/track/4mmkhcEm1Ljy1U9nwtsxUo",
+     "played_at": "2026-12-29T11:57:25.271Z"
+    },
+    {
+     "name": "Empire State Of Mind",
+     "artists": "JAŸ-Z, Alicia Keys",
+     "image": "https://i.scdn.co/image/ab67616d00004851fec1b815bb3c50a64a90fd10",
+     "url": "https://open.spotify.com/track/2igwFfvr1OAGX9SKDCPBwO",
+     "played_at": "2026-12-29T11:53:43.579Z"
+    },
+    {
+     "name": "Day 'N' Nite (Nightmare)",
+     "artists": "Kid Cudi",
+     "image": "https://i.scdn.co/image/ab67616d00004851713f297a7bdc1d48971062b2",
+     "url": "https://open.spotify.com/track/60PAzFNW3vAiAiVK6DRJfB",
+     "played_at": "2026-12-29T11:49:06.100Z"
+    },
+    {
      "name": "Rapp Snitch Knishes",
      "artists": "MF DOOM, Mr. Fantastik",
      "image": "https://i.scdn.co/image/ab67616d0000485152f194d02c39909d1b284799",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851e922211eede5ae8017ff802f",
      "url": "https://open.spotify.com/track/2WRFD9WczJ975X2K1Y9YVs",
      "played_at": "2026-12-29T11:23:04.795Z"
-    },
-    {
-     "name": "POWER",
-     "artists": "Kanye West",
-     "image": "https://i.scdn.co/image/ab67616d00004851d9194aa18fa4c9362b47464f",
-     "url": "https://open.spotify.com/track/2gZUPNdnz5Y45eiGxpHGSc",
-     "played_at": "2026-12-29T11:19:23.302Z"
-    },
-    {
-     "name": "Ride",
-     "artists": "Twenty One Pilots",
-     "image": "https://i.scdn.co/image/ab67616d000048512df0d98a423025032d0db1f7",
-     "url": "https://open.spotify.com/track/2Z8WuEywRWYTKe1NybPQEW",
-     "played_at": "2026-12-29T11:14:30.696Z"
-    },
-    {
-     "name": "Holiday",
-     "artists": "Green Day",
-     "image": "https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354",
-     "url": "https://open.spotify.com/track/0lvhEsN1zkMzfp2M1o17yy",
-     "played_at": "2026-12-29T11:10:55.700Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T11:45:51+00:00"
+   "updated_at": "2026-12-29T12:01:20+00:00"
   }
  ]
 }
