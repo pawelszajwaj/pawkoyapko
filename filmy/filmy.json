@@ -1,5 +1,5 @@
 {
- "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
  "filmy": [
   {
    "id": "total-recall",
@@ -40,27 +40,6 @@
    "opis": "Zbuntowany generał zajmuje Alcatraz z zakładnikami i rakietami z trującym gazem wycelowanymi w San Francisco. Do środka idą chemik z FBI, który dotąd strzelał tylko na strzelnicy, i jedyny człowiek, któremu udało się z tej wyspy uciec.",
    "motyw": "wyspa",
    "kolor": "#38e07a",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
-  },
-  {
-   "id": "rambo-first-blood",
-   "tytul": "Rambo: First Blood",
-   "pl": "Rambo: Pierwsza krew",
-   "rok": 1982,
-   "rezyser": "Ted Kotcheff",
-   "obsada": [
-    "Sylvester Stallone",
-    "Richard Crenna",
-    "Brian Dennehy",
-    "David Caruso"
-   ],
-   "minuty": 93,
-   "gatunek": "akcja · dramat",
-   "kategoria": 18,
-   "opis": "Weteran z Wietnamu John Rambo przychodzi do małego miasteczka odwiedzić kolegę z oddziału i trafia na szeryfa, który nie chce go tu widzieć. Po brutalnym zatrzymaniu ucieka w zalesione góry i zaczyna wojnę, której miasteczko nie ma szans wygrać.",
-   "motyw": "las",
-   "kolor": "#9fc28a",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   },
@@ -123,6 +102,81 @@
    "opis": "Mistrz sztuk walki, gwiazdor filmów akcji i policjantka trafiają na tajemniczą wyspę, na turniej, od którego zależą losy Ziemi. Jeśli przegrają, Ziemię przejmie władca innego wymiaru, a całości pilnuje bóg piorunów, który dużo wie, ale niewiele mówi.",
    "motyw": "turniej",
    "kolor": "#ffb21e",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "the-kick",
+   "tytul": "The Kick",
+   "rok": 2011,
+   "rezyser": "Prachya Pinkaew",
+   "obsada": [
+    "JeeJa Yanin",
+    "Brahim Chab"
+   ],
+   "minuty": 105,
+   "gatunek": "akcja · komedia · sztuki walki",
+   "kategoria": 12,
+   "opis": "Koreańska rodzina zakochana w taekwondo prowadzi w Bangkoku szkołę walki, a syn wolałby tańczyć K-pop. Kiedy przypadkiem udaremniają kradzież bezcennego tajskiego zabytku, zostają bohaterami, a gang, któremu popsuli plany, przychodzi po zemstę.",
+   "motyw": "ogien",
+   "kolor": "#ff7a1a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "evil-dead-2",
+   "tytul": "Evil Dead II",
+   "pl": "Martwe zło 2",
+   "rok": 1987,
+   "rezyser": "Sam Raimi",
+   "obsada": [
+    "Bruce Campbell",
+    "Sarah Berry"
+   ],
+   "minuty": 81,
+   "gatunek": "horror · komedia",
+   "kategoria": 18,
+   "opis": "Ash zabiera dziewczynę do chaty w lesie, gdzie z taśmy magnetofonowej odczytane zostają zaklęcia budzące coś, co lepiej byłoby zostawić w spokoju. Noc, która następuje, jest równie straszna, co absurdalnie zabawna.",
+   "motyw": "chata",
+   "kolor": "#7dff6a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "clerks",
+   "tytul": "Clerks",
+   "pl": "Sprzedawcy",
+   "rok": 1994,
+   "rezyser": "Kevin Smith",
+   "obsada": [
+    "Brian O'Halloran",
+    "Jeff Anderson"
+   ],
+   "minuty": 92,
+   "gatunek": "komedia",
+   "kategoria": 16,
+   "opis": "Dante miał mieć wolne, ale szef prosi go o zastępstwo w sklepiku „tylko do południa”. Mija cały dzień przy ladzie: klienci-dziwacy, kumpel z wypożyczalni wideo obok, który nie ma zamiaru pracować, i rozmowy o wszystkim, od dziewczyn po Gwiezdne wojny.",
+   "motyw": "sklep",
+   "kolor": "#e8e8e8",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "hard-boiled",
+   "tytul": "Hard Boiled",
+   "pl": "Dzieci Triady",
+   "rok": 1992,
+   "rezyser": "John Woo",
+   "obsada": [
+    "Chow Yun-fat",
+    "Tony Leung"
+   ],
+   "minuty": 126,
+   "gatunek": "akcja · thriller",
+   "kategoria": 18,
+   "opis": "Inspektor z Hongkongu, który gra jazz w wolnych chwilach, poluje na gang przemytników broni, odpowiedzialny za śmierć jego partnera. Po drodze trafia na tajniaka po drugiej stronie, a wszystko kończy się jedną z najdłuższych strzelanin w historii kina.",
+   "motyw": "golebie",
+   "kolor": "#ff4a3a",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   }

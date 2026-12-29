@@ -227,6 +227,101 @@ const MOTYWY = {
       <path d="M40 196 H170" stroke="#05020a" stroke-width="3"/>
     </g>
     <path d="M0 196 H200 V200 H0Z" fill="#05020a"/>`,
+  // The Kick: nocna kuchnia, facet z odchyloną głową zieje ogniem po gazie z kuchenki
+  ogien: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0d08"/><stop offset="1" stop-color="#4a1f0e"/></linearGradient>
+      <radialGradient id="${p}B" cx=".72" cy=".32" r=".6"><stop offset="0" stop-color="#ffcf6a" stop-opacity=".75"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${p}F" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff6c8"/><stop offset=".3" stop-color="#ffd23f"/><stop offset=".7" stop-color="#ff6a1a"/><stop offset="1" stop-color="#c2201a" stop-opacity=".2"/></linearGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    ${[...Array(9)].map((_, i) => `<path d="M${i * 24} 0 V140 M0 ${i * 18} H200" stroke="#6b3418" stroke-width="1" opacity=".5"/>`).join('')}
+    <rect width="200" height="200" fill="url(#${p}B)"/>
+    <path d="M150 14 H190 V44 H150Z" fill="#2a120a"/><path d="M154 18 H186 V40 H154Z" fill="#3a1a0d"/>
+    <g transform="translate(32 30) scale(.8)">
+    <path d="M84 84 C108 66 122 52 132 30 C140 44 152 36 158 22 C160 40 176 40 186 30 C178 52 186 62 196 66 C176 70 168 84 150 80 C138 92 120 90 96 92 Z" fill="url(#${p}F)"/>
+    <path d="M86 86 C110 72 128 62 146 52 C140 66 126 78 98 90Z" fill="#fff6c8" opacity=".85"/>
+    <g fill="#0b0503">
+      <path d="M58 70 C58 58 70 52 80 58 C86 62 88 70 86 80 L92 84 L86 90 C82 96 74 98 70 96 L66 104 L50 104 L52 90 C50 82 54 74 58 70Z"/>
+      <path d="M38 108 C42 102 56 98 66 100 C78 100 90 106 96 116 L100 140 H30 Z"/>
+      <path d="M90 112 C100 104 110 100 120 96 L124 102 C112 108 104 114 98 120Z"/>
+    </g>
+    </g>
+    <path d="M100 140 C120 130 128 150 150 142" stroke="#2a2a30" stroke-width="3" fill="none"/>
+    <rect x="0" y="140" width="200" height="60" fill="#120806"/>
+    <rect x="96" y="136" width="104" height="10" fill="#2b2b30"/>
+    ${[124, 168].map(x => `<ellipse cx="${x}" cy="136" rx="14" ry="3" fill="none" stroke="#5ab8ff" stroke-width="2"/><ellipse cx="${x}" cy="135" rx="9" ry="2" fill="#9fe0ff" opacity=".7"/>`).join('')}`,
+
+  // Evil Dead II: chata w lesie nocą, wir na niebie, powykrzywiane drzewa, piła łańcuchowa oparta o werandę
+  chata: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060a"/><stop offset=".6" stop-color="#16201a"/><stop offset="1" stop-color="#2a3a22"/></linearGradient>
+      <radialGradient id="${p}W" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d8ffb0" stop-opacity=".9"/><stop offset=".35" stop-color="#7dff6a" stop-opacity=".5"/><stop offset="1" stop-color="#2a6a1a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${p}M" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8c8a0" stop-opacity="0"/><stop offset=".5" stop-color="#a8c8a0" stop-opacity=".35"/><stop offset="1" stop-color="#a8c8a0" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="104" cy="56" r="44" fill="url(#${p}W)"/>
+    ${[14, 24, 34].map((r, i) => `<path d="M${104 - r} 56 A${r} ${r * .7} 0 1 1 ${104 + r * .8} ${62 + i * 2}" fill="none" stroke="#b8ff8a" stroke-width="1.2" opacity="${.7 - i * .15}"/>`).join('')}
+    <path d="M18 140 C22 110 14 92 26 70 M26 70 C18 60 10 58 4 50 M26 70 C34 58 30 46 40 38 M22 96 C30 90 40 92 46 84" stroke="#050605" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M182 140 C178 112 190 96 176 74 M176 74 C186 62 194 60 200 54 M176 74 C168 60 172 48 160 40 M180 100 C170 96 162 98 156 90" stroke="#050605" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M62 132 V102 L100 80 L138 102 V132Z" fill="#0a0c08"/>
+    <path d="M56 104 L100 76 L144 104" stroke="#1a1a12" stroke-width="4" fill="none"/>
+    <rect x="76" y="106" width="16" height="12" fill="#ffd27a"/><rect x="83" y="106" width="2" height="12" fill="#0a0c08"/><rect x="76" y="111" width="16" height="2" fill="#0a0c08"/>
+    <rect x="104" y="108" width="14" height="24" fill="#2a1a0a"/>
+    <rect y="112" width="200" height="30" fill="url(#${p}M)"/>
+    <g fill="#0a0c08" transform="translate(130 122) rotate(-60)"><rect x="0" y="-5" width="16" height="10" rx="2"/><rect x="15" y="-2.5" width="20" height="5" rx="2.5"/><path d="M-4 -4 Q-10 0 -4 4" stroke="#0a0c08" stroke-width="2" fill="none"/></g>
+    <rect y="132" width="200" height="68" fill="#060805"/>`,
+
+  // Clerks: czarno-biały dzień, dwa sklepiki obok siebie, opuszczone rolety, kij hokejowy i krążek na chodniku
+  sklep: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f2f2"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient>
+      <linearGradient id="${p}R" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8a8a"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="160" cy="34" r="14" fill="#ffffff"/>
+    <rect x="18" y="40" width="164" height="100" fill="#3a3a3a"/>
+    <rect x="18" y="36" width="164" height="8" fill="#1a1a1a"/>
+    <rect x="26" y="52" width="70" height="16" fill="#e8e8e8"/><rect x="104" y="52" width="70" height="16" fill="#cfcfcf"/>
+    <rect x="30" y="56" width="62" height="2" fill="#5a5a5a"/><rect x="30" y="61" width="40" height="2" fill="#5a5a5a"/>
+    <rect x="108" y="56" width="62" height="2" fill="#4a4a4a"/><rect x="108" y="61" width="30" height="2" fill="#4a4a4a"/>
+    <rect x="26" y="74" width="70" height="66" fill="url(#${p}R)"/>
+    ${[...Array(13)].map((_, i) => `<path d="M26 ${77 + i * 5} H96" stroke="#3a3a3a" stroke-width=".8"/>`).join('')}
+    <rect x="50" y="90" width="22" height="12" fill="#f4f4f4" transform="rotate(-4 61 96)"/>
+    <rect x="104" y="74" width="70" height="66" fill="#1e1e1e"/>
+    <rect x="108" y="78" width="62" height="40" fill="#5a5a5a" opacity=".6"/>
+    ${[0, 1, 2, 3, 4].map(i => `<rect x="${112 + i * 11}" y="${86 + (i % 2) * 2}" width="8" height="12" fill="#d0d0d0" opacity=".8"/>`).join('')}
+    <rect y="140" width="200" height="60" fill="#6a6a6a"/>
+    <path d="M0 142 H200" stroke="#2a2a2a" stroke-width="2"/>
+    <path d="M60 150 L98 132 L104 134 L70 152 L58 156Z" fill="#1a1a1a"/>
+    <ellipse cx="116" cy="146" rx="6" ry="2.2" fill="#0a0a0a"/>
+    <circle cx="146" cy="128" r="2" fill="#c2201a"/>`,
+
+  // Hard Boiled: noc, eksplozja w tle, białe gołębie w locie, sylwetka z wyciągniętą bronią, łuski w powietrzu
+  golebie: p => {
+    const golab = (x, y, k, r) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})" fill="#f4f4f0">
+      <path d="M0 0 C-6 -10 -16 -14 -22 -12 C-14 -8 -8 -2 -4 2Z"/><path d="M0 0 C4 -12 12 -18 20 -18 C14 -10 8 -2 4 2Z"/>
+      <ellipse cx="0" cy="2" rx="7" ry="3.2"/><path d="M6 1 L11 0 L7 3Z"/><path d="M-6 2 L-12 0 L-11 5Z"/></g>`;
+    return `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061018"/><stop offset=".7" stop-color="#12303a"/><stop offset="1" stop-color="#1c2a2a"/></linearGradient>
+      <radialGradient id="${p}E" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c0"/><stop offset=".35" stop-color="#ffa23a"/><stop offset=".7" stop-color="#ff4a3a" stop-opacity=".6"/><stop offset="1" stop-color="#ff4a3a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="128" cy="112" r="70" fill="url(#${p}E)"/>
+    ${[[0,30],[40,46],[160,40],[176,92],[20,100]].map(([x, y]) => `<rect x="${x}" y="${y}" width="${14 + (x % 3) * 4}" height="${30 + (y % 4) * 6}" fill="#0b1a22" opacity=".7"/>`).join('')}
+    <g fill="#05080a">
+      <circle cx="72" cy="66" r="7"/>
+      <path d="M64 74 C70 72 78 72 82 76 L86 104 L94 140 H82 L76 112 L70 140 H58 L62 104 C58 96 58 84 64 74Z"/>
+      <path d="M80 78 L118 70 L119 75 L82 84Z"/><path d="M114 66 H128 V71 H114Z"/>
+      <path d="M66 80 L42 92 L44 97 L68 88Z"/><path d="M34 90 H46 V95 H34Z"/>
+    </g>
+    <circle cx="132" cy="68" r="5" fill="#fff6c8"/><path d="M128 68 L144 63 L140 68 L146 72Z" fill="#ffd23f"/>
+    <circle cx="30" cy="92" r="4" fill="#fff6c8"/>
+    ${[[110,50,-30],[140,44,20],[150,58,70],[96,40,-60]].map(([x, y, r]) => `<rect x="${x}" y="${y}" width="2.4" height="5" rx="1" fill="#e8c060" transform="rotate(${r} ${x} ${y})"/>`).join('')}
+    ${golab(150, 36, 1, -12)}${golab(48, 44, .8, 14)}${golab(116, 92, .9, -4)}${golab(168, 76, .6, 20)}${golab(26, 64, .55, -18)}
+    <rect y="140" width="200" height="60" fill="#05080a"/>`;
+  },
   inny: (p, k) => `
     <defs>
       <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a0b4a"/><stop offset="1" stop-color="${k}"/></linearGradient>
