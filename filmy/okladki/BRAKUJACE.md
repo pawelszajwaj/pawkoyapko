@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 170 · brakuje: 467**
+**Gotowe: 180 · brakuje: 457**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-191345.svg` | Zodiak (Zodiac) | 2007 | Dramat, Thriller, Kryminał | obejrzane · ★8 |
-| `film-763722.svg` | Szybcy i wściekli 10 (Fast X) | 2023 | Akcja | obejrzane · ★4 |
-| `film-5848.svg` | Gliniarz w przedszkolu (Kindergarten Cop) | 1990 | Komedia kryminalna | obejrzane · ★7 |
-| `film-10011888.svg` | Dzień Matki | 2023 | Thriller, Akcja | obejrzane · ★4 |
-| `film-527837.svg` | Indiana Jones i artefakt przeznaczenia (Indiana Jones and the Dial of Destiny) | 2023 | Przygodowy | obejrzane · ★6 |
-| `film-6223.svg` | Hot Shots! | 1991 | Komedia, Akcja | obejrzane · ★6 |
-| `film-850581.svg` | Super Mario Bros. Film (The Super Mario Bros. Movie) | 2023 | Komedia, Animacja, Przygodowy | obejrzane · ★7 |
-| `film-842826.svg` | Spider-Man: Poprzez multiwersum (Spider-Man: Across the Spider-Verse) | 2023 | Animacja, Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-192246.svg` | Pingwiny: przygoda na wyspie (Los pintin al rescate) | 2000 | Animacja, Familijny, Przygodowy, Komedia | obejrzane · ★5 |
-| `film-9877.svg` | Super Mario Bros. | 1993 | Fantasy, Przygodowy | obejrzane · ★6 |
 | `film-806077.svg` | Strażnicy Galaktyki: Volume 3 (Guardians of the Galaxy Vol. 3) | 2023 | Akcja, Komedia, Sci-Fi | obejrzane · ★7 |
 | `film-10011868.svg` | Suzume (Suzume no Tojimari) | 2022 | Fantasy, Przygodowy, Anime | obejrzane · ★5 |
 | `film-346814.svg` | Paprika | 2006 | Horror, Sci-Fi, Anime | obejrzane · ★7 |
@@ -488,6 +478,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10010007.svg` — Obcy: Romulus
 - `film-10011311.svg` — Nosferatu
 - `film-10011435.svg` — Morska bestia
+- `film-10011888.svg` — Dzień Matki
 - `film-10014539.svg` — Joker: Folie à Deux
 - `film-10014621.svg` — Thunderbolts*
 - `film-10016660.svg` — Avengers: Doomsday
@@ -563,6 +554,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
 - `film-187.svg` — Titanic
+- `film-191345.svg` — Zodiak
+- `film-192246.svg` — Pingwiny: przygoda na wyspie
 - `film-196558.svg` — Na fali
 - `film-219794.svg` — Flash
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
@@ -598,12 +591,15 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
 - `film-506934.svg` — Wielki Gatsby
+- `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
+- `film-5848.svg` — Gliniarz w przedszkolu
 - `film-596885.svg` — John ginie na końcu
 - `film-603930.svg` — Pod skórą
 - `film-614165.svg` — Operacja Argo
+- `film-6223.svg` — Hot Shots!
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-656595.svg` — Przeznaczenie
@@ -618,6 +614,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
 - `film-754800.svg` — Barbie
+- `film-763722.svg` — Szybcy i wściekli 10
 - `film-765124.svg` — Mama i tata
 - `film-777.svg` — Cube
 - `film-7851.svg` — Mortal Kombat
@@ -636,7 +633,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
+- `film-842826.svg` — Spider-Man: Poprzez multiwersum
 - `film-849788.svg` — Furiosa: Saga Mad Max
+- `film-850581.svg` — Super Mario Bros. Film
 - `film-857724.svg` — Luca
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
@@ -649,3 +648,4 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls
 - `film-95747.svg` — Mad Max: Na drodze gniewu
+- `film-9877.svg` — Super Mario Bros.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gliniarz w przedszkolu: kolorowa sala przedszkolna z kredkowymi rysunkami na ścianie i maleńkimi krzesełkami, na niskim stoliku leży błyszcząca policyjna odznaka, a z otwartej śniadaniówki wychyla się fretka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d8f0"/><stop offset="1" stop-color="#e8f0d0"/></linearGradient>
+    <g id="k"><rect x="-6" y="0" width="12" height="3" fill="currentColor"/><path d="M-5 3 V12 M5 3 V12 M-5 0 V-10" stroke="currentColor" stroke-width="2"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- rysunki -->
+  <g transform="rotate(-4 50 48)"><rect x="34" y="34" width="32" height="26" fill="#fff"/><circle cx="58" cy="42" r="4" fill="#ffd23a"/><path d="M38 56 L46 46 L54 56Z" fill="#e85a5a"/><path d="M36 58 H64" stroke="#3ab84a" stroke-width="2"/></g>
+  <g transform="rotate(5 150 46)"><rect x="134" y="32" width="32" height="26" fill="#fff"/><circle cx="146" cy="42" r="4" fill="none" stroke="#3a6ae8" stroke-width="1.4"/><path d="M146 46 V52 M142 50 L146 48 L150 50 M144 56 L146 52 L148 56" stroke="#3a6ae8" stroke-width="1.2" fill="none"/><path d="M156 52 Q160 40 164 52" stroke="#ff5ab0" stroke-width="1.4" fill="none"/></g>
+  <path d="M80 30 L86 40 L92 30 L98 40 L104 30 L110 40 L116 30" stroke="#ff8a3a" stroke-width="1.4" fill="none"/>
+  <!-- podłoga -->
+  <path d="M0 98 H200 V200 H0Z" fill="#e8c890"/>
+  <!-- krzesełka -->
+  <use href="#k" x="40" y="100" color="#e85a5a"/><use href="#k" x="160" y="100" color="#3a8ae8"/>
+  <!-- stolik -->
+  <rect x="60" y="88" width="84" height="6" rx="2" fill="#ffd23a"/><path d="M66 94 V112 M138 94 V112" stroke="#e8b010" stroke-width="3"/>
+  <!-- odznaka -->
+  <g transform="translate(84 84)"><path d="M0 -8 L2 -3 L7 -4 L4 0 L7 4 L2 3 L0 8 L-2 3 L-7 4 L-4 0 L-7 -4 L-2 -3Z" fill="#e8c83a" stroke="#a8881a" stroke-width=".6"/><circle r="2.4" fill="#fff4c0"/></g>
+  <!-- śniadaniówka z fretką -->
+  <g transform="translate(118 80)">
+    <rect x="-10" y="0" width="20" height="10" rx="1" fill="#3ab84a"/><path d="M-10 0 L-12 -6 H8 L10 0" fill="#2aa83a"/><path d="M-3 -6 Q0 -10 3 -6" stroke="#1a6a2a" stroke-width="1" fill="none"/>
+    <path d="M-2 0 Q-4 -10 2 -14 Q8 -16 10 -12 Q8 -8 4 -6 Q2 -2 2 0Z" fill="#f0e8d8"/>
+    <path d="M6 -14 Q10 -12 9 -10" fill="#3a2a1a"/><circle cx="6" cy="-12" r=".8" fill="#1a1a1a"/><circle cx="10" cy="-11.6" r=".6" fill="#ff8ab0"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#3a2a1a"/>
+</svg>

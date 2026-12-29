@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Spider-Man: Poprzez multiwersum: miasto z wieżowców, z których każdy namalowany jest w innym stylu – rastrowe kropki, akwarela, ostre kreski, neon – rozcina je świetlista szczelina między wymiarami, a przez cały kadr ciągnie się pojedyncza nić pajęczyny -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a4a"/><stop offset=".6" stop-color="#d83a6a"/><stop offset="1" stop-color="#ffb03a"/></linearGradient>
+    <pattern id="d" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#3a1a5a"/></pattern>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieżowce w różnych stylach -->
+  <rect x="32" y="44" width="26" height="76" fill="#3ab0ff"/><rect x="32" y="44" width="26" height="76" fill="url(#d)"/>
+  <rect x="62" y="60" width="20" height="60" fill="#ffd23a"/><path d="M62 70 L82 64 M62 82 L82 76 M62 94 L82 88 M62 106 L82 100" stroke="#1a1a1a" stroke-width="1.4"/>
+  <path d="M120 120 V50 Q130 40 140 50 V120Z" fill="#8ad8a8" opacity=".85"/><path d="M122 60 Q130 56 138 62 M122 80 Q130 74 138 82" stroke="#3a8a6a" stroke-width="2" fill="none" opacity=".6"/>
+  <rect x="146" y="36" width="24" height="84" fill="#120a2a"/><g fill="none" stroke="#3affd8" stroke-width="1"><rect x="150" y="42" width="16" height="10"/><rect x="150" y="58" width="16" height="10"/><rect x="150" y="74" width="16" height="10"/></g>
+  <!-- szczelina -->
+  <path d="M100 26 L94 50 L104 64 L96 86 L106 104 L100 120" stroke="#fff" stroke-width="5" fill="none"/>
+  <path d="M100 26 L94 50 L104 64 L96 86 L106 104 L100 120" stroke="#ff3aff" stroke-width="10" fill="none" opacity=".3"/>
+  <g fill="#3affd8"><rect x="86" y="40" width="4" height="4"/><rect x="108" y="58" width="3" height="3"/><rect x="88" y="92" width="3" height="3"/><rect x="110" y="96" width="4" height="4"/></g>
+  <!-- nić -->
+  <path d="M30 32 Q100 60 172 30" stroke="#f0f0f0" stroke-width="1" fill="none"/>
+  <path d="M0 120 H200 V200 H0Z" fill="#14081e"/>
+</svg>

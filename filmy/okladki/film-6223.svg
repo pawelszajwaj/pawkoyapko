@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Hot Shots!: jaskrawe niebo nad oceanem, odrzutowiec myśliwski pikuje zostawiając smugę dymu zwiniętą w serce, w dole na wodzie lotniskowiec, a na pierwszym planie spada z nieba pomarańczowa rakieta z przyklejoną przyssawką -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7ae8"/><stop offset="1" stop-color="#b8e8ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- smuga w kształcie serca -->
+  <path d="M100 96 Q60 70 66 48 Q72 32 90 38 Q100 42 100 52 Q100 42 110 38 Q128 32 134 48 Q140 70 112 86" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+  <!-- myśliwiec -->
+  <g transform="translate(118 80) rotate(40)">
+    <path d="M-14 0 L10 -2 L16 0 L10 2Z" fill="#8a94a0"/>
+    <path d="M-2 -1 L-8 -10 H-4 L4 -1Z M-2 1 L-8 10 H-4 L4 1Z" fill="#6a7480"/>
+    <path d="M-14 0 L-18 -5 H-14 L-10 0Z" fill="#6a7480"/>
+    <path d="M6 -1 H10" stroke="#2a3a5a" stroke-width="1.4"/>
+  </g>
+  <!-- ocean i lotniskowiec -->
+  <path d="M0 104 H200 V200 H0Z" fill="#1a4a8a"/>
+  <g transform="translate(40 100)"><path d="M0 4 H50 L46 10 H4Z" fill="#5a5e66"/><rect x="34" y="-4" width="6" height="8" fill="#5a5e66"/><path d="M4 4 H44" stroke="#f0f0f0" stroke-width=".6" stroke-dasharray="2 2"/></g>
+  <!-- rakieta z przyssawką -->
+  <g transform="translate(152 104) rotate(150)"><rect x="-3" y="-12" width="6" height="20" rx="3" fill="#ff7a1a"/><path d="M-3 6 L-6 12 H-3Z M3 6 L6 12 H3Z" fill="#e85a0a"/><path d="M0 -12 V-16" stroke="#8a5a2a" stroke-width="1.4"/><path d="M-4 -18 Q0 -14 4 -18Z" fill="#e82a2a"/></g>
+  <path d="M10 112 H40 M110 116 H150" stroke="#8ac8ff" stroke-width="1" opacity=".6"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#0a2448"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zodiak: redakcja gazety w San Francisco późną nocą, za oknem mgła i światła wiszącego mostu, na biurku pod lampą maszyna do pisania i kartka gęsto zapisana geometrycznymi znakami szyfru, obok pełna popielniczka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14181e"/><stop offset="1" stop-color="#2a2a24"/></linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4450"/><stop offset="1" stop-color="#8a8e88"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#ffe0a0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe0a0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z mostem -->
+  <rect x="96" y="30" width="70" height="50" fill="url(#o)"/>
+  <path d="M96 66 H166" stroke="#c84a2a" stroke-width="1.4"/>
+  <path d="M116 80 V40 M146 80 V40" stroke="#c84a2a" stroke-width="2"/>
+  <path d="M96 52 Q116 70 131 66 Q146 70 166 52" stroke="#c84a2a" stroke-width=".8" fill="none"/>
+  <g fill="#ffd890"><circle cx="104" cy="66" r=".8"/><circle cx="124" cy="66" r=".8"/><circle cx="138" cy="66" r=".8"/><circle cx="158" cy="66" r=".8"/></g>
+  <rect x="96" y="30" width="70" height="50" fill="#c8c8c8" opacity=".25"/>
+  <path d="M131 30 V80 M96 55 H166" stroke="#14181e" stroke-width="2"/>
+  <!-- lampa -->
+  <circle cx="70" cy="80" r="40" fill="url(#l)"/>
+  <path d="M50 92 L56 60 L70 54" stroke="#1a1a1a" stroke-width="2" fill="none"/><path d="M64 52 L80 50 L78 60 L68 60Z" fill="#2a4a3a"/>
+  <!-- biurko -->
+  <path d="M0 92 H200 V200 H0Z" fill="#3a2a1a"/>
+  <!-- maszyna -->
+  <g transform="translate(110 84)"><path d="M0 10 L4 0 H34 L38 10Z" fill="#1a1a1a"/><rect x="6" y="-6" width="26" height="6" fill="#2a2a2a"/><rect x="10" y="-14" width="18" height="10" fill="#f0ece0"/><g fill="#5a5a5a"><circle cx="10" cy="5" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="20" cy="5" r="1"/><circle cx="25" cy="5" r="1"/><circle cx="30" cy="5" r="1"/></g></g>
+  <!-- kartka z szyfrem -->
+  <g transform="rotate(-8 70 104)">
+    <rect x="50" y="92" width="40" height="28" fill="#f0e8d8"/>
+    <g stroke="#2a2a3a" stroke-width=".8" fill="none">
+      <path d="M54 97 L57 100 M60 96 V100 M64 98 H67 M70 96 L72 100 L74 96 M78 97 H82 M84 96 V100"/>
+      <circle cx="56" cy="106" r="1.4"/><path d="M60 104 L63 108 M63 104 L60 108 M66 104 H69 V108 M73 104 V108 H76 M80 104 L83 108 M86 104 L84 108"/>
+      <path d="M54 114 H57 M60 112 L63 116 L66 112 M69 112 V116 M72 114 H76 M80 112 L82 116 M86 112 L86 116"/>
+    </g>
+  </g>
+  <!-- popielniczka -->
+  <ellipse cx="34" cy="104" rx="8" ry="3" fill="#5a5a5a"/><path d="M36 102 L46 98" stroke="#e8e0d0" stroke-width="1.2"/><path d="M46 98 Q50 90 46 82" stroke="#c8c8c8" stroke-width=".6" fill="none" opacity=".6"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#140e0a"/>
+</svg>

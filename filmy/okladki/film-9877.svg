@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Super Mario Bros. (1993): mroczne, dystopijne miasto z równoległego wymiaru, wieżowce oplecione zwisającym grzybem i pnączami, w ciemności świecą żółte neony, a pośrodku leży na postumencie kawałek meteorytu pod kopułą -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a140e"/><stop offset="1" stop-color="#2a3a1a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d8ff8a" stop-opacity=".7"/><stop offset="1" stop-color="#d8ff8a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieżowce z grzybem -->
+  <g fill="#1a221a"><rect x="30" y="34" width="22" height="86"/><rect x="56" y="54" width="18" height="66"/><rect x="128" y="40" width="20" height="80"/><rect x="152" y="28" width="22" height="92"/></g>
+  <g stroke="#6a8a3a" stroke-width="2" fill="none" opacity=".8"><path d="M34 34 Q36 50 32 60 M46 34 Q44 52 48 70 M60 54 Q62 70 58 84 M132 40 Q130 60 134 74 M158 28 Q160 46 156 62 M168 28 Q166 50 170 66"/></g>
+  <g fill="#8aa84a"><circle cx="32" cy="60" r="2"/><circle cx="48" cy="70" r="2.4"/><circle cx="134" cy="74" r="2"/><circle cx="170" cy="66" r="2.4"/></g>
+  <g fill="#ffd23a" opacity=".85"><rect x="36" y="80" width="10" height="3"/><rect x="60" y="94" width="10" height="3"/><rect x="132" y="90" width="12" height="3"/><rect x="156" y="84" width="14" height="3"/></g>
+  <!-- meteoryt pod kopułą -->
+  <circle cx="100" cy="88" r="26" fill="url(#g)"/>
+  <rect x="90" y="96" width="20" height="16" fill="#3a3a3a"/><rect x="86" y="94" width="28" height="4" fill="#5a5a5a"/>
+  <path d="M94 94 L96 84 L102 80 L108 86 L106 94Z" fill="#5a4a3a"/>
+  <path d="M98 84 L104 88" stroke="#d8ff8a" stroke-width="1"/>
+  <path d="M86 94 Q86 66 100 66 Q114 66 114 94" fill="#c8e8ff" opacity=".2" stroke="#c8e8ff" stroke-width=".8" stroke-opacity=".5"/>
+  <path d="M0 112 H200 V200 H0Z" fill="#0e140a"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#060a04"/>
+</svg>

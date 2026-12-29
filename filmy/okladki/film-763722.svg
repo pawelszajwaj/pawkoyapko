@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Szybcy i wściekli 10: Rzym w złotym zachodzie, ulicą w dół toczy się ogromna rozżarzona kula bomby, krusząc bruk, przed nią ucieka mocny czarny samochód, w tle kopuła bazyliki i pinie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8784a"/><stop offset="1" stop-color="#ffd890"/></linearGradient>
+    <radialGradient id="b" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff0a0"/><stop offset=".4" stop-color="#ff7a1a"/><stop offset="1" stop-color="#8a1a0a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kopuła i pinie -->
+  <path d="M120 70 Q120 44 140 44 Q160 44 160 70Z" fill="#a86a4a"/><rect x="138" y="34" width="4" height="10" fill="#a86a4a"/><rect x="116" y="70" width="48" height="14" fill="#a86a4a"/>
+  <g fill="#3a4a2a"><ellipse cx="40" cy="54" rx="16" ry="6"/><ellipse cx="176" cy="60" rx="14" ry="5"/></g>
+  <path d="M40 58 V84 M176 64 V84" stroke="#3a2a1a" stroke-width="2"/>
+  <!-- kamienice -->
+  <path d="M0 84 V60 H30 V84Z M170 84 V66 H200 V84Z" fill="#c88a5a"/>
+  <!-- ulica w dół -->
+  <path d="M0 84 H200 V200 H0Z" fill="#8a5a3a"/>
+  <path d="M0 92 H200 M0 102 H200 M0 114 H200" stroke="#6a3a24" stroke-width=".8"/>
+  <!-- kula -->
+  <circle cx="64" cy="76" r="22" fill="url(#b)"/>
+  <path d="M46 70 Q64 62 82 72" stroke="#5a1a0a" stroke-width="1" fill="none"/>
+  <g fill="#6a3a24"><path d="M50 98 L54 94 L58 98Z M70 100 L74 96 L78 100Z"/></g>
+  <path d="M30 90 Q40 86 44 92 M84 92 Q92 88 96 94" stroke="#ffd08a" stroke-width="1" fill="none"/>
+  <!-- samochód -->
+  <g transform="translate(118 96)"><path d="M0 12 V6 L8 4 L14 -2 H34 L40 4 L50 6 V12Z" fill="#1a1a1e"/><path d="M16 0 H32 L36 4 H14Z" fill="#3a4a5a"/><circle cx="10" cy="13" r="4" fill="#0a0a0a"/><circle cx="40" cy="13" r="4" fill="#0a0a0a"/><path d="M0 8 H-10" stroke="#ffd08a" stroke-width="1"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#2a160e"/>
+</svg>

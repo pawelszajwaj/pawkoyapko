@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Indiana Jones i artefakt przeznaczenia: na tle nieba w bursztynie unosi się ogromny brązowy mechanizm – tarcza z zazębiającymi się kołami i podziałką; pod nim przez góry pędzi nocą parowóz z wagonami, buchając iskrami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a14"/><stop offset=".6" stop-color="#8a4a1a"/><stop offset="1" stop-color="#e89a4a"/></linearGradient>
+    <radialGradient id="d" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#e8c07a"/><stop offset="1" stop-color="#7a4a1a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- tarcza -->
+  <circle cx="100" cy="62" r="30" fill="url(#d)" stroke="#4a2a0a" stroke-width="2"/>
+  <circle cx="100" cy="62" r="22" fill="none" stroke="#5a3a14" stroke-width="1"/>
+  <g stroke="#5a3a14" stroke-width="1"><path d="M100 32 V36 M100 88 V92 M70 62 H74 M126 62 H130 M79 41 L82 44 M118 80 L121 83 M121 41 L118 44 M79 83 L82 80"/></g>
+  <circle cx="92" cy="56" r="8" fill="#b8884a" stroke="#5a3a14" stroke-width="1" stroke-dasharray="2 1"/>
+  <circle cx="110" cy="70" r="6" fill="#b8884a" stroke="#5a3a14" stroke-width="1" stroke-dasharray="2 1"/>
+  <path d="M100 62 L114 50" stroke="#3a1a0a" stroke-width="1.6"/><circle cx="100" cy="62" r="2" fill="#3a1a0a"/>
+  <!-- góry -->
+  <path d="M0 100 L30 80 L50 94 L80 76 L110 96 L140 78 L170 92 L200 80 V130 H0Z" fill="#3a2418"/>
+  <!-- tory i pociąg -->
+  <path d="M0 110 H200" stroke="#1a100a" stroke-width="2"/>
+  <g fill="#0e0806">
+    <path d="M120 110 V98 H128 V92 H134 V98 H146 L150 104 V110Z"/><rect x="130" y="88" width="4" height="4"/>
+    <rect x="78" y="98" width="38" height="12"/><rect x="36" y="98" width="38" height="12"/>
+  </g>
+  <g fill="#ffc870"><rect x="82" y="101" width="5" height="4"/><rect x="92" y="101" width="5" height="4"/><rect x="102" y="101" width="5" height="4"/><rect x="40" y="101" width="5" height="4"/><rect x="50" y="101" width="5" height="4"/><rect x="60" y="101" width="5" height="4"/></g>
+  <path d="M132 88 Q120 78 108 80 Q96 82 90 74" stroke="#5a4a40" stroke-width="5" fill="none" opacity=".6"/>
+  <g fill="#ffd23a"><circle cx="128" cy="84" r=".9"/><circle cx="122" cy="80" r=".8"/><circle cx="136" cy="82" r=".8"/></g>
+  <path d="M0 116 H200 V200 H0Z" fill="#140a06"/>
+</svg>

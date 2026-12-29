@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pingwiny: przygoda na wyspie: skalista wysepka na lodowatym morzu pod jasnym niebem, na krze stoi gromadka małych pingwinów, jeden wskazuje skrzydłem na zbliżającą się łódkę z czerwonym żaglem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0e8"/><stop offset="1" stop-color="#e0f4ff"/></linearGradient>
+    <g id="p"><ellipse cx="0" cy="0" rx="4" ry="6" fill="#1a1a2a"/><ellipse cx=".6" cy="1" rx="2.6" ry="4.4" fill="#fff"/><circle cx="0" cy="-7" r="3" fill="#1a1a2a"/><path d="M2 -7 L5 -6 L2 -5Z" fill="#ffa02a"/><path d="M-2 6 L-3 7 H0Z M2 6 L1 7 H4Z" fill="#ffa02a"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wyspa -->
+  <path d="M120 98 L132 64 L146 54 L160 66 L176 60 L190 98Z" fill="#6a6a78"/>
+  <path d="M132 64 L146 54 L160 66 L150 64 L144 60Z" fill="#fff"/>
+  <!-- morze -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a6ab0"/>
+  <!-- kra -->
+  <path d="M24 104 L30 94 H86 L94 104 Z" fill="#f0f8ff"/><path d="M24 104 H94 L90 110 H28Z" fill="#a8d0f0"/>
+  <use href="#p" x="38" y="86"/><use href="#p" x="50" y="88"/><use href="#p" x="62" y="85"/><use href="#p" x="74" y="87"/>
+  <path d="M77 82 L86 76" stroke="#1a1a2a" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- łódka -->
+  <g transform="translate(140 100)"><path d="M-14 0 H14 L10 6 H-10Z" fill="#8a5a2a"/><path d="M0 0 V-24" stroke="#3a2a1a" stroke-width="1.4"/><path d="M1 -22 L14 -4 H1Z" fill="#e82a2a"/></g>
+  <path d="M10 114 H40 M110 116 H150" stroke="#c8e8ff" stroke-width="1" opacity=".6"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#0a2a50"/>
+</svg>
