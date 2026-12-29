@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 13. dzielnica: odgrodzone murem paryskie getto przyszłości, wysokie betonowe bloki połączone balkonami i dachami, nad przepaścią między nimi w biegu skacze cień traceura, a na murze z drutem kolczastym pod nim wisi ostrzegawcza tablica w żółto-czarne pasy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5a6a"/><stop offset="1" stop-color="#c8b08a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g transform="translate(0 18)">
+  <!-- bloki -->
+  <rect x="64" y="40" width="44" height="64" fill="#5a5a60"/>
+  <rect x="136" y="34" width="64" height="70" fill="#6a6a70"/>
+  <g fill="#3a3a40"><rect x="68" y="46" width="8" height="6"/><rect x="82" y="46" width="8" height="6"/><rect x="96" y="46" width="8" height="6"/><rect x="68" y="60" width="8" height="6"/><rect x="96" y="60" width="8" height="6"/><rect x="82" y="74" width="8" height="6"/><rect x="142" y="42" width="8" height="6"/><rect x="156" y="42" width="8" height="6"/><rect x="170" y="42" width="8" height="6"/><rect x="184" y="42" width="8" height="6"/><rect x="142" y="56" width="8" height="6"/><rect x="170" y="56" width="8" height="6"/><rect x="156" y="70" width="8" height="6"/><rect x="184" y="70" width="8" height="6"/></g>
+  <g fill="#c8c0a8" stroke="#2a2a30" stroke-width=".4"><rect x="64" y="36" width="44" height="4"/><rect x="136" y="30" width="64" height="4"/></g>
+  <!-- skoczek (sylwetka bez twarzy) -->
+  <g transform="translate(122 30)" fill="#1a1a1e"><circle cx="0" cy="-6" r="2.4"/><path d="M-1 -4 L-3 4 L2 4 Z"/><path d="M-2 -2 L-9 -6 M0 -2 L7 -8" stroke="#1a1a1e" stroke-width="1.6"/><path d="M-3 4 L-10 8 M1 4 L8 2 L10 6" stroke="#1a1a1e" stroke-width="1.8" fill="none"/></g>
+  <path d="M108 38 Q122 22 136 32" stroke="#fff" stroke-width=".6" stroke-dasharray="2 2" fill="none"/>
+  </g>
+  <!-- mur -->
+  <path d="M0 92 H200 V200 H0Z" fill="#8a8480"/>
+  <path d="M0 92 H200" stroke="#5a5450" stroke-width="2"/>
+  <g stroke="#3a3a3a" stroke-width=".8" fill="none"><path d="M60 92 Q66 84 72 92 Q78 84 84 92 Q90 84 96 92 Q102 84 108 92 Q114 84 120 92 Q126 84 132 92 Q138 84 144 92 Q150 84 156 92"/></g>
+  <g transform="translate(100 100)"><rect x="0" y="0" width="40" height="14" fill="#ffd23a"/><g fill="#1a1a1a"><path d="M4 0 L10 0 L4 14 L-2 14Z"/><path d="M16 0 L22 0 L16 14 L10 14Z"/><path d="M28 0 L34 0 L28 14 L22 14Z"/><path d="M40 0 L40 0 L34 14 L34 14Z"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14120e"/>
+</svg>

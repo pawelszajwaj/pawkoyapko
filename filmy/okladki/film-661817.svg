@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Grand Budapest Hotel: różowy jak tort secesyjny hotel na zboczu ośnieżonej góry w fikcyjnej republice, do drzwi prowadzi mała czerwona kolejka linowa, na pierwszym planie stoi różowe pudełko cukierni przewiązane błękitną wstążką -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8d8f0"/><stop offset="1" stop-color="#f0e8f0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góra -->
+  <path d="M0 100 L40 60 L80 40 L140 44 L200 70 V100Z" fill="#e8eef8"/>
+  <path d="M80 40 L100 52 L120 42" stroke="#c8d0e0" stroke-width="1" fill="none"/>
+  <!-- hotel -->
+  <g transform="translate(80 36)">
+    <rect x="0" y="10" width="80" height="40" fill="#f0a0b8"/>
+    <rect x="20" y="0" width="40" height="12" fill="#e890a8"/>
+    <path d="M20 0 L40 -10 L60 0Z" fill="#c86a88"/>
+    <g fill="#c86a88"><rect x="0" y="8" width="80" height="3"/><rect x="0" y="28" width="80" height="2"/></g>
+    <g fill="#fff8f0"><rect x="6" y="14" width="6" height="8"/><rect x="18" y="14" width="6" height="8"/><rect x="30" y="14" width="6" height="8"/><rect x="44" y="14" width="6" height="8"/><rect x="56" y="14" width="6" height="8"/><rect x="68" y="14" width="6" height="8"/><rect x="6" y="34" width="6" height="8"/><rect x="18" y="34" width="6" height="8"/><rect x="56" y="34" width="6" height="8"/><rect x="68" y="34" width="6" height="8"/></g>
+    <rect x="34" y="34" width="12" height="16" fill="#8a3a5a"/>
+  </g>
+  <!-- kolejka -->
+  <path d="M0 64 L84 82" stroke="#3a3a3a" stroke-width=".8"/>
+  <g transform="translate(70 79) rotate(12)"><path d="M0 -6 V0" stroke="#3a3a3a" stroke-width="1"/><rect x="-6" y="0" width="12" height="8" fill="#c82a2a"/><rect x="-4" y="2" width="3" height="3" fill="#fff8d8"/><rect x="1" y="2" width="3" height="3" fill="#fff8d8"/></g>
+  <!-- śnieg -->
+  <path d="M0 96 Q100 90 200 98 V200 H0Z" fill="#f8f8ff"/>
+  <!-- pudełko -->
+  <g transform="translate(164 96)"><rect x="-16" y="-8" width="32" height="14" fill="#f0a0c0"/><path d="M-16 -8 L-12 -12 H20 L16 -8Z" fill="#f8b8d0"/><path d="M0 -12 V6 M-16 -2 H16" stroke="#6ac8f0" stroke-width="1.6"/><path d="M0 -12 Q-6 -18 -4 -12 M0 -12 Q6 -18 4 -12" stroke="#6ac8f0" stroke-width="1.2" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1a24"/>
+</svg>

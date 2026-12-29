@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Festen: wielka jadalnia duńskiego dworu podczas urodzinowego przyjęcia, długi stół nakryty białym obrusem z rzędem świec, kryształowymi kieliszkami i stosem talerzy, nad stołem wisi stary portret w złotej ramie bez twarzy, a pośrodku stoi puste krzesło, przed nim kieliszek i łyżeczką gotową do stuknięcia w szkło -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a10"/><stop offset="1" stop-color="#5a3a24"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- boazeria -->
+  <g stroke="#3a2414" stroke-width="1"><path d="M0 70 H200 M40 70 V104 M80 70 V104 M120 70 V104 M160 70 V104"/></g>
+  <!-- portret -->
+  <rect x="80" y="30" width="44" height="34" fill="#c8a050"/><rect x="84" y="34" width="36" height="26" fill="#3a2a1e"/><path d="M90 58 Q102 42 114 58Z" fill="#2a1a10"/>
+  <!-- stół -->
+  <path d="M10 96 L40 78 H160 L190 96Z" fill="#f0ece4"/>
+  <path d="M10 96 H190 V104 H10Z" fill="#d8d0c4"/>
+  <!-- świece -->
+  <g fill="#f8f4e8"><rect x="58" y="70" width="2" height="10"/><rect x="82" y="70" width="2" height="10"/><rect x="116" y="70" width="2" height="10"/><rect x="140" y="70" width="2" height="10"/></g>
+  <g fill="#ffd23a"><ellipse cx="59" cy="68" rx="1.4" ry="2.4"/><ellipse cx="83" cy="68" rx="1.4" ry="2.4"/><ellipse cx="117" cy="68" rx="1.4" ry="2.4"/><ellipse cx="141" cy="68" rx="1.4" ry="2.4"/></g>
+  <g fill="#ffd890" opacity=".15"><circle cx="59" cy="68" r="10"/><circle cx="83" cy="68" r="10"/><circle cx="117" cy="68" r="10"/><circle cx="141" cy="68" r="10"/></g>
+  <!-- kieliszki -->
+  <g fill="none" stroke="#e8f0f8" stroke-width=".8"><path d="M68 84 L70 88 L72 84 M70 88 V91 M68 91 H72"/><path d="M128 84 L130 88 L132 84 M130 88 V91 M128 91 H132"/><path d="M150 86 L152 90 L154 86 M152 90 V93 M150 93 H154"/></g>
+  <g fill="#e8e8e0"><ellipse cx="50" cy="90" rx="6" ry="1.6"/><ellipse cx="150" cy="80" rx="5" ry="1.4"/></g>
+  <!-- kieliszek z łyżeczką na pierwszym planie -->
+  <g transform="translate(100 88)"><path d="M-4 -8 L0 0 L4 -8Z" fill="#c8e0f0" opacity=".7"/><path d="M0 0 V4 M-3 4 H3" stroke="#e8f0f8" stroke-width="1"/><path d="M8 -12 L4 -4" stroke="#c8ccd4" stroke-width="1.2"/><ellipse cx="9" cy="-13" rx="1.4" ry="2" fill="#c8ccd4"/></g>
+  <!-- krzesło -->
+  <g fill="#3a2010"><rect x="90" y="104" width="20" height="4"/><rect x="92" y="94" width="16" height="10" opacity=".9"/><rect x="90" y="108" width="2" height="10"/><rect x="108" y="108" width="2" height="10"/></g>
+  <path d="M0 104 H200 V200 H0Z" fill="#2a1a10" opacity=".6"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#100804"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Chłopcy z ferajny: tylne wejście do eleganckiego nowojorskiego klubu lat 60., przez kuchenne drzwi bije ciepłe światło, na kuchennym blacie paruje garnek z sosem pomidorowym, obok leżą świeże czosnki i żyletka, a na zewnątrz w zaułku stoi czarny cadillac z bagażnikiem zamkniętym -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0e0a"/><stop offset="1" stop-color="#3a2014"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- cegły -->
+  <g stroke="#2a140c" stroke-width=".8"><path d="M0 40 H200 M0 52 H200 M0 64 H200 M0 76 H200 M0 88 H200 M20 28 V40 M60 28 V40 M100 28 V40 M140 28 V40 M180 28 V40 M40 40 V52 M80 40 V52 M120 40 V52 M160 40 V52"/></g>
+  <!-- drzwi kuchenne -->
+  <rect x="70" y="34" width="40" height="66" fill="#ffd890"/>
+  <path d="M70 34 L60 38 V104 L70 100Z" fill="#3a2a1a"/>
+  <path d="M70 100 L40 124 H140 L110 100Z" fill="#ffd890" opacity=".15"/>
+  <!-- garnek w drzwiach -->
+  <rect x="72" y="76" width="36" height="4" fill="#8a7a6a"/>
+  <g transform="translate(90 72)"><rect x="-8" y="-6" width="16" height="10" fill="#5a5a5a"/><ellipse cx="0" cy="-6" rx="8" ry="2" fill="#c82a1a"/><path d="M-3 -9 Q-5 -14 -2 -18 M3 -9 Q5 -14 2 -18" stroke="#fff" stroke-width="1" fill="none" opacity=".7"/></g>
+  <g fill="#f8f4e8"><circle cx="78" cy="74" r="2"/><circle cx="102" cy="74" r="2"/></g>
+  <!-- cadillac -->
+  <g transform="translate(120 84)"><path d="M0 14 V6 L10 4 L18 -2 H48 L56 4 L72 6 V14Z" fill="#0a0a0a"/><path d="M20 0 H46 L50 4 H16Z" fill="#2a3038"/><path d="M60 6 L72 4 V10" fill="#1a1a1a"/><rect x="0" y="8" width="72" height="1.4" fill="#c8ccd4"/><circle cx="14" cy="15" r="4.4" fill="#1a1a1a"/><circle cx="58" cy="15" r="4.4" fill="#1a1a1a"/></g>
+  <!-- zaułek -->
+  <path d="M0 100 H200 V200 H0Z" fill="#2a1e18"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0804"/>
+</svg>

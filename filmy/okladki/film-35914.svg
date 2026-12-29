@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 28 dni później: całkowicie wymarły Londyn o świcie, pusty most nad Tamizą zasłany ulotkami i porzuconymi rzeczami, w oddali przy wieży z zegarem nie ma żywej duszy, przewrócony czerwony autobus piętrowy leży na boku, a na pierwszym planie stoi pusty wózek sklepowy pełen puszek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8a7a"/><stop offset="1" stop-color="#d8d0b8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieża z zegarem -->
+  <g fill="#6a6458"><rect x="150" y="32" width="14" height="60"/><path d="M150 32 L157 18 L164 32Z"/></g>
+  <circle cx="157" cy="44" r="4" fill="#e8e0c8"/>
+  <g fill="#7a7468"><rect x="110" y="62" width="40" height="30"/><rect x="164" y="66" width="36" height="26"/></g>
+  <!-- most -->
+  <path d="M0 92 H200 V200 H0Z" fill="#8a8478"/>
+  <path d="M0 90 H200" stroke="#5a5448" stroke-width="2"/>
+  <g stroke="#5a5448" stroke-width="1"><path d="M10 82 V90 M30 82 V90 M50 82 V90 M70 82 V90 M90 82 V90 M110 82 V90 M130 82 V90 M150 82 V90 M170 82 V90 M190 82 V90 M0 82 H200"/></g>
+  <!-- przewrócony autobus -->
+  <g transform="translate(80 74)"><rect x="0" y="0" width="56" height="22" rx="2" fill="#b81a1a"/><g fill="#2a2a30"><rect x="4" y="3" width="8" height="6"/><rect x="16" y="3" width="8" height="6"/><rect x="28" y="3" width="8" height="6"/><rect x="40" y="3" width="8" height="6"/><rect x="4" y="13" width="8" height="6"/><rect x="16" y="13" width="8" height="6"/><rect x="28" y="13" width="8" height="6"/><rect x="40" y="13" width="8" height="6"/></g><g fill="#1a1a1a"><circle cx="10" cy="-1" r="3" /><circle cx="46" cy="-1" r="3"/></g></g>
+  <!-- ulotki -->
+  <g fill="#f8f4e8"><rect x="66" y="104" width="6" height="4" transform="rotate(20 69 106)"/><rect x="150" y="110" width="6" height="4" transform="rotate(-30 153 112)"/><rect x="170" y="100" width="6" height="4"/><rect x="110" y="116" width="6" height="4" transform="rotate(40 113 118)"/></g>
+  <!-- wózek -->
+  <g transform="translate(76 108)" stroke="#c8ccd4" stroke-width="1" fill="none"><path d="M-10 -10 L-8 2 H10 L12 -10Z M-8 -6 H11 M-9 -2 H11 M-4 -10 V2 M2 -10 V2 M7 -10 V2 M12 -10 L16 -14"/><circle cx="-6" cy="5" r="1.6"/><circle cx="8" cy="5" r="1.6"/></g>
+  <g fill="#c8a03a"><rect x="70" y="96" width="4" height="4"/><rect x="76" y="95" width="4" height="5"/><rect x="82" y="96" width="4" height="4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1810"/>
+</svg>

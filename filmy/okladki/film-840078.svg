@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nikt: nocny miejski autobus jadący pustą ulicą w deszczu, przez zaparowane okna widać puste żółte siedzenia i jasne światło, na jednym z siedzeń leży porzucona bransoletka z kotkiem, a na mokrej jezdni leży zgubiona szara teczka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e18"/><stop offset="1" stop-color="#2a3040"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- latarnie -->
+  <g><path d="M20 100 V30 H32" stroke="#3a3a44" stroke-width="2" fill="none"/><circle cx="32" cy="32" r="3" fill="#ffb84a"/><path d="M28 34 L18 100 H46 L36 34Z" fill="#ffb84a" opacity=".1"/></g>
+  <!-- deszcz -->
+  <g stroke="#a8b8c8" stroke-width=".5" opacity=".5"><path d="M30 10 L26 30 M80 14 L76 34 M130 8 L126 28 M180 12 L176 32 M60 50 L56 70 M170 50 L166 70"/></g>
+  <!-- autobus -->
+  <g transform="translate(64 44)">
+    <rect x="0" y="0" width="130" height="50" rx="4" fill="#d8d8d0"/>
+    <rect x="4" y="6" width="122" height="22" fill="#fff8d8"/>
+    <g fill="#d8d8d0"><rect x="30" y="6" width="3" height="22"/><rect x="60" y="6" width="3" height="22"/><rect x="90" y="6" width="3" height="22"/></g>
+    <g fill="#e8b83a"><rect x="10" y="18" width="12" height="10"/><rect x="38" y="18" width="12" height="10"/><rect x="68" y="18" width="12" height="10"/><rect x="98" y="18" width="12" height="10"/></g>
+    <circle cx="44" cy="17" r="2" fill="none" stroke="#c83a8a" stroke-width="1"/>
+    <rect x="0" y="32" width="130" height="4" fill="#3a5ab0"/>
+    <circle cx="22" cy="51" r="6" fill="#1a1a1a"/><circle cx="106" cy="51" r="6" fill="#1a1a1a"/>
+  </g>
+  <!-- ulica -->
+  <path d="M0 100 H200 V200 H0Z" fill="#1a1e26"/>
+  <path d="M60 106 H200" stroke="#ffd890" stroke-width="1" opacity=".3"/>
+  <g transform="translate(110 114)"><rect x="-10" y="-6" width="20" height="12" rx="1.4" fill="#5a5a60"/><path d="M-3 -6 V-9 H3 V-6" stroke="#2a2a30" stroke-width="1.2" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06080c"/>
+</svg>

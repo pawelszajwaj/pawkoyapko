@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 340 · brakuje: 297**
+**Gotowe: 350 · brakuje: 287**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-653.svg` | Festen | 1998 | Dramat, Psychologiczny, Czarna komedia | obejrzane · ★7 |
-| `film-32698.svg` | Jackie Chan: Pierwsze uderzenie (Jing cha gu shi IV: Jian dan ren wu) | 1996 | Komedia, Sensacyjny | obejrzane · ★8 |
-| `film-133588.svg` | 13. dzielnica (Banlieue 13) | 2004 | Akcja | obejrzane · ★6 |
-| `film-786615.svg` | Good Time | 2017 | Kryminał, Dramat | obejrzane · ★8 |
-| `film-35914.svg` | 28 dni później (28 Days Later...) | 2002 | Horror | obejrzane · ★6 |
-| `film-840078.svg` | Nikt (Nobody) | 2021 | Thriller, Akcja | obejrzane · ★6 |
-| `film-661817.svg` | Grand Budapest Hotel (The Grand Budapest Hotel) | 2014 | Dramat, Komedia | obejrzane · ★7 |
-| `film-1004.svg` | Ludzie honoru (A Few Good Men) | 1992 | Dramat | obejrzane · ★8 |
-| `film-1090.svg` | Ojciec chrzestny II (The Godfather: Part II) | 1974 | Dramat, Gangsterski | obejrzane · ★8 |
-| `film-1033.svg` | Chłopcy z ferajny (Goodfellas) | 1990 | Gangsterski, Dramat | obejrzane · ★5 |
 | `film-5103.svg` | Dobry, zły i brzydki (Il buono, il brutto, il cattivo.) | 1966 | Western | obejrzane · ★6 |
 | `film-476580.svg` | Gran Torino | 2008 | Dramat | obejrzane · ★7 |
 | `film-547745.svg` | Melancholia | 2011 | Sci-Fi, Dramat | obejrzane · ★2 |
@@ -343,6 +333,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10035859.svg` — Zniknięcia
 - `film-10036155.svg` — Mars Express. Świat, który nadejdzie
 - `film-10039432.svg` — Hit Man
+- `film-1004.svg` — Ludzie honoru
 - `film-10040091.svg` — Setki bobrów
 - `film-10042731.svg` — Iron Lung
 - `film-10044479.svg` — Wielki marsz
@@ -380,6 +371,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10213.svg` — Święci z Bostonu
 - `film-1027.svg` — Chinatown
 - `film-1029.svg` — Kasyno
+- `film-1033.svg` — Chłopcy z ferajny
 - `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
@@ -389,6 +381,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-107101.svg` — Constantine
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
+- `film-1090.svg` — Ojciec chrzestny II
 - `film-1093.svg` — Zapach kobiety
 - `film-109978.svg` — O dwóch takich, co poszli w miasto
 - `film-112584.svg` — Sin City - Miasto grzechu
@@ -414,6 +407,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-130394.svg` — Dom
 - `film-1326.svg` — Przekręt
 - `film-1333.svg` — Cela
+- `film-133588.svg` — 13. dzielnica
 - `film-136005.svg` — Infiltracja
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-144.svg` — Piąty element
@@ -449,6 +443,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
 - `film-32375.svg` — Equilibrium
 - `film-32599.svg` — Telefon
+- `film-32698.svg` — Jackie Chan: Pierwsze uderzenie
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
 - `film-33184.svg` — Nieodwracalne
@@ -463,6 +458,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34658.svg` — Szkarłatny pilot
 - `film-346814.svg` — Paprika
 - `film-34825.svg` — Dzieci Triady
+- `film-35914.svg` — 28 dni później
 - `film-37511.svg` — Tożsamość
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
@@ -521,9 +517,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-634314.svg` — The Kick
+- `film-653.svg` — Festen
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-660.svg` — Gorączka
+- `film-661817.svg` — Grand Budapest Hotel
 - `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
@@ -564,6 +562,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-778537.svg` — Minionki: Wejście Gru
 - `film-781226.svg` — Coma
 - `film-7851.svg` — Mortal Kombat
+- `film-786615.svg` — Good Time
 - `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
 - `film-794077.svg` — Chiński łącznik
@@ -597,6 +596,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
 - `film-838524.svg` — Matrix Zmartwychwstania
+- `film-840078.svg` — Nikt
 - `film-841602.svg` — Wiking
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jackie Chan: Pierwsze uderzenie: mroźna Ukraina, ośnieżone góry pod niebieskim niebem, na stoku leżą porzucone narty i deska snowboardowa, za nimi do zamarzniętego jeziora zjeżdża samotny skuter śnieżny, a z przerębla w lodzie wystaje płetwa rekina -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a7ad8"/><stop offset="1" stop-color="#c8e8ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 76 L40 36 L70 60 L110 24 L150 58 L180 40 L200 56 V90 H0Z" fill="#8aa0c0"/>
+  <path d="M40 36 L52 48 L30 48Z M110 24 L124 38 L96 40Z M180 40 L190 50 L172 50Z" fill="#fff"/>
+  <!-- stok -->
+  <path d="M0 80 Q100 70 200 90 V200 H0Z" fill="#f0f4fa"/>
+  <!-- przerębel z płetwą -->
+  <ellipse cx="140" cy="104" rx="26" ry="7" fill="#1a4a7a"/>
+  <path d="M132 104 L140 92 L146 104Z" fill="#5a6a7a"/>
+  <path d="M120 104 Q140 108 160 104" stroke="#8ac8f0" stroke-width=".8" fill="none"/>
+  <!-- skuter -->
+  <g transform="translate(90 82)"><path d="M-14 4 Q-14 -2 -6 -2 H8 L14 2 L12 6 H-14Z" fill="#e82a1a"/><path d="M-6 -2 L-2 -8 H4" stroke="#1a1a1a" stroke-width="1.4" fill="none"/><path d="M-16 8 H16 Q20 8 18 6" stroke="#2a2a2a" stroke-width="1.4" fill="none"/></g>
+  <path d="M76 90 Q60 94 40 92" stroke="#c8d4e4" stroke-width="2" fill="none"/>
+  <!-- narty i deska -->
+  <g stroke="#ff8a1a" stroke-width="2" stroke-linecap="round"><path d="M70 116 L100 108"/><path d="M72 120 L102 112"/></g>
+  <rect x="104" y="110" width="30" height="6" rx="3" fill="#1a3a8a" transform="rotate(-10 119 113)"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1828"/>
+</svg>

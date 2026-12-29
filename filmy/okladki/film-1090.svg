@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ojciec chrzestny II: Nowy Jork na początku XX wieku, statek z imigrantami wpływa w złotej mgle do portu, na tle mgły rysuje się sylwetka Statui Wolności, na drewnianym nabrzeżu stoi stara walizka z przywiązaną kartką i leży pomarańcza, a nad całością wisi ciężka czerwona kurtyna jak w teatrze -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a1a"/><stop offset=".6" stop-color="#a8804a"/><stop offset="1" stop-color="#e8c890"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- statua -->
+  <g transform="translate(150 50)" fill="#3a3a2a" opacity=".7"><rect x="-6" y="30" width="12" height="14"/><path d="M-4 30 L-3 6 H3 L4 30Z"/><circle cx="0" cy="3" r="3"/><path d="M2 2 L8 -14" stroke="#3a3a2a" stroke-width="2"/><path d="M6 -16 L10 -16 L8 -20Z"/></g>
+  <!-- statek -->
+  <g transform="translate(70 70)" fill="#2a1e14" opacity=".85"><path d="M0 14 L6 22 H60 L66 14Z"/><rect x="10" y="6" width="44" height="8"/><rect x="24" y="-12" width="6" height="18"/><rect x="38" y="-12" width="6" height="18"/></g>
+  <path d="M94 56 Q90 46 100 40 M108 56 Q112 44 104 36" stroke="#c8b8a0" stroke-width="3" fill="none" opacity=".5"/>
+  <!-- woda -->
+  <path d="M0 92 H200 V104 H0Z" fill="#5a4a3a"/>
+  <!-- nabrzeże -->
+  <path d="M0 102 H200 V200 H0Z" fill="#6a4a2a"/>
+  <g stroke="#4a3018" stroke-width=".8"><path d="M0 108 H200 M0 114 H200 M0 120 H200"/></g>
+  <g transform="translate(110 108)"><rect x="-12" y="-8" width="24" height="14" rx="1.4" fill="#5a3a20"/><path d="M-12 -2 H12" stroke="#3a2010" stroke-width="1.2"/><path d="M-4 -8 V-11 H4 V-8" stroke="#3a2010" stroke-width="1.2" fill="none"/><rect x="6" y="-14" width="6" height="4" fill="#f0e8d0" transform="rotate(10 9 -12)"/></g>
+  <circle cx="140" cy="114" r="3.4" fill="#ff8a1a"/><path d="M140 110.6 l1 -1.6" stroke="#3a6a2a" stroke-width=".8"/>
+  <!-- kurtyna -->
+  <path d="M0 24 H34 Q22 60 30 104 H0Z" fill="#7a0a14"/>
+  <path d="M200 24 H170 Q180 60 172 104 H200Z" fill="#7a0a14"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c06"/>
+</svg>
