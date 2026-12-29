@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 91 · brakuje: 124**
+**Gotowe: 101 · brakuje: 114**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-832339.svg` | Mission: Impossible - The Final Reckoning | 2025 | Sensacyjny | obejrzane · ★6 |
-| `film-10061426.svg` | Grzesznicy (Sinners) | 2025 | Horror | obejrzane · ★7 |
-| `film-10014621.svg` | Thunderbolts* | 2025 | Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-121881.svg` | Wysyp żywych trupów (Shaun of the Dead) | 2004 | Komedia, Horror | obejrzane · ★7 |
-| `film-119215.svg` | Szybcy i wściekli: Tokio Drift (The Fast and the Furious: Tokyo Drift) | 2006 | Akcja | obejrzane · ★8 |
-| `film-1163.svg` | Seksmisja | 1983 | Sci-Fi, Komedia | obejrzane · ★8 |
-| `film-425641.svg` | Supersamiec (Superbad) | 2007 | Komedia | obejrzane · ★6 |
-| `film-1084.svg` | Dzikość serca (Wild at Heart) | 1990 | Romans, Kryminał | obejrzane · ★2 |
-| `film-792556.svg` | John Wick 3 (John Wick: Chapter 3 - Parabellum) | 2019 | Thriller, Akcja | obejrzane · ★5 |
-| `film-729800.svg` | Minecraft: Film (A Minecraft Movie) | 2025 | Fantasy, Przygodowy, Komedia | obejrzane · ★7 |
 | `film-269738.svg` | Młodzi gniewni - historia Rona Clarka (The Ron Clark Story) | 2006 | Biograficzny, Dramat obyczajowy | obejrzane · ★7 |
 | `film-10025565.svg` | Mickey 17 | 2025 | Przygodowy, Sci-Fi, Czarna komedia | obejrzane · ★7 |
 | `film-10011311.svg` | Nosferatu | 2024 | Horror | obejrzane · ★8 |
@@ -137,6 +127,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 ## Gotowe
 
 - `film-10011435.svg` — Morska bestia
+- `film-10014621.svg` — Thunderbolts*
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10019588.svg` — Hipnoza
 - `film-10021811.svg` — Naga broń
@@ -152,6 +143,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10057628.svg` — Lalka
 - `film-10059300.svg` — Wujek Foliarz
 - `film-10059894.svg` — Jedna bitwa po drugiej
+- `film-10061426.svg` — Grzesznicy
 - `film-10075167.svg` — Resident Evil
 - `film-10075493.svg` — Dziki Koń Dziewięć
 - `film-10075964.svg` — Tajny agent
@@ -170,10 +162,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
 - `film-107587.svg` — Sekretne życie Waltera Mitty
+- `film-1084.svg` — Dzikość serca
 - `film-114802.svg` — Playtime
+- `film-1163.svg` — Seksmisja
 - `film-11815.svg` — Wykidajło
+- `film-119215.svg` — Szybcy i wściekli: Tokio Drift
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
+- `film-121881.svg` — Wysyp żywych trupów
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
@@ -200,6 +196,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
+- `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-502713.svg` — Cztery lwy
@@ -212,17 +209,20 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-765124.svg` — Mama i tata
 - `film-7851.svg` — Mortal Kombat
+- `film-792556.svg` — John Wick 3
 - `film-795349.svg` — Shrek 5
 - `film-816343.svg` — Mutafukaz
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
 - `film-825.svg` — Szósty zmysł
+- `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-862867.svg` — Podejrzana
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-9190.svg` — Rocky

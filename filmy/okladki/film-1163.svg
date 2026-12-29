@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Seksmisja: podziemny bunkier przyszłości w zimnym niebieskim świetle, dwie szklane kapsuły hibernacyjne pokryte szronem, rury i lampki kontrolne, na górze właz do świata na powierzchni -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1428"/><stop offset="1" stop-color="#1a2a48"/></linearGradient>
+    <linearGradient id="k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8ad0ff" stop-opacity=".35"/><stop offset=".4" stop-color="#e8f8ff" stop-opacity=".8"/><stop offset="1" stop-color="#5a9ad8" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#bfefff" stop-opacity=".6"/><stop offset="1" stop-color="#bfefff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8d0"/><stop offset="1" stop-color="#7ac85a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- właz z dziennym światłem -->
+  <ellipse cx="100" cy="34" rx="22" ry="7" fill="url(#w)"/>
+  <ellipse cx="100" cy="34" rx="22" ry="7" fill="none" stroke="#3a4a60" stroke-width="3"/>
+  <path d="M90 40 L80 120 H120 L110 40Z" fill="#fff8d0" opacity=".08"/>
+  <!-- rury -->
+  <path d="M0 50 H60 Q70 50 70 60 V130 M200 56 H144 Q134 56 134 66 V130" stroke="#3a4a60" stroke-width="5" fill="none"/>
+  <path d="M0 64 H44 M200 70 H160" stroke="#2a3a50" stroke-width="3"/>
+  <!-- kapsuły -->
+  <circle cx="82" cy="92" r="30" fill="url(#l)"/><circle cx="120" cy="92" r="30" fill="url(#l)"/>
+  <g>
+    <rect x="70" y="58" width="24" height="68" rx="12" fill="url(#k)" stroke="#c8e8ff" stroke-width="1"/>
+    <rect x="108" y="58" width="24" height="68" rx="12" fill="url(#k)" stroke="#c8e8ff" stroke-width="1"/>
+  </g>
+  <g fill="#2a3a5a" opacity=".55"><ellipse cx="82" cy="72" rx="4" ry="4.6"/><path d="M76 78 H88 L87 120 H77Z"/><ellipse cx="120" cy="72" rx="4" ry="4.6"/><path d="M114 78 H126 L125 120 H115Z"/></g>
+  <path d="M72 66 Q76 76 72 86 M130 68 Q126 80 130 90 M74 110 Q80 116 76 122" stroke="#fff" stroke-width="1.2" fill="none" opacity=".7"/>
+  <rect x="68" y="124" width="28" height="8" fill="#2a3a50"/><rect x="106" y="124" width="28" height="8" fill="#2a3a50"/>
+  <g><circle cx="74" cy="128" r="1.4" fill="#3aff7a"/><circle cx="80" cy="128" r="1.4" fill="#ff3a3a"/><circle cx="112" cy="128" r="1.4" fill="#3aff7a"/><circle cx="118" cy="128" r="1.4" fill="#ffd23a"/></g>
+  <!-- podłoga -->
+  <path d="M0 132 H200 V200 H0Z" fill="#060c18"/>
+  <path d="M0 140 H200 M0 156 H200 M50 132 L30 200 M100 132 V200 M150 132 L170 200" stroke="#1a2a48" stroke-width="1"/>
+</svg>

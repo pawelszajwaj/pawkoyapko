@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- John Wick 3: nocny Nowy Jork w ulewie, fioletowe i turkusowe neony, środkiem ulicy galopuje koń z jeźdźcem w garniturze, za nim taksówki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040e"/><stop offset=".7" stop-color="#1a0a2e"/><stop offset="1" stop-color="#0a1a2a"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3aff" stop-opacity=".4"/><stop offset="1" stop-color="#3ae8ff" stop-opacity=".1"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kamienice -->
+  <path d="M0 0 H56 L70 120 H0Z M200 0 H144 L130 120 H200Z" fill="#0c0818"/>
+  <rect x="14" y="40" width="10" height="34" fill="#8a3aff" opacity=".85"/><rect x="30" y="60" width="14" height="6" fill="#3ae8ff" opacity=".85"/>
+  <rect x="172" y="34" width="10" height="40" fill="#3ae8ff" opacity=".75"/><rect x="152" y="70" width="14" height="6" fill="#ff3a8a" opacity=".8"/>
+  <path d="M56 0 L70 120 M144 0 L130 120" stroke="#2a1a4a" stroke-width="1"/>
+  <!-- światła w głębi -->
+  <path d="M70 120 L90 60 H110 L130 120Z" fill="url(#r)"/>
+  <ellipse cx="108" cy="70" rx="42" ry="30" fill="#8a3aff" opacity=".35"/><ellipse cx="108" cy="72" rx="26" ry="18" fill="#c08aff" opacity=".35"/>
+  <!-- koń z jeźdźcem -->
+  <g fill="#020206" stroke="#020206" stroke-linecap="round" transform="translate(112 78) scale(1.5)">
+    <path d="M14 -4 Q16 -8 10 -8 L-6 -8 Q-12 -9 -15 -14 L-20 -22 Q-23 -24 -26 -22 L-30 -16 Q-31 -14 -28 -14 L-23 -16 L-19 -8 Q-17 -2 -12 2 L-8 4 Q0 6 8 4 Q14 2 14 -4Z" stroke="none"/>
+    <path d="M-10 2 L-20 4 L-24 0 M-8 3 L-14 11 L-19 12 M8 3 L18 8 L22 12 M10 2 L8 12 L12 14 M14 -4 Q22 -6 26 0" stroke-width="2" fill="none"/>
+    <path d="M-2 -8 L0 -20 H6 L6 -8Z" stroke="none"/><circle cx="3" cy="-23" r="3"/>
+    <path d="M1 -18 L-10 -14" stroke-width="1.4" fill="none"/>
+  </g>
+  <!-- mokra ulica z odbiciami -->
+  <path d="M0 120 H200 V200 H0Z" fill="#05040c"/>
+  <path d="M19 122 V160 M37 122 V140 M177 122 V164 M159 122 V140" stroke-width="3" opacity=".4" stroke-dasharray="3 3" stroke="#8a3aff"/>
+  <path d="M177 122 V164" stroke="#3ae8ff" stroke-width="3" opacity=".4" stroke-dasharray="3 3"/>
+  <!-- taksówki z tyłu -->
+  <g fill="#c8a01a"><rect x="84" y="98" width="12" height="5" rx="2"/><rect x="132" y="100" width="12" height="5" rx="2"/></g>
+  <!-- deszcz -->
+  <path d="M30 10 l-4 16 M70 20 l-4 16 M120 8 l-4 16 M150 30 l-4 16 M90 40 l-4 16 M50 70 l-4 16 M170 80 l-4 16 M110 130 l-4 16 M40 140 l-4 16 M160 150 l-4 16 M80 160 l-4 16" stroke="#c8c8ff" stroke-width=".6" opacity=".55"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dzikość serca: w czerni zapala się ogromna zapałka, płomień rozlewa się po niebie, a pod nim pustynną autostradą pędzi kabriolet -->
+  <defs>
+    <radialGradient id="f" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff6c8"/><stop offset=".25" stop-color="#ffd23a"/><stop offset=".55" stop-color="#ff6a1a"/><stop offset=".85" stop-color="#c81a1a" stop-opacity=".6"/><stop offset="1" stop-color="#c81a1a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a0a"/><stop offset="1" stop-color="#0a0202"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#050202"/>
+  <!-- płomień -->
+  <path d="M100 96 Q74 80 80 54 Q84 66 92 64 Q84 44 96 24 Q98 44 108 44 Q104 30 114 18 Q118 40 122 50 Q130 44 130 34 Q140 64 120 88 Q112 96 100 96Z" fill="url(#f)"/>
+  <path d="M100 92 Q88 80 94 64 Q98 74 102 72 Q100 60 108 52 Q112 70 112 80 Q110 90 100 92Z" fill="#fff6c8" opacity=".8"/>
+  <!-- zapałka -->
+  <ellipse cx="102" cy="96" rx="6" ry="7" fill="#8a1a0a"/>
+  <rect x="100" y="100" width="5" height="22" fill="#d8b888" transform="rotate(8 102 110)"/>
+  <!-- iskry -->
+  <g fill="#ffd23a"><circle cx="70" cy="40" r="1.2"/><circle cx="136" cy="26" r="1"/><circle cx="64" cy="70" r=".9"/><circle cx="144" cy="60" r="1.1"/><circle cx="84" cy="30" r=".8"/></g>
+  <!-- pustynia i autostrada -->
+  <path d="M0 116 H200 V200 H0Z" fill="url(#d)"/>
+  <path d="M0 116 L40 108 L60 116 L84 104 L100 116Z M120 116 L150 102 L170 112 L200 106 V116Z" fill="#1a0606"/>
+  <path d="M90 116 H110 L170 200 H30Z" fill="#140404"/>
+  <path d="M100 118 V124 M100 132 V142 M100 152 V168" stroke="#ffd23a" stroke-width="1.6"/>
+  <!-- kabriolet -->
+  <g transform="translate(0 -16)">
+    <path d="M66 134 V126 L76 124 L84 118 H104 L110 124 L136 126 V134Z" fill="#c81a1a"/>
+    <path d="M84 118 L88 112 H94 L92 118" stroke="#c8c8c8" stroke-width="1" fill="none"/>
+    <circle cx="80" cy="135" r="5" fill="#0a0202"/><circle cx="124" cy="135" r="5" fill="#0a0202"/>
+    <g fill="#0a0202"><circle cx="96" cy="116" r="2.4"/><circle cx="104" cy="115" r="2.6"/></g>
+    <path d="M104 113 Q112 108 116 112" stroke="#e8c83a" stroke-width="1.6" fill="none"/>
+  </g>
+</svg>
