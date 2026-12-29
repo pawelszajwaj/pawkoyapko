@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dziki robot: dzika wyspa w pomarańczowym zachodzie, na skale nad lasem stoi smukły robot z okrągłą głową, patrząc w niebo, gdzie odlatuje klucz gęsi -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a8a"/><stop offset=".5" stop-color="#e88a5a"/><stop offset="1" stop-color="#ffd08a"/></linearGradient>
+    <g id="g"><path d="M-4 1 L0 -1 L4 1" stroke="#1a1428" stroke-width="1.2" fill="none"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="140" cy="94" r="16" fill="#fff0c0" opacity=".8"/>
+  <!-- klucz gęsi -->
+  <use href="#g" x="120" y="40"/><use href="#g" x="112" y="46"/><use href="#g" x="104" y="52"/><use href="#g" x="128" y="46"/><use href="#g" x="136" y="52"/><use href="#g" x="96" y="58"/><use href="#g" x="144" y="58"/>
+  <!-- las -->
+  <g fill="#2a2a3a"><path d="M100 110 L108 84 L116 110Z M118 110 L128 80 L138 110Z M136 110 L144 88 L152 110Z M150 110 L160 82 L170 110Z M166 110 L174 92 L182 110Z"/></g>
+  <!-- skała -->
+  <path d="M30 120 L40 90 Q60 82 80 88 L90 120Z" fill="#1a1a28"/>
+  <!-- robot -->
+  <g fill="#3a3e4a">
+    <circle cx="62" cy="58" r="7"/><circle cx="64" cy="56" r="2" fill="#7ae8ff"/>
+    <path d="M58 66 H66 L68 86 H56Z"/>
+    <path d="M57 68 L50 84 M67 68 L72 82" stroke="#3a3e4a" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M59 86 L58 92 M65 86 L66 92" stroke="#3a3e4a" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <path d="M0 116 Q100 106 200 116 V200 H0Z" fill="#141420"/>
+</svg>

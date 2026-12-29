@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 111 · brakuje: 39**
+**Gotowe: 121 · brakuje: 29**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-10056092.svg` | Konklawe (Conclave) | 2024 | Dramat, Thriller | obejrzane · ★8 |
-| `film-10040091.svg` | Setki bobrów (Hundreds of Beavers) | 2022 | Komedia, Przygodowy | obejrzane · ★9 |
-| `film-787414.svg` | Tour de doping (Tour De Pharmacy) | 2017 | Dokumentalizowany, Sportowy, Komedia | obejrzane · ★7 |
-| `film-837508.svg` | Gladiator II | 2024 | Dramat historyczny | obejrzane · ★6 |
-| `film-10044898.svg` | Prawdziwy ból (A Real Pain) | 2024 | Dramat, Komedia | obejrzane · ★5 |
-| `film-10049439.svg` | Listy do M. Pożegnania i powroty | 2024 | Świąteczny, Komedia rom. | obejrzane · ★6 |
-| `film-34658.svg` | Szkarłatny pilot (Kurenai no buta) | 1992 | Komedia, Przygodowy, Anime | obejrzane · ★7 |
-| `film-1394.svg` | Przyczajony tygrys, ukryty smok (Wo Hu Cang Long) | 2000 | Fantasy, Przygodowy | obejrzane · ★4 |
-| `film-10049429.svg` | Dziki robot (The Wild Robot) | 2024 | Przygodowy, Animacja | obejrzane · ★8 |
-| `film-107101.svg` | Constantine | 2005 | Fantasy, Horror, Akcja | obejrzane · ★6 |
 | `film-10051614.svg` | Nie mów zła (Speak No Evil) | 2024 | Thriller | obejrzane · ★6 |
 | `film-10014539.svg` | Joker: Folie à Deux | 2024 | Kryminał, Dramat, Musical | obejrzane · ★2 |
 | `film-857724.svg` | Luca | 2021 | Animacja, Komedia, Przygodowy | obejrzane · ★5 |
@@ -66,11 +56,16 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10032826.svg` — Sonic 3: Szybki jak błyskawica
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
+- `film-10040091.svg` — Setki bobrów
 - `film-10042731.svg` — Iron Lung
 - `film-10044479.svg` — Wielki marsz
+- `film-10044898.svg` — Prawdziwy ból
 - `film-10047841.svg` — Projekt Hail Mary
 - `film-10048611.svg` — Baw się dobrze i przeżyj
+- `film-10049429.svg` — Dziki robot
+- `film-10049439.svg` — Listy do M. Pożegnania i powroty
 - `film-10052360.svg` — Flow
+- `film-10056092.svg` — Konklawe
 - `film-10056999.svg` — Wielki Marty
 - `film-10057628.svg` — Lalka
 - `film-10059300.svg` — Wujek Foliarz
@@ -93,6 +88,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10133825.svg` — Zobaczysz wszystko
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
+- `film-107101.svg` — Constantine
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
 - `film-114802.svg` — Playtime
@@ -106,6 +102,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
 - `film-1333.svg` — Cela
+- `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-144.svg` — Piąty element
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
@@ -126,6 +123,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-335872.svg` — Wielkie kino
 - `film-34184.svg` — Statek miłości
 - `film-34655.svg` — Grobowiec świetlików
+- `film-34658.svg` — Szkarłatny pilot
 - `film-390538.svg` — Fehérlófia
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
@@ -149,6 +147,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-765124.svg` — Mama i tata
 - `film-7851.svg` — Mortal Kombat
+- `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
 - `film-795349.svg` — Shrek 5
 - `film-811327.svg` — Nimona
@@ -158,6 +157,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-823398.svg` — Łowca potworów
 - `film-825.svg` — Szósty zmysł
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
+- `film-837508.svg` — Gladiator II
 - `film-862867.svg` — Podejrzana
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-9190.svg` — Rocky

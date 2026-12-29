@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Listy do M. Pożegnania i powroty: zaśnieżona warszawska ulica w Wigilię, granatowe niebo, choinka w złotych światełkach, czerwono-żółty tramwaj, nad dachami szybują na wietrze białe koperty z czerwonymi pieczęciami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a3a"/><stop offset="1" stop-color="#3a4a7a"/></linearGradient>
+    <g id="l"><rect x="-6" y="-4" width="12" height="8" fill="#f4f0e8"/><path d="M-6 -4 L0 1 L6 -4" stroke="#c8c0b0" stroke-width=".6" fill="none"/><circle cx="0" cy="1" r="1.4" fill="#c81a1a"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kamienice -->
+  <g fill="#1a2240"><rect x="30" y="56" width="34" height="60"/><rect x="140" y="50" width="34" height="66"/><path d="M30 56 L47 46 L64 56Z"/></g>
+  <g fill="#ffd890"><rect x="36" y="64" width="6" height="8"/><rect x="50" y="64" width="6" height="8"/><rect x="36" y="80" width="6" height="8"/><rect x="146" y="58" width="6" height="8"/><rect x="160" y="74" width="6" height="8"/></g>
+  <!-- choinka -->
+  <path d="M100 40 L84 70 H92 L80 94 H90 L76 114 H124 L110 94 H120 L108 70 H116Z" fill="#1a4a2a"/>
+  <g fill="#ffd23a"><circle cx="96" cy="62" r="1.4"/><circle cx="104" cy="72" r="1.4"/><circle cx="90" cy="84" r="1.4"/><circle cx="108" cy="90" r="1.4"/><circle cx="86" cy="104" r="1.4"/><circle cx="100" cy="102" r="1.4"/><circle cx="114" cy="106" r="1.4"/></g>
+  <path d="M100 34 L102 39 L107 39 L103 42 L105 47 L100 44 L95 47 L97 42 L93 39 L98 39Z" fill="#ffe86a"/>
+  <!-- tramwaj -->
+  <g><rect x="120" y="98" width="60" height="18" rx="3" fill="#d82a2a"/><rect x="120" y="98" width="60" height="5" fill="#ffd23a"/><g fill="#ffe8b0"><rect x="126" y="104" width="8" height="6"/><rect x="138" y="104" width="8" height="6"/><rect x="150" y="104" width="8" height="6"/><rect x="162" y="104" width="8" height="6"/></g><path d="M150 98 L156 88 H170" stroke="#1a1a1a" stroke-width="1" fill="none"/></g>
+  <!-- koperty -->
+  <use href="#l" x="72" y="40" transform="rotate(-14 72 40)"/><use href="#l" x="132" y="36" transform="rotate(12 132 36)"/><use href="#l" x="160" y="30"/>
+  <!-- śnieg -->
+  <path d="M0 116 H200 V200 H0Z" fill="#d8e0f0"/>
+  <path d="M0 122 H200 V200 H0Z" fill="#141c30"/>
+  <g fill="#fff"><circle cx="40" cy="40" r="1"/><circle cx="70" cy="80" r="1"/><circle cx="130" cy="60" r="1"/><circle cx="176" cy="90" r="1"/><circle cx="58" cy="100" r="1"/><circle cx="118" cy="44" r="1"/><circle cx="160" cy="40" r=".8"/></g>
+</svg>

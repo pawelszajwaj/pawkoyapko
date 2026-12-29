@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Tour de doping: wyblakła pocztówka z lat 80., alpejska serpentyna w słońcu, peleton kolarzy w kolorowych koszulkach wspina się pod górę, a na poboczu leżą ogromne kolorowe tabletki i strzykawka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ab8d8"/><stop offset="1" stop-color="#f0e0b8"/></linearGradient>
+    <g id="r"><circle cx="-4" cy="4" r="3.6" fill="none" stroke="#1a1a1a" stroke-width="1"/><circle cx="5" cy="4" r="3.6" fill="none" stroke="#1a1a1a" stroke-width="1"/><path d="M-4 4 L0 -1 L5 4 M0 -1 L3 -3" stroke="#1a1a1a" stroke-width="1" fill="none"/><path d="M-1 -2 Q2 -8 5 -6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="5" cy="-8" r="1.8" fill="#e8c8a0"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- szczyty -->
+  <path d="M0 70 L40 36 L70 60 L110 28 L150 58 L180 40 L200 52 V120 H0Z" fill="#8a9aa8"/>
+  <path d="M40 36 L48 44 L36 46Z M110 28 L120 38 L102 40Z M180 40 L186 46 L176 46Z" fill="#fff"/>
+  <path d="M0 80 Q60 66 120 80 T200 76 V130 H0Z" fill="#7aa85a"/>
+  <!-- serpentyna -->
+  <path d="M60 130 L120 112 L70 98 L130 86 L96 76" stroke="#5a5a5a" stroke-width="8" fill="none" stroke-linejoin="round"/>
+  <path d="M60 130 L120 112 L70 98 L130 86 L96 76" stroke="#f0f0e0" stroke-width=".6" stroke-dasharray="3 3" fill="none"/>
+  <!-- peleton -->
+  <use href="#r" x="114" y="106" color="#ffd23a"/><use href="#r" x="100" y="102" color="#e82a2a"/><use href="#r" x="88" y="99" color="#2a6ae8"/><use href="#r" x="110" y="82" color="#2ab83a"/><use href="#r" x="122" y="84" color="#ff7ac8"/>
+  <!-- tabletki i strzykawka -->
+  <g transform="rotate(-24 150 112)"><rect x="138" y="106" width="26" height="11" rx="5.5" fill="#e82a2a"/><rect x="151" y="106" width="13" height="11" rx="5.5" fill="#f4f4f4"/><rect x="151" y="106" width="4" height="11" fill="#f4f4f4"/></g>
+  <circle cx="44" cy="112" r="7" fill="#5ab8ff"/><path d="M38 112 H50" stroke="#3a8ad8" stroke-width="1"/>
+  <g transform="rotate(30 166 80)"><rect x="152" y="77" width="26" height="6" fill="#e8f0f8" stroke="#8a9aa8" stroke-width=".6"/><rect x="178" y="79" width="6" height="2" fill="#8a9aa8"/><path d="M184 80 H192" stroke="#8a9aa8" stroke-width=".6"/><rect x="146" y="76" width="6" height="8" fill="#8a9aa8"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#2a2418"/>
+</svg>

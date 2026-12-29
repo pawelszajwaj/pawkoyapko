@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Przyczajony tygrys, ukryty smok: czubki gęstego bambusowego lasu w zielonej mgle, na dwóch uginających się łodygach balansują dwie postacie w powiewających szatach, każda z długim mieczem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8e8c8"/><stop offset=".6" stop-color="#8ab88a"/><stop offset="1" stop-color="#2a5a3a"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f0e0" stop-opacity="0"/><stop offset=".5" stop-color="#e8f0e0" stop-opacity=".6"/><stop offset="1" stop-color="#e8f0e0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- bambusy w tle -->
+  <g stroke="#5a8a5a" stroke-width="3" fill="none" opacity=".7"><path d="M20 130 Q24 80 16 40 M44 130 Q40 90 50 50 M170 130 Q176 90 168 44 M186 130 Q190 96 196 60"/></g>
+  <rect y="60" width="200" height="40" fill="url(#m)"/>
+  <!-- uginające się łodygi -->
+  <path d="M80 130 Q84 90 78 60 Q76 50 70 44" stroke="#2a4a2a" stroke-width="3" fill="none"/>
+  <path d="M130 130 Q126 96 136 70 Q140 60 150 56" stroke="#2a4a2a" stroke-width="3" fill="none"/>
+  <g fill="#2a4a2a"><path d="M70 44 Q62 38 56 42 Q64 46 70 44Z M74 48 Q68 52 70 58 Q74 52 74 48Z M150 56 Q160 50 164 56 Q156 58 150 56Z M146 60 Q150 66 146 70 Q144 64 146 60Z"/></g>
+  <!-- postacie -->
+  <g transform="translate(72 40)">
+    <circle cx="0" cy="-6" r="3" fill="#0a140e"/><path d="M-3 -3 H3 L5 8 H-5Z" fill="#e8e8e0"/><path d="M3 -2 Q14 -4 20 0 Q12 2 5 2Z" fill="#e8e8e0"/><path d="M-3 0 L-12 -10" stroke="#c8d0d8" stroke-width="1.2"/><path d="M-2 8 L-4 14 M2 8 L1 12" stroke="#0a140e" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(148 52)">
+    <circle cx="0" cy="-6" r="3" fill="#0a140e"/><path d="M-3 -3 H3 L5 8 H-5Z" fill="#1a3a5a"/><path d="M-3 -2 Q-14 -6 -20 -2 Q-12 2 -5 2Z" fill="#1a3a5a"/><path d="M3 0 L12 -12" stroke="#c8d0d8" stroke-width="1.2"/><path d="M-2 8 L-1 14 M2 8 L4 13" stroke="#0a140e" stroke-width="1.6"/>
+  </g>
+  <path d="M0 120 Q100 108 200 120 V200 H0Z" fill="#0a1a10"/>
+</svg>

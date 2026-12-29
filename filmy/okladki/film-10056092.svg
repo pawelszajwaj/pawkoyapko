@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Konklawe: dziedziniec watykański widziany z góry w deszczu, po szarych kamiennych płytach suną rzędem szkarłatne postacie pod białymi parasolami, z boku za łukiem świeci ciepłe okno kaplicy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5e64"/><stop offset="1" stop-color="#2a2c30"/></linearGradient>
+    <radialGradient id="u" cx=".4" cy=".35" r=".6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c8ccd0"/></radialGradient>
+    <g id="k"><circle r="9" fill="url(#u)"/><path d="M0 -9 V9 M-9 0 H9 M-6.4 -6.4 L6.4 6.4 M-6.4 6.4 L6.4 -6.4" stroke="#a8acb0" stroke-width=".5"/><path d="M-6 8 Q0 14 6 8 L5 13 Q0 16 -5 13Z" fill="#c81a1a"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- płyty -->
+  <g stroke="#3a3c40" stroke-width=".8"><path d="M0 40 H200 M0 60 H200 M0 80 H200 M0 100 H200 M0 120 H200 M30 28 V130 M70 28 V130 M110 28 V130 M150 28 V130 M190 28 V130"/></g>
+  <!-- arkady -->
+  <path d="M150 28 H200 V130 H150Z" fill="#1e2024"/>
+  <path d="M156 50 Q164 40 172 50 V76 H156Z M156 88 Q164 78 172 88 V114 H156Z" fill="#ffc870" opacity=".85"/>
+  <!-- procesja -->
+  <use href="#k" x="48" y="44"/><use href="#k" x="66" y="56"/><use href="#k" x="84" y="68"/><use href="#k" x="102" y="80"/><use href="#k" x="120" y="92"/><use href="#k" x="138" y="104"/>
+  <!-- deszcz -->
+  <path d="M40 30 l-3 8 M90 34 l-3 8 M130 30 l-3 8 M60 90 l-3 8 M110 110 l-3 8 M36 110 l-3 8 M140 60 l-3 8" stroke="#c8d0d8" stroke-width=".6" opacity=".7"/>
+  <path d="M0 130 H200 V200 H0Z" fill="#141518"/>
+</svg>

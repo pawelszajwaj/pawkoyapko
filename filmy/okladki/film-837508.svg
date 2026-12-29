@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gladiator II: wnętrze Koloseum zalane wodą w złotym zachodzie, pośrodku płonie rzymska galera, nad tłumem trybun wiszą płócienne zasłony, w wodzie krążą płetwy rekinów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a04a"/><stop offset="1" stop-color="#ffd890"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8a9a"/><stop offset="1" stop-color="#0a2a30"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8905a"/><stop offset="1" stop-color="#7a4a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- trybuny -->
+  <path d="M0 30 Q100 50 200 30 V90 Q100 80 0 90Z" fill="url(#t)"/>
+  <g fill="#5a2a14" opacity=".8">
+    <path d="M10 42 Q14 36 18 42 V52 H10Z M30 44 Q34 38 38 44 V54 H30Z M50 46 Q54 40 58 46 V56 H50Z M70 47 Q74 41 78 47 V57 H70Z M122 47 Q126 41 130 47 V57 H122Z M142 46 Q146 40 150 46 V56 H142Z M162 44 Q166 38 170 44 V54 H162Z M182 42 Q186 36 190 42 V52 H182Z"/>
+  </g>
+  <path d="M0 64 Q100 74 200 64" stroke="#5a2a14" stroke-width="1" fill="none"/>
+  <path d="M0 26 L30 38 L60 30 L90 40 L120 30 L150 40 L180 30 L200 36 V26Z" fill="#f0e0c0" opacity=".85"/>
+  <!-- woda -->
+  <path d="M0 88 Q100 78 200 88 V200 H0Z" fill="url(#w)"/>
+  <!-- galera -->
+  <path d="M70 100 L130 100 L124 108 H76Z" fill="#4a2a14"/>
+  <path d="M100 100 V70" stroke="#3a1a0a" stroke-width="2"/><path d="M90 72 H112 V90 H90Z" fill="#c82a1a"/>
+  <path d="M76 104 L68 112 M84 106 L78 114 M116 106 L122 114 M124 104 L132 112" stroke="#3a1a0a" stroke-width="1"/>
+  <path d="M112 96 Q116 80 124 84 Q120 72 132 70 Q130 84 128 96Z" fill="#ff7a1a"/><path d="M118 96 Q120 86 126 86 Q124 92 124 96Z" fill="#ffd23a"/>
+  <path d="M126 70 Q130 56 140 50" stroke="#5a4a3a" stroke-width="6" opacity=".4" fill="none"/>
+  <!-- płetwy -->
+  <g fill="#1a2a30"><path d="M48 112 L54 102 L58 112Z"/><path d="M148 116 L154 106 L158 116Z"/><path d="M160 98 L164 92 L167 98Z"/></g>
+  <path d="M44 113 H62 M144 117 H162" stroke="#c8e8e8" stroke-width=".8" opacity=".6"/>
+  <path d="M0 130 H200 V200 H0Z" fill="#061418"/>
+</svg>

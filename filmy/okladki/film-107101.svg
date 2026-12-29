@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Constantine: piekielna wersja Los Angeles, rozżarzony huragan miecie pomarańczowym pyłem między zwęglonymi wieżowcami i wrakami aut, na środku ulicy stoi samotna postać w długim płaszczu z żarzącym się papierosem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a04"/><stop offset=".6" stop-color="#c83a0a"/><stop offset="1" stop-color="#ffa03a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zwęglone wieżowce -->
+  <g fill="#1a0804"><path d="M20 120 V50 L30 44 L34 52 L42 48 V120Z"/><path d="M48 120 V70 H64 L60 78 L66 82 V120Z"/><path d="M140 120 V60 L150 54 L156 62 V120Z"/><path d="M160 120 V40 H176 L172 52 L180 58 V120Z"/></g>
+  <g fill="#ff6a1a" opacity=".6"><rect x="26" y="64" width="3" height="4"/><rect x="34" y="80" width="3" height="4"/><rect x="166" y="70" width="3" height="4"/><rect x="146" y="90" width="3" height="4"/></g>
+  <!-- wiatr z żarem -->
+  <path d="M0 60 Q60 50 120 66 T200 60 M0 84 Q70 72 140 90 T200 86 M10 100 Q80 92 190 104" stroke="#ffd08a" stroke-width="1" fill="none" opacity=".5"/>
+  <g fill="#ffd23a"><circle cx="40" cy="96" r="1"/><circle cx="80" cy="60" r=".8"/><circle cx="124" cy="80" r="1"/><circle cx="170" cy="100" r=".8"/><circle cx="96" cy="40" r="1"/></g>
+  <!-- wraki -->
+  <g fill="#1a0804" transform="rotate(-8 74 114)"><path d="M60 118 V110 L66 106 H84 L90 112 V118Z"/></g>
+  <g fill="#1a0804" transform="rotate(170 140 112)"><path d="M128 116 V110 L134 106 H148 L152 112 V116Z"/></g>
+  <!-- postać w płaszczu -->
+  <g fill="#0a0402">
+    <circle cx="104" cy="76" r="4"/>
+    <path d="M98 82 H110 L114 112 L108 110 L104 114 L100 110 L94 112Z"/>
+    <path d="M114 112 L120 110 L113 100Z"/>
+  </g>
+  <path d="M106 78 L110 79" stroke="#e8d8c0" stroke-width=".8"/><circle cx="110.4" cy="79" r="1" fill="#ffe86a"/>
+  <path d="M111 78 Q116 72 112 66" stroke="#d8c8b8" stroke-width=".6" fill="none" opacity=".7"/>
+  <path d="M0 118 H200 V200 H0Z" fill="#0a0402"/>
+</svg>
