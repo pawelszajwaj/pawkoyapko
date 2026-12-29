@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Witaj w klubie: tani pokój motelowy w Dallas lat 80. w różowym neonie zza okna, na łóżku i podłodze piętrzą się kartony z buteleczkami lekarstw z różnych krajów, na stoliku leży kowbojski kapelusz, a przez okno widać arenę rodeo z bykiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a2a"/><stop offset="1" stop-color="#7a4a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z areną -->
+  <rect x="120" y="30" width="60" height="40" fill="#e8a070"/>
+  <path d="M120 60 H180" stroke="#8a5a3a" stroke-width="1"/><g stroke="#8a5a3a" stroke-width=".6"><path d="M126 56 V64 M136 56 V64 M146 56 V64 M156 56 V64 M166 56 V64 M176 56 V64"/></g>
+  <g transform="translate(150 52)" fill="#2a1a10"><ellipse cx="0" cy="0" rx="8" ry="4"/><circle cx="8" cy="-2" r="3"/><path d="M10 -4 L14 -8 M6 -4 L4 -8" stroke="#2a1a10" stroke-width="1"/><path d="M-6 2 V6 M6 2 V6" stroke="#2a1a10" stroke-width="1.2"/></g>
+  <path d="M150 30 V70 M120 50 H180" stroke="#3a2a2a" stroke-width="2"/>
+  <path d="M120 30 H180" stroke="#ff5ab0" stroke-width="2"/>
+  <!-- łóżko -->
+  <rect x="60" y="74" width="70" height="20" fill="#c8a8a0"/><rect x="60" y="68" width="10" height="26" fill="#5a3a2a"/>
+  <!-- kartony -->
+  <g><rect x="76" y="62" width="22" height="14" fill="#c8a060"/><rect x="100" y="64" width="20" height="12" fill="#b8905a"/><rect x="86" y="50" width="20" height="12" fill="#d8b070"/></g>
+  <g fill="#f0e8d0"><rect x="80" y="58" width="3" height="5"/><rect x="85" y="58" width="3" height="5"/><rect x="104" y="60" width="3" height="5"/><rect x="110" y="60" width="3" height="5"/><rect x="92" y="46" width="3" height="5"/></g>
+  <g fill="#e8801a"><rect x="80" y="57" width="3" height="1.4"/><rect x="104" y="59" width="3" height="1.4"/><rect x="92" y="45" width="3" height="1.4"/></g>
+  <!-- podłoga -->
+  <path d="M0 96 H200 V200 H0Z" fill="#5a3a3a"/>
+  <g><rect x="140" y="98" width="24" height="16" fill="#c8a060"/><path d="M140 98 L144 94 H168 L164 98Z" fill="#d8b070"/></g>
+  <g transform="translate(96 108)"><ellipse cx="0" cy="2" rx="16" ry="3.4" fill="#c8a070"/><path d="M-8 2 Q-9 -8 0 -9 Q9 -8 8 2Z" fill="#c8a070"/><path d="M-8 -2 H8" stroke="#5a3a1a" stroke-width="1.4"/><path d="M-16 2 Q-20 -2 -18 -4 M16 2 Q20 -2 18 -4" stroke="#c8a070" stroke-width="1.4" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140a0a"/>
+</svg>

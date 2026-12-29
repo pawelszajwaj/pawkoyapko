@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Księżniczka Mononoke: pradawny, mglisty las cedrów w zielonym półmroku, przez korony przebijają się smugi światła na omszałe kamienie i źródło, w pniu wielkiego drzewa tkwi strzała z białym lotkiem, a za lasem nad jeziorem dymi kuźnia drewnianej osady żelaznej -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a3a2a"/><stop offset="1" stop-color="#4a7a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- osada w oddali -->
+  <path d="M120 70 H200 V80 H120Z" fill="#6a8aa8"/>
+  <g fill="#3a3a30"><rect x="140" y="58" width="40" height="12"/><path d="M138 58 L160 50 L182 58Z"/><rect x="170" y="44" width="4" height="14"/></g>
+  <path d="M172 44 Q166 30 176 20 Q184 12 176 4" stroke="#8a8a8a" stroke-width="5" fill="none" opacity=".5"/>
+  <!-- smugi światła -->
+  <g fill="#e8ffd0" opacity=".12"><path d="M70 24 L60 100 H80Z"/><path d="M110 24 L100 100 H124Z"/></g>
+  <!-- pnie -->
+  <g fill="#2a2014"><rect x="58" y="24" width="14" height="80"/><rect x="128" y="24" width="10" height="80"/><rect x="180" y="24" width="12" height="80"/></g>
+  <g fill="#3a6a3a"><ellipse cx="65" cy="80" rx="10" ry="4"/><ellipse cx="133" cy="84" rx="8" ry="3"/></g>
+  <!-- strzała -->
+  <g transform="translate(72 56) rotate(-10)"><path d="M0 0 H22" stroke="#5a3a1a" stroke-width="1.2"/><path d="M18 0 L24 -3 M18 0 L24 3 M20 0 L26 -3 M20 0 L26 3" stroke="#f8f8f8" stroke-width="1.2"/></g>
+  <!-- źródło i kamienie -->
+  <path d="M0 98 Q100 90 200 100 V200 H0Z" fill="#2a4a2a"/>
+  <ellipse cx="100" cy="106" rx="30" ry="6" fill="#5ab8b0" opacity=".85"/>
+  <g fill="#5a7a5a"><ellipse cx="68" cy="104" rx="8" ry="4"/><ellipse cx="134" cy="106" rx="9" ry="4"/></g>
+  <g fill="#7aa86a"><ellipse cx="66" cy="102" rx="5" ry="2"/><ellipse cx="132" cy="104" rx="5" ry="2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#081408"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Twój Vincent: wiejski krajobraz pod Paryżem malowany grubymi pociągnięciami pędzla, nad złotym polem pszenicy kłębi się w spiralach niebieskie niebo, nad zbożem lecą czarne ptaki, na ścieżce stoi sztaluga z pustym płótnem, a obok leży zapieczętowany list -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a3a8a"/><stop offset="1" stop-color="#4a7ac8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- spirale nieba -->
+  <g fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M70 40 Q80 30 92 38 Q100 46 90 50 Q82 50 84 44" stroke="#8ac8ff"/><path d="M130 34 Q142 26 154 34 Q160 44 148 46 Q140 44 144 38" stroke="#c8e8ff"/><path d="M20 50 Q40 44 60 52" stroke="#5a8ae8"/><path d="M100 60 Q130 54 160 62 T200 58" stroke="#5a8ae8"/></g>
+  <circle cx="176" cy="30" r="8" fill="#ffe84a"/><circle cx="176" cy="30" r="12" fill="none" stroke="#ffd23a" stroke-width="1.4"/>
+  <!-- ptaki -->
+  <g stroke="#0a0a1a" stroke-width="1.4" fill="none"><path d="M80 70 l4 -3 l4 3 M100 64 l4 -3 l4 3 M120 72 l3 -2 l3 2"/></g>
+  <!-- pole -->
+  <path d="M0 76 H200 V200 H0Z" fill="#e8b830"/>
+  <g stroke="#c8901a" stroke-width="1.4" stroke-linecap="round"><path d="M10 84 l2 -6 M24 90 l2 -6 M40 82 l2 -6 M150 86 l2 -6 M170 82 l2 -6 M186 90 l2 -6 M60 96 l2 -6 M140 100 l2 -6"/></g>
+  <!-- ścieżka -->
+  <path d="M96 76 H106 L130 124 H76Z" fill="#a86a2a"/>
+  <!-- sztaluga -->
+  <g transform="translate(140 92)"><path d="M-8 18 L0 -14 L8 18 M0 -14 V18" stroke="#5a3a1a" stroke-width="1.4" fill="none"/><rect x="-10" y="-10" width="20" height="16" fill="#f8f4e8"/><path d="M-10 8 H10" stroke="#5a3a1a" stroke-width="1.4"/></g>
+  <!-- list -->
+  <g transform="translate(100 112) rotate(-10)"><rect x="-10" y="-6" width="20" height="12" fill="#f0e8d0"/><path d="M-10 -6 L0 2 L10 -6" stroke="#c8b890" stroke-width=".6" fill="none"/><circle cx="0" cy="1" r="2" fill="#c81a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1408"/>
+</svg>

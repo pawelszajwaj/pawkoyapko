@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 430 · brakuje: 207**
+**Gotowe: 440 · brakuje: 197**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-107404.svg` | Piraci z Karaibów: Skrzynia umarlaka (Pirates of the Caribbean: Dead Man's Chest) | 2006 | Przygodowy, Fantasy | obejrzane · ★8 |
-| `film-657859.svg` | Witaj w klubie (Dallas Buyers Club) | 2013 | Biograficzny, Dramat | obejrzane · ★9 |
-| `film-539270.svg` | Jak zostać królem (The King's Speech) | 2010 | Biograficzny, Dramat historyczny | obejrzane · ★8 |
-| `film-8673.svg` | Ściana (Pink Floyd: The Wall) | 1982 | Muzyczny, Dramat, Animacja dla dorosłych | obejrzane · ★8 |
-| `film-731541.svg` | Pokój (Room) | 2015 | Dramat | obejrzane · ★7 |
-| `film-698207.svg` | Twój Vincent (Loving Vincent) | 2017 | Animacja, Kryminał, Dramat | obejrzane · ★7 |
-| `film-1046.svg` | Taksówkarz (Taxi Driver) | 1976 | Dramat | obejrzane · ★7 |
-| `film-128710.svg` | Ruchomy zamek Hauru (Hauru no ugoku shiro) | 2004 | Anime, Fantasy | obejrzane · ★6 |
-| `film-694378.svg` | Bogowie | 2014 | Dramat, Biograficzny | obejrzane · ★7 |
-| `film-971.svg` | Księżniczka Mononoke (Mononoke-hime) | 1997 | Fantasy, Przygodowy, Anime | obejrzane · ★6 |
 | `film-331014.svg` | Jak wytresować smoka (How to Train Your Dragon) | 2010 | Familijny, Fantasy, Przygodowy, Animacja | obejrzane · ★7 |
 | `film-1099.svg` | Żywot Briana (Life of Brian) | 1979 | Komedia | obejrzane · ★7 |
 | `film-703836.svg` | Zwierzogród (Zootopia) | 2016 | Animacja, Komedia, Przygodowy | obejrzane · ★8 |
@@ -296,11 +286,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1033.svg` — Chłopcy z ferajny
 - `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
+- `film-1046.svg` — Taksówkarz
 - `film-106269.svg` — Interstella 5555
 - `film-1063.svg` — Nagi instynkt
 - `film-106414.svg` — Zakładnik
 - `film-10701.svg` — Inni
 - `film-107101.svg` — Constantine
+- `film-107404.svg` — Piraci z Karaibów: Skrzynia umarlaka
 - `film-107535.svg` — Madagaskar
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-107642.svg` — Casino Royale
@@ -337,6 +329,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1267.svg` — Missisipi w ogniu
 - `film-1270.svg` — Szklana pułapka
 - `film-127025.svg` — Wojna światów
+- `film-128710.svg` — Ruchomy zamek Hauru
 - `film-1289.svg` — Okręt
 - `film-130394.svg` — Dom
 - `film-1315.svg` — Egzorcysta
@@ -448,6 +441,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-529.svg` — Kiler
 - `film-5293.svg` — Dzień świstaka
 - `film-5355.svg` — Edward Nożycoręki
+- `film-539270.svg` — Jak zostać królem
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
 - `film-545895.svg` — Uncharted
@@ -490,6 +484,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-651932.svg` — Kraina lodu
 - `film-653.svg` — Festen
 - `film-656595.svg` — Przeznaczenie
+- `film-657859.svg` — Witaj w klubie
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-659803.svg` — Assassin's Creed
 - `film-660.svg` — Gorączka
@@ -504,6 +499,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
+- `film-694378.svg` — Bogowie
+- `film-698207.svg` — Twój Vincent
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-698847.svg` — Whiplash
 - `film-702998.svg` — Wilk wojny
@@ -519,6 +516,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-731322.svg` — Rekiny wojny
+- `film-731541.svg` — Pokój
 - `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
 - `film-732548.svg` — Big Short
 - `film-734.svg` — Łowca androidów
@@ -617,6 +615,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
 - `film-866841.svg` — To nie wypanda
+- `film-8673.svg` — Ściana
 - `film-867501.svg` — Wiedźmin: Zmora Wilka
 - `film-868.svg` — Być jak John Malkovich
 - `film-868022.svg` — Pan Wilk i spółka. Bad Guys
@@ -646,6 +645,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-94702.svg` — Puls
 - `film-94738.svg` — W 80 dni dookoła świata
 - `film-95747.svg` — Mad Max: Na drodze gniewu
+- `film-971.svg` — Księżniczka Mononoke
 - `film-9877.svg` — Super Mario Bros.
 - `film-99027.svg` — Skazany na bluesa
 - `film-992.svg` — Terminator 2: Dzień sądu

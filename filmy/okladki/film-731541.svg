@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pokój: maleńka szopa-pokój bez okien, jedynym źródłem światła jest kwadratowy świetlik w suficie z kawałkiem błękitnego nieba, pod nim stoi łóżko, szafa z uchylonymi drzwiami i umywalka, a na podłodze leży długi wąż zrobiony z nanizanych skorupek jajek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6050"/><stop offset="1" stop-color="#9a8a70"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- świetlik -->
+  <path d="M90 24 H130 L124 34 H96Z" fill="#8ac8f0"/>
+  <path d="M96 34 L72 100 H148 L124 34Z" fill="#fff8e0" opacity=".2"/>
+  <!-- szafa -->
+  <rect x="140" y="40" width="40" height="60" fill="#8a6a4a"/>
+  <path d="M160 40 V100" stroke="#5a3a2a" stroke-width="1"/>
+  <path d="M160 40 L170 44 V96 L160 100Z" fill="#6a4a2a"/>
+  <rect x="150" y="48" width="8" height="40" fill="#1a1410"/>
+  <!-- umywalka -->
+  <g transform="translate(76 64)"><rect x="-10" y="0" width="20" height="6" fill="#e8e8e0"/><path d="M0 0 V-6 H4" stroke="#a8a8a8" stroke-width="1.4" fill="none"/><path d="M-4 6 V22 M4 6 V22" stroke="#a8a8a8" stroke-width="1"/></g>
+  <!-- łóżko -->
+  <rect x="96" y="80" width="40" height="16" fill="#e8dcc8"/><rect x="96" y="76" width="12" height="6" rx="2" fill="#f8f4ec"/>
+  <!-- podłoga -->
+  <path d="M0 98 H200 V200 H0Z" fill="#7a6040"/>
+  <!-- wąż ze skorupek -->
+  <g fill="#f8f0e0" stroke="#c8b898" stroke-width=".4"><ellipse cx="70" cy="110" rx="3" ry="2.4"/><ellipse cx="76" cy="108" rx="3" ry="2.4"/><ellipse cx="82" cy="108" rx="3" ry="2.4"/><ellipse cx="88" cy="110" rx="3" ry="2.4"/><ellipse cx="94" cy="113" rx="3" ry="2.4"/><ellipse cx="100" cy="115" rx="3" ry="2.4"/><ellipse cx="106" cy="114" rx="3" ry="2.4"/><ellipse cx="112" cy="112" rx="3" ry="2.4"/><ellipse cx="118" cy="110" rx="3" ry="2.4"/><ellipse cx="124" cy="110" rx="3" ry="2.4"/><ellipse cx="130" cy="112" rx="3" ry="2.4"/><ellipse cx="136" cy="115" rx="3" ry="2.4"/></g>
+  <g transform="translate(142 116)"><ellipse rx="4" ry="3" fill="#e8c8a0"/><circle cx="1.4" cy="-1" r=".6" fill="#1a1a1a"/><path d="M4 0 L7 -1 M4 0 L7 1" stroke="#c81a1a" stroke-width=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a140a"/>
+</svg>

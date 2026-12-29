@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Piraci z Karaibów: Skrzynia umarlaka: tropikalna wyspa pod złowieszczym, zielonkawym niebem, na piasku stoi okuta żelazem skrzynia, z której zamka zwisa na sznurku duży klucz, a z wzburzonego morza za plażą wynurzają się ogromne macki owinięte wokół masztu tonącego statku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2a2a"/><stop offset="1" stop-color="#6a8a7a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- morze -->
+  <path d="M0 64 H200 V92 H0Z" fill="#2a4a4a"/>
+  <!-- tonący statek -->
+  <g transform="translate(140 66) rotate(18)"><path d="M-14 4 H14 L10 10 H-10Z" fill="#3a2a1a"/><path d="M-4 4 V-26 M6 4 V-20" stroke="#3a2a1a" stroke-width="1.4"/><path d="M-4 -24 L-12 -8 H-4Z" fill="#c8b890"/></g>
+  <!-- macki -->
+  <g fill="none" stroke="#5a3a4a" stroke-width="5" stroke-linecap="round"><path d="M110 92 Q104 70 120 56 Q132 46 136 52"/><path d="M164 92 Q172 70 156 54 Q148 46 142 50"/><path d="M90 92 Q86 80 94 72"/></g>
+  <g fill="#8a6a7a"><circle cx="112" cy="76" r="1"/><circle cx="116" cy="66" r="1"/><circle cx="166" cy="74" r="1"/><circle cx="162" cy="64" r="1"/></g>
+  <!-- palma -->
+  <path d="M70 98 Q66 70 72 50" stroke="#4a3a2a" stroke-width="2.4" fill="none"/>
+  <path d="M72 50 Q60 44 54 52 Q64 46 72 50 Q80 40 90 44 Q80 44 72 50Z" fill="#2a5a2a"/>
+  <!-- plaża -->
+  <path d="M0 90 Q100 84 200 92 V200 H0Z" fill="#c8b080"/>
+  <!-- skrzynia -->
+  <g transform="translate(110 104)">
+    <rect x="-18" y="-8" width="36" height="16" fill="#4a2a14"/>
+    <path d="M-18 -8 Q0 -20 18 -8Z" fill="#5a3418"/>
+    <g fill="#5a5a60"><rect x="-18" y="-4" width="36" height="2"/><rect x="-14" y="-14" width="3" height="22"/><rect x="11" y="-14" width="3" height="22"/></g>
+    <rect x="-3" y="-6" width="6" height="6" fill="#8a8a92"/>
+    <path d="M0 0 Q4 8 10 10" stroke="#c8b890" stroke-width=".6" fill="none"/>
+    <g transform="translate(12 11) rotate(30)"><circle r="2" fill="none" stroke="#c8a050" stroke-width="1"/><path d="M2 0 H9 M7 0 V2 M5 0 V2" stroke="#c8a050" stroke-width="1"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141810"/>
+</svg>
