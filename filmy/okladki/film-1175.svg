@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Znachor: wiejski drewniany młyn wodny nad rzeczką w złotym letnim popołudniu, koło młyńskie obraca się w pianie, na ławce przed młynem schną pęki ziół, a obok leży stara, skórzana lekarska torba z mosiężnym zamkiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ab0d8"/><stop offset="1" stop-color="#f0e0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- drzewa -->
+  <g fill="#4a7a3a"><circle cx="40" cy="60" r="18"/><circle cx="180" cy="56" r="16"/></g>
+  <!-- młyn -->
+  <g transform="translate(116 40)"><rect x="-24" y="20" width="48" height="38" fill="#8a6a40"/><path d="M-28 20 L0 2 L28 20Z" fill="#5a4a30"/><g stroke="#6a4a2a" stroke-width=".6"><path d="M-24 28 H24 M-24 36 H24 M-24 44 H24 M-24 52 H24"/></g><rect x="-6" y="38" width="10" height="20" fill="#3a2a1a"/><rect x="10" y="26" width="8" height="8" fill="#ffd890"/></g>
+  <!-- koło -->
+  <g transform="translate(82 82)"><circle r="16" fill="none" stroke="#5a3a1a" stroke-width="3"/><g stroke="#5a3a1a" stroke-width="2"><path d="M-16 0 H16 M0 -16 V16 M-11 -11 L11 11 M-11 11 L11 -11"/></g><circle r="3" fill="#3a2a1a"/></g>
+  <!-- rzeczka -->
+  <path d="M0 92 H200 V102 H0Z" fill="#5a9ab8"/>
+  <g fill="#f8f8f8" opacity=".8"><ellipse cx="72" cy="94" rx="8" ry="2"/><ellipse cx="90" cy="96" rx="6" ry="1.4"/></g>
+  <!-- trawa -->
+  <path d="M0 100 H200 V200 H0Z" fill="#6a9a3a"/>
+  <!-- ławka z ziołami -->
+  <rect x="110" y="104" width="50" height="3" fill="#6a4a2a"/><path d="M114 107 V116 M156 107 V116" stroke="#5a3a1a" stroke-width="2"/>
+  <g fill="#5a8a3a"><path d="M120 104 L118 96 L124 96Z"/><path d="M134 104 L132 94 L138 95Z"/><path d="M146 104 L144 97 L150 97Z"/></g>
+  <g fill="#c8a8e8"><circle cx="121" cy="96" r="1.4"/><circle cx="135" cy="94" r="1.4"/></g>
+  <!-- torba -->
+  <g transform="translate(86 112)"><path d="M-12 6 V-2 Q-12 -6 -8 -6 H8 Q12 -6 12 -2 V6Z" fill="#5a3a20"/><path d="M-5 -6 Q0 -11 5 -6" stroke="#3a2010" stroke-width="1.4" fill="none"/><rect x="-1.4" y="-6" width="2.8" height="2.4" fill="#c8a050"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141a0a"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mission: Impossible – Fallout: nocne niebo nad Paryżem w burzy z piorunami, przez chmury spada spadochroniarz z otwartym czarnym spadochronem, w dole błyszczą światła miasta z żelazną wieżą, a na dachu na pierwszym planie leży metalowa walizka z trzema świecącymi niebieskimi rdzeniami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a1a"/><stop offset="1" stop-color="#2a3050"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmury i piorun -->
+  <g fill="#3a3a5a"><ellipse cx="60" cy="40" rx="30" ry="10"/><ellipse cx="160" cy="36" rx="34" ry="10"/></g>
+  <path d="M170 40 L164 54 L170 54 L162 70" stroke="#e8f0ff" stroke-width="1.6" fill="none"/>
+  <!-- spadochron -->
+  <g transform="translate(104 50)"><path d="M-14 0 Q0 -14 14 0 Q7 -3 0 0 Q-7 -3 -14 0Z" fill="#1a1a1a"/><path d="M-14 0 L0 14 L14 0 M0 0 V14" stroke="#5a5a6a" stroke-width=".5"/><path d="M-1 14 H1 V20 H-1Z" fill="#0a0a0a"/></g>
+  <!-- miasto -->
+  <path d="M0 86 H200 V100 H0Z" fill="#14142a"/>
+  <g fill="#ffd890" opacity=".7"><circle cx="20" cy="90" r=".8"/><circle cx="44" cy="92" r=".8"/><circle cx="66" cy="89" r=".8"/><circle cx="90" cy="93" r=".8"/><circle cx="160" cy="90" r=".8"/><circle cx="180" cy="92" r=".8"/><circle cx="196" cy="89" r=".8"/></g>
+  <g transform="translate(140 60)" fill="#1a1a2a"><path d="M-10 32 L-1 -10 H1 L10 32 H6 L0 8 L-6 32Z"/><rect x="-6" y="12" width="12" height="1.6"/></g>
+  <g fill="#ffd890"><circle cx="140" cy="54" r=".8"/><circle cx="138" cy="72" r=".8"/><circle cx="142" cy="72" r=".8"/></g>
+  <!-- dach -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a2a34"/>
+  <g stroke="#1a1a24" stroke-width=".6"><path d="M0 106 H200 M0 114 H200"/></g>
+  <!-- walizka -->
+  <g transform="translate(104 108)">
+    <rect x="-20" y="-6" width="40" height="12" rx="2" fill="#a8acb4"/>
+    <path d="M-20 -6 L-18 -16 H18 L20 -6Z" fill="#8a8e96"/>
+    <rect x="-17" y="-5" width="34" height="9" fill="#1a1a24"/>
+    <g fill="#3aa8ff"><circle cx="-10" cy="-.4" r="3"/><circle cx="0" cy="-.4" r="3"/><circle cx="10" cy="-.4" r="3"/></g>
+    <g fill="#c8f0ff"><circle cx="-10" cy="-.4" r="1.2"/><circle cx="0" cy="-.4" r="1.2"/><circle cx="10" cy="-.4" r="1.2"/></g>
+    <ellipse cy="-2" rx="26" ry="10" fill="#3aa8ff" opacity=".15"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06060c"/>
+</svg>

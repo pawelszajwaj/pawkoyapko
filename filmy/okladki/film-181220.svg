@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Transformers: pustynna droga o zachodzie słońca, na poboczu stoi żółty sportowy samochód z czarnymi pasami i zapalonymi reflektorami, nad horyzontem spadają ogniste meteory, a na piasku na pierwszym planie leży tajemniczy metalowy sześcian pokryty wyrytymi znakami bez słów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a4a"/><stop offset=".55" stop-color="#e8603a"/><stop offset="1" stop-color="#ffc870"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- meteory -->
+  <g><path d="M60 30 L90 52" stroke="#ffd23a" stroke-width="1.6"/><circle cx="90" cy="52" r="2.4" fill="#fff8d0"/><path d="M150 26 L170 44" stroke="#ff8a3a" stroke-width="1.4"/><circle cx="170" cy="44" r="2" fill="#fff8d0"/></g>
+  <!-- góry -->
+  <path d="M0 74 L30 62 L60 70 L100 58 L140 68 L180 60 L200 66 V82 H0Z" fill="#6a3a3a"/>
+  <!-- pustynia -->
+  <path d="M0 80 H200 V200 H0Z" fill="#c8885a"/>
+  <path d="M104 80 H112 L150 124 H66Z" fill="#5a4a48"/>
+  <!-- samochód -->
+  <g transform="translate(112 80)">
+    <path d="M0 14 V8 L8 6 L14 0 H36 L44 6 L52 8 V14Z" fill="#ffd21a"/>
+    <path d="M16 1 H34 L38 6 H12Z" fill="#2a2a3a"/>
+    <path d="M18 1 V14 M24 1 V14" stroke="#1a1a1a" stroke-width="1.4"/>
+    <circle cx="10" cy="15" r="4" fill="#1a1a1a"/><circle cx="42" cy="15" r="4" fill="#1a1a1a"/>
+    <path d="M0 10 L-20 6 V18Z" fill="#fff8d0" opacity=".3"/>
+  </g>
+  <!-- sześcian -->
+  <g transform="translate(88 106)">
+    <path d="M-10 -4 L0 -10 L10 -4 L0 2Z" fill="#a8acb4"/>
+    <path d="M-10 -4 V8 L0 14 V2Z" fill="#7a7e86"/>
+    <path d="M10 -4 V8 L0 14 V2Z" fill="#8a8e96"/>
+    <g stroke="#3aa8ff" stroke-width=".6" fill="none"><path d="M-7 0 L-3 2 V6 M-6 6 L-3 8 M4 2 L7 0 V5 M3 7 L6 5 M-3 -6 L3 -6 L0 -3"/></g>
+    <circle cy="2" r="16" fill="#3aa8ff" opacity=".12"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0e08"/>
+</svg>

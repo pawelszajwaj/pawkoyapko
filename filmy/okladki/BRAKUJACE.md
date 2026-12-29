@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 480 · brakuje: 157**
+**Gotowe: 490 · brakuje: 147**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-1175.svg` | Znachor | 1981 | Obyczajowy | obejrzane · ★6 |
-| `film-700243.svg` | Sing | 2016 | Animacja, Komedia, Musical | obejrzane · ★7 |
-| `film-818016.svg` | Czarne lustro: Bandersnatch (Black Mirror: Bandersnatch) | 2018 | Thriller, Sci-Fi | obejrzane · ★8 |
-| `film-798143.svg` | Parasite (Gi-saeng-chung) | 2019 | Dramat | obejrzane · ★10 |
-| `film-752976.svg` | Mission: Impossible - Fallout | 2018 | Sensacyjny | obejrzane · ★7 |
-| `film-765212.svg` | Life | 2017 | Horror, Sci-Fi | obejrzane · ★4 |
-| `film-181220.svg` | Transformers | 2007 | Akcja, Sci-Fi | obejrzane · ★8 |
-| `film-31451.svg` | Władca Pierścieni: Dwie wieże (The Lord of the Rings: The Two Towers) | 2002 | Fantasy, Przygodowy | obejrzane · ★8 |
-| `film-11841.svg` | Władca Pierścieni: Powrót króla (The Lord of the Rings: The Return of the King) | 2003 | Fantasy, Przygodowy | obejrzane · ★8 |
-| `film-189.svg` | Truman Show (The Truman Show) | 1998 | Dramat, Komedia, Sci-Fi | obejrzane · ★9 |
 | `film-142402.svg` | Harry Potter i Książę Półkrwi (Harry Potter and the Half-Blood Prince) | 2009 | Familijny, Przygodowy, Fantasy | obejrzane · ★8 |
 | `film-1146.svg` | Vabank | 1981 | Komedia kryminalna | obejrzane · ★8 |
 | `film-375629.svg` | Interstellar | 2014 | Sci-Fi | obejrzane · ★10 |
@@ -273,7 +263,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-115059.svg` — Oldboy
 - `film-1163.svg` — Seksmisja
 - `film-11668.svg` — Wspaniała przygoda Billa i Teda
+- `film-1175.svg` — Znachor
 - `film-11815.svg` — Wykidajło
+- `film-11841.svg` — Władca Pierścieni: Powrót króla
 - `film-119215.svg` — Szybcy i wściekli: Tokio Drift
 - `film-12032.svg` — Zoolander
 - `film-12077.svg` — Ściśle tajne
@@ -307,7 +299,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
 - `film-180040.svg` — V jak Vendetta
+- `film-181220.svg` — Transformers
 - `film-187.svg` — Titanic
+- `film-189.svg` — Truman Show
 - `film-191345.svg` — Zodiak
 - `film-192246.svg` — Pingwiny: przygoda na wyspie
 - `film-196558.svg` — Na fali
@@ -333,6 +327,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31413.svg` — Dzień świra
 - `film-31419.svg` — Helikopter w ogniu
+- `film-31451.svg` — Władca Pierścieni: Dwie wieże
 - `film-31508.svg` — Potwory i spółka
 - `film-31686.svg` — Dzień próby
 - `film-31828.svg` — Płatny morderca
@@ -485,6 +480,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-698207.svg` — Twój Vincent
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-698847.svg` — Whiplash
+- `film-700243.svg` — Sing
 - `film-702998.svg` — Wilk wojny
 - `film-703836.svg` — Zwierzogród
 - `film-705328.svg` — Chip i Dale: Brygada RR
@@ -521,6 +517,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-751495.svg` — Dungeons & Dragons: Złodziejski honor
 - `film-751753.svg` — Legion samobójców: The Suicide Squad
 - `film-752260.svg` — Coco
+- `film-752976.svg` — Mission: Impossible - Fallout
 - `film-754800.svg` — Barbie
 - `film-757778.svg` — Nie czas umierać
 - `film-759.svg` — Gwiezdne wojny: Część IV - Nowa nadzieja
@@ -529,6 +526,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-764039.svg` — Zimna wojna
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
+- `film-765212.svg` — Life
 - `film-7656.svg` — Memento
 - `film-767406.svg` — Trzy billboardy za Ebbing, Missouri
 - `film-772.svg` — Las Vegas Parano
@@ -547,6 +545,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-794077.svg` — Chiński łącznik
 - `film-7947.svg` — Super-bohaterowie
 - `film-795349.svg` — Shrek 5
+- `film-798143.svg` — Parasite
 - `film-801191.svg` — SNAFU
 - `film-803179.svg` — Lighthouse
 - `film-805204.svg` — Czas krwawego księżyca
@@ -563,6 +562,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-817417.svg` — Jojo Rabbit
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-817420.svg` — Dżentelmeni
+- `film-818016.svg` — Czarne lustro: Bandersnatch
 - `film-818017.svg` — Sala samobójców. Hejter
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów

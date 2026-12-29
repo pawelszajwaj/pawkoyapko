@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Truman Show: idealne nadmorskie miasteczko w pastelowych kolorach pod bezchmurnym niebem, schludne domki z białymi płotami i równo przystrzyżone trawniki, a na środku pustej ulicy leży wielki, roztrzaskany reflektor studyjny, który właśnie spadł z czystego nieba -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0f0"/><stop offset="1" stop-color="#d8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="160" cy="40" r="8" fill="#fff8d0"/>
+  <!-- morze -->
+  <path d="M0 66 H200 V74 H0Z" fill="#3a8ac8"/>
+  <!-- domki -->
+  <g><rect x="56" y="64" width="26" height="20" fill="#f8d8e0"/><path d="M54 64 L69 54 L84 64Z" fill="#c86a7a"/>
+  <rect x="96" y="62" width="26" height="22" fill="#d8f0e0"/><path d="M94 62 L109 52 L124 62Z" fill="#5a9a7a"/>
+  <rect x="140" y="64" width="26" height="20" fill="#fff0c0"/><path d="M138 64 L153 54 L168 64Z" fill="#c8a05a"/></g>
+  <g fill="#6a8ab0"><rect x="62" y="70" width="5" height="5"/><rect x="102" y="68" width="5" height="5"/><rect x="146" y="70" width="5" height="5"/></g>
+  <!-- płoty i trawniki -->
+  <path d="M0 84 H200 V92 H0Z" fill="#6ac84a"/>
+  <g stroke="#f8f8f8" stroke-width="1.2"><path d="M50 86 H90 M94 86 H130 M136 86 H176"/><path d="M52 84 V90 M58 84 V90 M64 84 V90 M70 84 V90 M76 84 V90 M82 84 V90 M96 84 V90 M102 84 V90 M108 84 V90 M114 84 V90 M120 84 V90 M126 84 V90 M140 84 V90 M146 84 V90 M152 84 V90 M158 84 V90 M164 84 V90 M170 84 V90"/></g>
+  <!-- ulica -->
+  <path d="M0 92 H200 V200 H0Z" fill="#a8a8b0"/>
+  <!-- reflektor -->
+  <g transform="translate(104 104) rotate(-20)">
+    <rect x="-10" y="-8" width="20" height="16" rx="2" fill="#3a3a3a"/>
+    <circle cx="10" cy="0" r="7" fill="#e8e8e0"/>
+    <g stroke="#8a8a8a" stroke-width=".6"><path d="M6 -4 L12 3 M8 -6 L14 0"/></g>
+    <path d="M-6 8 V12 M6 8 V12" stroke="#3a3a3a" stroke-width="1.4"/>
+  </g>
+  <g fill="#e8f0f0"><path d="M122 110 l3 -2 l1 3Z"/><path d="M80 112 l2 -2 l2 2Z"/><path d="M128 102 l2 -2 l1 3Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14161a"/>
+</svg>
