@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 600 · brakuje: 37**
+**Gotowe: 610 · brakuje: 27**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-476021.svg` | Harry Potter i Insygnia Śmierci: Część II (Harry Potter and the Deathly Hallows: Part 2) | 2011 | Familijny, Przygodowy, Fantasy | obejrzane · ★7 |
-| `film-426597.svg` | Wilk z Wall Street (The Wolf of Wall Street) | 2013 | Biograficzny, Komedia kryminalna | obejrzane · ★8 |
-| `film-399328.svg` | WALL·E | 2008 | Animacja, Familijny, Sci-Fi | obejrzane · ★9 |
-| `film-122541.svg` | Iron Man | 2008 | Akcja, Sci-Fi | obejrzane · ★8 |
-| `film-106376.svg` | Batman - Początek (Batman Begins) | 2005 | Akcja, Sci-Fi | obejrzane · ★8 |
-| `film-34282.svg` | Harry Potter i więzień Azkabanu (Harry Potter and the Prisoner of Azkaban) | 2004 | Fantasy, Familijny, Przygodowy | obejrzane · ★8 |
-| `film-1047.svg` | Milczenie owiec (The Silence of the Lambs) | 1991 | Thriller | obejrzane · ★8 |
-| `film-980.svg` | Obcy - 8. pasażer "Nostromo" (Alien) | 1979 | Sci-Fi, Horror | obejrzane · ★8 |
-| `film-790542.svg` | Avengers: Koniec gry (Avengers: Endgame) | 2019 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-789869.svg` | Spider-Man: Daleko od domu (Spider-Man: Far From Home) | 2019 | Sci-Fi, Akcja | obejrzane · ★7 |
 | `film-735683.svg` | Ostatnia rodzina | 2016 | Dramat, Biograficzny | obejrzane · ★9 |
 | `film-695409.svg` | Zaginiona dziewczyna (Gone Girl) | 2014 | Thriller | obejrzane · ★7 |
 | `film-693758.svg` | Avengers: Wojna bez granic (Avengers: Infinity War) | 2018 | Sci-Fi, Akcja | obejrzane · ★8 |
@@ -128,10 +118,12 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
 - `film-1046.svg` — Taksówkarz
+- `film-1047.svg` — Milczenie owiec
 - `film-105575.svg` — Kill Bill 2
 - `film-106112.svg` — Epoka lodowcowa 2: Odwilż
 - `film-106269.svg` — Interstella 5555
 - `film-1063.svg` — Nagi instynkt
+- `film-106376.svg` — Batman - Początek
 - `film-106414.svg` — Zakładnik
 - `film-10701.svg` — Inni
 - `film-107101.svg` — Constantine
@@ -173,6 +165,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-121760.svg` — Piraci z Karaibów: Na krańcu świata
 - `film-121881.svg` — Wysyp żywych trupów
 - `film-1225.svg` — Blues Brothers
+- `film-122541.svg` — Iron Man
 - `film-122832.svg` — Zaplątani
 - `film-123383.svg` — Ciekawy przypadek Benjamina Buttona
 - `film-124382.svg` — John Carter
@@ -271,6 +264,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
 - `film-34281.svg` — Spider-Man 2
+- `film-34282.svg` — Harry Potter i więzień Azkabanu
 - `film-34317.svg` — Jesus Christ Superstar
 - `film-343217.svg` — Hobbit: Niezwykła podróż
 - `film-34359.svg` — Memories
@@ -293,6 +287,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-396969.svg` — Harry Potter i Insygnia Śmierci: Część I
 - `film-397071.svg` — Najpierw strzelaj, potem zwiedzaj
 - `film-3980.svg` — Avalon
+- `film-399328.svg` — WALL·E
 - `film-399746.svg` — Drive
 - `film-40252.svg` — Efekt motyla
 - `film-40692.svg` — Pijany smok
@@ -301,6 +296,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-418967.svg` — Kod nieśmiertelności
 - `film-425641.svg` — Supersamiec
 - `film-426062.svg` — Sherlock Holmes
+- `film-426597.svg` — Wilk z Wall Street
 - `film-426598.svg` — Liga Sprawiedliwości
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-433359.svg` — Epoka lodowcowa 3: Era dinozaurów
@@ -317,6 +313,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-469867.svg` — Hobbit: Pustkowie Smauga
 - `film-471852.svg` — W pogoni
 - `film-473111.svg` — Moon
+- `film-476021.svg` — Harry Potter i Insygnia Śmierci: Część II
 - `film-476580.svg` — Gran Torino
 - `film-478475.svg` — Auta 2
 - `film-478702.svg` — Iron Man 2
@@ -532,7 +529,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-7851.svg` — Mortal Kombat
 - `film-786615.svg` — Good Time
 - `film-787414.svg` — Tour de doping
+- `film-789869.svg` — Spider-Man: Daleko od domu
 - `film-790350.svg` — Bumblebee
+- `film-790542.svg` — Avengers: Koniec gry
 - `film-792556.svg` — John Wick 3
 - `film-794077.svg` — Chiński łącznik
 - `film-7947.svg` — Super-bohaterowie
@@ -645,6 +644,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-95747.svg` — Mad Max: Na drodze gniewu
 - `film-9695.svg` — Spider-Man
 - `film-971.svg` — Księżniczka Mononoke
+- `film-980.svg` — Obcy - 8. pasażer "Nostromo"
 - `film-9877.svg` — Super Mario Bros.
 - `film-99027.svg` — Skazany na bluesa
 - `film-992.svg` — Terminator 2: Dzień sądu

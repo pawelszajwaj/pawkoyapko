@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Harry Potter i więzień Azkabanu: na pagórku za wioską pod ogromnym księżycem w pełni stoi przekrzywiona, opuszczona drewniana chata z zabitymi oknami, wokół krąży zimna mgła, a na trawie na pierwszym planie leży złota klepsydra osadzona w obracających się pierścieniach na łańcuszku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#2a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="120" cy="48" r="20" fill="#f0ecd8"/>
+  <circle cx="120" cy="48" r="30" fill="#f0ecd8" opacity=".1"/>
+  <!-- pagórek -->
+  <path d="M40 92 Q100 60 170 92Z" fill="#1a2420"/>
+  <!-- chata -->
+  <g transform="translate(108 66) rotate(-6)"><rect x="-16" y="0" width="32" height="18" fill="#2a2018"/><path d="M-20 0 L0 -14 L20 0Z" fill="#1a1410"/><g stroke="#4a3a2a" stroke-width="1.2"><path d="M-10 4 L-4 10 M-4 4 L-10 10 M4 4 L10 10 M10 4 L4 10"/></g><rect x="10" y="-14" width="4" height="8" fill="#1a1410"/></g>
+  <!-- mgła -->
+  <path d="M0 86 Q50 78 100 88 T200 84 V96 H0Z" fill="#8a9aa8" opacity=".3"/>
+  <!-- trawa -->
+  <path d="M0 92 H200 V200 H0Z" fill="#1a2a24"/>
+  <!-- klepsydra -->
+  <g transform="translate(100 106)">
+    <path d="M-6 -16 Q0 -22 6 -16" stroke="#c8a040" stroke-width=".8" fill="none"/>
+    <circle r="9" fill="none" stroke="#c8a040" stroke-width="1.2"/>
+    <ellipse rx="9" ry="3.4" fill="none" stroke="#e8c060" stroke-width="1"/>
+    <path d="M-3 -6 H3 L0 0 L3 6 H-3 L0 0Z" fill="#f8f0d8" opacity=".8"/>
+    <path d="M-2 5 H2 L0 2Z" fill="#e8c060"/>
+    <circle r="14" fill="#ffd060" opacity=".15"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#05080c"/>
+</svg>

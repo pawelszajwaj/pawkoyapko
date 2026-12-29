@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Avengers: Koniec gry: zapomniany magazyn samoobsługowy w szare popołudnie, przed jednym z boksów stoi zakurzony stary dostawczak z otwartymi tylnymi drzwiami, z jego wnętrza bije dziwne, wirujące światło, a na betonie na pierwszym planie siedzi mały brązowy szczur -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a8494"/><stop offset="1" stop-color="#c8ccd0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- magazyn -->
+  <rect x="0" y="44" width="200" height="50" fill="#9aa0a8"/>
+  <rect x="0" y="40" width="200" height="4" fill="#6a7078"/>
+  <g fill="#c87a3a"><rect x="6" y="56" width="26" height="38"/><rect x="40" y="56" width="26" height="38"/><rect x="150" y="56" width="26" height="38"/><rect x="184" y="56" width="16" height="38"/></g>
+  <g stroke="#a85a2a" stroke-width=".6"><path d="M6 62 H32 M6 68 H32 M6 74 H32 M40 62 H66 M40 68 H66 M40 74 H66 M150 62 H176 M150 68 H176 M150 74 H176"/></g>
+  <!-- dostawczak -->
+  <g transform="translate(110 80)">
+    <path d="M-34 14 V-12 Q-34 -16 -30 -16 H14 L26 -4 V14Z" fill="#e8e4dc"/>
+    <path d="M14 -14 L24 -4 H14Z" fill="#5a6a7a"/>
+    <rect x="-34" y="-4" width="48" height="2" fill="#c8a040"/>
+    <circle cx="-22" cy="15" r="4.4" fill="#1a1a1a"/><circle cx="14" cy="15" r="4.4" fill="#1a1a1a"/>
+    <rect x="-40" y="-14" width="6" height="26" fill="#d8d4cc"/>
+    <rect x="-34" y="-14" width="1" height="26" fill="#3a3a3a"/>
+  </g>
+  <!-- wirujące światło -->
+  <g transform="translate(72 74)"><circle r="14" fill="#c85aff" opacity=".25"/><path d="M-8 -4 Q0 -12 8 -4 Q12 4 0 8 Q-10 6 -6 0" stroke="#ff8aff" stroke-width="1.4" fill="none"/><circle r="3" fill="#ffe8ff"/></g>
+  <!-- beton -->
+  <path d="M0 94 H200 V200 H0Z" fill="#8a8e92"/>
+  <g stroke="#7a7e82" stroke-width=".6"><path d="M0 104 H200 M60 94 V124 M140 94 V124"/></g>
+  <!-- szczur -->
+  <g transform="translate(100 110)"><ellipse rx="6" ry="3.4" fill="#6a4a3a"/><circle cx="6" cy="-1" r="2.6" fill="#6a4a3a"/><circle cx="7" cy="-3.4" r="1.2" fill="#c88a8a"/><circle cx="7.6" cy="-1.4" r=".5" fill="#0a0a0a"/><path d="M-6 0 Q-12 2 -14 -2" stroke="#c88a8a" stroke-width=".8" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0e10"/>
+</svg>

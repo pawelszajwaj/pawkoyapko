@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Batman – Początek: odległy klasztor na ośnieżonym szczycie Himalajów pod lodowatym niebem, do bramy wiedzie stroma kamienna ścieżka smagana wiatrem, a na skale na pierwszym planie wśród śniegu rośnie jeden rzadki, niebieski kwiat maku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a5a"/><stop offset="1" stop-color="#a8b8c8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 80 L40 44 L70 66 L110 30 L150 60 L180 42 L200 56 V96 H0Z" fill="#6a7a8a"/>
+  <g fill="#f0f4f8"><path d="M40 44 L30 54 L50 54Z"/><path d="M110 30 L96 46 L124 46Z"/><path d="M180 42 L172 50 L188 50Z"/></g>
+  <!-- klasztor -->
+  <g transform="translate(112 44)">
+    <rect x="-16" y="0" width="32" height="14" fill="#3a2e28"/>
+    <path d="M-20 0 L0 -8 L20 0Z" fill="#2a1e18"/>
+    <rect x="-6" y="-16" width="12" height="10" fill="#3a2e28"/><path d="M-9 -16 L0 -22 L9 -16Z" fill="#2a1e18"/>
+    <g fill="#ffd080"><rect x="-10" y="4" width="3" height="4"/><rect x="7" y="4" width="3" height="4"/><rect x="-1.4" y="-12" width="2.8" height="3"/></g>
+  </g>
+  <path d="M112 58 Q100 66 108 74 Q96 82 104 92" stroke="#c8ccd4" stroke-width="2" fill="none"/>
+  <!-- wiatr -->
+  <g stroke="#f8f8ff" stroke-width=".8" opacity=".5"><path d="M20 40 H50 M140 34 H170 M60 70 H90"/></g>
+  <!-- śnieg -->
+  <path d="M0 92 Q100 86 200 94 V200 H0Z" fill="#e8eef4"/>
+  <path d="M60 110 Q80 98 120 102 Q140 104 150 112 Z" fill="#5a646e"/>
+  <!-- mak -->
+  <g transform="translate(104 98)"><path d="M0 8 Q-1 2 0 -2" stroke="#3a6a3a" stroke-width="1"/><path d="M0 -2 Q-6 -6 -4 -10 Q0 -12 0 -6 Q0 -12 4 -10 Q6 -6 0 -2Z" fill="#3a7aff"/><path d="M-3 -4 Q0 -8 3 -4" fill="#5a9aff"/><circle cy="-4" r="1" fill="#ffd23a"/><circle cy="-5" r="8" fill="#5a9aff" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0c10"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- WALL·E: opuszczone, zasypane rdzawym pyłem miasto przyszłości, między wieżowcami wznoszą się równie wysokie wieże ze sprasowanych kostek śmieci, w zamglonym niebie wisi blade słońce, a na piasku na pierwszym planie stoi stary but, z którego wyrasta maleńka zielona sadzonka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8884a"/><stop offset="1" stop-color="#f0c888"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="60" cy="44" r="10" fill="#fff0d0" opacity=".8"/>
+  <!-- wieżowce -->
+  <g fill="#a86a3a" opacity=".6"><rect x="10" y="40" width="16" height="54"/><rect x="170" y="36" width="20" height="58"/></g>
+  <!-- wieże kostek -->
+  <g fill="#8a5a2a">
+    <rect x="80" y="40" width="20" height="54"/><rect x="140" y="50" width="18" height="44"/><rect x="40" y="58" width="16" height="36"/>
+  </g>
+  <g stroke="#6a4420" stroke-width=".8"><path d="M80 48 H100 M80 56 H100 M80 64 H100 M80 72 H100 M80 80 H100 M90 40 V94 M140 58 H158 M140 66 H158 M140 74 H158 M140 82 H158 M149 50 V94 M40 66 H56 M40 74 H56 M40 82 H56 M48 58 V94"/></g>
+  <g fill="#c8a03a" opacity=".6"><rect x="82" y="50" width="6" height="4"/><rect x="92" y="66" width="6" height="4"/><rect x="142" y="60" width="5" height="4"/></g>
+  <!-- piasek -->
+  <path d="M0 90 Q100 84 200 92 V200 H0Z" fill="#d8a060"/>
+  <!-- but z sadzonką -->
+  <g transform="translate(104 108)">
+    <path d="M-12 6 V-4 Q-12 -8 -6 -8 H0 V-2 Q8 -2 12 2 V6Z" fill="#5a3a1e"/>
+    <path d="M-12 6 H12" stroke="#3a2410" stroke-width="1.4"/>
+    <path d="M-6 -8 V-18" stroke="#3a8a2a" stroke-width="1"/>
+    <path d="M-6 -16 Q-12 -20 -14 -16 Q-10 -14 -6 -16Z" fill="#5ac83a"/>
+    <path d="M-6 -14 Q0 -18 2 -14 Q-2 -12 -6 -14Z" fill="#5ac83a"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0e06"/>
+</svg>

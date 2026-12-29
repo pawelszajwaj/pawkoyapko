@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Milczenie owiec: długi kamienny korytarz w lochach szpitala więziennego w zimnym świetle, na końcu jarzy się cela zamknięta grubą szybą zamiast krat, na jej ścianach wiszą rysunki z widokami miasta, a na tacy na pierwszym planie stoi szklany słoik z ciemnym kokonem ćmy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14161a"/><stop offset="1" stop-color="#3a3a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- korytarz -->
+  <path d="M0 28 L80 52 V88 L0 110Z" fill="#4a4844"/>
+  <path d="M200 28 L132 52 V88 L200 110Z" fill="#3a3834"/>
+  <g stroke="#3a3834" stroke-width=".6"><path d="M0 50 L80 62 M0 74 L80 74 M0 96 L80 84 M20 34 V104 M48 42 V100"/></g>
+  <g fill="#2a2824"><rect x="150" y="44" width="16" height="50"/><rect x="176" y="38" width="16" height="64"/></g>
+  <!-- cela z szybą -->
+  <rect x="80" y="52" width="52" height="36" fill="#e8ecf0"/>
+  <g fill="#d8d0c0"><rect x="86" y="58" width="10" height="8"/><rect x="100" y="56" width="10" height="8"/><rect x="114" y="58" width="10" height="8"/></g>
+  <g stroke="#6a6a6a" stroke-width=".5"><path d="M88 64 L90 60 L92 62 L94 59 M102 62 L104 58 L106 60 L108 57 M116 64 L118 60 L120 62 L122 60"/></g>
+  <rect x="98" y="72" width="16" height="6" fill="#c8ccd0"/>
+  <g fill="#ffffff" opacity=".35"><path d="M84 54 L92 54 L86 86 H80Z"/></g>
+  <path d="M80 88 L60 110 H150 L132 88Z" fill="#e8ecf0" opacity=".06"/>
+  <!-- podłoga -->
+  <path d="M80 88 H132 L200 124 H0Z" fill="#2a2a2a"/>
+  <!-- taca ze słoikiem -->
+  <g transform="translate(104 108)"><rect x="-16" y="0" width="32" height="3" fill="#8a8e96"/><path d="M-6 0 V-14 Q-6 -16 -4 -16 H4 Q6 -16 6 -14 V0Z" fill="#c8e0e8" opacity=".45"/><rect x="-6" y="-18" width="12" height="3" fill="#8a8e96"/><path d="M0 -15 V-12" stroke="#5a4a3a" stroke-width=".6"/><ellipse cy="-7" rx="2.4" ry="5" fill="#3a2a1a"/><g stroke="#5a4a3a" stroke-width=".4"><path d="M-2 -9 H2 M-2 -6 H2 M-2 -3 H2"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060606"/>
+</svg>
