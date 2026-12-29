@@ -30,8 +30,8 @@ const ZAPLECZE = document.body.dataset.tryb === 'zaplecze';
 let zaplecze = null;      // dane.json z Filmwebu
 let okladki = new Set();  // gotowe okładki z filmy/okladki/spis.json
 let okladkiWersja = '';
-let dzial = 'chce';       // chce | obejrzane | seriale
-const DZIALY = {chce: 'DO OBEJRZENIA', obejrzane: 'OBEJRZANE', seriale: 'SERIALE'};
+let dzial = 'chce';       // chce | obejrzane (seriale na później, zob. filmy/TODO.md)
+const DZIALY = {chce: 'DO OBEJRZENIA', obejrzane: 'OBEJRZANE'};
 // kolor okładki z pierwszego gatunku (dopóki nie ma okładek robionych ręcznie)
 const KOLOR_GATUNKU = {
   'Akcja': '#ff5a1f', 'Sci-Fi': '#36c6ff', 'Horror': '#b3131b', 'Thriller': '#7f8cff', 'Komedia': '#ffd23f',
@@ -449,7 +449,6 @@ function zbudujZaplecze(){
   const wDziale = {
     chce: wszystkie.filter(f => f.typ === 'film' && f.status !== 'obejrzane'),
     obejrzane: wszystkie.filter(f => f.typ === 'film' && f.status === 'obejrzane'),
-    seriale: wszystkie.filter(f => f.typ === 'serial'),
   };
   liczby = Object.fromEntries(Object.entries(wDziale).map(([k, v]) => [k, v.length]));
   kolejnosc = wDziale[dzial].map(f => f.id);

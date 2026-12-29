@@ -26,7 +26,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 UID = 3710102          # mój numer użytkownika na Filmwebie (profil PaFt)
 API = "https://www.filmweb.pl/api/v1"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "filmy" / "filmweb" / "dane.json"
-TYPY = ("film", "serial")
+TYPY = ("film",)       # na razie same filmy; seriale: zob. filmy/TODO.md
 PRZERWA = 0.25         # sekundy między zapytaniami, żeby nie zasypać Filmwebu
 
 
@@ -92,7 +92,7 @@ def main():
     stare = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     # opisy fabuły to tekst Filmwebu, więc nie trzymamy ich u siebie (strona linkuje do Filmwebu)
     tytuly = {k: {p: x for p, x in v.items() if p != "opis"} for k, v in stare.get("tytuly", {}).items()}
-    oceny = {f'{o["typ"]}-{o["id"]}': o for o in stare.get("obejrzane", [])}
+    oceny = {f'{o["typ"]}-{o["id"]}': o for o in stare.get("obejrzane", []) if o["typ"] in TYPY}
 
     # lista ocen: 100 najnowszych z Filmwebu (+ ewentualnie import całej historii)
     lista = []
@@ -100,7 +100,7 @@ def main():
         odp = get(f"/users/{UID}/votes/{typ}") or {}
         lista += [{"id": v["id"]["id"], "typ": typ, "timestamp": v.get("timestamp")} for v in odp.get("votes", [])]
     if "--import" in sys.argv:
-        lista += wczytaj_import(sys.argv[sys.argv.index("--import") + 1])
+        lista += [v for v in wczytaj_import(sys.argv[sys.argv.index("--import") + 1]) if v["typ"] in TYPY]
 
     nowe = 0
     for v in lista:
