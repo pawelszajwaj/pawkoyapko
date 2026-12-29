@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sonic 3: nocne Tokio, wysoko nad ulicami dwie smugi prędkości – niebieska i czarna z czerwonym – zderzają się w eksplozji iskier, wokół rozsypują się złote pierścienie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset=".7" stop-color="#2a1a5a"/><stop offset="1" stop-color="#4a2a6a"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a6aff" stop-opacity="0"/><stop offset="1" stop-color="#5ab0ff"/></linearGradient>
+    <linearGradient id="r" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#1a0a0a" stop-opacity="0"/><stop offset=".7" stop-color="#2a0a0a"/><stop offset="1" stop-color="#ff2a2a"/></linearGradient>
+    <radialGradient id="e" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ffe86a"/><stop offset="1" stop-color="#ff8a1a" stop-opacity="0"/></radialGradient>
+    <g id="p"><circle r="4" fill="none" stroke="#ffd23a" stroke-width="1.6"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieża i wieżowce -->
+  <path d="M150 128 L156 50 L162 128Z" fill="#ff5a3a"/><path d="M153 80 H159 M152 100 H160" stroke="#ffd0c0" stroke-width="1"/>
+  <g fill="#14102e"><rect x="30" y="80" width="20" height="48"/><rect x="54" y="96" width="16" height="32"/><rect x="120" y="88" width="18" height="40"/><rect x="168" y="92" width="20" height="36"/></g>
+  <g fill="#ffd23a" opacity=".6"><rect x="34" y="86" width="3" height="3"/><rect x="42" y="96" width="3" height="3"/><rect x="124" y="94" width="3" height="3"/><rect x="58" y="104" width="3" height="3"/></g>
+  <!-- smugi -->
+  <path d="M30 82 Q70 60 98 62 L100 70 Q70 72 30 90Z" fill="url(#b)"/>
+  <path d="M170 40 Q136 54 106 62 L104 70 Q136 64 170 48Z" fill="url(#r)"/>
+  <circle cx="102" cy="66" r="20" fill="url(#e)"/>
+  <path d="M102 66 L84 52 M102 66 L118 50 M102 66 L122 74 M102 66 L90 84" stroke="#fff" stroke-width="1.2"/>
+  <!-- pierścienie -->
+  <use href="#p" x="76" y="44"/><use href="#p" x="128" y="88"/><use href="#p" x="88" y="96"/><use href="#p" x="140" y="56"/><use href="#p" x="114" y="40"/><use href="#p" x="70" y="104"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#0a0818"/>
+</svg>

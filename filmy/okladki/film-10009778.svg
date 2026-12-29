@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The Brutalist: wnętrze surowego betonowego gmachu, przez wąskie szczeliny w stropie wpada słońce i rysuje na ścianie świetlisty krzyż, maleńka postać w kapeluszu stoi u podnóża -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a443c"/><stop offset="1" stop-color="#1a1814"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4d8"/><stop offset="1" stop-color="#e8c88a" stop-opacity=".6"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- betonowe płyty -->
+  <g stroke="#2a2620" stroke-width="1"><path d="M30 40 H170 M30 70 H170 M30 100 H170 M66 28 V130 M134 28 V130"/></g>
+  <path d="M0 0 H40 L50 130 H0Z M200 0 H160 L150 130 H200Z" fill="#14120e"/>
+  <!-- świetlny krzyż -->
+  <rect x="96" y="28" width="8" height="98" fill="url(#l)"/>
+  <rect x="70" y="56" width="60" height="7" fill="url(#l)"/>
+  <path d="M96 28 L104 28 L130 0 L118 0Z" fill="#fff4d8" opacity=".15"/>
+  <!-- postać -->
+  <g fill="#0a0806"><circle cx="100" cy="112" r="2.8"/><path d="M96 110 H104 V111 H96Z"/><path d="M97 115 H103 L104 128 H96Z"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#0c0a08"/>
+  <path d="M100 128 L60 200 H140Z" fill="#e8c88a" opacity=".08"/>
+</svg>

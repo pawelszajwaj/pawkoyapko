@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 101 · brakuje: 114**
+**Gotowe: 111 · brakuje: 39**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-269738.svg` | Młodzi gniewni - historia Rona Clarka (The Ron Clark Story) | 2006 | Biograficzny, Dramat obyczajowy | obejrzane · ★7 |
-| `film-10025565.svg` | Mickey 17 | 2025 | Przygodowy, Sci-Fi, Czarna komedia | obejrzane · ★7 |
-| `film-10011311.svg` | Nosferatu | 2024 | Horror | obejrzane · ★8 |
-| `film-10052360.svg` | Flow (Straume) | 2024 | Fantasy, Przygodowy, Animacja | obejrzane · ★4 |
-| `film-10009778.svg` | The Brutalist | 2024 | Dramat | obejrzane · ★8 |
-| `film-10026782.svg` | Późna noc z diabłem (Late Night with the Devil) | 2023 | Horror | obejrzane · ★7 |
-| `film-10032826.svg` | Sonic 3: Szybki jak błyskawica (Sonic the Hedgehog 3) | 2024 | Komedia, Przygodowy | obejrzane · ★7 |
-| `film-10019714.svg` | Między nami żywiołami (Elemental) | 2023 | Animacja, Przygodowy | obejrzane · ★5 |
-| `film-811327.svg` | Nimona | 2023 | Animacja, Przygodowy | obejrzane · ★7 |
-| `film-34655.svg` | Grobowiec świetlików (Hotaru no Haka) | 1988 | Dramat, Anime | obejrzane · ★7 |
 | `film-10056092.svg` | Konklawe (Conclave) | 2024 | Dramat, Thriller | obejrzane · ★8 |
 | `film-10040091.svg` | Setki bobrów (Hundreds of Beavers) | 2022 | Komedia, Przygodowy | obejrzane · ★9 |
 | `film-787414.svg` | Tour de doping (Tour De Pharmacy) | 2017 | Dokumentalizowany, Sportowy, Komedia | obejrzane · ★7 |
@@ -58,87 +48,29 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 | `film-10007248.svg` | Civil War | 2024 | Akcja, Dramat | obejrzane · ★8 |
 | `film-10003481.svg` | Diuna: Część druga (Dune: Part Two) | 2024 | Sci-Fi | obejrzane · ★6 |
 | `film-10022970.svg` | Bracia ze stali (The Iron Claw) | 2023 | Biograficzny, Dramat, Sportowy | obejrzane · ★8 |
-| `serial-10074265.svg` | Among Us | 2026 | Komedia, Animacja dla dorosłych, Sci-Fi | do obejrzenia |
-| `serial-10032916.svg` | Pantheon | 2022 | Akcja, Animacja, Dramat | do obejrzenia |
-| `serial-10029337.svg` | Scavengers Reign | 2023 | Animacja dla dorosłych, Sci-Fi | do obejrzenia |
-| `serial-10025008.svg` | Szōgun (Shōgun) | 2024 | Dramat historyczny, Przygodowy | do obejrzenia |
-| `serial-876958.svg` | Sympatyk (The Sympathizer) | 2024 | Satyra, Thriller | do obejrzenia |
-| `serial-769054.svg` | Holistyczna agencja detektywistyczna Dirka Gently'ego (Dirk Gently's Holistic Detective Agency) | 2016 | Komedia, Sci-Fi | do obejrzenia |
-| `serial-625092.svg` | Wodogrzmoty Małe (Gravity Falls) | 2012 | Animacja, Familijny, Komedia | do obejrzenia |
-| `serial-10066117.svg` | Studio (The Studio) | 2025 | Komedia | obejrzane · ★9 |
-| `serial-10050978.svg` | The Pitt | 2025 | Dramat | obejrzane · ★9 |
-| `serial-10075597.svg` | Devil May Cry | 2025 | Akcja, Fantasy, Anime | obejrzane · ★7 |
-| `serial-512751.svg` | Community | 2009 | Komedia | obejrzane · ★9 |
-| `serial-728963.svg` | Po drugiej stronie muru (Over the Garden Wall) | 2014 | Animacja, Przygodowy | obejrzane · ★9 |
-| `serial-718443.svg` | BoJack Horseman | 2014 | Animacja dla dorosłych, Dramat, Komedia | obejrzane · ★7 |
-| `serial-867454.svg` | Fallout | 2024 | Akcja, Sci-Fi | obejrzane · ★8 |
-| `serial-10030298.svg` | Problem trzech ciał (3 Body Problem) | 2024 | Sci-Fi | obejrzane · ★7 |
-| `serial-10042027.svg` | Niebieskooki samuraj (Blue Eye Samurai) | 2023 | Dramat historyczny, Animacja | obejrzane · ★8 |
-| `serial-636227.svg` | Atak Tytanów (Shingeki no Kyojin) | 2013 | Akcja, Fantasy, Anime | obejrzane · ★9 |
-| `serial-849662.svg` | The Last of Us | 2023 | Dramat, Horror | obejrzane · ★8 |
-| `serial-767036.svg` | Barry | 2018 | Czarna komedia | obejrzane · ★8 |
-| `serial-829258.svg` | Devs | 2020 | Thriller, Sci-Fi | obejrzane · ★7 |
-| `serial-831125.svg` | Primal | 2019 | Animacja, Przygodowy | obejrzane · ★9 |
-| `serial-779550.svg` | Ozark | 2017 | Kryminał, Dramat | obejrzane · ★8 |
-| `serial-843538.svg` | Moon Knight | 2022 | Fantasy, Akcja | obejrzane · ★6 |
-| `serial-878161.svg` | Rozdzielenie (Severance) | 2022 | Sci-Fi, Thriller | obejrzane · ★9 |
-| `serial-742520.svg` | Lucyfer (Lucifer) | 2016 | Fantasy, Kryminał | obejrzane · ★8 |
-| `serial-873628.svg` | Arcane | 2021 | Animacja, Przygodowy, Fantasy | obejrzane · ★9 |
-| `serial-792940.svg` | Snowpiercer | 2020 | Akcja, Thriller, Sci-Fi | obejrzane · ★8 |
-| `serial-841842.svg` | Squid Game (Ojingeo geim) | 2021 | Thriller, Dramat | obejrzane · ★8 |
-| `serial-820852.svg` | Harley Quinn | 2019 | Animacja dla dorosłych, Akcja, Komedia | obejrzane · ★9 |
-| `serial-832764.svg` | Loki | 2021 | Fantasy, Przygodowy | obejrzane · ★7 |
-| `serial-202887.svg` | Biuro (The Office) | 2005 | Komedia | obejrzane · ★9 |
-| `serial-824412.svg` | After Life | 2019 | Dramat, Komedia | obejrzane · ★7 |
-| `serial-833643.svg` | WandaVision | 2021 | Fantasy, Akcja, Kryminał | obejrzane · ★7 |
-| `serial-824633.svg` | Miłość, śmierć i roboty (Love, Death & Robots) | 2019 | Horror, Sci-Fi, Animacja dla dorosłych | obejrzane · ★7 |
-| `serial-671074.svg` | Rick i Morty (Rick and Morty) | 2013 | Sci-Fi, Przygodowy, Komedia, Animacja dla dorosłych | obejrzane · ★8 |
-| `serial-741834.svg` | Blindspot: Mapa zbrodni (Blindspot) | 2015 | Dramat, Kryminał | obejrzane · ★8 |
-| `serial-840024.svg` | Gambit królowej (The Queen's Gambit) | 2020 | Dramat | obejrzane · ★7 |
-| `serial-799827.svg` | Czarnobyl (Chernobyl) | 2019 | Dramat, Katastroficzny | obejrzane · ★9 |
-| `serial-697645.svg` | Zadzwoń do Saula (Better Call Saul) | 2015 | Dramat, Komedia, Kryminał | obejrzane · ★9 |
-| `serial-724464.svg` | Wiedźmin (The Witcher) | 2019 | Fantasy, Przygodowy | obejrzane · ★8 |
-| `serial-528992.svg` | Sherlock | 2010 | Kryminał, Dramat | obejrzane · ★8 |
-| `serial-745545.svg` | The Defenders | 2017 | Akcja, Kryminał, Sci-Fi | obejrzane · ★5 |
-| `serial-750359.svg` | Stranger Things | 2016 | Dramat, Sci-Fi, Horror | obejrzane · ★8 |
-| `serial-733795.svg` | Mr. Robot | 2015 | Dramat, Thriller, Psychologiczny | obejrzane · ★10 |
-| `serial-94381.svg` | Bliźniaki Cramp (The Cramp Twins) | 2001 | Animacja, Familijny, Komedia | obejrzane · ★3 |
-| `serial-33993.svg` | Przyjaciele (Friends) | 1994 | Komedia | obejrzane · ★9 |
-| `serial-654010.svg` | Detektyw (True Detective) | 2014 | Kryminał, Dramat | obejrzane · ★9 |
-| `serial-680981.svg` | Peaky Blinders | 2013 | Kryminał, Dramat historyczny | obejrzane · ★8 |
-| `serial-771383.svg` | Dark | 2017 | Thriller, Sci-Fi | obejrzane · ★9 |
-| `serial-787428.svg` | Castlevania | 2017 | Fantasy, Przygodowy, Animacja dla dorosłych | obejrzane · ★8 |
-| `serial-640699.svg` | Czarne lustro (Black Mirror) | 2011 | Thriller, Sci-Fi, Dramat | obejrzane · ★9 |
-| `serial-232988.svg` | Westworld | 2016 | Western, Sci-Fi | obejrzane · ★9 |
-| `serial-704333.svg` | Iron Fist | 2017 | Kryminał, Akcja, Sci-Fi | obejrzane · ★7 |
-| `serial-104051.svg` | Ed, Edd i Eddy (Ed, Edd, 'n' Eddy) | 1999 | Animacja, Familijny, Komedia | obejrzane · ★5 |
-| `serial-709827.svg` | Jessica Jones | 2015 | Sci-Fi, Kryminał, Akcja | obejrzane · ★6 |
-| `serial-504503.svg` | Big Time Rush | 2009 | Komedia, Musical | obejrzane · ★6 |
-| `serial-468032.svg` | Pingwiny z Madagaskaru (The Penguins of Madagascar) | 2008 | Komedia, Familijny, Przygodowy, Animacja | obejrzane · ★8 |
-| `serial-114184.svg` | Samuraj Jack (Samurai Jack) | 2001 | Animacja, Przygodowy, Sci-Fi | obejrzane · ★9 |
-| `serial-702252.svg` | Daredevil | 2015 | Kryminał, Akcja, Sci-Fi | obejrzane · ★8 |
-| `serial-704472.svg` | Luke Cage | 2016 | Kryminał, Sci-Fi, Akcja | obejrzane · ★6 |
-| `serial-476848.svg` | Gra o tron (Game of Thrones) | 2011 | Dramat, Fantasy, Przygodowy | obejrzane · ★8 |
-| `serial-194037.svg` | Awatar: Legenda Aanga (Avatar: The Last Airbender) | 2005 | Fantasy, Animacja, Przygodowy | obejrzane · ★10 |
-| `serial-478253.svg` | iCarly | 2007 | Familijny, Komedia | obejrzane · ★7 |
-| `serial-430668.svg` | Breaking Bad | 2008 | Kryminał, Dramat | obejrzane · ★9 |
-| `serial-130177.svg` | Dr House (House M.D.) | 2004 | Komedia, Dramat | obejrzane · ★8 |
 
 ## Gotowe
 
+- `film-10009778.svg` — The Brutalist
+- `film-10011311.svg` — Nosferatu
 - `film-10011435.svg` — Morska bestia
 - `film-10014621.svg` — Thunderbolts*
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10019588.svg` — Hipnoza
+- `film-10019714.svg` — Między nami żywiołami
 - `film-10021811.svg` — Naga broń
+- `film-10025565.svg` — Mickey 17
+- `film-10026782.svg` — Późna noc z diabłem
 - `film-10029625.svg` — Tron: Ares
 - `film-10030488.svg` — Superman
+- `film-10032826.svg` — Sonic 3: Szybki jak błyskawica
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
 - `film-10042731.svg` — Iron Lung
 - `film-10044479.svg` — Wielki marsz
 - `film-10047841.svg` — Projekt Hail Mary
 - `film-10048611.svg` — Baw się dobrze i przeżyj
+- `film-10052360.svg` — Flow
 - `film-10056999.svg` — Wielki Marty
 - `film-10057628.svg` — Lalka
 - `film-10059300.svg` — Wujek Foliarz
@@ -178,6 +110,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
 - `film-187.svg` — Titanic
+- `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30840.svg` — Trzynaste piętro
 - `film-309678.svg` — Turecki Spiderman
@@ -192,6 +125,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32090.svg` — Byle do jutra
 - `film-335872.svg` — Wielkie kino
 - `film-34184.svg` — Statek miłości
+- `film-34655.svg` — Grobowiec świetlików
 - `film-390538.svg` — Fehérlófia
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
@@ -217,6 +151,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-7851.svg` — Mortal Kombat
 - `film-792556.svg` — John Wick 3
 - `film-795349.svg` — Shrek 5
+- `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć

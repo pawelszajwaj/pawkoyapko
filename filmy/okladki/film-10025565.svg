@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mickey 17: lodowa planeta pod fioletowym niebem, kopuła kolonii, maleńka postać w pomarańczowym skafandrze, a obok niej identyczny drugi skafander; ze śniegu wypełzają włochate stworzenia podobne do wielkich prosionków -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a4a"/><stop offset=".6" stop-color="#8a7ab8"/><stop offset="1" stop-color="#d8e0f0"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0f4ff"/><stop offset="1" stop-color="#a8b8d8"/></linearGradient>
+    <radialGradient id="k" cx=".4" cy=".3" r=".7"><stop offset="0" stop-color="#e8f0ff"/><stop offset="1" stop-color="#7a8ab8"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="150" cy="44" r="14" fill="#c8b8e8" opacity=".8"/><circle cx="168" cy="36" r="5" fill="#e8d8f8" opacity=".7"/>
+  <!-- kopuła kolonii -->
+  <path d="M30 92 Q30 62 66 62 Q102 62 102 92Z" fill="url(#k)"/>
+  <path d="M42 92 Q44 72 66 70 M66 62 V92 M88 92 Q86 72 66 70" stroke="#5a6a98" stroke-width="1" fill="none"/>
+  <rect x="96" y="80" width="18" height="12" fill="#5a6a98"/>
+  <!-- śnieg -->
+  <path d="M0 92 Q60 84 120 94 T200 90 V200 H0Z" fill="url(#s)"/>
+  <!-- stworzenia -->
+  <g fill="#8a7a6a">
+    <g transform="translate(150 100)"><ellipse cx="0" cy="0" rx="16" ry="8"/><path d="M-16 0 Q-22 -2 -22 4" stroke="#6a5a4a" stroke-width="3" fill="none"/></g>
+    <g transform="translate(176 92) scale(.6)"><ellipse cx="0" cy="0" rx="16" ry="8"/></g>
+  </g>
+  <g stroke="#6a5a4a" stroke-width="1.2"><path d="M138 106 l-2 4 M144 107 l-1 4 M150 108 v4 M156 107 l1 4 M162 106 l2 4"/></g>
+  <path d="M136 96 Q150 90 164 96" stroke="#b8a898" stroke-width="1" fill="none"/>
+  <!-- dwa identyczne skafandry -->
+  <g>
+    <g transform="translate(96 98)"><circle cx="0" cy="-6" r="4.4" fill="#e8e8f0"/><rect x="-2.6" y="-8" width="5" height="3" fill="#2a2a4a"/><path d="M-4 -2 H4 L5 12 H-5Z" fill="#ff7a1a"/><path d="M-3 12 V18 M3 12 V18" stroke="#ff7a1a" stroke-width="2.4"/></g>
+    <g transform="translate(114 98)"><circle cx="0" cy="-6" r="4.4" fill="#e8e8f0"/><rect x="-2.4" y="-8" width="5" height="3" fill="#2a2a4a"/><path d="M-4 -2 H4 L5 12 H-5Z" fill="#ff7a1a"/><path d="M-3 12 V18 M3 12 V18" stroke="#ff7a1a" stroke-width="2.4"/></g>
+  </g>
+  <path d="M0 128 H200 V200 H0Z" fill="#2a2a48"/>
+</svg>

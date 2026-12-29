@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Grobowiec świetlików: letni zmierzch nad stawem i zarośniętą ziemianką na skarpie, nad trzcinami unosi się chmura świetlików, na brzegu leży mała metalowa puszka po cukierkach -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a3a"/><stop offset=".55" stop-color="#3a4a7a"/><stop offset=".85" stop-color="#c88a6a"/><stop offset="1" stop-color="#e8b07a"/></linearGradient>
+    <radialGradient id="f" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ffb0"/><stop offset=".4" stop-color="#c8f06a" stop-opacity=".6"/><stop offset="1" stop-color="#c8f06a" stop-opacity="0"/></radialGradient>
+    <g id="s"><circle r="3.4" fill="url(#f)"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- skarpa z ziemianką -->
+  <path d="M110 104 Q130 66 170 60 L200 58 V112 H110Z" fill="#1a2a1a"/>
+  <path d="M146 100 Q146 82 160 82 Q174 82 174 100Z" fill="#05080a"/>
+  <path d="M120 72 Q124 60 130 64 M180 54 Q186 44 192 50" stroke="#1a2a1a" stroke-width="2" fill="none"/>
+  <!-- staw -->
+  <path d="M0 104 H200 V200 H0Z" fill="#0a1424"/>
+  <path d="M20 112 H60 M90 110 H120 M44 120 H80" stroke="#c88a6a" stroke-width="1" opacity=".4"/>
+  <!-- trzciny -->
+  <g stroke="#0a140e" stroke-width="1.6" fill="none"><path d="M70 106 Q68 86 72 70 M76 106 Q76 90 82 78 M64 106 Q60 92 58 84 M86 106 Q88 94 94 88"/></g>
+  <!-- świetliki -->
+  <use href="#s" x="80" y="60"/><use href="#s" x="92" y="52"/><use href="#s" x="104" y="64"/><use href="#s" x="70" y="48"/><use href="#s" x="118" y="44"/><use href="#s" x="86" y="74"/><use href="#s" x="100" y="40"/><use href="#s" x="128" y="58"/><use href="#s" x="110" y="80"/><use href="#s" x="66" y="70"/><use href="#s" x="140" y="40"/><use href="#s" x="96" y="88"/>
+  <g fill="#f4ffb0"><circle cx="80" cy="60" r=".9"/><circle cx="92" cy="52" r=".9"/><circle cx="104" cy="64" r=".9"/><circle cx="118" cy="44" r=".9"/><circle cx="110" cy="80" r=".9"/></g>
+  <!-- puszka po cukierkach -->
+  <g transform="translate(124 106) rotate(-12)"><rect x="-6" y="-8" width="12" height="14" rx="1.5" fill="#c83a2a"/><rect x="-6" y="-8" width="12" height="3" fill="#d8d0c0"/><circle cx="0" cy="1" r="2.6" fill="#f4e8c0"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Flow: zalany las po wielkiej powodzi, z wody sterczą korony drzew i kamienne ruiny, mała łódź z żaglem dryfuje w smugach słońca, na dziobie siedzi czarny kot, na rufie pękate zwierzę -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ac0d8"/><stop offset=".6" stop-color="#c8e8d8"/><stop offset="1" stop-color="#f0f0c8"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9ab0"/><stop offset="1" stop-color="#0a2a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <path d="M120 0 L60 100 H90 L140 0Z M160 0 L120 100 H134 L176 0Z" fill="#fff" opacity=".2"/>
+  <!-- ruiny i drzewa -->
+  <g fill="#6a8a8a"><rect x="148" y="52" width="14" height="46"/><path d="M146 52 L155 40 L164 52Z"/><rect x="34" y="70" width="10" height="28"/></g>
+  <g fill="#3a7a4a"><circle cx="40" cy="58" r="14"/><circle cx="54" cy="66" r="10"/><circle cx="178" cy="70" r="12"/><circle cx="130" cy="84" r="8"/></g>
+  <!-- woda -->
+  <path d="M0 96 H200 V200 H0Z" fill="url(#w)"/>
+  <path d="M30 104 H60 M120 108 H160 M70 116 H100" stroke="#c8f0f0" stroke-width="1" opacity=".6"/>
+  <!-- łódź -->
+  <path d="M68 98 Q100 110 132 98 L126 106 Q100 114 74 106Z" fill="#8a5a2a"/>
+  <path d="M100 98 V46" stroke="#5a3a1a" stroke-width="2"/>
+  <path d="M102 48 Q126 70 104 94Z" fill="#f0e8d0"/>
+  <!-- kot na dziobie -->
+  <g fill="#0a0a0e" transform="translate(76 96)"><ellipse cx="0" cy="0" rx="5" ry="3.4"/><circle cx="-4" cy="-4" r="3"/><path d="M-6 -6 L-6 -9 L-4.4 -6.4Z M-3 -6.6 L-2 -9 L-1.4 -6Z"/><path d="M4 0 Q10 -2 9 -8" stroke="#0a0a0e" stroke-width="1.4" fill="none"/></g>
+  <!-- zwierzę na rufie -->
+  <g transform="translate(122 94)"><ellipse cx="0" cy="0" rx="8" ry="5" fill="#8a6a4a"/><rect x="4" y="-5" width="6" height="5" rx="2" fill="#8a6a4a"/></g>
+</svg>
