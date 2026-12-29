@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Goniec: Moskwa lat 80. w szary jesienny dzień, wysokie stalinowskie wieżowce w tle, po pustej szerokiej ulicy jedzie samotny rower kurierski z teczką przypiętą do bagażnika, a na ławce w parku leży winylowa płyta i kartka z pytaniem bez słów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a9098"/><stop offset="1" stop-color="#c8c8c0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- stalinowiec -->
+  <g fill="#6a6a70"><rect x="80" y="40" width="40" height="60"/><rect x="70" y="60" width="60" height="40"/><rect x="92" y="24" width="16" height="16"/><path d="M96 24 L100 10 L104 24Z"/></g>
+  <path d="M100 10 V4" stroke="#c8a050" stroke-width="1"/><circle cx="100" cy="4" r="1.4" fill="#c82a2a"/>
+  <g fill="#5a5a60"><rect x="86" y="48" width="4" height="6"/><rect x="98" y="48" width="4" height="6"/><rect x="110" y="48" width="4" height="6"/><rect x="76" y="68" width="4" height="6"/><rect x="120" y="68" width="4" height="6"/></g>
+  <!-- drzewa jesienne -->
+  <g fill="#c8803a"><circle cx="30" cy="70" r="14"/><circle cx="170" cy="74" r="12"/></g>
+  <path d="M30 84 V100 M170 86 V100" stroke="#3a2a1a" stroke-width="2"/>
+  <!-- ulica -->
+  <path d="M0 100 H200 V200 H0Z" fill="#6a6a6a"/>
+  <!-- rower -->
+  <g transform="translate(100 104)" fill="none" stroke="#2a2a2a" stroke-width="1.4"><circle cx="-12" cy="6" r="6"/><circle cx="12" cy="6" r="6"/><path d="M-12 6 L0 -2 L12 6 M0 -2 L-2 -8 M8 -8 L10 -2 L12 6 M6 -8 H12"/></g>
+  <rect x="80" y="96" width="12" height="8" fill="#5a3a1a"/>
+  <!-- ławka -->
+  <g transform="translate(30 106)"><rect x="0" y="0" width="34" height="3" fill="#5a4a3a"/><rect x="0" y="-8" width="34" height="3" fill="#5a4a3a"/><path d="M2 3 V12 M32 3 V12" stroke="#2a2a2a" stroke-width="1.6"/><circle cx="12" cy="-1" r="5" fill="#1a1a1a"/><circle cx="12" cy="-1" r="1.4" fill="#c82a2a"/><rect x="20" y="-3" width="8" height="4" fill="#f0ece0"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e1e20"/>
+</svg>

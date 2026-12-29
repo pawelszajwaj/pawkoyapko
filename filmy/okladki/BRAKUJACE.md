@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 280 · brakuje: 357**
+**Gotowe: 290 · brakuje: 347**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-32599.svg` | Telefon (Phone Booth) | 2002 | Thriller | obejrzane · ★8 |
-| `film-136005.svg` | Infiltracja (The Departed) | 2006 | Kryminał, Thriller | obejrzane · ★9 |
-| `film-712896.svg` | Nowy początek (Arrival) | 2016 | Thriller, Sci-Fi | obejrzane · ★8 |
-| `film-624.svg` | Zagubiona autostrada (Lost Highway) | 1997 | Dramat, Kryminał, Thriller | obejrzane · ★7 |
-| `film-837070.svg` | Zielony Rycerz. Green Knight (The Green Knight) | 2021 | Fantasy | obejrzane · ★7 |
-| `film-30630.svg` | Mulholland Drive (Mulholland Dr.) | 2001 | Thriller, Dramat | obejrzane · ★9 |
-| `film-843869.svg` | Świnia (Pig) | 2021 | Dramat | obejrzane · ★7 |
-| `film-101563.svg` | Goniec (Kuryer) | 1986 | Komedia, Dramat obyczajowy, Romans | obejrzane · ★6 |
-| `film-10701.svg` | Inni (The Others) | 2001 | Thriller | obejrzane · ★5 |
-| `film-634314.svg` | The Kick | 2011 | Akcja | obejrzane · ★9 |
 | `film-8727.svg` | Podejrzani (The Usual Suspects) | 1995 | Thriller, Kryminał | obejrzane · ★8 |
 | `film-2.svg` | Adwokat diabła (The Devil's Advocate) | 1997 | Thriller | obejrzane · ★6 |
 | `film-5293.svg` | Dzień świstaka (Groundhog Day) | 1993 | Komedia rom. | obejrzane · ★7 |
@@ -435,6 +425,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10115422.svg` — Misja: Pizza
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-10133825.svg` — Zobaczysz wszystko
+- `film-101563.svg` — Goniec
 - `film-10213.svg` — Święci z Bostonu
 - `film-1027.svg` — Chinatown
 - `film-1038.svg` — Dawno temu w Ameryce
@@ -442,6 +433,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-106269.svg` — Interstella 5555
 - `film-1063.svg` — Nagi instynkt
 - `film-106414.svg` — Zakładnik
+- `film-10701.svg` — Inni
 - `film-107101.svg` — Constantine
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
@@ -466,6 +458,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-130394.svg` — Dom
 - `film-1326.svg` — Przekręt
 - `film-1333.svg` — Cela
+- `film-136005.svg` — Infiltracja
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-144.svg` — Piąty element
 - `film-177777.svg` — Swing Girls
@@ -479,6 +472,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-247603.svg` — Nacho Libre
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
+- `film-30630.svg` — Mulholland Drive
 - `film-30710.svg` — Martwe zło 2
 - `film-30840.svg` — Trzynaste piętro
 - `film-30896.svg` — Asterix i Obelix: Misja Kleopatra
@@ -493,6 +487,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
+- `film-32599.svg` — Telefon
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
@@ -541,9 +536,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
 - `film-6223.svg` — Hot Shots!
+- `film-624.svg` — Zagubiona autostrada
 - `film-626318.svg` — Batman
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
+- `film-634314.svg` — The Kick
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-660.svg` — Gorączka
@@ -556,6 +553,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-702998.svg` — Wilk wojny
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
+- `film-712896.svg` — Nowy początek
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-719690.svg` — Hardcore Henry
 - `film-719889.svg` — Player One
@@ -602,11 +600,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-836440.svg` — Doktor Strange w multiwersum obłędu
 - `film-836441.svg` — Thor: Miłość i grom
 - `film-836649.svg` — Najmro. Kocha, kradnie, szanuje
+- `film-837070.svg` — Zielony Rycerz. Green Knight
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
 - `film-841602.svg` — Wiking
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
+- `film-843869.svg` — Świnia
 - `film-847413.svg` — Tick, Tick... Boom!
 - `film-848389.svg` — Nieznośny ciężar wielkiego talentu
 - `film-848506.svg` — Zaułek koszmarów

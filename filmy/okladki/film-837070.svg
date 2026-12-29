@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zielony Rycerz: mglisty średniowieczny las w ochrze i zieleni, pośrodku polany stoi zarośnięta mchem kamienna kaplica, przed nią na pniu leży wielki topór, a na ziemi zielona przepaska z wyszytymi złotymi znakami i pojedynczy lis w trawie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5a3a"/><stop offset="1" stop-color="#a8a878"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- drzewa -->
+  <g fill="#2a3a24"><rect x="10" y="20" width="12" height="90"/><rect x="34" y="30" width="8" height="80"/><rect x="164" y="24" width="14" height="86"/><rect x="184" y="40" width="8" height="70"/></g>
+  <rect y="60" width="200" height="34" fill="#e8e8d0" opacity=".25"/>
+  <!-- kaplica -->
+  <g transform="translate(100 60)"><path d="M-24 40 V8 Q-24 -12 0 -16 Q24 -12 24 8 V40Z" fill="#6a6a5a"/><path d="M-8 40 V20 Q-8 12 0 12 Q8 12 8 20 V40Z" fill="#1a1a14"/><g fill="#4a7a3a"><ellipse cx="-16" cy="-4" rx="10" ry="4"/><ellipse cx="14" cy="-8" rx="10" ry="4"/><ellipse cx="18" cy="20" rx="6" ry="10"/></g></g>
+  <!-- ziemia -->
+  <path d="M0 100 H200 V200 H0Z" fill="#5a5a3a"/>
+  <!-- pień z toporem -->
+  <g transform="translate(26 2)">
+  <rect x="40" y="100" width="20" height="12" fill="#5a3a24"/><ellipse cx="50" cy="100" rx="10" ry="2.6" fill="#8a6a4a"/>
+  <g transform="translate(52 94) rotate(-30)"><rect x="-1" y="-4" width="2" height="22" fill="#4a3a2a"/><path d="M-1 -4 Q-14 -6 -14 4 Q-8 2 -1 4Z" fill="#a8acb4"/></g>
+  </g>
+  <!-- przepaska -->
+  <path d="M100 112 Q116 106 132 112 Q140 116 136 118 Q120 114 104 118Z" fill="#2a8a3a"/>
+  <g fill="#d8b050"><circle cx="112" cy="112" r=".8"/><circle cx="120" cy="111" r=".8"/><circle cx="128" cy="113" r=".8"/></g>
+  <!-- lis -->
+  <g transform="translate(160 108)" fill="#c8601a"><ellipse cx="0" cy="0" rx="7" ry="3.4"/><path d="M6 -2 L12 -4 L10 0Z"/><path d="M8 -3 L8 -7 L10 -4Z"/><path d="M-6 0 Q-14 -2 -16 4 Q-10 2 -6 2Z"/><path d="M-16 4 Q-14 2 -13 3Z" fill="#fff"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1a0e"/>
+</svg>

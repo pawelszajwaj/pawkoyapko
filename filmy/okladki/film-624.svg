@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zagubiona autostrada: nocna pustynna szosa pędząca w ciemność, z przerywanej żółtej linii zostają tylko świecące kreski wybiegające ku widzowi w świetle reflektorów, po bokach czerń, a na horyzoncie płonie samotna drewniana chata, której płomienie cofają się w powietrzu -->
+  <rect width="200" height="200" fill="#020204"/>
+  <!-- chata w ogniu -->
+  <g transform="translate(100 60)"><path d="M-10 10 V0 L0 -8 L10 0 V10Z" fill="#1a0a04"/><path d="M-10 0 Q-12 -14 -4 -20 Q-2 -12 0 -22 Q4 -14 6 -20 Q14 -10 10 0Z" fill="#ff6a1a" opacity=".85"/><path d="M-4 -4 Q-2 -12 0 -8 Q2 -14 4 -4Z" fill="#ffe08a"/></g>
+  <circle cx="100" cy="56" r="20" fill="#ff6a1a" opacity=".12"/>
+  <!-- szosa -->
+  <path d="M96 70 H104 L170 126 H30Z" fill="#1a1a1e"/>
+  <g fill="#ffd23a"><path d="M99.4 74 H100.6 L101 78 H99Z"/><path d="M99 82 H101 L101.6 88 H98.4Z"/><path d="M98.4 94 H101.6 L102.6 102 H97.4Z"/><path d="M97.4 108 H102.6 L104 120 H96Z"/></g>
+  <path d="M96 70 L30 126 M104 70 L170 126" stroke="#3a3a40" stroke-width=".8"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#020204"/>
+</svg>
