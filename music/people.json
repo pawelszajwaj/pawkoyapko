@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Training Season",
+     "artists": "Dua Lipa",
+     "image": "https://i.scdn.co/image/ab67616d000048512f8790ed72296c2614607575",
+     "url": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
+     "played_at": "2026-12-29T19:11:50.859Z"
+    },
+    {
+     "name": "Judas",
+     "artists": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab67616d00004851a5d31644260279be8d0c46c0",
+     "url": "https://open.spotify.com/track/7F25roCtYi55JouckaayPC",
+     "played_at": "2026-12-29T19:08:20.834Z"
+    },
+    {
+     "name": "Bulletproof",
+     "artists": "La Roux",
+     "image": "https://i.scdn.co/image/ab67616d0000485187a7b0bb506cb4416d8f8256",
+     "url": "https://open.spotify.com/track/3kMrazSvILsgcwtidZd1Qd",
+     "played_at": "2026-12-29T19:03:23.462Z"
+    },
+    {
      "name": "Oops!...I Did It Again",
      "artists": "Britney Spears",
      "image": "https://i.scdn.co/image/ab67616d00004851c50b7d96737041f4bfd844d6",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
      "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp",
      "played_at": "2026-12-29T13:22:13.236Z"
-    },
-    {
-     "name": "Love Again",
-     "artists": "Dua Lipa",
-     "image": "https://i.scdn.co/image/ab67616d00004851c88bae7846e62a8ba59ee0bd",
-     "url": "https://open.spotify.com/track/4rPkN1FMzQyFNP9cLUGIIB",
-     "played_at": "2026-12-29T13:18:44.422Z"
-    },
-    {
-     "name": "What You Waiting For?",
-     "artists": "Gwen Stefani",
-     "image": "https://i.scdn.co/image/ab67616d00004851f049fc9322f0c93646cdcc77",
-     "url": "https://open.spotify.com/track/0ny5zITdmyNwyTPVzRGscU",
-     "played_at": "2026-12-29T13:14:25.937Z"
-    },
-    {
-     "name": "Believe",
-     "artists": "Cher",
-     "image": "https://i.scdn.co/image/ab67616d0000485106ce0d1f846c525e847d60e7",
-     "url": "https://open.spotify.com/track/2goLsvvODILDzeeiT4dAoR",
-     "played_at": "2026-12-29T13:10:44.223Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T19:01:17+00:00"
+   "updated_at": "2026-12-29T19:15:50+00:00"
   }
  ]
 }
