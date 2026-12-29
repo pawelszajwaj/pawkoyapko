@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Hipnoza: ulica miasta zawija się w górę jak spirala, budynki wiszą do góry nogami, samotna postać stoi na środku jezdni -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2a3a"/><stop offset=".5" stop-color="#2a8a9a"/><stop offset="1" stop-color="#f0a060"/></linearGradient>
+    <radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0d0"/><stop offset=".4" stop-color="#f8b070" stop-opacity=".6"/><stop offset="1" stop-color="#f8b070" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- miasto do góry nogami u góry -->
+  <g fill="#0c2a36" opacity=".85">
+    <path d="M30 0 V26 H44 V36 H56 V18 H70 V44 H84 V24 H98 V30 H112 V14 H126 V40 H140 V22 H154 V34 H170 V0Z"/>
+  </g>
+  <g fill="#ffd27a" opacity=".6"><rect x="60" y="22" width="2" height="2"/><rect x="74" y="34" width="2" height="2"/><rect x="130" y="28" width="2" height="2"/><rect x="88" y="18" width="2" height="2"/></g>
+  <!-- spirala hipnozy -->
+  <circle cx="100" cy="72" r="34" fill="url(#s)"/>
+  <path d="M100 72 m-4 0 a4 4 0 1 1 8 0 a8 8 0 1 1 -16 0 a13 13 0 1 1 26 0 a19 19 0 1 1 -38 0 a26 26 0 1 1 52 0" fill="none" stroke="#0a2a3a" stroke-width="2" opacity=".55"/>
+  <!-- zawijająca się ulica: boki zakręcają w górę -->
+  <path d="M0 200 V120 Q4 70 40 54 L52 66 Q26 82 28 130 L64 200Z" fill="#183a44"/>
+  <path d="M200 200 V120 Q196 70 160 54 L148 66 Q174 82 172 130 L136 200Z" fill="#183a44"/>
+  <g fill="#0c2a36"><path d="M28 130 Q26 98 40 80 L46 84 Q34 100 36 130Z"/><path d="M172 130 Q174 98 160 80 L154 84 Q166 100 164 130Z"/></g>
+  <g fill="#ffd27a" opacity=".7"><rect x="34" y="96" width="2" height="3"/><rect x="38" y="88" width="2" height="3"/><rect x="164" y="96" width="2" height="3"/><rect x="160" y="88" width="2" height="3"/></g>
+  <!-- jezdnia -->
+  <path d="M64 200 L92 112 H108 L136 200Z" fill="#20282c"/>
+  <path d="M100 116 V124 M100 132 V144 M100 154 V172" stroke="#f0d070" stroke-width="1.6"/>
+  <!-- postać -->
+  <g fill="#05121a"><circle cx="100" cy="98" r="3.4"/><path d="M96 102 H104 L105 118 H102 L100 110 L98 118 H95Z"/></g>
+  <path d="M90 120 H110" stroke="#05121a" stroke-width="1" opacity=".4"/>
+</svg>

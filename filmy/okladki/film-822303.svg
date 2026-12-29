@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Może pora z tym skończyć: widok zza przedniej szyby w śnieżycy nocą, wycieraczki, pusta droga w światłach, daleko jedno okno farmy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset=".55" stop-color="#2a3a5a"/><stop offset="1" stop-color="#8a9ab8"/></linearGradient>
+    <linearGradient id="h" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f0f4ff" stop-opacity=".55"/><stop offset="1" stop-color="#f0f4ff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="o" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd890"/><stop offset="1" stop-color="#ffd890" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pola w śniegu -->
+  <path d="M0 96 Q100 88 200 96 V200 H0Z" fill="#c8d4e8"/>
+  <!-- farma daleko -->
+  <path d="M136 96 V84 L144 78 L152 84 V96Z" fill="#1a2030"/><circle cx="144" cy="88" r="8" fill="url(#o)"/><rect x="142" y="86" width="4" height="4" fill="#ffd890"/>
+  <path d="M60 96 V88 H66 V96" fill="#1a2030"/>
+  <!-- droga w światłach -->
+  <path d="M96 96 H104 L150 200 H50Z" fill="#9aa4b8"/>
+  <path d="M60 200 L96 96 H104 L140 200Z" fill="url(#h)"/>
+  <!-- śnieg -->
+  <g fill="#fff">
+    <circle cx="44" cy="40" r="1.2"/><circle cx="70" cy="60" r="1"/><circle cx="90" cy="34" r="1.4"/><circle cx="120" cy="52" r="1"/><circle cx="150" cy="38" r="1.3"/><circle cx="164" cy="70" r="1"/>
+    <circle cx="56" cy="80" r="1.1"/><circle cx="110" cy="76" r="1.4"/><circle cx="132" cy="64" r=".9"/><circle cx="80" cy="102" r="1.2"/><circle cx="124" cy="108" r="1"/><circle cx="100" cy="56" r="1"/>
+  </g>
+  <g stroke="#fff" stroke-width="1" opacity=".6"><path d="M66 44 l-3 6 M140 46 l-3 6 M106 88 l-3 6 M48 62 l-3 6 M156 90 l-3 6"/></g>
+  <!-- rama szyby i wycieraczki -->
+  <path d="M0 0 H200 V200 H0Z M40 30 Q100 20 160 30 L168 128 Q100 120 32 128Z" fill="#05070c" fill-rule="evenodd"/>
+  <path d="M60 126 L104 60" stroke="#05070c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M130 124 L162 74" stroke="#05070c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M62 120 Q80 80 100 64" stroke="#e8eef8" stroke-width="10" opacity=".08" fill="none"/>
+  <!-- deska rozdzielcza -->
+  <path d="M0 134 Q100 122 200 134 V200 H0Z" fill="#020305"/>
+  <circle cx="70" cy="150" r="7" fill="none" stroke="#3a6aa0" stroke-width="1" opacity=".6"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Oślizgły dusiciel: różowa noc na przedmieściu, pod latarnią stoi lśniąca od tłuszczu postać z wyciągniętymi rękami, kapie z niej tłuszcz; obok patelnia skwierczy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a1a"/><stop offset=".6" stop-color="#6a1a4a"/><stop offset="1" stop-color="#c84a7a"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff0b0" stop-opacity=".8"/><stop offset=".6" stop-color="#ffd870" stop-opacity=".15"/><stop offset="1" stop-color="#ffd870" stop-opacity="0"/></radialGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2a10"/><stop offset=".45" stop-color="#a88a3a"/><stop offset=".55" stop-color="#e8d080"/><stop offset="1" stop-color="#3a2a10"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- domek -->
+  <path d="M130 110 V80 L152 64 L174 80 V110Z" fill="#2a0a22"/><rect x="140" y="86" width="10" height="8" fill="#ffd27a" opacity=".8"/>
+  <!-- latarnia i snop -->
+  <path d="M50 40 L20 130 H110Z" fill="url(#l)"/>
+  <path d="M46 130 V40 Q46 34 54 34 H62" stroke="#120612" stroke-width="2.4" fill="none"/><rect x="56" y="34" width="10" height="5" fill="#120612"/><circle cx="61" cy="40" r="2" fill="#fff0b0"/>
+  <!-- oślizgła postać -->
+  <g fill="url(#t)">
+    <circle cx="84" cy="64" r="7"/>
+    <path d="M76 72 H92 Q96 90 94 108 L96 130 H88 L84 110 L80 130 H72 L74 108 Q72 90 76 72Z"/>
+    <path d="M78 76 Q66 78 58 70 L56 72 Q64 84 78 84Z M90 76 Q102 78 110 70 L112 72 Q104 84 90 84Z"/>
+  </g>
+  <g fill="#e8d080"><path d="M56 72 l-3 -2 M56 72 l-4 1 M112 72 l3 -2 M112 72 l4 1" stroke="#a88a3a" stroke-width="1.4"/></g>
+  <!-- kapiący tłuszcz -->
+  <g fill="#e8d080" opacity=".9"><ellipse cx="74" cy="92" rx="1.2" ry="2.2"/><ellipse cx="94" cy="100" rx="1.2" ry="2.4"/><ellipse cx="60" cy="80" rx="1" ry="2"/><ellipse cx="108" cy="82" rx="1" ry="2"/><ellipse cx="86" cy="118" rx="1.1" ry="2.2"/></g>
+  <path d="M80 62 L88 62 M82 66 H86" stroke="#fff8d0" stroke-width=".8" opacity=".8"/>
+  <!-- chodnik, kałuża tłuszczu -->
+  <path d="M0 128 H200 V200 H0Z" fill="#14060f"/>
+  <ellipse cx="84" cy="132" rx="22" ry="3.5" fill="#a88a3a" opacity=".6"/>
+  <!-- patelnia -->
+  <ellipse cx="140" cy="124" rx="16" ry="5" fill="#0a0a0a"/><path d="M156 123 L176 118" stroke="#0a0a0a" stroke-width="3"/>
+  <ellipse cx="140" cy="123" rx="12" ry="3" fill="#e8d080" opacity=".7"/>
+  <path d="M134 116 q-2 -4 1 -7 M140 114 q-2 -4 1 -8 M146 116 q-2 -4 1 -7" stroke="#e8e0d8" stroke-width="1" fill="none" opacity=".6"/>
+</svg>

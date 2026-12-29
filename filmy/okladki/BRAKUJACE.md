@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 21 · brakuje: 194**
+**Gotowe: 31 · brakuje: 184**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-177777.svg` | Swing Girls | 2004 | Dramat, Muzyczny, Komedia | do obejrzenia |
-| `film-94702.svg` | Puls (Kairo) | 2001 | Horror | do obejrzenia |
-| `film-32090.svg` | Byle do jutra (Ying hung boon sik) | 1986 | Sensacyjny | do obejrzenia |
-| `film-795349.svg` | Shrek 5 | 2027 | Familijny, Animacja, Komedia | do obejrzenia |
-| `film-10019588.svg` | Hipnoza (Hypnotic) | 2023 | Sci-Fi, Thriller | do obejrzenia |
-| `film-12077.svg` | Ściśle tajne (Top Secret!) | 1984 | Komedia | do obejrzenia |
-| `film-822303.svg` | Może pora z tym skończyć (I’m Thinking of Ending Things) | 2020 | Dramat | do obejrzenia |
-| `film-614165.svg` | Operacja Argo (Argo) | 2012 | Thriller | do obejrzenia |
-| `film-283651.svg` | Opowieści z Ziemiomorza (Gedo senki) | 2006 | Fantasy, Przygodowy, Anime | do obejrzenia |
-| `film-748690.svg` | Oślizgły dusiciel (The Greasy Strangler) | 2016 | Komedia, Horror | do obejrzenia |
 | `film-114802.svg` | Playtime | 1967 | Komedia | do obejrzenia |
 | `film-11815.svg` | Wykidajło (Road House) | 1989 | Akcja | do obejrzenia |
 | `film-10011435.svg` | Morska bestia (The Sea Beast) | 2022 | Animacja, Przygodowy | do obejrzenia |
@@ -206,6 +196,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 
 ## Gotowe
 
+- `film-10019588.svg` — Hipnoza
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10048611.svg` — Baw się dobrze i przeżyj
 - `film-10075493.svg` — Dziki Koń Dziewięć
@@ -214,16 +205,25 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10115422.svg` — Misja: Pizza
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-1041.svg` — Ben Hur
+- `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-1333.svg` — Cela
+- `film-177777.svg` — Swing Girls
+- `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-309678.svg` — Turecki Spiderman
 - `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31419.svg` — Helikopter w ogniu
 - `film-31686.svg` — Dzień próby
+- `film-32090.svg` — Byle do jutra
 - `film-335872.svg` — Wielkie kino
 - `film-390538.svg` — Fehérlófia
 - `film-4181.svg` — Big Bang
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-596885.svg` — John ginie na końcu
+- `film-614165.svg` — Operacja Argo
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-748690.svg` — Oślizgły dusiciel
+- `film-795349.svg` — Shrek 5
 - `film-816343.svg` — Mutafukaz
+- `film-822303.svg` — Może pora z tym skończyć
+- `film-94702.svg` — Puls

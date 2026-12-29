@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Byle do jutra: nocny port Hongkongu, neony odbite w wodzie, na nabrzeżu sylwetka w długim płaszczu z pistoletem w każdej ręce, z ust dym papierosa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05020e"/><stop offset=".6" stop-color="#1a0a3a"/><stop offset="1" stop-color="#4a0a3a"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a3a"/><stop offset="1" stop-color="#05020e"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd0f0" stop-opacity=".6"/><stop offset="1" stop-color="#ff3ac8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="110" cy="86" r="50" fill="url(#l)"/>
+  <!-- wieżowce na drugim brzegu -->
+  <g fill="#120828">
+    <rect x="34" y="58" width="14" height="50"/><rect x="50" y="44" width="12" height="64"/><rect x="64" y="66" width="16" height="42"/>
+    <rect x="84" y="36" width="14" height="72"/><path d="M84 36 L91 26 L98 36Z"/><rect x="100" y="56" width="18" height="52"/>
+    <rect x="122" y="48" width="12" height="60"/><rect x="136" y="64" width="16" height="44"/><rect x="154" y="52" width="14" height="56"/>
+  </g>
+  <!-- neony -->
+  <rect x="52" y="52" width="8" height="18" fill="#ff3ac8" opacity=".85"/>
+  <rect x="102" y="62" width="14" height="5" fill="#3ae0ff" opacity=".85"/>
+  <rect x="138" y="72" width="12" height="4" fill="#ffd23a" opacity=".85"/>
+  <rect x="156" y="58" width="5" height="16" fill="#3aff9a" opacity=".8"/>
+  <g fill="#ffd27a" opacity=".6"><rect x="38" y="64" width="2" height="2"/><rect x="88" y="46" width="2" height="2"/><rect x="92" y="60" width="2" height="2"/><rect x="126" y="56" width="2" height="2"/><rect x="70" y="74" width="2" height="2"/></g>
+  <!-- woda z odbiciami -->
+  <rect y="108" width="200" height="92" fill="url(#w)"/>
+  <path d="M56 112 V140 M108 112 V136 M144 112 V130 M158 112 V138" stroke-width="3" stroke-dasharray="4 3" opacity=".45" stroke="#ff3ac8"/>
+  <path d="M108 112 V136" stroke="#3ae0ff" stroke-width="3" stroke-dasharray="3 4" opacity=".5"/>
+  <!-- nabrzeże i postać w płaszczu -->
+  <path d="M0 150 H200 V200 H0Z" fill="#05020a"/>
+  <path d="M24 150 V138 H30 V150 M170 150 V140 H176 V150" fill="#05020a"/>
+  <g fill="#05020a">
+    <circle cx="100" cy="92" r="5"/>
+    <path d="M94 98 H106 L110 120 L114 150 H104 L100 128 L96 150 H86 L90 120Z"/>
+    <path d="M95 100 L80 112 L74 112 M105 100 L120 112 L126 112" stroke="#05020a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M72 110 H80 V113 H72Z M120 110 H128 V113 H120Z"/>
+  </g>
+  <path d="M104 92 Q110 84 106 78 Q112 72 108 64" stroke="#d8c8e8" stroke-width="1.2" fill="none" opacity=".6"/>
+  <circle cx="105" cy="92" r="1" fill="#ff8a3a"/>
+</svg>

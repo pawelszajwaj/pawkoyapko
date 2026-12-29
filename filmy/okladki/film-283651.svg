@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Opowieści z Ziemiomorza: dwa smoki krążą nad morzem w chmurach zachodu, na skalistym wybrzeżu wieżowe miasto -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a8a"/><stop offset=".5" stop-color="#e8a070"/><stop offset=".75" stop-color="#ffd8a0"/><stop offset="1" stop-color="#5a8ab0"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a7aa8"/><stop offset="1" stop-color="#0c1a30"/></linearGradient>
+    <g id="d"><path d="M0 0 Q10 -6 22 -2 Q30 2 40 -2 Q46 -4 50 0 Q44 2 40 4 Q30 8 20 4 Q10 2 0 6 Q-4 4 -6 2Q-4 0 0 0Z"/><path d="M16 0 Q8 -20 -10 -26 Q2 -14 0 -6 Q6 -14 18 -10Z M24 0 Q30 -22 48 -30 Q38 -16 40 -8 Q34 -14 26 -6Z"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmury -->
+  <path d="M30 70 Q40 58 56 64 Q66 54 82 62 Q94 58 98 70Z M110 52 Q122 40 138 48 Q150 40 164 50 Q174 50 172 58 H112Z" fill="#ffe8c8" opacity=".75"/>
+  <path d="M40 84 H170" stroke="#ffe8c8" stroke-width="3" opacity=".4"/>
+  <!-- smoki -->
+  <use href="#d" transform="translate(50 66) scale(1.15)" fill="#3a1a2a"/>
+  <use href="#d" transform="translate(156 94) scale(-.8 .8)" fill="#5a2a3a"/>
+  <!-- morze -->
+  <path d="M0 104 H200 V200 H0Z" fill="url(#m)"/>
+  <path d="M40 112 H90 M110 118 H170 M50 126 H100" stroke="#ffd8a0" stroke-width="1.2" opacity=".6"/>
+  <!-- wybrzeże z miastem wież -->
+  <path d="M0 120 L10 104 L26 100 L30 90 H38 V78 L42 72 L46 78 V90 H52 V82 H58 V96 L66 100 L74 116 L80 124 V200 H0Z" fill="#1a1a2a"/>
+  <path d="M200 116 L184 104 L176 96 H170 V86 L166 80 L162 86 V100 L150 106 L140 120 V200 H200Z" fill="#14142a"/>
+  <g fill="#ffd27a" opacity=".85"><rect x="40" y="82" width="2" height="3"/><rect x="54" y="88" width="2" height="3"/><rect x="164" y="90" width="2" height="3"/></g>
+  <path d="M0 150 H200 V200 H0Z" fill="#0a1020" opacity=".7"/>
+</svg>
