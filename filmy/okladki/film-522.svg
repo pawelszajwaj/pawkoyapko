@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Herkules: starożytna Grecja w złotym słońcu, na wzgórzu stoi biała świątynia z kolumnami, nad nią na szczycie chmur rysują się pałace bogów i strzela piorun, a na marmurowym stopniu na pierwszym planie leży złoty amulet w kształcie błyskawicy obok greckiej wazy z malunkiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6ac8"/><stop offset=".6" stop-color="#e8b0d8"/><stop offset="1" stop-color="#ffe8c0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmury z pałacem -->
+  <g fill="#fff8f8"><ellipse cx="120" cy="40" rx="44" ry="10"/><ellipse cx="96" cy="44" rx="24" ry="6"/><ellipse cx="150" cy="44" rx="24" ry="6"/></g>
+  <g fill="#ffe8a0"><rect x="108" y="22" width="24" height="12"/><path d="M106 22 L120 14 L134 22Z"/><rect x="110" y="24" width="2" height="10" fill="#e8c860"/><rect x="118" y="24" width="2" height="10" fill="#e8c860"/><rect x="126" y="24" width="2" height="10" fill="#e8c860"/></g>
+  <path d="M100 50 L94 60 L100 60 L92 72" stroke="#ffd23a" stroke-width="2" fill="none"/>
+  <!-- wzgórze ze świątynią -->
+  <path d="M40 100 Q100 66 180 100Z" fill="#8aa05a"/>
+  <g transform="translate(120 74)"><rect x="-20" y="6" width="40" height="3" fill="#f8f4ec"/><path d="M-22 6 L0 -4 L22 6Z" fill="#f8f4ec"/><g fill="#e8e0d8"><rect x="-18" y="9" width="3" height="14"/><rect x="-10" y="9" width="3" height="14"/><rect x="-2" y="9" width="3" height="14"/><rect x="6" y="9" width="3" height="14"/><rect x="14" y="9" width="3" height="14"/></g><rect x="-22" y="23" width="44" height="3" fill="#f8f4ec"/></g>
+  <!-- marmur -->
+  <path d="M0 100 H200 V200 H0Z" fill="#e8e0d8"/>
+  <path d="M0 106 H200" stroke="#c8c0b8" stroke-width="1"/>
+  <!-- amulet i waza -->
+  <g transform="translate(96 112)"><circle r="6" fill="#e8c850" stroke="#a8882a" stroke-width=".8"/><path d="M1 -4 L-2 0 H1 L-1 4" stroke="#a8882a" stroke-width="1.2" fill="none"/><path d="M0 -6 Q-6 -14 -10 -10" stroke="#a8882a" stroke-width=".6" fill="none"/></g>
+  <g transform="translate(140 108)"><path d="M-5 -10 H5 L4 -7 Q9 -2 6 6 L4 8 H-4 L-6 6 Q-9 -2 -4 -7Z" fill="#c86a2a"/><path d="M-6 -2 H6" stroke="#1a1a1a" stroke-width="1.6"/><path d="M-5 -10 Q-10 -6 -7 -2 M5 -10 Q10 -6 7 -2" stroke="#c86a2a" stroke-width="1" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e1a24"/>
+</svg>

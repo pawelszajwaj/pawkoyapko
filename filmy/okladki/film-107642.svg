@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Casino Royale: Wenecja w słońcu, nad Canal Grande zapada się w wodę wiekowy pałac w rusztowaniach, otoczony bąblami i pyłem, przed nim płynie pusta gondola, a na kamiennych schodach przy wodzie leży rozwiązana czarna muszka i karta do gry -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aa8d8"/><stop offset="1" stop-color="#f0e0c0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pałac przechylony -->
+  <g transform="translate(112 56) rotate(6)">
+    <rect x="-30" y="-20" width="60" height="50" fill="#e8c8a0"/>
+    <g fill="#5a4a3a"><path d="M-24 -12 h8 v10 h-8 q0 -6 4 -6 q4 0 4 6Z"/><path d="M-8 -12 h8 v10 h-8 q0 -6 4 -6 q4 0 4 6Z"/><path d="M8 -12 h8 v10 h-8 q0 -6 4 -6 q4 0 4 6Z"/><rect x="-24" y="6" width="8" height="10"/><rect x="8" y="6" width="8" height="10"/></g>
+    <g stroke="#8a6a4a" stroke-width="1" fill="none"><path d="M-34 -24 V34 M34 -24 V34 M-34 -6 H34 M-34 12 H34 M-34 -24 L34 34"/></g>
+  </g>
+  <g fill="#e8e0d0" opacity=".6"><circle cx="70" cy="40" r="6"/><circle cx="150" cy="44" r="7"/></g>
+  <!-- kanał -->
+  <path d="M0 86 H200 V106 H0Z" fill="#3a7a7a"/>
+  <g fill="#c8f0f0"><circle cx="96" cy="88" r="1.6"/><circle cx="110" cy="90" r="1.4"/><circle cx="124" cy="88" r="1.8"/><circle cx="104" cy="92" r="1"/></g>
+  <!-- gondola -->
+  <g transform="translate(152 96)"><path d="M-20 0 Q0 4 20 0 L24 -6 L20 2 Q0 6 -20 2 L-24 -4Z" fill="#0a0a0a"/><path d="M22 -6 V-10 H24" stroke="#c8ccd4" stroke-width="1" fill="none"/></g>
+  <!-- schody -->
+  <path d="M0 104 H200 V200 H0Z" fill="#b8a888"/>
+  <g stroke="#a89878" stroke-width="1"><path d="M0 110 H200 M0 116 H200"/></g>
+  <g transform="translate(90 112)"><path d="M-8 -3 L-1 0 L-8 3Z M8 -3 L1 0 L8 3Z" fill="#0a0a0a"/><rect x="-1.4" y="-1.4" width="2.8" height="2.8" fill="#1a1a1a"/><path d="M-1 1 Q4 8 12 6" stroke="#0a0a0a" stroke-width="1.2" fill="none"/></g>
+  <g transform="translate(126 112) rotate(14)"><rect x="-5" y="-7" width="10" height="14" fill="#f8f8f4" stroke="#8a8a8a" stroke-width=".4"/><path d="M0 -3 L-2 0 L0 3 L2 0Z" fill="#c81a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1610"/>
+</svg>

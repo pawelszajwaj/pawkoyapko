@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 410 · brakuje: 227**
+**Gotowe: 420 · brakuje: 217**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-259289.svg` | To nie jest kraj dla starych ludzi (No Country for Old Men) | 2007 | Thriller, Dramat | obejrzane · ★5 |
-| `film-651932.svg` | Kraina lodu (Frozen) | 2013 | Animacja, Familijny, Musical, Przygodowy | obejrzane · ★7 |
-| `film-1270.svg` | Szklana pułapka (Die Hard) | 1988 | Świąteczny, Sensacyjny | obejrzane · ★7 |
-| `film-1225.svg` | Blues Brothers (The Blues Brothers) | 1980 | Komedia, Musical | obejrzane · ★8 |
-| `film-1214.svg` | Indiana Jones i Świątynia Zagłady (Indiana Jones and the Temple of Doom) | 1984 | Przygodowy | obejrzane · ★7 |
-| `film-107535.svg` | Madagaskar (Madagascar) | 2005 | Animacja, Familijny | obejrzane · ★8 |
-| `film-522.svg` | Herkules (Hercules) | 1997 | Animacja, Familijny, Przygodowy | obejrzane · ★7 |
-| `film-31508.svg` | Potwory i spółka (Monsters, Inc.) | 2001 | Animacja, Familijny, Komedia | obejrzane · ★7 |
-| `film-107642.svg` | Casino Royale | 2006 | Sensacyjny | obejrzane · ★7 |
-| `film-99027.svg` | Skazany na bluesa | 2005 | Dramat, Muzyczny | obejrzane · ★7 |
 | `film-8824.svg` | Powrót do przyszłości II (Back to the Future Part II) | 1989 | Komedia, Sci-Fi, Przygodowy | obejrzane · ★7 |
 | `film-32495.svg` | 12 prac Asteriksa (Les douze travaux d'Astérix) | 1976 | Animacja, Przygodowy, Familijny, Komedia | obejrzane · ★8 |
 | `film-1315.svg` | Egzorcysta (The Exorcist) | 1973 | Horror | obejrzane · ★5 |
@@ -321,7 +311,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-106414.svg` — Zakładnik
 - `film-10701.svg` — Inni
 - `film-107101.svg` — Constantine
+- `film-107535.svg` — Madagaskar
 - `film-107587.svg` — Sekretne życie Waltera Mitty
+- `film-107642.svg` — Casino Royale
 - `film-1084.svg` — Dzikość serca
 - `film-1090.svg` — Ojciec chrzestny II
 - `film-1093.svg` — Zapach kobiety
@@ -341,14 +333,17 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1210.svg` — 12 małp
 - `film-1213.svg` — Indiana Jones i ostatnia krucjata
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
+- `film-1214.svg` — Indiana Jones i Świątynia Zagłady
 - `film-121760.svg` — Piraci z Karaibów: Na krańcu świata
 - `film-121881.svg` — Wysyp żywych trupów
+- `film-1225.svg` — Blues Brothers
 - `film-122832.svg` — Zaplątani
 - `film-124382.svg` — John Carter
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
 - `film-1267.svg` — Missisipi w ogniu
+- `film-1270.svg` — Szklana pułapka
 - `film-127025.svg` — Wojna światów
 - `film-1289.svg` — Okręt
 - `film-130394.svg` — Dom
@@ -372,6 +367,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-220748.svg` — Scott Pilgrim kontra świat
 - `film-239166.svg` — Aż poleje się krew
 - `film-247603.svg` — Nacho Libre
+- `film-259289.svg` — To nie jest kraj dla starych ludzi
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30630.svg` — Mulholland Drive
@@ -384,6 +380,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31413.svg` — Dzień świra
 - `film-31419.svg` — Helikopter w ogniu
+- `film-31508.svg` — Potwory i spółka
 - `film-31686.svg` — Dzień próby
 - `film-31828.svg` — Płatny morderca
 - `film-31831.svg` — K-PAX
@@ -449,6 +446,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-507169.svg` — Labirynt
 - `film-5103.svg` — Dobry, zły i brzydki
 - `film-513794.svg` — Irlandczyk
+- `film-522.svg` — Herkules
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
 - `film-529.svg` — Kiler
@@ -493,6 +491,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-634647.svg` — Rocketman
 - `film-649608.svg` — Snowpiercer: Arka przyszłości
 - `film-650957.svg` — Smoleńsk
+- `film-651932.svg` — Kraina lodu
 - `film-653.svg` — Festen
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
@@ -648,4 +647,5 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-94738.svg` — W 80 dni dookoła świata
 - `film-95747.svg` — Mad Max: Na drodze gniewu
 - `film-9877.svg` — Super Mario Bros.
+- `film-99027.svg` — Skazany na bluesa
 - `film-992.svg` — Terminator 2: Dzień sądu

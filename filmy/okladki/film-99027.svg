@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Skazany na bluesa: śląskie osiedle z wielkiej płyty w Tychach wieczorem, w jednym oknie bloku świeci ciepłe światło, na parapecie leży harmonijka ustna, na ławce pod blokiem stoi futerał gitary, a nad dachami wisi duży pomarańczowy księżyc -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a3a"/><stop offset="1" stop-color="#4a3a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="160" cy="40" r="12" fill="#ffb86a"/>
+  <!-- blok -->
+  <rect x="62" y="30" width="80" height="70" fill="#6a6a70"/>
+  <g fill="#3a3a44"><rect x="68" y="36" width="10" height="7"/><rect x="84" y="36" width="10" height="7"/><rect x="110" y="36" width="10" height="7"/><rect x="126" y="36" width="10" height="7"/><rect x="68" y="50" width="10" height="7"/><rect x="84" y="50" width="10" height="7"/><rect x="126" y="50" width="10" height="7"/><rect x="68" y="64" width="10" height="7"/><rect x="110" y="64" width="10" height="7"/><rect x="126" y="64" width="10" height="7"/><rect x="84" y="78" width="10" height="7"/><rect x="110" y="78" width="10" height="7"/></g>
+  <g fill="#ffd890"><rect x="110" y="50" width="10" height="7"/><rect x="84" y="64" width="10" height="7"/></g>
+  <rect x="108" y="57" width="14" height="2" fill="#8a8a90"/>
+  <g transform="translate(115 56)"><rect x="-4" y="-1" width="8" height="2" fill="#c8ccd4"/><g fill="#5a5a5a"><rect x="-3" y="-.4" width=".8" height=".8"/><rect x="-1" y="-.4" width=".8" height=".8"/><rect x="1" y="-.4" width=".8" height=".8"/></g></g>
+  <!-- drzewo -->
+  <path d="M170 100 V70" stroke="#2a1a1a" stroke-width="2"/><circle cx="170" cy="66" r="10" fill="#2a3a2a"/>
+  <!-- trawnik i ławka -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a3a2a"/>
+  <path d="M70 108 H130 M74 108 V116 M126 108 V116" stroke="#5a3a2a" stroke-width="2"/>
+  <rect x="70" y="102" width="60" height="3" fill="#6a4a2a"/>
+  <g transform="translate(100 98)"><path d="M-22 4 Q-26 0 -22 -4 H10 Q16 -6 20 -2 Q22 0 20 2 Q16 6 10 4Z" fill="#1a1a1a"/><path d="M-22 0 H20" stroke="#3a3a3a" stroke-width=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0a14"/>
+</svg>

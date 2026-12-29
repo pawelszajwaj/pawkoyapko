@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Potwory i spółka: ogromna fabryka energii, na taśmach pod sufitem wiszą rzędy kolorowych drzwi do dziecięcych szaf, jedne w kwiatki, inne w paski, a na posadzce pod nimi stoi przezroczysty zbiornik pełen świecącej żółtej energii -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a5a"/><stop offset="1" stop-color="#5a6a8a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- szyny -->
+  <path d="M0 28 H200" stroke="#8a9aaa" stroke-width="2"/>
+  <g stroke="#8a9aaa" stroke-width="1"><path d="M76 28 V36 M106 28 V36 M136 28 V36 M166 28 V36"/></g>
+  <!-- drzwi -->
+  <g>
+    <rect x="64" y="36" width="24" height="40" fill="#e8508a"/><g fill="#ffd23a"><circle cx="70" cy="46" r="2"/><circle cx="80" cy="54" r="2"/><circle cx="72" cy="64" r="2"/></g><circle cx="84" cy="58" r="1.4" fill="#c8a050"/>
+    <rect x="94" y="36" width="24" height="40" fill="#3a8ae8"/><g fill="#8ac8ff"><rect x="94" y="42" width="24" height="3"/><rect x="94" y="52" width="24" height="3"/><rect x="94" y="62" width="24" height="3"/></g><circle cx="114" cy="58" r="1.4" fill="#c8a050"/>
+    <rect x="124" y="36" width="24" height="40" fill="#5ac84a"/><rect x="128" y="40" width="16" height="14" fill="none" stroke="#3a8a2a" stroke-width="1"/><rect x="128" y="58" width="16" height="14" fill="none" stroke="#3a8a2a" stroke-width="1"/><circle cx="144" cy="58" r="1.4" fill="#c8a050"/>
+    <rect x="154" y="36" width="24" height="40" fill="#ffd23a"/><g fill="#ff8a1a"><path d="M160 44 l4 4 l-4 4 l-4 -4z"/><path d="M170 58 l4 4 l-4 4 l-4 -4z"/></g><circle cx="174" cy="58" r="1.4" fill="#8a6a1a"/>
+  </g>
+  <!-- posadzka -->
+  <path d="M0 92 H200 V200 H0Z" fill="#3a4a6a"/>
+  <g stroke="#2a3a5a" stroke-width=".6"><path d="M0 100 H200 M0 110 H200 M50 92 V124 M100 92 V124 M150 92 V124"/></g>
+  <!-- zbiornik -->
+  <g transform="translate(104 98)">
+    <rect x="-8" y="-14" width="16" height="24" rx="3" fill="#ffe84a" opacity=".85"/>
+    <rect x="-9" y="-16" width="18" height="4" fill="#8a8e94"/><rect x="-9" y="8" width="18" height="4" fill="#8a8e94"/>
+    <circle r="20" fill="#ffe84a" opacity=".2"/>
+    <path d="M-4 -8 Q0 -2 -2 4" stroke="#fff" stroke-width="1" fill="none" opacity=".7"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a1020"/>
+</svg>

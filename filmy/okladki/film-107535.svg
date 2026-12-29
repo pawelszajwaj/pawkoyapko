@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Madagaskar: dzika tropikalna plaża na Madagaskarze, na brzeg fala wyrzuciła rozbite drewniane skrzynie transportowe z nowojorskiego zoo, z jednej wypadło kółko ratunkowe i kula dyskotekowa, a za plażą wznoszą się baobaby i gęsta dżungla -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0e8"/><stop offset="1" stop-color="#c8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dżungla i baobaby -->
+  <path d="M60 80 Q80 60 100 70 Q130 54 160 66 Q180 60 200 68 V86 H60Z" fill="#2a8a3a"/>
+  <g fill="#6a4a2a"><path d="M86 86 V62 Q82 58 86 54 H94 Q98 58 94 62 V86Z"/><path d="M166 86 V60 Q162 56 166 52 H174 Q178 56 174 60 V86Z"/></g>
+  <g fill="#3a7a2a"><ellipse cx="90" cy="52" rx="10" ry="4"/><ellipse cx="170" cy="50" rx="10" ry="4"/></g>
+  <!-- morze -->
+  <path d="M0 80 H60 L66 90 H0Z" fill="#2a8ac8"/>
+  <path d="M0 88 Q20 84 40 88" stroke="#fff" stroke-width="1" fill="none"/>
+  <!-- plaża -->
+  <path d="M0 86 H200 V200 H0Z" fill="#f0dca8"/>
+  <!-- skrzynie -->
+  <g transform="translate(110 96) rotate(-8)"><rect x="-16" y="-12" width="32" height="22" fill="#c89a5a"/><g stroke="#8a6a3a" stroke-width="1.4"><path d="M-16 -2 H16 M-6 -12 V10 M6 -12 V10"/></g><path d="M-16 -12 L-20 -18 H12 L16 -12" fill="#b8884a"/></g>
+  <g transform="translate(148 104) rotate(14)"><rect x="-10" y="-8" width="20" height="14" fill="#b8884a"/><g stroke="#8a6a3a" stroke-width="1"><path d="M-10 -1 H10 M0 -8 V6"/></g></g>
+  <!-- koło ratunkowe i kula -->
+  <g transform="translate(80 110)"><circle r="7" fill="none" stroke="#f8f8f8" stroke-width="4"/><g stroke="#e81a2a" stroke-width="4" fill="none"><path d="M0 -7 A7 7 0 0 1 7 0"/><path d="M0 7 A7 7 0 0 1 -7 0"/></g></g>
+  <g transform="translate(130 114)"><circle r="5" fill="#c8ccd4"/><g fill="#8a8e94"><rect x="-4" y="-2" width="2" height="2"/><rect x="0" y="0" width="2" height="2"/><rect x="2" y="-4" width="2" height="2"/><rect x="-2" y="2" width="2" height="2"/></g><g fill="#fff"><circle cx="-2" cy="-2" r=".6"/><circle cx="3" cy="1" r=".6"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a2010"/>
+</svg>
