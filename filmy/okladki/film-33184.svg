@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nieodwracalne: kadr podzielony na pół – po lewej rozedrgany, czerwony paryski tunel podziemny w duszącym świetle, po prawej spokojny zielony trawnik w parku z rozpylaczem wody w słońcu – a pośrodku leży odwrócona klepsydra -->
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a0a0a"/><stop offset="1" stop-color="#a81a1a"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ac8f0"/><stop offset="1" stop-color="#e8f4ff"/></linearGradient>
+  </defs>
+  <rect width="100" height="200" fill="url(#l)"/>
+  <rect x="100" width="100" height="200" fill="url(#r)"/>
+  <!-- tunel -->
+  <path d="M0 30 L60 50 V90 L0 110Z" fill="#5a0a0a"/>
+  <g stroke="#ff3a2a" stroke-width="1" opacity=".7"><path d="M10 40 L14 100 M26 44 L28 96 M42 48 L44 92"/></g>
+  <rect x="60" y="50" width="40" height="40" fill="#1a0202"/>
+  <g fill="#ff6a5a" opacity=".6"><rect x="64" y="58" width="2" height="2"/><rect x="84" y="62" width="2" height="2"/></g>
+  <!-- park -->
+  <path d="M100 76 H200 V200 H100Z" fill="#5aa84a"/>
+  <g fill="#3a8a3a"><circle cx="140" cy="60" r="14"/><circle cx="176" cy="66" r="12"/></g>
+  <path d="M140 74 V80 M176 78 V82" stroke="#5a3a2a" stroke-width="2"/>
+  <g transform="translate(160 100)"><path d="M0 0 V-4" stroke="#5a5a5a" stroke-width="1.4"/><path d="M0 -4 Q-10 -14 -18 -2 M0 -4 Q10 -14 18 -2 M0 -4 Q-4 -18 -8 -14 M0 -4 Q4 -18 8 -14" stroke="#c8ecff" stroke-width=".8" fill="none"/></g>
+  <!-- klepsydra -->
+  <g transform="translate(100 96) rotate(180)"><path d="M-8 -14 H8 L0 0 L8 14 H-8 L0 0Z" fill="#f0e8d8" opacity=".85" stroke="#8a6a3a" stroke-width="1.2"/><path d="M-6 -12 H6 L0 -2Z" fill="#d8b070"/><rect x="-10" y="-16" width="20" height="3" fill="#6a4a2a"/><rect x="-10" y="13" width="20" height="3" fill="#6a4a2a"/></g>
+  <path d="M0 116 H200 V200 H0Z" fill="#1a1010"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0606"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Podejrzani: nocny port w San Pedro, na nabrzeżu płonie statek towarowy, w dymie unoszą się iskry, a na pierwszym planie na stole w pokoju przesłuchań leży porcelanowa filiżanka do kawy z rozbitym dnem, obok złota zapalniczka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset=".7" stop-color="#3a1a14"/><stop offset="1" stop-color="#8a3a1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- statek w ogniu -->
+  <g transform="translate(110 64)"><path d="M-50 10 H40 L30 22 H-40Z" fill="#14141a"/><rect x="-30" y="-4" width="40" height="14" fill="#1e1e24"/><rect x="0" y="-16" width="8" height="12" fill="#1e1e24"/>
+    <path d="M-30 -4 Q-26 -24 -16 -16 Q-12 -32 -2 -18 Q4 -28 10 -4Z" fill="#ff6a1a" opacity=".85"/><path d="M-20 -4 Q-16 -14 -10 -10 Q-6 -18 0 -4Z" fill="#ffd86a"/></g>
+  <g fill="#ffb03a"><circle cx="70" cy="30" r="1"/><circle cx="90" cy="22" r="1"/><circle cx="120" cy="28" r="1"/><circle cx="104" cy="16" r=".8"/></g>
+  <path d="M100 40 Q90 20 110 10 Q130 0 120 -10" stroke="#3a3a3a" stroke-width="12" fill="none" opacity=".5"/>
+  <!-- woda -->
+  <path d="M0 86 H200 V96 H0Z" fill="#1a1a2a"/>
+  <path d="M80 90 H130" stroke="#ff8a3a" stroke-width="1" opacity=".6"/>
+  <!-- stół -->
+  <path d="M0 96 H200 V200 H0Z" fill="#3a2e24"/>
+  <!-- filiżanka -->
+  <g transform="translate(76 106)"><ellipse cx="0" cy="8" rx="14" ry="3" fill="#e8e8e0"/><path d="M-8 -6 L-6 6 H6 L8 -6Z" fill="#f8f8f4"/><path d="M8 -3 Q13 0 8 4" stroke="#f8f8f4" stroke-width="1.6" fill="none"/><path d="M-6 6 L-2 2 L1 6 L4 3" stroke="#5a5a5a" stroke-width=".6" fill="none"/><path d="M-8 -6 H8" stroke="#2a8ab0" stroke-width="1"/></g>
+  <g transform="translate(134 110) rotate(-10)"><rect x="-5" y="-7" width="10" height="14" rx="1" fill="#d8b050"/><rect x="-5" y="-9" width="10" height="3" fill="#b8903a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0a08"/>
+</svg>

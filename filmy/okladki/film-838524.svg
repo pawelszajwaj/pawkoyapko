@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Matrix Zmartwychwstania: nowoczesna kawiarnia w San Francisco w chłodnym zielonkawym świetle, na stoliku stoi filiżanka i otwarta fiolka z niebieską pigułką, a przez wielkie lustro w głębi przebiega zielony deszcz pionowych kresek kodu, zakrzywiający się jak płyn -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a14"/><stop offset="1" stop-color="#1a3a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- lustro -->
+  <rect x="60" y="28" width="80" height="66" rx="4" fill="#0a140e" stroke="#8a9a8a" stroke-width="2"/>
+  <g stroke="#3aff6a" stroke-width="1.2" opacity=".85">
+    <path d="M70 32 V50 M70 54 V58 M78 36 V64 M86 32 V44 M86 48 V70 M94 40 V56 M102 32 V60 M110 44 V72 M118 34 V48 M118 52 V64 M126 38 V66 M132 32 V50"/>
+  </g>
+  <path d="M64 70 Q100 56 136 72" stroke="#c8ffd0" stroke-width="2" fill="none" opacity=".6"/>
+  <!-- ściany -->
+  <g fill="#14281e"><rect x="0" y="24" width="50" height="76"/><rect x="150" y="24" width="50" height="76"/></g>
+  <g fill="#a8c8b0" opacity=".2"><rect x="10" y="40" width="30" height="40"/><rect x="160" y="40" width="30" height="40"/></g>
+  <!-- stolik -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a2a24"/>
+  <ellipse cx="100" cy="106" rx="50" ry="6" fill="#4a4a40"/>
+  <g transform="translate(80 102)"><path d="M-6 -6 L-5 4 H5 L6 -6Z" fill="#f0f0e8"/><path d="M6 -4 Q10 -1 6 2" stroke="#f0f0e8" stroke-width="1.2" fill="none"/><ellipse cx="0" cy="5" rx="9" ry="1.6" fill="#e0e0d8"/></g>
+  <g transform="translate(118 100)"><rect x="-3" y="-8" width="6" height="12" rx="1" fill="#c8e8f0" opacity=".6"/><rect x="-3.4" y="-10" width="6.8" height="3" fill="#e8e8e8"/><ellipse cx="8" cy="4" rx="3" ry="1.6" fill="#2a6aff"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#080c0a"/>
+</svg>

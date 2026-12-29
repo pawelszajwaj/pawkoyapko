@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dżentelmeni: angielska wiejska posiadłość w zielonej mgle, przed nią pole, pod którego trawą ukryte jest świecące na zielono podziemne laboratorium z rzędami lamp, a na pierwszym planie na pniu leży tweedowy kaszkiet i kufel piwa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a3a"/><stop offset="1" stop-color="#a8b090"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- posiadłość -->
+  <g transform="translate(60 30)"><rect x="0" y="12" width="80" height="30" fill="#8a7a6a"/><path d="M-4 14 L40 0 L84 14Z" fill="#4a3a3a"/><g fill="#ffd890" opacity=".7"><rect x="8" y="20" width="6" height="8"/><rect x="22" y="20" width="6" height="8"/><rect x="52" y="20" width="6" height="8"/><rect x="66" y="20" width="6" height="8"/></g><rect x="36" y="26" width="8" height="16" fill="#3a2a1e"/></g>
+  <!-- trawa -->
+  <path d="M0 72 H200 V84 H0Z" fill="#5a7a3a"/>
+  <!-- przekrój ziemi z labem -->
+  <path d="M0 84 H200 V200 H0Z" fill="#3a2a1a"/>
+  <rect x="30" y="88" width="140" height="22" fill="#0a1a0a"/>
+  <g fill="#6aff6a"><rect x="40" y="90" width="20" height="2"/><rect x="74" y="90" width="20" height="2"/><rect x="108" y="90" width="20" height="2"/><rect x="142" y="90" width="20" height="2"/></g>
+  <g fill="#3a8a2a"><path d="M40 108 L44 98 L48 108Z M54 108 L58 98 L62 108Z M74 108 L78 98 L82 108Z M88 108 L92 98 L96 108Z M108 108 L112 98 L116 108Z M122 108 L126 98 L130 108Z M142 108 L146 98 L150 108Z M156 108 L160 98 L164 108Z"/></g>
+  <rect x="30" y="88" width="140" height="22" fill="#6aff6a" opacity=".1"/>
+  <!-- kaszkiet i kufel -->
+  <g transform="translate(36 118)"><path d="M-10 0 Q-10 -8 0 -8 Q10 -8 10 0Z" fill="#8a7a5a"/><path d="M8 -1 L16 1 L10 2Z" fill="#7a6a4a"/></g>
+  <g transform="translate(166 116)"><path d="M-6 -10 V6 H6 V-10Z" fill="#c8882a" opacity=".85"/><path d="M-6 -10 Q0 -14 6 -10Z" fill="#f8f0dc"/><path d="M6 -6 Q11 -2 6 2" stroke="#e8e8e0" stroke-width="1.4" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14100a"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jesus Christ Superstar: pustynia Negew w palącym słońcu lat 70., wśród ruin rzymskich kolumn stoi stary autobus turystyczny pomalowany w kolorowe hippisowskie wzory, na rusztowaniu ze stali wisi mikrofon, a na piasku leżą trzy srebrne monety -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e88a3a"/><stop offset=".6" stop-color="#ffc86a"/><stop offset="1" stop-color="#ffe8b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="150" cy="40" r="16" fill="#fff4c0"/>
+  <!-- góry -->
+  <path d="M0 70 L30 52 L60 66 L100 46 L140 64 L180 50 L200 58 V90 H0Z" fill="#c8884a"/>
+  <!-- kolumny -->
+  <g fill="#e8d8b0"><rect x="20" y="60" width="7" height="34"/><rect x="36" y="66" width="7" height="28"/><rect x="16" y="56" width="30" height="4"/></g>
+  <rect x="50" y="82" width="7" height="12" fill="#e8d8b0"/>
+  <!-- piasek -->
+  <path d="M0 90 Q100 84 200 92 V200 H0Z" fill="#e8c080"/>
+  <!-- autobus -->
+  <g transform="translate(80 76)"><rect x="0" y="0" width="70" height="24" rx="4" fill="#f0e8d8"/><g><rect x="4" y="4" width="10" height="8" fill="#5ab0e8"/><rect x="18" y="4" width="10" height="8" fill="#5ab0e8"/><rect x="32" y="4" width="10" height="8" fill="#5ab0e8"/><rect x="46" y="4" width="10" height="8" fill="#5ab0e8"/></g><path d="M2 16 Q12 12 22 18 T42 16 T68 18" stroke="#ff5ab0" stroke-width="2.4" fill="none"/><circle cx="30" cy="18" r="2.4" fill="#ffd23a"/><circle cx="56" cy="16" r="2" fill="#3ac86a"/><circle cx="14" cy="25" r="4.4" fill="#2a2a2a"/><circle cx="56" cy="25" r="4.4" fill="#2a2a2a"/></g>
+  <!-- rusztowanie z mikrofonem -->
+  <g stroke="#8a8a8a" stroke-width="1.4"><path d="M170 108 V54 M182 108 V54 M170 64 H182 M170 80 H182 M170 64 L182 80"/></g>
+  <path d="M176 54 V64" stroke="#3a3a3a" stroke-width=".8"/><rect x="174" y="64" width="4" height="6" rx="1.6" fill="#3a3a3a"/>
+  <!-- monety -->
+  <g fill="#d8dce0" stroke="#8a8e94" stroke-width=".6"><ellipse cx="60" cy="114" rx="4" ry="1.6"/><ellipse cx="68" cy="116" rx="4" ry="1.6"/><ellipse cx="64" cy="110" rx="4" ry="1.6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1a0a"/>
+</svg>

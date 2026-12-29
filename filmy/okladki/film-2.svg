@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Adwokat diabła: luksusowy gabinet na szczycie nowojorskiego wieżowca, ogromne okno na miasto w płomiennym zachodzie, na ścianie wielka biała płaskorzeźba z wijących się postaci bez rysów, a na lśniącym biurku leży otwarta teczka z dokumentami i czerwona róża -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a0a"/><stop offset=".6" stop-color="#c83a1a"/><stop offset="1" stop-color="#ff9a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#1a1414"/>
+  <!-- okno -->
+  <rect x="20" y="30" width="80" height="70" fill="url(#n)"/>
+  <g fill="#1a0a0a"><rect x="24" y="66" width="12" height="34"/><rect x="40" y="56" width="10" height="44"/><rect x="54" y="72" width="14" height="28"/><rect x="72" y="60" width="10" height="40"/><rect x="86" y="70" width="12" height="30"/></g>
+  <path d="M60 30 V100 M20 64 H100" stroke="#1a1414" stroke-width="2"/>
+  <!-- płaskorzeźba -->
+  <rect x="110" y="30" width="72" height="70" fill="#e8e4dc"/>
+  <g fill="none" stroke="#b8b0a4" stroke-width="2.4" stroke-linecap="round">
+    <path d="M118 40 Q130 50 124 64 Q120 76 132 88"/><path d="M140 36 Q150 52 142 66 Q136 80 148 94"/><path d="M160 40 Q170 54 164 68 Q160 82 172 92"/>
+    <path d="M124 52 Q136 48 146 56 M144 72 Q156 66 166 76 M120 80 Q130 74 140 82"/>
+  </g>
+  <g fill="#c8c0b4"><circle cx="118" cy="40" r="3"/><circle cx="140" cy="36" r="3"/><circle cx="160" cy="40" r="3"/></g>
+  <!-- biurko -->
+  <path d="M0 98 H200 V200 H0Z" fill="#0e0a0a"/>
+  <path d="M10 104 H190" stroke="#3a2a2a" stroke-width="1"/>
+  <g transform="translate(80 108)"><path d="M-20 -4 L0 -2 L20 -4 V6 L0 8 L-20 6Z" fill="#2a1a14"/><rect x="-18" y="-3" width="16" height="9" fill="#f0ece0"/><rect x="2" y="-3" width="16" height="9" fill="#f0ece0"/></g>
+  <g transform="translate(140 110)"><path d="M-14 2 L8 -2" stroke="#2a5a2a" stroke-width="1.4"/><circle cx="10" cy="-2.4" r="4" fill="#c81a2a"/><path d="M8 -4 Q10 -6 12 -4" stroke="#8a0a1a" stroke-width=".8" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060404"/>
+</svg>

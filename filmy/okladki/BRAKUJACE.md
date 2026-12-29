@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 290 · brakuje: 347**
+**Gotowe: 300 · brakuje: 337**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-8727.svg` | Podejrzani (The Usual Suspects) | 1995 | Thriller, Kryminał | obejrzane · ★8 |
-| `film-2.svg` | Adwokat diabła (The Devil's Advocate) | 1997 | Thriller | obejrzane · ★6 |
-| `film-5293.svg` | Dzień świstaka (Groundhog Day) | 1993 | Komedia rom. | obejrzane · ★7 |
-| `film-838524.svg` | Matrix Zmartwychwstania (The Matrix Resurrections) | 2021 | Akcja, Sci-Fi | obejrzane · ★4 |
-| `film-850261.svg` | Spider-Man: Bez drogi do domu (Spider-Man: No Way Home) | 2021 | Akcja, Sci-Fi | obejrzane · ★8 |
-| `film-817420.svg` | Dżentelmeni (The Gentlemen) | 2019 | Akcja, Komedia kryminalna | obejrzane · ★8 |
-| `film-33184.svg` | Nieodwracalne (Irréversible) | 2002 | Dramat | obejrzane · ★3 |
-| `film-34317.svg` | Jesus Christ Superstar | 1973 | Musical, Biblijny | obejrzane · ★7 |
-| `film-30701.svg` | Dwunastu gniewnych ludzi (12 Angry Men) | 1957 | Dramat sądowy | obejrzane · ★9 |
-| `film-781226.svg` | Coma (Koma) | 2019 | Akcja, Fantasy | obejrzane · ★6 |
 | `film-850377.svg` | Jeden gniewny człowiek (Wrath of Man) | 2021 | Akcja, Thriller | obejrzane · ★6 |
 | `film-824938.svg` | Poziom mistrza (Boss Level) | 2020 | Sci-Fi, Akcja | obejrzane · ★7 |
 | `film-109978.svg` | O dwóch takich, co poszli w miasto (Harold & Kumar Go to White Castle) | 2004 | Komedia, Przygodowy, Dla młodzieży | obejrzane · ★8 |
@@ -467,12 +457,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-191345.svg` — Zodiak
 - `film-192246.svg` — Pingwiny: przygoda na wyspie
 - `film-196558.svg` — Na fali
+- `film-2.svg` — Adwokat diabła
 - `film-207.svg` — Żołnierze kosmosu
 - `film-219794.svg` — Flash
 - `film-247603.svg` — Nacho Libre
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30630.svg` — Mulholland Drive
+- `film-30701.svg` — Dwunastu gniewnych ludzi
 - `film-30710.svg` — Martwe zło 2
 - `film-30840.svg` — Trzynaste piętro
 - `film-30896.svg` — Asterix i Obelix: Misja Kleopatra
@@ -490,10 +482,12 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32599.svg` — Telefon
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
+- `film-33184.svg` — Nieodwracalne
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
+- `film-34317.svg` — Jesus Christ Superstar
 - `film-34359.svg` — Memories
 - `film-34655.svg` — Grobowiec świetlików
 - `film-34658.svg` — Szkarłatny pilot
@@ -520,6 +514,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-506934.svg` — Wielki Gatsby
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
+- `film-5293.svg` — Dzień świstaka
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
@@ -576,6 +571,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-765124.svg` — Mama i tata
 - `film-777.svg` — Cube
 - `film-778537.svg` — Minionki: Wejście Gru
+- `film-781226.svg` — Coma
 - `film-7851.svg` — Mortal Kombat
 - `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
@@ -589,6 +585,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-816343.svg` — Mutafukaz
 - `film-817417.svg` — Jojo Rabbit
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
+- `film-817420.svg` — Dżentelmeni
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
 - `film-824945.svg` — Black Adam
@@ -603,6 +600,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-837070.svg` — Zielony Rycerz. Green Knight
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
+- `film-838524.svg` — Matrix Zmartwychwstania
 - `film-841602.svg` — Wiking
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
@@ -612,6 +610,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-848506.svg` — Zaułek koszmarów
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-849941.svg` — Hamilton
+- `film-850261.svg` — Spider-Man: Bez drogi do domu
 - `film-850581.svg` — Super Mario Bros. Film
 - `film-853675.svg` — Wszystko wszędzie naraz
 - `film-854369.svg` — Demon Slayer: Mugen Train
@@ -632,6 +631,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-870175.svg` — Kos
 - `film-870351.svg` — Red Rocket
 - `film-8716.svg` — Pocałunek wampira
+- `film-8727.svg` — Podejrzani
 - `film-873373.svg` — Zbrodnie przyszłości
 - `film-874687.svg` — Biedne istoty
 - `film-875490.svg` — Drive My Car
