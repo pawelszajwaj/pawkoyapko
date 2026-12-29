@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Challengers: kort tenisowy z lotu ptaka w ostrym słońcu, niebieska twarda nawierzchnia z białymi liniami, siatka przecina kadr, piłka z żółtą smugą przelatuje tuż nad nią, a na korcie leżą długie cienie trzech osób -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a6ac8"/><stop offset="1" stop-color="#1a4a9a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#3a8a5a"/>
+  <!-- kort -->
+  <rect x="30" y="24" width="140" height="110" fill="url(#n)"/>
+  <g stroke="#fff" stroke-width="1.4" fill="none"><rect x="36" y="28" width="128" height="102"/><path d="M50 28 V130 M150 28 V130 M50 52 H150 M50 106 H150 M100 52 V106"/></g>
+  <!-- siatka -->
+  <path d="M30 79 H170" stroke="#1a1a1a" stroke-width="2.4"/>
+  <path d="M30 79 H170" stroke="#fff" stroke-width="2.4" stroke-dasharray="1 2" opacity=".5"/>
+  <rect x="26" y="77" width="4" height="4" fill="#1a1a1a"/><rect x="170" y="77" width="4" height="4" fill="#1a1a1a"/>
+  <!-- cienie trzech osób -->
+  <g fill="#0a2a5a" opacity=".7">
+    <path d="M80 40 L104 34 Q108 36 104 38 L82 44Z"/><circle cx="106" cy="35" r="3"/>
+    <path d="M120 112 L148 104 Q152 106 148 108 L122 116Z"/><circle cx="150" cy="105" r="3"/>
+    <path d="M152 70 L176 64 Q180 66 176 68 L154 74Z"/><circle cx="178" cy="65" r="3"/>
+  </g>
+  <path d="M104 37 L112 33 M148 106 L156 101" stroke="#0a2a5a" stroke-width="2" opacity=".7"/>
+  <!-- piłka ze smugą -->
+  <path d="M56 104 Q80 86 96 76" stroke="#e8ff3a" stroke-width="3" opacity=".35" fill="none" stroke-linecap="round"/>
+  <circle cx="98" cy="75" r="3.6" fill="#e8ff3a"/><path d="M95.4 73 Q98 75 96 78" stroke="#fff" stroke-width=".6" fill="none"/>
+  <path d="M0 132 H200 V200 H0Z" fill="#0a1e14"/>
+</svg>

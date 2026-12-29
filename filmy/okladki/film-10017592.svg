@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kaskader: plan filmowy na plaży o zachodzie, samochód koziołkuje w powietrzu nad rampą, za nim kula ognia, z boku na dźwigu wisi kamera, a w dole siedzi pusta ekipa – stojak z megafonem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a6a"/><stop offset=".55" stop-color="#ff6a5a"/><stop offset="1" stop-color="#ffc87a"/></linearGradient>
+    <radialGradient id="f" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4b0"/><stop offset=".4" stop-color="#ffb02a"/><stop offset=".8" stop-color="#e83a1a" stop-opacity=".7"/><stop offset="1" stop-color="#e83a1a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- morze -->
+  <path d="M0 96 H200 V108 H0Z" fill="#3a4a8a"/>
+  <!-- kula ognia -->
+  <circle cx="118" cy="86" r="30" fill="url(#f)"/>
+  <!-- rampa -->
+  <path d="M40 108 L84 92 V108Z" fill="#5a4a3a"/>
+  <!-- koziołkujące auto -->
+  <g transform="rotate(-150 104 62)">
+    <path d="M84 68 V60 L92 58 L98 52 H114 L120 58 L126 60 V68Z" fill="#e8e8e8"/>
+    <path d="M100 54 H112 L116 58 H98Z" fill="#3a4a6a"/>
+    <circle cx="92" cy="69" r="4.4" fill="#1a1a1a"/><circle cx="118" cy="69" r="4.4" fill="#1a1a1a"/>
+  </g>
+  <path d="M60 86 Q70 70 84 64" stroke="#fff" stroke-width="1" stroke-dasharray="2 3" fill="none" opacity=".7"/>
+  <!-- dźwig z kamerą -->
+  <path d="M168 108 V90 L150 40" stroke="#1a1428" stroke-width="2.4" fill="none"/>
+  <rect x="142" y="36" width="12" height="8" fill="#1a1428"/><circle cx="141" cy="40" r="3" fill="#1a1428"/>
+  <rect x="162" y="104" width="14" height="6" fill="#1a1428"/>
+  <!-- piasek -->
+  <path d="M0 106 H200 V200 H0Z" fill="#c8905a"/>
+  <!-- krzesło i megafon -->
+  <g fill="#1a1428" transform="translate(40 104)"><rect x="0" y="0" width="12" height="4"/><path d="M1 4 L1 14 M11 4 L11 14 M1 8 L11 14 M11 8 L1 14" stroke="#1a1428" stroke-width="1.2"/><path d="M14 2 L22 -2 V6Z"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#2a1410"/>
+</svg>

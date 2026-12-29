@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Diuna: Część druga: bezkresne wydmy w oślepiającym upale, z piasku wyłania się łukiem gigantyczny czerw z pierścieniowatym grzbietem, na jego karku stoi maleńka postać trzymająca się haków, nad horyzontem dwa blade księżyce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8a07a"/><stop offset=".6" stop-color="#f0d0a0"/><stop offset="1" stop-color="#ffe8c0"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a3a"/><stop offset="1" stop-color="#4a2a1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="44" cy="44" r="6" fill="#fff8e8" opacity=".7"/><circle cx="58" cy="52" r="3.4" fill="#fff8e8" opacity=".6"/>
+  <!-- dalsze wydmy -->
+  <path d="M0 96 Q40 84 80 94 T160 88 T200 92 V130 H0Z" fill="#d89a5a"/>
+  <!-- czerw -->
+  <path d="M60 104 Q64 56 112 46 Q154 40 168 76 Q174 92 170 104 H150 Q152 84 140 72 Q124 62 104 68 Q84 76 82 104Z" fill="url(#w)"/>
+  <g stroke="#3a1a0e" stroke-width="1.2" fill="none"><path d="M76 82 L88 88 M82 70 L94 78 M92 60 L102 70 M106 52 L112 64 M122 48 L124 62 M138 50 L134 64 M152 58 L144 70 M162 70 L150 78 M168 84 L154 88"/></g>
+  <!-- jeździec -->
+  <g fill="#1a0e08"><circle cx="118" cy="34" r="2.4"/><path d="M116 36 H120 L121 46 H115Z"/><path d="M116 38 L110 44 M120 38 L126 44" stroke="#1a0e08" stroke-width="1"/></g>
+  <path d="M110 44 L108 50 M126 44 L128 50" stroke="#3a3a3a" stroke-width="1"/>
+  <!-- bliska wydma -->
+  <path d="M0 104 Q60 96 120 106 T200 104 V200 H0Z" fill="#c8844a"/>
+  <path d="M30 110 Q60 106 90 112" stroke="#e8b880" stroke-width="1" fill="none"/>
+  <circle cx="120" cy="106" r="8" fill="#e8c090" opacity=".6"/><circle cx="160" cy="104" r="10" fill="#e8c090" opacity=".5"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#3a1e0e"/>
+</svg>

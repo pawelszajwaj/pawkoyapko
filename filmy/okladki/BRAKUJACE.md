@@ -3,24 +3,18 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 141 · brakuje: 9**
+**Gotowe: 150 · brakuje: 0**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-720886.svg` | Nice Guys. Równi goście (The Nice Guys) | 2016 | Komedia kryminalna | obejrzane · ★6 |
-| `film-95747.svg` | Mad Max: Na drodze gniewu (Mad Max: Fury Road) | 2015 | Sci-Fi, Sensacyjny | obejrzane · ★8 |
-| `film-10017592.svg` | Kaskader (The Fall Guy) | 2024 | Komedia rom., Akcja | obejrzane · ★6 |
-| `film-10008381.svg` | Challengers | 2024 | Sportowy, Dramat | obejrzane · ★7 |
-| `film-486991.svg` | Zombie SS (Død snø) | 2009 | Komedia, Horror | obejrzane · ★7 |
-| `film-10017598.svg` | Kung Fu Panda 4 | 2024 | Komedia, Animacja, Familijny, Przygodowy | obejrzane · ★5 |
-| `film-10007248.svg` | Civil War | 2024 | Akcja, Dramat | obejrzane · ★8 |
-| `film-10003481.svg` | Diuna: Część druga (Dune: Part Two) | 2024 | Sci-Fi | obejrzane · ★6 |
-| `film-10022970.svg` | Bracia ze stali (The Iron Claw) | 2023 | Biograficzny, Dramat, Sportowy | obejrzane · ★8 |
 
 ## Gotowe
 
+- `film-10003481.svg` — Diuna: Część druga
+- `film-10007248.svg` — Civil War
+- `film-10008381.svg` — Challengers
 - `film-10009778.svg` — The Brutalist
 - `film-10010007.svg` — Obcy: Romulus
 - `film-10011311.svg` — Nosferatu
@@ -28,10 +22,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10014539.svg` — Joker: Folie à Deux
 - `film-10014621.svg` — Thunderbolts*
 - `film-10016660.svg` — Avengers: Doomsday
+- `film-10017592.svg` — Kaskader
+- `film-10017598.svg` — Kung Fu Panda 4
 - `film-10019588.svg` — Hipnoza
 - `film-10019714.svg` — Między nami żywiołami
 - `film-10021811.svg` — Naga broń
 - `film-10022041.svg` — Twisters
+- `film-10022970.svg` — Bracia ze stali
 - `film-10025565.svg` — Mickey 17
 - `film-10026782.svg` — Późna noc z diabłem
 - `film-10029625.svg` — Tron: Ares
@@ -121,6 +118,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-468296.svg` — Slumdog. Milioner z ulicy
+- `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
 - `film-506934.svg` — Wielki Gatsby
@@ -136,6 +134,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-681.svg` — Nic śmiesznego
 - `film-6938.svg` — Kłamca, kłamca
+- `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
 - `film-748224.svg` — Okja
@@ -162,3 +161,4 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-9190.svg` — Rocky
 - `film-94702.svg` — Puls
+- `film-95747.svg` — Mad Max: Na drodze gniewu

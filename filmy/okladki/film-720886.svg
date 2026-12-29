@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nice Guys: Los Angeles 1977, smogowy pomarańczowo-różowy zachód nad wzgórzami, palmy jak zapałki, na zboczu w krzakach leży rozbity kabriolet, a z rozbitego bagażnika wysypuje się taśma filmowa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a3a7a"/><stop offset=".5" stop-color="#ff7a5a"/><stop offset="1" stop-color="#ffd08a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="100" cy="80" r="20" fill="#ffe0a0" opacity=".8"/>
+  <!-- wzgórza z domem -->
+  <path d="M0 86 Q40 66 80 78 Q120 60 160 72 Q186 78 200 70 V130 H0Z" fill="#7a4a4a"/>
+  <path d="M136 70 H162 V62 H148 L144 66 H136Z" fill="#e8d8c8"/><rect x="150" y="64" width="8" height="3" fill="#ffd890"/>
+  <!-- palmy -->
+  <g stroke="#2a1420" stroke-width="1.6" fill="none"><path d="M40 96 Q42 70 38 44 M58 100 Q60 80 62 56 M170 100 Q168 80 172 50"/></g>
+  <g fill="#2a1420"><path d="M38 44 Q30 40 26 46 Q32 42 38 44 Q46 38 50 44 Q44 42 38 44 Q36 36 40 32 Q38 38 38 44Z"/><path d="M62 56 Q54 52 50 58 Q56 54 62 56 Q70 50 74 56 Q68 54 62 56Z"/><path d="M172 50 Q164 46 160 52 Q166 48 172 50 Q180 44 184 50 Q178 48 172 50Z"/></g>
+  <!-- zbocze -->
+  <path d="M0 100 Q100 90 200 104 V200 H0Z" fill="#4a2a2a"/>
+  <!-- rozbity kabriolet -->
+  <g transform="rotate(-14 104 104)">
+    <path d="M76 112 V104 L86 102 L92 96 H114 L120 102 L134 104 V112Z" fill="#3ab0a8"/>
+    <circle cx="86" cy="113" r="5" fill="#1a0e0e"/><circle cx="124" cy="113" r="5" fill="#1a0e0e"/>
+    <path d="M92 96 L96 90" stroke="#d8d8d8" stroke-width="1"/>
+  </g>
+  <!-- taśma -->
+  <path d="M132 100 Q146 96 150 106 Q154 116 168 110 Q176 106 178 114" stroke="#1a1a1a" stroke-width="3.6" fill="none"/>
+  <path d="M132 100 Q146 96 150 106 Q154 116 168 110 Q176 106 178 114" stroke="#c8a060" stroke-width=".8" stroke-dasharray="1.4 1.4" fill="none"/>
+  <circle cx="180" cy="118" r="7" fill="#1a1a1a"/><circle cx="180" cy="118" r="2" fill="#c8a060"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#1e0e10"/>
+</svg>

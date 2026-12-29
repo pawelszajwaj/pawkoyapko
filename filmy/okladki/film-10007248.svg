@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Civil War: pusta autostrada o zmierzchu prowadzi ku dalekiemu miastu, z którego wznoszą się słupy dymu, nad nim krążą helikoptery, na poboczu stoi poobijany samochód prasy, a na masce leży aparat z długim obiektywem i kamizelka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a4a"/><stop offset=".6" stop-color="#c8784a"/><stop offset="1" stop-color="#e8b07a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- miasto z dymem -->
+  <g fill="#3a2a2a"><rect x="80" y="78" width="6" height="18"/><rect x="88" y="70" width="8" height="26"/><rect x="98" y="74" width="6" height="22"/><path d="M106 96 V82 Q112 74 118 82 V96Z"/><rect x="120" y="80" width="6" height="16"/></g>
+  <path d="M92 70 Q86 50 96 36 Q104 22 96 8 M116 78 Q124 60 118 46" stroke="#2a2424" stroke-width="7" fill="none" opacity=".6"/>
+  <g fill="#ff7a2a"><circle cx="94" cy="92" r="2"/><circle cx="114" cy="90" r="1.6"/></g>
+  <!-- helikoptery -->
+  <g fill="#1a1414">
+    <g transform="translate(60 46)"><ellipse cx="0" cy="0" rx="6" ry="3"/><path d="M5 0 H14 L16 -3"/><path d="M-10 -4 H10" stroke="#1a1414" stroke-width=".8"/><path d="M6 0 H14" stroke="#1a1414" stroke-width="1.2"/></g>
+    <g transform="translate(140 38) scale(.7)"><ellipse cx="0" cy="0" rx="6" ry="3"/><path d="M-10 -4 H10" stroke="#1a1414" stroke-width=".8"/><path d="M6 0 H14" stroke="#1a1414" stroke-width="1.2"/></g>
+  </g>
+  <!-- pobocze i autostrada -->
+  <path d="M0 96 H200 V200 H0Z" fill="#5a4a3a"/>
+  <path d="M94 96 H106 L150 200 H50Z" fill="#2a2a2e"/>
+  <path d="M100 98 V104 M100 110 V118 M100 124 V136" stroke="#e8d8a0" stroke-width="1.4"/>
+  <!-- wóz prasy -->
+  <g transform="translate(130 96)">
+    <path d="M0 14 V4 L6 0 H30 L34 4 V14Z" fill="#c8c8c0"/>
+    <rect x="8" y="2" width="20" height="5" fill="#3a4a5a"/>
+    <circle cx="7" cy="15" r="3.4" fill="#1a1a1a"/><circle cx="28" cy="15" r="3.4" fill="#1a1a1a"/>
+    <rect x="12" y="8" width="12" height="4" fill="#1a1a1a"/>
+    <path d="M2 6 L5 10 M31 8 L29 11" stroke="#5a5a5a" stroke-width=".8"/>
+  </g>
+  <!-- aparat i kamizelka -->
+  <g transform="translate(58 108)"><rect x="0" y="0" width="12" height="8" rx="1" fill="#1a1a1a"/><rect x="12" y="2" width="12" height="5" fill="#2a2a2a"/><circle cx="25" cy="4.5" r="2.6" fill="#3a3a3a"/></g>
+  <path d="M40 110 H54 L56 122 H38Z" fill="#2a4a7a"/><rect x="41" y="114" width="12" height="3" fill="#e8e8e0"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#1a1410"/>
+</svg>

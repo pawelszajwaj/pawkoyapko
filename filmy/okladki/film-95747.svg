@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mad Max: Na drodze gniewu: rdzawa pustynia pod turkusowym niebem, z prawej wali się ściana burzy piaskowej przeszywana błyskawicami, przed nią pędzi wielka cysterna-ciężarówka z pióropuszem pyłu, ścigana przez wozy z kolcami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8a9a"/><stop offset="1" stop-color="#e8b880"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8582a" stop-opacity="0"/><stop offset=".4" stop-color="#a8401a"/><stop offset="1" stop-color="#5a1a0a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- burza piaskowa -->
+  <path d="M80 100 Q90 50 130 30 Q170 16 200 24 V100Z" fill="url(#s)"/>
+  <path d="M150 34 L142 56 L150 56 L138 82" stroke="#e8f8ff" stroke-width="1.6" fill="none"/>
+  <path d="M180 40 L174 56 L180 56 L172 72" stroke="#e8f8ff" stroke-width="1.2" fill="none"/>
+  <!-- pustynia -->
+  <path d="M0 98 Q100 92 200 100 V200 H0Z" fill="#c8783a"/>
+  <!-- cysterna -->
+  <g transform="translate(64 84)">
+    <rect x="18" y="2" width="44" height="14" rx="7" fill="#3a3a3a"/>
+    <path d="M0 18 V6 L6 2 H16 V18Z" fill="#2a2a2a"/>
+    <rect x="2" y="4" width="8" height="5" fill="#8ab0c8"/>
+    <path d="M0 18 H64" stroke="#1a1a1a" stroke-width="2"/>
+    <g fill="#0a0a0a"><circle cx="8" cy="20" r="4"/><circle cx="28" cy="20" r="4"/><circle cx="38" cy="20" r="4"/><circle cx="52" cy="20" r="4"/><circle cx="60" cy="20" r="4"/></g>
+    <path d="M12 2 V-6 M16 2 V-4" stroke="#2a2a2a" stroke-width="2"/>
+  </g>
+  <circle cx="140" cy="100" r="12" fill="#d8a070" opacity=".8"/><circle cx="154" cy="96" r="9" fill="#d8a070" opacity=".6"/>
+  <!-- pościg -->
+  <g fill="#1a0a06">
+    <g transform="translate(150 104)"><path d="M0 6 V0 L6 -2 H16 L20 2 V6Z"/><circle cx="4" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><path d="M2 -2 L0 -8 M8 -2 L8 -9 M14 -2 L16 -8" stroke="#1a0a06" stroke-width="1"/></g>
+    <g transform="translate(172 98) scale(.7)"><path d="M0 6 V0 L6 -2 H16 L20 2 V6Z"/><circle cx="4" cy="7" r="3"/><circle cx="16" cy="7" r="3"/></g>
+  </g>
+  <path d="M0 126 H200 V200 H0Z" fill="#2a1408"/>
+</svg>

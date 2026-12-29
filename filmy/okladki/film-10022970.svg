@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bracia ze stali: pusty ring zapaśniczy w teksańskiej hali lat 80., nad nim krzyżują się snopy reflektorów w czerwieni i błękicie, na narożnym słupku wisi ręcznik, w półmroku widać rzędy pustych krzeseł -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="1" stop-color="#1e1a24"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3a3a" stop-opacity=".45"/><stop offset="1" stop-color="#ff3a3a" stop-opacity="0"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8aff" stop-opacity=".45"/><stop offset="1" stop-color="#3a8aff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- snopy -->
+  <path d="M40 24 L52 24 L130 100 L96 100Z" fill="url(#r)"/>
+  <path d="M160 24 L148 24 L70 100 L104 100Z" fill="url(#b)"/>
+  <!-- krzesła -->
+  <g fill="#2a2430"><rect x="20" y="96" width="6" height="4"/><rect x="30" y="96" width="6" height="4"/><rect x="164" y="96" width="6" height="4"/><rect x="174" y="96" width="6" height="4"/><rect x="24" y="104" width="6" height="4"/><rect x="170" y="104" width="6" height="4"/></g>
+  <!-- ring -->
+  <path d="M40 104 L60 84 H140 L160 104Z" fill="#e8e0d0"/>
+  <path d="M40 104 H160 V114 H40Z" fill="#1a2a5a"/>
+  <g stroke="#f0f0f0" stroke-width="1"><path d="M60 84 V64 M140 84 V64 M40 104 V82 M160 104 V82"/></g>
+  <g stroke="#c81a1a" stroke-width="1.4" fill="none"><path d="M60 68 H140 M40 86 L60 68 M160 86 L140 68 M40 86 H160"/></g>
+  <g stroke="#f0f0f0" stroke-width="1.2" fill="none"><path d="M60 74 H140 M40 92 L60 74 M160 92 L140 74 M40 92 H160"/><path d="M60 80 H140 M40 98 L60 80 M160 98 L140 80 M40 98 H160" stroke="#1a3a8a"/></g>
+  <!-- ręcznik -->
+  <path d="M158 84 H164 V100 Q161 102 158 100Z" fill="#f0e8d8"/><path d="M158 96 H164" stroke="#c81a1a" stroke-width="1"/>
+  <path d="M0 116 H200 V200 H0Z" fill="#08080c"/>
+</svg>
