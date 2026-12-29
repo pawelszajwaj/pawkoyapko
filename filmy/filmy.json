@@ -1,0 +1,37 @@
+{
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce.",
+ "filmy": [
+  {
+   "id": "total-recall",
+   "tytul": "Total Recall",
+   "pl": "Pamięć absolutna",
+   "rok": 1990,
+   "rezyser": "Paul Verhoeven",
+   "obsada": ["Arnold Schwarzenegger", "Sharon Stone", "Michael Ironside", "Rachel Ticotin"],
+   "minuty": 113,
+   "gatunek": "sci-fi · akcja",
+   "kategoria": 18,
+   "opis": "Robotnik budowlany Douglas Quaid co noc śni o Marsie, więc kupuje sobie wszczepione wspomnienia z wakacji na czerwonej planecie. Zabieg idzie nie tak, nagle wszyscy chcą go zabić, a on sam nie wie, kim jest i czy to wciąż nie jest sen.",
+   "motyw": "mars",
+   "kolor": "#e0461f",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "the-rock",
+   "tytul": "The Rock",
+   "pl": "Twierdza",
+   "rok": 1996,
+   "rezyser": "Michael Bay",
+   "obsada": ["Sean Connery", "Nicolas Cage", "Ed Harris", "Michael Biehn"],
+   "minuty": 136,
+   "gatunek": "akcja · thriller",
+   "kategoria": 18,
+   "opis": "Zbuntowany generał zajmuje Alcatraz z zakładnikami i rakietami z trującym gazem wycelowanymi w San Francisco. Do środka idą chemik z FBI, który dotąd strzelał tylko na strzelnicy, i jedyny człowiek, któremu udało się z tej wyspy uciec.",
+   "motyw": "wyspa",
+   "kolor": "#38e07a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  }
+ ]
+}

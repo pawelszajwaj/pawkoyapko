@@ -1,0 +1,177 @@
+/* Strona /filmy: regał z filmami w środku wypożyczalni (czarno-czerwono, jak salony Beverly Hills Video). */
+:root{
+  --czerwien:#d0121b;
+  --czern:#0b0b0c;
+  --krzyk:"Arial Black","Segoe UI Black","Helvetica Neue",Arial,sans-serif;
+  --tytul:Impact,"Haettenschweiler","Arial Narrow Bold","Franklin Gothic Heavy",sans-serif;
+  --reka:"Segoe Print","Bradley Hand","Marker Felt","Comic Sans MS",cursive;
+  --mono:ui-monospace,"Consolas","Courier New",monospace;
+}
+html{background:#0c0a0b}
+body{background:transparent}
+body{color:#f1ecea;overflow-x:hidden}
+.bar{background:rgba(10,8,9,.82);border-bottom-color:rgba(255,255,255,.07);color:#f1ecea}
+[hidden]{display:none !important}
+
+/* ---------- sklep za regałem ---------- */
+.tlo{position:fixed;inset:-24px;z-index:-1;pointer-events:none}
+.tlo svg{width:100%;height:100%;display:block;filter:blur(4px) saturate(.95) brightness(.9)}
+.tlo::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 55%,transparent 45%,rgba(0,0,0,.5) 100%)}
+
+.sklep{height:100vh;height:100dvh;min-height:520px;display:flex;flex-direction:column;align-items:center;
+  padding:calc(var(--bar-h) + .9rem) clamp(.4rem,3vw,2.5rem) .5rem}
+
+/* szyld nad regałem: jak logo Beverly Hills – grube, szerokie czerwone wersaliki w dwóch linijkach,
+   pod spodem cienka biała linia */
+.szyld{margin:0 0 .8rem;padding:.35em .7em .45em;display:flex;flex-direction:column;align-items:flex-start;
+  background:#0b0b0c;box-shadow:0 10px 24px rgba(0,0,0,.6);
+  font:900 clamp(1.35rem,3.6vw,2.5rem)/.86 var(--krzyk);color:var(--czerwien);text-transform:uppercase;transform:scaleX(1.14)}
+.szyld span{display:block;letter-spacing:-.01em;
+  text-shadow:0 0 16px rgba(208,18,27,.45)}
+.szyld::after{content:"";align-self:stretch;height:2px;margin-top:.22em;background:#e9e6e6}
+
+/* ---------- regał ---------- */
+.miejsce{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+.regal{flex:none;max-width:100%;display:flex;flex-direction:column;
+  background:#141415;border:clamp(6px,1vw,12px) solid #1c1c1e;border-radius:4px;
+  box-shadow:0 0 0 1px #000,0 30px 60px rgba(0,0,0,.75),inset 0 0 40px rgba(0,0,0,.8)}
+.regal-gora,.regal-dol{display:flex;align-items:center;gap:.75rem;padding:.5rem .6rem;background:linear-gradient(#232325,#111112);flex-wrap:wrap}
+.regal-gora{border-bottom:3px solid var(--czerwien)}
+.regal-dol{justify-content:center;border-top:1px solid #000;padding:.3rem .6rem}
+.dzial{font-family:var(--krzyk);font-weight:900;font-size:.85rem;letter-spacing:.08em;color:#fff;background:var(--czerwien);padding:.35rem .6rem;border-radius:2px}
+.ile{font-size:.85rem;color:#b9b2b0}
+.przyciski{display:flex;gap:.4rem;margin-left:auto}
+.btn{font:900 .72rem/1 var(--krzyk);letter-spacing:.04em;text-transform:uppercase;cursor:pointer;padding:.6rem .8rem;border-radius:3px;
+  color:#eee;background:#2c2c2f;border:1px solid #3d3d41;transition:background .15s}
+.btn:hover{background:#3a3a3e}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.czerwony{background:var(--czerwien);border-color:#8a0b11;color:#fff}
+.btn.czerwony:hover{background:#e3202a}
+.btn::before{content:"";display:inline-block;width:.55em;height:.55em;border-radius:50%;margin-right:.45em;vertical-align:.05em;
+  background:radial-gradient(circle at 35% 30%,#ff8a8a,var(--czerwien) 55%,#5a0004)}
+.btn.czerwony::before{background:radial-gradient(circle at 35% 30%,#fff,#ffd0d0 60%,#c88)}
+.strzalka{width:2.6rem;height:2.2rem;border-radius:3px;border:1px solid #3d3d41;background:#2c2c2f;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+.strzalka:disabled{opacity:.3;cursor:default}
+.strona{font:900 .75rem var(--krzyk);letter-spacing:.08em;text-transform:uppercase;color:#b9b2b0;min-width:9em;text-align:center}
+@media (max-width:560px){
+  .przyciski{margin-left:0;width:100%}
+  .przyciski .btn{flex:1}
+  .regal-gora{gap:.5rem}
+}
+
+/* półki: każdy rząd ma podświetlone tło i listwę z cenówkami na dole */
+.polki{box-sizing:content-box;width:var(--w);height:var(--h);display:flex;flex-direction:column;padding:4px 8px;overflow:hidden;
+  touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.rzad{position:relative;display:grid;grid-template-columns:repeat(var(--cols),var(--cw));justify-content:center;column-gap:var(--gap);
+  padding-top:14px;background:linear-gradient(#2a2224 0%,#151213 55%,#0e0c0d 100%)}
+.rzad::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,rgba(255,240,215,.35),transparent)}
+.rzad::after{content:"";position:absolute;left:-8px;right:-8px;bottom:0;height:22px;
+  background:linear-gradient(#3a3a3d,#1b1b1d 40%,#0a0a0b);box-shadow:0 4px 8px rgba(0,0,0,.7);border-top:1px solid #4a4a4e}
+.slot{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:var(--cw)}
+.cenowka{display:block;width:88%;height:22px;padding:4px .3rem 0;font:600 .62rem/1.2 system-ui,sans-serif;color:#222;
+  text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cenowka:not(:empty){background:#f3efe6;height:16px;margin:3px 0;padding:2px .3rem 0;border-radius:1px;box-shadow:0 1px 2px rgba(0,0,0,.5)}
+
+/* wolne miejsce */
+.wolne{all:unset;box-sizing:border-box;width:100%;aspect-ratio:.7;cursor:pointer;display:grid;place-items:center;border-radius:3px;
+  background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 30%,rgba(0,0,0,.35));outline:1px dashed rgba(255,255,255,.07);outline-offset:-6px}
+.wolne span{font-size:2rem;color:transparent;transition:color .2s}
+.wolne:hover span,.wolne:focus-visible span{color:rgba(255,255,255,.55)}
+.wolne:focus-visible{outline:2px solid #fff}
+
+/* ---------- pudełko DVD ---------- */
+.pudelko{all:unset;box-sizing:border-box;position:relative;width:100%;aspect-ratio:.7;cursor:pointer;container-type:inline-size;
+  display:flex;padding:3px 3px 3px 6px;border-radius:3px;
+  background:linear-gradient(90deg,#000,#262628 18%,#0b0b0c 30%,#141416);
+  box-shadow:0 8px 14px rgba(0,0,0,.6);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s;touch-action:pan-y}
+.pudelko:hover,.pudelko:focus-visible{transform:translateY(-6px);box-shadow:0 16px 22px rgba(0,0,0,.7)}
+.pudelko:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.okladka{position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden;border-radius:1px;background:#000}
+.obsada{position:relative;z-index:2;padding:4cqi 5cqi 2cqi;font-family:var(--tytul);font-size:7.2cqi;line-height:1.15;letter-spacing:.06em;
+  text-transform:uppercase;color:#fff;background:#000}
+.art{position:absolute;inset:0;width:100%;height:100%;display:block}
+.dol{position:relative;z-index:2;margin-top:auto;padding:22cqi 5cqi 6cqi;background:linear-gradient(transparent,rgba(0,0,0,.85) 45%)}
+.tytul{display:block;font-family:var(--tytul);font-size:19cqi;line-height:.92;text-transform:uppercase;
+  background:linear-gradient(#fff 0%,#cfe9ff 38%,#5a7fa8 49%,#1d1a2e 51%,#c9a35a 60%,#fff3d6 85%,#fff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.5px rgba(0,0,0,.6);
+  filter:drop-shadow(0 2px 0 #000);transform:skewX(-6deg)}
+.pl{display:block;margin-top:2cqi;font-family:var(--tytul);font-size:8.5cqi;letter-spacing:.06em;text-transform:uppercase;color:var(--k)}
+.wiek{position:absolute;z-index:3;top:22cqi;right:4cqi;width:17cqi;height:17cqi;border-radius:50%;display:grid;place-items:center;
+  font:900 8cqi var(--krzyk);color:#fff;background:var(--czerwien);border:1.5px solid #fff}
+.nowosc,.obejrzany-tag{position:absolute;z-index:3;top:42cqi;left:-2cqi;padding:1.5cqi 4cqi 1.5cqi 5cqi;font:900 7cqi var(--krzyk);
+  letter-spacing:.06em;color:#fff;background:var(--czerwien);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.obejrzany-tag{background:#f3efe6;color:#111}
+.pudelko.obejrzany .art,.pudelko.obejrzany .obsada{filter:grayscale(.8) brightness(.7)}
+/* odblask foliowej koszulki */
+.blysk{position:absolute;inset:0;z-index:4;pointer-events:none;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 42%,transparent 54%);transform:translateX(-60%);transition:transform .7s}
+.pudelko:hover .blysk{transform:translateX(60%)}
+
+/* puste pudełko dodane ze strony: sam plastik, naklejka pisana ręcznie */
+.pudelko.wlasny{background:linear-gradient(90deg,#050505,#2a2a2c 18%,#121213 30%,#1b1b1d)}
+.plastik{position:relative;flex:1;border-radius:2px;overflow:hidden;
+  background:
+    repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px),
+    linear-gradient(160deg,#2a2a2d,#161618 60%,#202023)}
+.plastik::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.08) 45%,transparent 55%)}
+.piasta{position:absolute;left:50%;top:50%;width:46cqi;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.05),0 0 0 1px rgba(0,0,0,.6)}
+.piasta::after{content:"";position:absolute;inset:36%;border-radius:50%;background:#101012;box-shadow:inset 0 1px 2px rgba(255,255,255,.08)}
+.naklejka-reczna{position:absolute;left:8%;right:8%;top:14%;z-index:2;padding:4cqi 4cqi 3cqi;transform:rotate(-3deg);
+  font:700 11cqi/1.1 var(--reka);color:#1d2a6b;text-align:center;overflow-wrap:anywhere;
+  background:#fbf8ee;box-shadow:0 2px 3px rgba(0,0,0,.5);border-radius:1px}
+.naklejka-reczna small{display:block;font-size:.7em;opacity:.75}
+.wypozyczony{position:absolute;left:0;right:0;bottom:12%;z-index:2;text-align:center;font:900 7.5cqi var(--krzyk);letter-spacing:.08em;
+  color:var(--czerwien);transform:rotate(-8deg)}
+.wypozyczony::before{content:"";position:absolute;inset:-2cqi 12%;border:2px solid var(--czerwien);border-radius:3px;opacity:.85}
+
+/* losowanie i nowe pudełko */
+.pudelko.szukam{transform:translateY(-10px);box-shadow:0 0 0 3px #fff,0 0 26px rgba(255,255,255,.55);transition-duration:.08s}
+.pudelko.blyska{animation:blyska .45s 3}
+@keyframes blyska{50%{box-shadow:0 0 0 3px var(--czerwien),0 0 34px var(--czerwien);transform:translateY(-8px)}}
+
+/* przeciąganie */
+.duch{position:fixed;left:0;top:0;z-index:300;pointer-events:none;box-shadow:0 30px 40px rgba(0,0,0,.7) !important;transition:none !important}
+.slot.zrodlo .pudelko{opacity:.25}
+.slot.cel .pudelko,.slot.cel .wolne{outline:3px solid var(--czerwien);outline-offset:3px}
+body.przeciaganie{cursor:grabbing}
+body.przeciaganie .strzalka:not(:disabled){outline:2px dashed var(--czerwien)}
+
+.hold{margin:.35rem 0 0;font-size:.68rem;color:rgba(241,236,234,.38);text-align:center}
+
+/* ---------- okna ---------- */
+.okno{width:min(620px,calc(100% - 1.5rem));max-height:calc(100dvh - 2rem);padding:0;border:0;border-radius:4px;overflow:auto;
+  color:#f1ecea;background:#111012;border-top:4px solid var(--czerwien);box-shadow:0 30px 80px rgba(0,0,0,.8)}
+.okno::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(3px)}
+.okno[open]{animation:wysun .25s cubic-bezier(.2,.8,.2,1)}
+@keyframes wysun{from{transform:translateY(20px);opacity:0}}
+.zamknij{position:absolute;top:.5rem;right:.5rem;z-index:5;width:2.2rem;height:2.2rem;border-radius:50%;border:0;cursor:pointer;font-size:1rem;color:#fff;background:rgba(0,0,0,.6)}
+.okno-gora{position:relative;height:210px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:1rem 1.25rem}
+.okno-gora::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,#111012)}
+.okno-gora h2,.okno-pl{position:relative;z-index:2;margin:0}
+.okno-gora h2{font:900 clamp(1.9rem,6.5vw,2.8rem)/.9 var(--krzyk);text-transform:uppercase;color:#fff;letter-spacing:-.01em;
+  text-shadow:0 2px 0 #000,0 0 20px rgba(0,0,0,.8)}
+.okno-pl{font:900 .9rem var(--krzyk);margin-top:.35rem !important;letter-spacing:.06em;text-transform:uppercase;color:var(--k)}
+.okno-tresc{padding:.5rem 1.25rem 1.25rem}
+.opis{margin:0 0 1rem;font-size:1rem;line-height:1.55;color:#e4dedc}
+.dane{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:0 0 .5rem;font-size:.92rem}
+.dane dt{font:900 .66rem var(--krzyk);letter-spacing:.08em;text-transform:uppercase;color:#a29a98;padding-top:.15rem}
+.dane dd{margin:0}
+.wlasny-okno{padding-top:2.5rem}
+.naklejka-reczna.duza{position:static;display:block;max-width:22rem;margin:0 auto 1.2rem;padding:1rem;font-size:1.6rem}
+.pomoc{font-size:.88rem;line-height:1.5;color:#b9b2b0}
+.pomoc code,.okno code{color:#fff;background:#2a2a2d;padding:.05em .3em;border-radius:2px}
+
+.formularz{display:flex;flex-direction:column;gap:.8rem;padding:1.25rem}
+.formularz h2{margin:0;font:900 1.2rem var(--krzyk);text-transform:uppercase;color:#fff}
+.formularz .pomoc{margin:0}
+.formularz label{display:flex;flex-direction:column;gap:.3rem;font-size:.8rem;font-weight:600;color:#b9b2b0}
+.formularz input,.formularz textarea{font:1rem system-ui,sans-serif;padding:.6rem .7rem;border-radius:3px;border:1px solid #3d3d41;background:#1c1c1e;color:#fff}
+.formularz input:focus,.formularz textarea:focus{outline:2px solid var(--czerwien);border-color:transparent}
+.formularz-dol{display:flex;gap:.5rem;justify-content:flex-end;flex-wrap:wrap;margin-top:.4rem}
+
+@media (prefers-reduced-motion:reduce){
+  .pudelko,.blysk{transition:none}
+  .okno[open]{animation:none}
+}

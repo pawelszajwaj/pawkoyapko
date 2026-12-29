@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>filmy – pawkoyapko</title>
+<link rel="icon" type="image/png" href="/img/jablko-64.png">
+<link rel="apple-touch-icon" href="/img/jablko-180.png">
+<link rel="stylesheet" href="/css/base.css?v=5ae850be">
+<link rel="stylesheet" href="/filmy/filmy.css?v=afdbd189">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="/"><img src="/img/jablko-64.png" alt=""><span>pawkoyapko</span></a>
+  <nav class="nav"><a href="/music/">music</a><a href="/rckik/">rckik</a><a href="/nightreign/">nightreign</a><a href="/mfds/">mfds</a><a href="/filmy/" aria-current="page">filmy</a></nav>
+</header>
+
+<!-- wnętrze wypożyczalni za regałem (rysowane w filmy.js, rozmyte) -->
+<div class="tlo" id="tlo" aria-hidden="true"></div>
+
+<main class="sklep">
+  <h1 class="szyld" aria-label="Beverly Hills"><span>BEVERLY</span><span>HILLS</span></h1>
+
+  <div class="miejsce" id="miejsce">
+  <section class="regal" aria-label="Regał z filmami">
+    <div class="regal-gora">
+      <span class="dzial">DO OBEJRZENIA</span>
+      <span class="ile" id="ile"></span>
+      <span class="przyciski">
+        <button class="btn" id="losuj">co dziś oglądamy?</button>
+        <button class="btn czerwony" id="dodaj">+ dodaj film</button>
+      </span>
+    </div>
+    <div class="polki" id="polki"></div>
+    <div class="regal-dol">
+      <button class="strzalka" id="wstecz" aria-label="Poprzedni regał">‹</button>
+      <span class="strona" id="strona"></span>
+      <button class="strzalka" id="dalej" aria-label="Następny regał">›</button>
+    </div>
+  </section>
+  </div>
+
+  <p class="hold">w hołdzie wypożyczalni Beverly Hills Video z ul. Zana w Lublinie (1997–2013) · prywatna lista filmów, nie strona firmy</p>
+</main>
+
+<!-- tył okładki / pudełko bez kasety -->
+<dialog class="okno" id="okno">
+  <form method="dialog"><button class="zamknij" aria-label="Zamknij">✕</button></form>
+  <div id="oknoTresc"></div>
+</dialog>
+
+<!-- dodawanie filmu ze strony -->
+<dialog class="okno" id="nowy">
+  <form method="dialog" id="nowyForm" class="formularz">
+    <h2>Nowe pudełko na półkę</h2>
+    <p class="pomoc">Film dodany tutaj stoi jako puste pudełko z naklejką, bo kaseta jest „wypożyczona”. Zapisuje się tylko w tej przeglądarce. Kiedy dopiszesz go do <code>filmy/filmy.json</code> w repo, w tym miejscu stanie prawdziwa okładka.</p>
+    <label>Tytuł <input name="tytul" required maxlength="80" autocomplete="off"></label>
+    <label>Rok <input name="rok" type="number" min="1900" max="2100" inputmode="numeric"></label>
+    <label>Notatka <textarea name="notatka" rows="2" maxlength="300" placeholder="np. z kim, czemu, gdzie obejrzeć"></textarea></label>
+    <div class="formularz-dol">
+      <button class="btn" type="button" id="anuluj">anuluj</button>
+      <button class="btn czerwony" value="ok">postaw na półce</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/filmy/filmy.js?v=ceefa15e"></script>
+</body>
+</html>
