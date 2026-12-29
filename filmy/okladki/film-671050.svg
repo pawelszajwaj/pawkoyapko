@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gwiezdne wojny: Skywalker. Odrodzenie: wzburzony ocean pod burzowym niebem obcej planety, z fal wystaje gigantyczny wrak zniszczonej kulistej stacji kosmicznej z pękniętym kraterem, po którym bije spieniona woda, a nad horyzontem świecą dwa blade słońca przebijające się przez chmury -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2028"/><stop offset="1" stop-color="#5a6a74"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- słońca -->
+  <circle cx="150" cy="40" r="7" fill="#e8e0c8" opacity=".7"/><circle cx="166" cy="48" r="4" fill="#e8d0b0" opacity=".6"/>
+  <g fill="#2a3038"><ellipse cx="70" cy="40" rx="50" ry="8"/><ellipse cx="160" cy="58" rx="40" ry="6"/></g>
+  <!-- wrak stacji -->
+  <g transform="translate(120 90)">
+    <path d="M-50 0 A50 50 0 0 1 50 0Z" fill="#5a5e66"/>
+    <path d="M-50 0 A50 50 0 0 1 4 -50 L-4 -30 L10 -20 L0 0Z" fill="#6a6e76"/>
+    <circle cx="-16" cy="-26" r="9" fill="#3a3e46"/><circle cx="-16" cy="-26" r="4" fill="#2a2e36"/>
+    <g stroke="#3a3e46" stroke-width=".8"><path d="M-46 -14 H46 M-36 -32 H30 M-20 -44 H16"/></g>
+    <path d="M10 -40 L30 -10 L44 -20 L50 0 H18 Z" fill="#1a1e26"/>
+  </g>
+  <!-- ocean -->
+  <path d="M0 84 Q20 76 40 84 T80 84 T120 84 T160 84 T200 84 V200 H0Z" fill="#2a4050"/>
+  <g fill="#e8f0f8" opacity=".8"><path d="M70 86 Q76 74 84 86Z"/><path d="M164 86 Q172 72 180 86Z"/><path d="M110 90 Q118 80 126 90Z"/></g>
+  <path d="M0 98 Q30 92 60 98 T120 98 T200 98" stroke="#8aa8b8" stroke-width="1.4" fill="none" opacity=".6"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#080c10"/>
+</svg>

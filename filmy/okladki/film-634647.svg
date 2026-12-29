@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Rocketman: scena koncertowa lat 70. tonąca w różowym i złotym świetle, na środku stoi lśniący fortepian obsypany cekinami, na nim leżą ogromne okulary w kształcie gwiazd z piórami, a nad sceną wystrzeliwują w górę iskry i kolorowe konfetti -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a3a"/><stop offset="1" stop-color="#8a1a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- reflektory -->
+  <path d="M60 20 L100 90 H80Z M180 20 L130 90 H150Z" fill="#ffb0e0" opacity=".15"/>
+  <!-- konfetti i iskry -->
+  <g><rect x="70" y="40" width="3" height="2" fill="#ffd23a" transform="rotate(30 71 41)"/><rect x="100" y="34" width="3" height="2" fill="#3ae8ff" transform="rotate(-20 101 35)"/><rect x="140" y="44" width="3" height="2" fill="#ff3ab0" transform="rotate(50 141 45)"/><rect x="160" y="36" width="3" height="2" fill="#3aff8a"/><rect x="120" y="54" width="3" height="2" fill="#ffd23a" transform="rotate(-40 121 55)"/><rect x="86" y="58" width="3" height="2" fill="#ff3ab0"/></g>
+  <g fill="#fff8d0"><circle cx="80" cy="50" r="1"/><circle cx="150" cy="56" r="1"/><circle cx="110" cy="44" r="1"/></g>
+  <!-- scena -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a1a3a"/>
+  <path d="M0 98 H200" stroke="#ffd23a" stroke-width="1.4"/>
+  <!-- fortepian -->
+  <g transform="translate(116 80)">
+    <path d="M-30 4 Q-30 -12 -10 -14 Q20 -16 30 -4 Q34 4 26 8 H-30Z" fill="#e8b8e8"/>
+    <path d="M-30 4 H26 V10 H-30Z" fill="#c890c8"/>
+    <rect x="-28" y="4" width="30" height="3" fill="#f8f8f8"/>
+    <g fill="#1a1a1a"><rect x="-26" y="4" width="1.2" height="2"/><rect x="-22" y="4" width="1.2" height="2"/><rect x="-16" y="4" width="1.2" height="2"/><rect x="-12" y="4" width="1.2" height="2"/><rect x="-8" y="4" width="1.2" height="2"/><rect x="-2" y="4" width="1.2" height="2"/></g>
+    <path d="M-26 10 V18 M20 10 V18" stroke="#c890c8" stroke-width="2"/>
+    <g fill="#fff" opacity=".8"><circle cx="-10" cy="-8" r=".8"/><circle cx="6" cy="-10" r=".8"/><circle cx="18" cy="-4" r=".8"/></g>
+  </g>
+  <!-- okulary-gwiazdy -->
+  <g transform="translate(108 64)">
+    <path d="M-10 -6 L-8 -1 L-3 -1 L-7 2 L-5 7 L-10 4 L-15 7 L-13 2 L-17 -1 L-12 -1Z" fill="#ff8ad8" stroke="#ffd23a" stroke-width=".8"/>
+    <path d="M10 -6 L12 -1 L17 -1 L13 2 L15 7 L10 4 L5 7 L7 2 L3 -1 L8 -1Z" fill="#ff8ad8" stroke="#ffd23a" stroke-width=".8"/>
+    <path d="M-3 0 H3" stroke="#ffd23a" stroke-width="1"/>
+    <path d="M-17 -4 Q-24 -14 -20 -18 M17 -4 Q24 -14 20 -18" stroke="#ff3ab0" stroke-width="2" fill="none"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14061a"/>
+</svg>

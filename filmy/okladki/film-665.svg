@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jumanji: zakurzony strych starego domu w Nowej Anglii, na podłodze leży otwarta drewniana skrzynka z grą planszową z rzeźbionymi zwierzętami, z jej środka wyrastają grube dżunglowe pnącza i liście, które oplatają belki dachu, a przez okienko wlatuje stado kolorowych ptaków -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a1a"/><stop offset="1" stop-color="#6a4a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- belki dachu -->
+  <path d="M0 60 L100 24 L200 60" stroke="#2a1a0a" stroke-width="5" fill="none"/>
+  <g stroke="#2a1a0a" stroke-width="3"><path d="M40 46 V100 M160 46 V100"/></g>
+  <!-- okienko -->
+  <g transform="translate(130 50)"><circle r="12" fill="#a8d8f0"/><path d="M-12 0 H12 M0 -12 V12" stroke="#2a1a0a" stroke-width="1.6"/></g>
+  <g><path d="M150 40 l4 -3 l4 3 l-4 1Z" fill="#e82a3a"/><path d="M162 34 l4 -3 l4 3 l-4 1Z" fill="#3ae84a"/><path d="M170 44 l4 -3 l4 3 l-4 1Z" fill="#ffd23a"/></g>
+  <!-- pnącza -->
+  <g stroke="#2a6a2a" stroke-width="3" fill="none"><path d="M100 96 Q90 70 70 56 Q56 48 44 54"/><path d="M104 96 Q116 70 112 50 Q108 36 100 30"/><path d="M108 96 Q130 80 150 70 Q164 62 170 52"/></g>
+  <g fill="#3a8a3a"><ellipse cx="70" cy="56" rx="6" ry="3" transform="rotate(-30 70 56)"/><ellipse cx="112" cy="50" rx="6" ry="3" transform="rotate(60 112 50)"/><ellipse cx="150" cy="70" rx="6" ry="3" transform="rotate(-20 150 70)"/><ellipse cx="84" cy="76" rx="5" ry="2.4" transform="rotate(20 84 76)"/><ellipse cx="126" cy="80" rx="5" ry="2.4"/></g>
+  <!-- podłoga -->
+  <path d="M0 100 H200 V200 H0Z" fill="#4a3018"/>
+  <g stroke="#3a2010" stroke-width=".8"><path d="M0 108 H200 M0 116 H200"/></g>
+  <!-- skrzynka z grą -->
+  <g transform="translate(104 102)">
+    <path d="M-30 0 L-22 -8 H22 L30 0 V8 H-30Z" fill="#6a3a1a"/>
+    <path d="M-24 -2 L-18 -6 H18 L24 -2Z" fill="#2a4a2a"/>
+    <circle cx="0" cy="-4" r="3" fill="#1a1a1a"/><circle cx="0" cy="-4" r="1.4" fill="#3aff6a"/>
+    <g fill="#c8a050"><circle cx="-14" cy="3" r="1.6"/><circle cx="14" cy="3" r="1.6"/><path d="M-6 2 l2 -2 l2 2 l-2 2Z"/><path d="M4 2 l2 -2 l2 2 l-2 2Z"/></g>
+  </g>
+  <g fill="#f0f0f0"><rect x="128" y="110" width="5" height="5" rx="1"/><rect x="136" y="112" width="5" height="5" rx="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c06"/>
+</svg>

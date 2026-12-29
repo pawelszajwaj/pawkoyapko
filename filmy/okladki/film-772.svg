@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Las Vegas Parano: czerwony kabriolet pędzi przez pustynię Nevady w rozedrganym, psychodelicznym świetle, niebo wiruje fioletowo-zielonymi falami, nad drogą krążą ogromne nietoperze-cienie, a z bagażnika wysypuje się walizka pełna kolorowych pigułek i butelek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1a8a"/><stop offset=".5" stop-color="#e83a8a"/><stop offset="1" stop-color="#ffb84a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fale na niebie -->
+  <g fill="none" stroke-width="3" opacity=".5"><path d="M0 40 Q30 30 60 40 T120 40 T180 40 T240 40" stroke="#3aff8a"/><path d="M0 54 Q30 44 60 54 T120 54 T180 54 T240 54" stroke="#3ae8ff"/></g>
+  <!-- nietoperze -->
+  <g fill="#1a0a2a"><path d="M100 32 Q94 26 86 30 Q92 32 94 36 Q98 32 100 34 Q102 32 106 36 Q108 32 114 30 Q106 26 100 32Z"/><path d="M150 46 Q146 42 140 44 Q144 46 146 48 Q148 46 150 47 Q152 46 154 48 Q156 46 160 44 Q154 42 150 46Z"/></g>
+  <!-- pustynia -->
+  <path d="M0 76 H200 V200 H0Z" fill="#e8a05a"/>
+  <path d="M90 76 H110 L200 124 H0Z" fill="#3a2a3a"/>
+  <path d="M100 80 V86 M100 92 V100 M100 108 V122" stroke="#ffd23a" stroke-width="1.4"/>
+  <!-- kabriolet -->
+  <g transform="translate(70 84) rotate(-3)">
+    <path d="M0 14 V6 Q4 2 14 2 L20 0 H48 L56 2 Q66 2 68 8 V14Z" fill="#e81a2a"/>
+    <path d="M22 0 L24 -6 H36" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+    <circle cx="14" cy="15" r="4.4" fill="#1a1a1a"/><circle cx="54" cy="15" r="4.4" fill="#1a1a1a"/>
+    <path d="M0 6 L-8 0 V8Z" fill="#5a3a2a"/>
+  </g>
+  <!-- pigułki -->
+  <g><circle cx="54" cy="96" r="1.6" fill="#3aff8a"/><circle cx="48" cy="100" r="1.6" fill="#ffd23a"/><circle cx="42" cy="94" r="1.6" fill="#3ae8ff"/><circle cx="50" cy="106" r="1.6" fill="#ff3ab0"/><rect x="36" y="100" width="3" height="6" fill="#8a4a2a" transform="rotate(30 37 103)"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0a1e"/>
+</svg>
