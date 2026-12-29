@@ -162,6 +162,9 @@ button.dzial{border:0;cursor:pointer}
 .ocena-tag{position:absolute;z-index:3;top:42cqi;left:-2cqi;padding:1.5cqi 4cqi 1.5cqi 5cqi;font:900 8cqi var(--krzyk);
   color:#111;background:#f3efe6;box-shadow:0 2px 3px rgba(0,0,0,.5)}
 .ocena-tag.hit{color:#fff;background:var(--czerwien)}
+/* zaplecze: znaczek „jest mój komentarz” w rogu pudełka */
+.komentarz-tag{position:absolute;z-index:3;top:42cqi;right:3cqi;width:12cqi;height:12cqi;display:grid;place-items:center;border-radius:50%;
+  font:900 8cqi/1 system-ui,sans-serif;color:#1a1a1a;background:#ffd23f;box-shadow:0 1px 3px rgba(0,0,0,.6);transform:rotate(8deg)}
 /* serial = grubsze pudełko z sezonami (box set) */
 .pudelko.box{padding-left:11px;background:linear-gradient(90deg,#000,#3a3a3d 10%,#0b0b0c 16%,#262628 22%,#0b0b0c 30%,#141416)}
 .pudelko.box::after{content:"SERIAL";position:absolute;left:1px;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:center;

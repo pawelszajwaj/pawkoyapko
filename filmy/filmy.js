@@ -357,6 +357,7 @@ function pudelko(f){
         <span class="tytul" style="font-size:${rozmiarTytulu(f.tytul)}cqi">${esc(f.tytul)}</span>
         ${f.pl ? `<span class="pl">${esc(f.pl)}</span>` : ''}
       </span>
+      ${f.zaplecze && f.notatka ? '<span class="komentarz-tag" title="mój komentarz">✎</span>' : ''}
       ${f.kategoria ? `<span class="wiek">${esc(f.kategoria)}</span>` : ''}
       ${f.zaplecze && f.ocena ? `<span class="ocena-tag${f.ocena >= 9 ? ' hit' : ''}">★ ${esc(f.ocena)}</span>`
         : obejrzany ? `<span class="obejrzany-tag">OBEJRZANY${f.ocena ? ` ${esc(f.ocena)}/10` : ''}</span>`
@@ -497,6 +498,7 @@ function pokazFilm(f){
     <div class="okno-tresc">
       ${f.opis ? `<p class="opis">${esc(f.opis)}</p>` : ''}
       ${f.odWlasciciela ? `<figure class="od-wlasciciela"><figcaption>od właściciela wypożyczalni</figcaption><blockquote>${esc(f.odWlasciciela)}</blockquote></figure>` : ''}
+      ${f.zaplecze && f.notatka ? `<figure class="od-wlasciciela"><figcaption>mój komentarz</figcaption><blockquote>${esc(f.notatka)}</blockquote></figure>` : ''}
       <dl class="dane">
         ${f.rezyser ? `<dt>reżyseria</dt><dd>${esc(f.rezyser)}</dd>` : ''}
         ${f.obsada?.length ? `<dt>obsada</dt><dd>${f.obsada.map(esc).join(', ')}</dd>` : ''}
@@ -506,7 +508,7 @@ function pokazFilm(f){
         ${f.status === 'obejrzane' ? `<dt>obejrzany</dt><dd>${f.obejrzano ? esc(f.obejrzano) : 'tak'}${f.ocena ? ` · ocena ${esc(f.ocena)}/10` : ''}</dd>` : ''}
         ${f.zaplecze && f.status !== 'obejrzane' && f.dodano ? `<dt>chcę zobaczyć</dt><dd>od ${esc(f.dodano)}</dd>` : ''}
         ${f.kraje?.length ? `<dt>kraj</dt><dd>${f.kraje.map(esc).join(', ')}</dd>` : ''}
-        ${f.notatka ? `<dt>${f.zaplecze ? 'mój komentarz' : 'notatka'}</dt><dd>${esc(f.notatka)}</dd>` : ''}
+        ${f.notatka && !f.zaplecze ? `<dt>notatka</dt><dd>${esc(f.notatka)}</dd>` : ''}
       </dl>
       ${f.zaplecze ? `<p class="okno-link"><a href="https://www.filmweb.pl/${f.typ === 'serial' ? 'serial' : 'film'}/x-${f.rok || 0}-${f.fw}" target="_blank" rel="noopener">zobacz na Filmwebie ›</a></p>` : przyciskObejrzany(f)}
     </div>`;
