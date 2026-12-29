@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- John Wick 4: świt nad Paryżem, długie kamienne schody wspinają się na wzgórze ku białej bazylice z kopułami, po schodach wchodzi samotna postać w czarnym garniturze, a słońce wschodzi tuż za kopułą -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a6a"/><stop offset=".6" stop-color="#e8906a"/><stop offset="1" stop-color="#ffd8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="100" cy="44" r="16" fill="#fff0c0" opacity=".9"/>
+  <!-- bazylika -->
+  <g fill="#f0e8e0">
+    <rect x="76" y="46" width="48" height="16"/>
+    <path d="M88 46 Q88 28 100 26 Q112 28 112 46Z"/><rect x="99" y="18" width="2" height="8"/>
+    <path d="M76 46 Q76 38 82 36 Q88 38 88 46Z M112 46 Q112 38 118 36 Q124 38 124 46Z"/>
+  </g>
+  <g fill="#c8b8b0"><rect x="82" y="50" width="4" height="8"/><rect x="92" y="50" width="4" height="8"/><rect x="104" y="50" width="4" height="8"/><rect x="114" y="50" width="4" height="8"/></g>
+  <!-- wzgórze -->
+  <path d="M0 80 Q100 56 200 80 V200 H0Z" fill="#5a6a4a"/>
+  <!-- schody -->
+  <path d="M86 62 H114 L144 124 H56Z" fill="#c8b8a8"/>
+  <g stroke="#8a7a6a" stroke-width=".8"><path d="M84 68 H116 M80 76 H120 M76 84 H124 M72 92 H128 M68 100 H132 M64 108 H136 M60 116 H140"/></g>
+  <path d="M100 62 V124" stroke="#8a7a6a" stroke-width="1"/>
+  <!-- postać -->
+  <g fill="#0a0a0e" transform="translate(106 86)"><circle cx="0" cy="-6" r="2.6"/><path d="M-3 -3 H3 L4 8 H-4Z"/><path d="M-2 8 L-3 14 M2 8 L4 12" stroke="#0a0a0e" stroke-width="1.6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1a1e"/>
+</svg>

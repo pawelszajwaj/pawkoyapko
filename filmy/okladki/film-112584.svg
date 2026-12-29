@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sin City: miasto w czystej czerni i bieli jak z komiksu, ukośne smugi deszczu, wieżowce z ostrych białych płaszczyzn, w dole stoi stary kabriolet w jaskrawej czerwieni – jedynym kolorze w kadrze – a nad dachami świeci żółte okno -->
+  <rect width="200" height="200" fill="#000"/>
+  <!-- wieżowce z białymi płaszczyznami -->
+  <g fill="#fff">
+    <path d="M30 120 V40 L40 34 V120Z"/><path d="M56 120 V60 H60 V120Z"/><path d="M130 120 V30 L136 26 V120Z"/><path d="M160 120 V50 H166 V120Z"/>
+    <path d="M86 120 V70 L94 66 V120Z"/>
+  </g>
+  <g fill="#fff"><rect x="44" y="50" width="4" height="6"/><rect x="44" y="64" width="4" height="6"/><rect x="142" y="40" width="4" height="6"/><rect x="142" y="60" width="4" height="6"/><rect x="172" y="64" width="4" height="6"/></g>
+  <rect x="142" y="80" width="6" height="8" fill="#ffd23a"/>
+  <!-- deszcz -->
+  <g stroke="#fff" stroke-width=".8"><path d="M20 10 L10 40 M60 6 L50 36 M100 14 L90 44 M150 6 L140 36 M190 12 L180 42 M40 60 L30 90 M120 50 L110 80 M176 70 L166 100 M70 90 L60 120"/></g>
+  <!-- ulica -->
+  <path d="M0 112 H200 V200 H0Z" fill="#000"/>
+  <path d="M0 112 H200" stroke="#fff" stroke-width="1.4"/>
+  <!-- czerwony kabriolet -->
+  <g transform="translate(58 96)"><path d="M0 14 V6 L10 4 L18 -2 H44 L52 4 L70 6 V14Z" fill="#e8001a"/><path d="M20 -1 L24 -6 H32" stroke="#fff" stroke-width="1" fill="none"/><circle cx="14" cy="15" r="5" fill="#000" stroke="#fff" stroke-width="1"/><circle cx="56" cy="15" r="5" fill="#000" stroke="#fff" stroke-width="1"/></g>
+  <path d="M60 118 Q100 124 130 118" stroke="#e8001a" stroke-width="1" opacity=".5" fill="none"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#000"/>
+</svg>

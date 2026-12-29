@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Paprika: senna parada nad nocnym miastem – w powietrzu maszerują przedmioty: lodówka z otwartymi drzwiami, kot przywołujący szczęście, czerwona brama torii, złota trąbka i parasol, wszystko w świetle sennych lampionów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a4a"/><stop offset=".7" stop-color="#8a2a7a"/><stop offset="1" stop-color="#e86a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- miasto -->
+  <g fill="#1a0a2a"><rect x="20" y="90" width="20" height="30"/><rect x="44" y="80" width="16" height="40"/><rect x="140" y="84" width="18" height="36"/><rect x="162" y="92" width="20" height="28"/></g>
+  <g fill="#ffd890" opacity=".6"><rect x="24" y="96" width="3" height="3"/><rect x="48" y="86" width="3" height="3"/><rect x="146" y="92" width="3" height="3"/><rect x="168" y="100" width="3" height="3"/></g>
+  <!-- parada -->
+  <path d="M20 80 Q100 30 190 60" stroke="#ffd0f0" stroke-width=".8" fill="none" stroke-dasharray="2 3"/>
+  <!-- lodówka -->
+  <g transform="translate(46 62) rotate(-10)"><rect x="-7" y="-12" width="14" height="24" rx="2" fill="#f0f0f0"/><path d="M-7 -2 H7" stroke="#c8c8c8"/><path d="M7 -12 L14 -10 V10 L7 12" fill="#d8d8d8"/><rect x="-5" y="-10" width="10" height="7" fill="#fff4a0"/></g>
+  <!-- kot -->
+  <g transform="translate(76 48)"><ellipse cx="0" cy="4" rx="7" ry="8" fill="#fff"/><circle cx="0" cy="-6" r="6" fill="#fff"/><path d="M-5 -10 L-6 -15 L-2 -11Z M5 -10 L6 -15 L2 -11Z" fill="#fff"/><path d="M6 -2 Q12 -6 10 -12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M-6 2 H6" stroke="#e82a2a" stroke-width="2"/><circle cx="0" cy="4" r="1.6" fill="#ffd23a"/></g>
+  <!-- torii -->
+  <g transform="translate(106 40) rotate(6)" fill="#e82a2a"><path d="M-14 -8 Q0 -12 14 -8 V-5 H-14Z"/><rect x="-12" y="-2" width="24" height="2"/><rect x="-10" y="-5" width="3" height="20"/><rect x="7" y="-5" width="3" height="20"/></g>
+  <!-- trąbka -->
+  <g transform="translate(136 44) rotate(20)"><path d="M-12 0 H4 L12 -6 V6 L4 0" fill="#ffd23a"/><circle cx="-4" cy="-3" r="1.4" fill="#e8b010"/></g>
+  <!-- parasol -->
+  <g transform="translate(164 56) rotate(-14)"><path d="M-10 0 Q0 -12 10 0Z" fill="#3ae8ff"/><path d="M0 0 V10 Q0 13 -3 12" stroke="#1a1a1a" stroke-width="1" fill="none"/></g>
+  <!-- lampiony -->
+  <g fill="#ffb03a"><ellipse cx="30" cy="40" rx="3" ry="4"/><ellipse cx="180" cy="36" rx="3" ry="4"/><ellipse cx="124" cy="80" rx="3" ry="4"/></g>
+  <path d="M0 118 H200 V200 H0Z" fill="#14061e"/>
+</svg>

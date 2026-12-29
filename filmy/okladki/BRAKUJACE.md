@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 180 · brakuje: 457**
+**Gotowe: 190 · brakuje: 447**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-806077.svg` | Strażnicy Galaktyki: Volume 3 (Guardians of the Galaxy Vol. 3) | 2023 | Akcja, Komedia, Sci-Fi | obejrzane · ★7 |
-| `film-10011868.svg` | Suzume (Suzume no Tojimari) | 2022 | Fantasy, Przygodowy, Anime | obejrzane · ★5 |
-| `film-346814.svg` | Paprika | 2006 | Horror, Sci-Fi, Anime | obejrzane · ★7 |
-| `film-877674.svg` | Renfield | 2023 | Horror, Komedia | obejrzane · ★6 |
-| `film-751495.svg` | Dungeons & Dragons: Złodziejski honor (Dungeons & Dragons: Honor Among Thieves) | 2023 | Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-825197.svg` | RRR | 2022 | Akcja | obejrzane · ★7 |
-| `film-10019127.svg` | Puchatek: Krew i miód (Winnie-The-Pooh: Blood and Honey) | 2023 | Horror | obejrzane · ★3 |
-| `film-34359.svg` | Memories | 1995 | Sci-Fi, Anime | obejrzane · ★6 |
-| `film-112584.svg` | Sin City - Miasto grzechu (Sin City) | 2005 | Kryminał | obejrzane · ★7 |
-| `film-831520.svg` | John Wick 4 (John Wick: Chapter 4) | 2023 | Thriller, Akcja | obejrzane · ★7 |
 | `film-8866.svg` | Predator | 1987 | Sci-Fi, Akcja | obejrzane · ★8 |
 | `film-868478.svg` | Wieloryb (The Whale) | 2022 | Dramat | obejrzane · ★7 |
 | `film-10010778.svg` | Krzyk VI (Scream VI) | 2023 | Horror | obejrzane · ★5 |
@@ -478,12 +468,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10010007.svg` — Obcy: Romulus
 - `film-10011311.svg` — Nosferatu
 - `film-10011435.svg` — Morska bestia
+- `film-10011868.svg` — Suzume
 - `film-10011888.svg` — Dzień Matki
 - `film-10014539.svg` — Joker: Folie à Deux
 - `film-10014621.svg` — Thunderbolts*
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10017592.svg` — Kaskader
 - `film-10017598.svg` — Kung Fu Panda 4
+- `film-10019127.svg` — Puchatek: Krew i miód
 - `film-10019588.svg` — Hipnoza
 - `film-10019714.svg` — Między nami żywiołami
 - `film-10021811.svg` — Naga broń
@@ -537,6 +529,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
 - `film-1093.svg` — Zapach kobiety
+- `film-112584.svg` — Sin City - Miasto grzechu
 - `film-114802.svg` — Playtime
 - `film-1163.svg` — Seksmisja
 - `film-11815.svg` — Wykidajło
@@ -576,8 +569,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
+- `film-34359.svg` — Memories
 - `film-34655.svg` — Grobowiec świetlików
 - `film-34658.svg` — Szkarłatny pilot
+- `film-346814.svg` — Paprika
 - `film-390538.svg` — Fehérlófia
 - `film-3980.svg` — Avalon
 - `film-40252.svg` — Efekt motyla
@@ -613,6 +608,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
+- `film-751495.svg` — Dungeons & Dragons: Złodziejski honor
 - `film-754800.svg` — Barbie
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-765124.svg` — Mama i tata
@@ -624,12 +620,15 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-795349.svg` — Shrek 5
 - `film-801191.svg` — SNAFU
 - `film-805204.svg` — Czas krwawego księżyca
+- `film-806077.svg` — Strażnicy Galaktyki: Volume 3
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
 - `film-825.svg` — Szósty zmysł
+- `film-825197.svg` — RRR
+- `film-831520.svg` — John Wick 4
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
@@ -643,6 +642,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-870175.svg` — Kos
 - `film-874687.svg` — Biedne istoty
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
+- `film-877674.svg` — Renfield
 - `film-878158.svg` — Asteroid City
 - `film-9190.svg` — Rocky
 - `film-93473.svg` — Śledząc

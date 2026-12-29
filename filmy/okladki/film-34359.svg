@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Memories: głęboki kosmos, pośród pola dryfujących wraków unosi się stacja w kształcie ogromnej rozwiniętej róży z metalu, jej płatki świecą bladoróżowo, a w dole majaczy miasto zbudowane wokół gigantycznych armat -->
+  <defs>
+    <radialGradient id="n" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#2a1a3a"/><stop offset="1" stop-color="#05040a"/></radialGradient>
+    <radialGradient id="r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffc8e0"/><stop offset=".7" stop-color="#c85a8a"/><stop offset="1" stop-color="#6a2a4a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".6"><circle cx="24" cy="40" r=".7"/><circle cx="170" cy="30" r=".7"/><circle cx="150" cy="96" r=".6"/><circle cx="40" cy="96" r=".6"/></g>
+  <!-- wraki -->
+  <g fill="#5a5a6a"><path d="M30 60 L40 56 L44 62 L34 66Z"/><path d="M160 70 L172 66 L170 76Z"/><rect x="146" y="44" width="8" height="4" transform="rotate(30 150 46)"/><path d="M50 30 L56 28 L58 34Z"/></g>
+  <!-- róża -->
+  <g transform="translate(100 60)">
+    <circle r="26" fill="#ff8ab8" opacity=".15"/>
+    <g fill="url(#r)">
+      <path d="M0 0 Q-20 -10 -18 -24 Q-6 -20 0 0Z"/><path d="M0 0 Q20 -10 18 -24 Q6 -20 0 0Z"/>
+      <path d="M0 0 Q-24 6 -26 -6 Q-14 -10 0 0Z"/><path d="M0 0 Q24 6 26 -6 Q14 -10 0 0Z"/>
+      <path d="M0 0 Q-12 18 -2 22 Q6 14 0 0Z"/><path d="M0 0 Q12 18 4 22 Q-4 14 0 0Z"/>
+    </g>
+    <circle r="5" fill="#ffe0ee"/>
+    <path d="M0 22 V36" stroke="#5a5a6a" stroke-width="2"/>
+  </g>
+  <!-- miasto armat -->
+  <g fill="#3a3a44">
+    <rect x="30" y="100" width="140" height="22"/>
+    <path d="M44 100 L60 72 L66 76 L52 102Z M120 100 L140 68 L146 72 L128 102Z M84 100 L92 82 L96 84 L90 102Z"/>
+  </g>
+  <g fill="#ffb03a" opacity=".7"><rect x="40" y="108" width="3" height="3"/><rect x="70" y="106" width="3" height="3"/><rect x="110" y="110" width="3" height="3"/><rect x="150" y="106" width="3" height="3"/></g>
+  <path d="M0 122 H200 V200 H0Z" fill="#05040a"/>
+</svg>

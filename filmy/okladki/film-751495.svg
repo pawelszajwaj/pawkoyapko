@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dungeons & Dragons: Złodziejski honor: zamek na urwistej skale pod burzowym fioletowym niebem, wokół wież krąży czerwony smok, w dolinie otwiera się okrągły niebieski portal, na pierwszym planie leży rozwiązana sakiewka ze złotem i dwudziestościenna kostka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a4a"/><stop offset=".7" stop-color="#8a4a7a"/><stop offset="1" stop-color="#e8906a"/></linearGradient>
+    <radialGradient id="p" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8f8ff"/><stop offset=".5" stop-color="#3ab0ff"/><stop offset="1" stop-color="#1a3aa8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- skała z zamkiem -->
+  <path d="M120 110 L128 70 L140 60 L170 62 L182 110Z" fill="#2a1e2a"/>
+  <g fill="#3a2a3a"><rect x="136" y="38" width="10" height="24"/><rect x="154" y="44" width="8" height="18"/><rect x="146" y="50" width="8" height="12"/></g>
+  <path d="M134 38 L141 28 L148 38Z M152 44 L158 34 L164 44Z" fill="#5a2a3a"/>
+  <g fill="#ffc870"><rect x="140" y="44" width="2" height="3"/><rect x="157" y="50" width="2" height="3"/></g>
+  <!-- smok -->
+  <g transform="translate(92 42)" fill="#c81a1a">
+    <path d="M-16 4 Q-4 -2 8 0 Q16 2 20 -4 L22 -2 Q18 6 8 6 Q-4 8 -16 4Z"/>
+    <path d="M-2 0 L-14 -18 L-4 -10 L0 -20 L4 -8 L10 -14 L6 2Z"/>
+    <path d="M-16 4 Q-24 6 -28 2 Q-24 8 -18 8" />
+    <path d="M20 -4 L26 -6 L24 -2Z"/>
+  </g>
+  <!-- portal -->
+  <circle cx="60" cy="94" r="20" fill="url(#p)"/>
+  <circle cx="60" cy="94" r="12" fill="none" stroke="#e8f8ff" stroke-width="1.4"/>
+  <!-- ziemia -->
+  <path d="M0 106 Q100 100 200 108 V200 H0Z" fill="#2a1a2a"/>
+  <!-- sakiewka i kostka -->
+  <g transform="translate(110 112)"><path d="M-8 4 Q-10 -6 -2 -8 L-4 -11 H4 L2 -8 Q10 -6 8 4Z" fill="#8a5a2a"/><g fill="#ffd23a"><circle cx="12" cy="4" r="2"/><circle cx="16" cy="2" r="2"/><circle cx="14" cy="-1" r="1.8"/></g></g>
+  <g transform="translate(86 114)"><path d="M0 -7 L6 -3.5 V3.5 L0 7 L-6 3.5 V-3.5Z" fill="#3a8ae8"/><path d="M0 -7 L0 1 L6 3.5 M0 1 L-6 3.5 M-6 -3.5 L0 1 L6 -3.5" stroke="#1a4aa8" stroke-width=".7" fill="none"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#120a14"/>
+</svg>
