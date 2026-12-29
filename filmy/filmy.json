@@ -1,5 +1,5 @@
 {
- "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma, eden albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma, eden, lustro albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
  "filmy": [
   {
    "id": "total-recall",
@@ -292,6 +292,26 @@
    "opis": "Kalifornia, dolina Salinas, tuż przed wejściem Ameryki do pierwszej wojny. Cal, młodszy z dwóch braci, robi wszystko, żeby surowy ojciec spojrzał na niego tak jak na starszego Arona, ale każda próba kończy się źle. Do tego obaj zaczynają kręcić się wokół tej samej dziewczyny.",
    "motyw": "eden",
    "kolor": "#ffcf5a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "face-off",
+   "tytul": "Face/Off",
+   "pl": "Bez twarzy",
+   "rok": 1997,
+   "rezyser": "John Woo",
+   "obsada": [
+    "John Travolta",
+    "Nicolas Cage",
+    "Joan Allen"
+   ],
+   "minuty": 138,
+   "gatunek": "akcja · thriller",
+   "kategoria": 18,
+   "opis": "Agent FBI od lat poluje na terrorystę, który zabił mu syna. Kiedy wreszcie go łapie, okazuje się, że gdzieś w mieście tyka bomba, a jedyny sposób, żeby się dowiedzieć gdzie, to dosłownie przyjąć twarz wroga i pójść za niego do więzienia. Wszystko gra, dopóki wróg się nie obudzi.",
+   "motyw": "lustro",
+   "kolor": "#4ab8ff",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   }

@@ -471,6 +471,34 @@ const MOTYWY = {
     ${[...Array(15)].map((_, i) => { const x = -140 + i * 34; return `<path d="M100 96 L${x} 200" stroke="#3e5a22" stroke-width="${2 + i % 2}"/>`; }).join('')}
     <path d="M0 96 H200 V104 H0Z" fill="#c8a85a" opacity=".35"/>
     <rect y="140" width="200" height="60" fill="#2a3a16" opacity=".65"/>`,
+  // Bez twarzy: obraz przecięty na pół, ciepła i zimna strona, dwie sylwetki z bronią wymierzoną w siebie przez pęknięte lustro
+  lustro: p => `
+    <defs>
+      <linearGradient id="${p}L" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a06"/><stop offset="1" stop-color="#ff6a2a"/></linearGradient>
+      <linearGradient id="${p}P" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04101e"/><stop offset="1" stop-color="#4ab8ff"/></linearGradient>
+      <linearGradient id="${p}S" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect width="100" height="200" fill="url(#${p}L)"/>
+    <rect x="100" width="100" height="200" fill="url(#${p}P)"/>
+    <rect x="94" y="0" width="12" height="200" fill="url(#${p}S)" opacity=".5"/>
+    <path d="M100 0 V200" stroke="#fff" stroke-width="1.4"/>
+    <path d="M100 80 L92 88 L98 94 L90 106 M100 80 L108 86 L104 94 L112 100 M98 94 L104 94" stroke="#fff" stroke-width=".9" fill="none" opacity=".9"/>
+    <g transform="translate(0 14)">
+    <g fill="#0a0404">
+      <circle cx="58" cy="58" r="8"/>
+      <path d="M48 68 C52 66 64 66 68 70 L70 104 L76 140 H64 L60 110 L54 140 H42 L46 104 C44 92 44 78 48 68Z"/>
+      <path d="M66 72 L92 76 L92 81 L66 80Z"/><path d="M86 72 H96 V78 H86Z"/>
+    </g>
+    <g fill="#020a12">
+      <circle cx="142" cy="58" r="8"/>
+      <path d="M152 68 C148 66 136 66 132 70 L130 104 L124 140 H136 L140 110 L146 140 H158 L154 104 C156 92 156 78 152 68Z"/>
+      <path d="M134 72 L108 76 L108 81 L134 80Z"/><path d="M104 72 H114 V78 H104Z"/>
+    </g>
+    <circle cx="96" cy="75" r="2.4" fill="#ffd23f"/><circle cx="104" cy="75" r="2.4" fill="#bfe8ff"/>
+    </g>
+    ${[[30,30],[18,90],[76,24]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1" fill="#ffcf8a" opacity=".7"/>`).join('')}
+    ${[[170,30],[182,90],[124,24]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1" fill="#dff4ff" opacity=".7"/>`).join('')}
+    <rect y="140" width="200" height="60" fill="#040406"/>`,
   inny: (p, k) => `
     <defs>
       <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a0b4a"/><stop offset="1" stop-color="${k}"/></linearGradient>
