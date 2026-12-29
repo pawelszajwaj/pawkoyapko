@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Piraci z Karaibów: Zemsta Salazara: morze rozstąpione na dwie wysokie, ciemnozielone ściany wody pod nocnym niebem, na odsłoniętym dnie wśród muszli i wraków tkwi w skale świecący trójząb, a na mokrym piasku na pierwszym planie leży stary mosiężny kompas -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a2a"/><stop offset="1" stop-color="#2a4a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#e8f0ff"><circle cx="110" cy="36" r="6"/></g>
+  <!-- ściany wody -->
+  <path d="M0 30 Q30 28 70 34 V100 H0Z" fill="#1a5a5a"/>
+  <path d="M200 30 Q170 28 140 34 V100 H200Z" fill="#1a5a5a"/>
+  <g stroke="#5ac8c8" stroke-width="1" fill="none" opacity=".6"><path d="M70 34 Q64 60 70 100 M140 34 Q146 60 140 100"/><path d="M20 50 Q40 46 60 52 M150 56 Q170 52 190 58"/></g>
+  <g fill="#e8ffff" opacity=".5"><circle cx="70" cy="34" r="2"/><circle cx="140" cy="34" r="2"/></g>
+  <!-- dno -->
+  <path d="M70 100 L76 70 H134 L140 100Z" fill="#5a5a4a"/>
+  <path d="M84 84 L90 76 L98 82Z" fill="#3a3a30"/>
+  <!-- trójząb -->
+  <g transform="translate(106 64)"><path d="M0 0 V30" stroke="#c8e8e8" stroke-width="2"/><path d="M-8 -8 V2 H8 V-8 M0 -12 V2" stroke="#c8e8e8" stroke-width="2" fill="none"/><g fill="#c8e8e8"><path d="M-10 -8 L-8 -12 L-6 -8Z"/><path d="M-2 -12 L0 -16 L2 -12Z"/><path d="M6 -8 L8 -12 L10 -8Z"/></g><circle cy="-2" r="16" fill="#5affff" opacity=".2"/></g>
+  <!-- piasek -->
+  <path d="M0 98 H200 V200 H0Z" fill="#8a7a5a"/>
+  <g fill="#f8e8d0"><ellipse cx="60" cy="106" rx="2.4" ry="1.4"/><ellipse cx="150" cy="110" rx="2.4" ry="1.4"/></g>
+  <!-- kompas -->
+  <g transform="translate(104 110)"><circle r="7" fill="#c8a050"/><circle r="5.4" fill="#2a2a20"/><path d="M0 -4 L1 0 L0 4 L-1 0Z" fill="#c81a1a"/><path d="M-6 -6 L-10 -12" stroke="#c8a050" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060c10"/>
+</svg>

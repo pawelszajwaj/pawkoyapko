@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kingsman: Tajne służby: elegancka pracownia krawiecka w Londynie wieczorem, za oknem wystawy stoją manekiny w szytych na miarę garniturach bez głów, na mokrym bruku przed wejściem stoi oparty czarny parasol, a obok leżą lśniące oksfordzkie półbuty i okulary w grubej oprawie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1e2a"/><stop offset="1" stop-color="#3a3e4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fasada -->
+  <rect x="52" y="28" width="120" height="72" fill="#2a3a2a"/>
+  <rect x="52" y="28" width="120" height="10" fill="#1a2a1a"/>
+  <g fill="#c8a050"><rect x="60" y="31" width="104" height="1"/></g>
+  <!-- witryna -->
+  <rect x="60" y="44" width="70" height="46" fill="#ffd890"/>
+  <g fill="#2a2a34"><path d="M74 90 V60 Q74 54 80 54 H84 Q90 54 90 60 V90Z"/><path d="M104 90 V60 Q104 54 110 54 H114 Q120 54 120 60 V90Z"/></g>
+  <g fill="#f8f8f0"><path d="M80 54 L82 62 L84 54Z"/><path d="M110 54 L112 62 L114 54Z"/></g>
+  <g fill="#8a1a2a"><path d="M81.4 56 L82 60 L82.6 56Z"/><path d="M111.4 56 L112 60 L112.6 56Z"/></g>
+  <path d="M95 44 V90" stroke="#2a3a2a" stroke-width="2"/>
+  <!-- drzwi -->
+  <rect x="140" y="50" width="24" height="50" fill="#1a2a1a"/><circle cx="160" cy="76" r="1.4" fill="#c8a050"/>
+  <!-- bruk -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a3a40"/>
+  <g stroke="#2a2a30" stroke-width=".6"><path d="M0 106 H200 M0 114 H200 M20 98 V106 M50 98 V106 M80 98 V106 M110 98 V106 M140 98 V106 M170 98 V106"/></g>
+  <!-- parasol -->
+  <path d="M136 112 L150 80" stroke="#0a0a0a" stroke-width="3"/><path d="M150 80 Q154 76 152 72" stroke="#5a3a1a" stroke-width="1.6" fill="none"/>
+  <!-- półbuty -->
+  <g transform="translate(90 110)"><path d="M-12 3 Q-12 -3 -6 -3 L4 -2 Q10 0 10 3Z" fill="#1a0e08"/><path d="M-12 3 H10" stroke="#3a2a1a" stroke-width="1"/><ellipse cx="-4" cy="-2" rx="3" ry=".8" fill="#5a4a3a" opacity=".6"/></g>
+  <g transform="translate(116 112)"><circle cx="-4" r="3" fill="none" stroke="#1a1a1a" stroke-width="1.4"/><circle cx="4" r="3" fill="none" stroke="#1a1a1a" stroke-width="1.4"/><path d="M-1 0 H1" stroke="#1a1a1a" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0a0e"/>
+</svg>

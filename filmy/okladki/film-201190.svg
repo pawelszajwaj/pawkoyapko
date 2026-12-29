@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wonder Woman: ukryta rajska wyspa wśród mgły na Morzu Śródziemnym, z wysokich białych klifów spadają wodospady do turkusowej zatoki, w wodę wpadł płonący dwupłatowiec z I wojny, a na piasku na pierwszym planie leżą zwinięta złota lina, okrągła tarcza i miecz -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0e8"/><stop offset="1" stop-color="#e8f4f0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- klify -->
+  <path d="M50 92 L56 40 L90 32 L96 92Z" fill="#e8e0d0"/>
+  <path d="M150 92 L156 36 L196 30 L200 92Z" fill="#e8e0d0"/>
+  <g fill="#5a9a4a"><ellipse cx="72" cy="34" rx="20" ry="5"/><ellipse cx="176" cy="32" rx="22" ry="5"/></g>
+  <g fill="#c8f0ff" opacity=".85"><rect x="84" y="40" width="5" height="52"/><rect x="156" y="40" width="5" height="52"/></g>
+  <!-- zatoka -->
+  <path d="M0 84 H200 V100 H0Z" fill="#3ac8c8"/>
+  <!-- samolot -->
+  <g transform="translate(124 84) rotate(20)"><path d="M-12 0 H10 L12 -3 H-12Z" fill="#8a7a5a"/><path d="M-4 -8 H6 V-6 H-4Z M-4 2 H6 V4 H-4Z" fill="#a8946a"/><path d="M0 -6 V2" stroke="#5a4a3a" stroke-width=".8"/><path d="M8 -4 Q10 -14 6 -20" stroke="#3a3a3a" stroke-width="3" fill="none" opacity=".6"/><path d="M8 -4 Q12 -8 10 -10" fill="#ff8a1a"/></g>
+  <!-- plaża -->
+  <path d="M0 96 Q100 92 200 98 V200 H0Z" fill="#f8e8c8"/>
+  <!-- lina, tarcza, miecz -->
+  <g transform="translate(76 110)" fill="none" stroke="#e8c040" stroke-width="1.6"><ellipse rx="10" ry="4"/><ellipse rx="7" ry="2.6"/><path d="M10 0 Q16 2 18 -2"/></g>
+  <g transform="translate(108 108)"><ellipse rx="10" ry="5" fill="#a8acb4"/><ellipse rx="6" ry="3" fill="none" stroke="#8a8e96" stroke-width="1"/><path d="M0 -3 L3 0 L0 3 L-3 0Z" fill="#c8a050"/></g>
+  <g transform="translate(138 110) rotate(-14)"><path d="M-16 0 H8 L10 -1 L8 -2 H-16Z" fill="#c8ccd4"/><rect x="8" y="-4" width="2" height="6" fill="#c8a050"/><rect x="10" y="-2" width="6" height="2" fill="#5a3a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14140e"/>
+</svg>

@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 520 · brakuje: 117**
+**Gotowe: 530 · brakuje: 107**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-660758.svg` | Gdzie jest Dory (Finding Dory) | 2016 | Animacja, Familijny, Komedia, Przygodowy | obejrzane · ★7 |
-| `film-637019.svg` | Miasto 44 | 2014 | Wojenny, Dramat | obejrzane · ★2 |
-| `film-682011.svg` | Kamienie na szaniec | 2014 | Dramat, Wojenny | obejrzane · ★3 |
-| `film-722146.svg` | Strażnicy Galaktyki vol. 2 (Guardians of the Galaxy Vol. 2) | 2017 | Komedia, Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-201190.svg` | Wonder Woman | 2017 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-606542.svg` | Piraci z Karaibów: Zemsta Salazara (Pirates of the Caribbean: Dead Men Tell No Tales) | 2017 | Przygodowy, Fantasy | obejrzane · ★5 |
-| `film-478475.svg` | Auta 2 (Cars 2) | 2011 | Komedia, Animacja | obejrzane · ★5 |
-| `film-711933.svg` | Auta 3 (Cars 3) | 2017 | Animacja, Komedia | obejrzane · ★8 |
-| `film-682272.svg` | Kingsman: Tajne służby (Kingsman: The Secret Service) | 2014 | Akcja, Komedia kryminalna | obejrzane · ★9 |
-| `film-663259.svg` | Bodyguard Zawodowiec (The Hitman's Bodyguard) | 2017 | Komedia, Akcja | obejrzane · ★7 |
 | `film-743496.svg` | Kingsman: Złoty krąg (Kingsman: The Golden Circle) | 2017 | Akcja, Komedia kryminalna | obejrzane · ★8 |
 | `film-671051.svg` | Gwiezdne wojny: Przebudzenie Mocy (Star Wars: Episode VII - The Force Awakens) | 2015 | Sci-Fi, Przygodowy | obejrzane · ★7 |
 | `film-714538.svg` | The Disaster Artist | 2017 | Biograficzny, Dramat, Komedia | obejrzane · ★7 |
@@ -284,6 +274,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-192246.svg` — Pingwiny: przygoda na wyspie
 - `film-196558.svg` — Na fali
 - `film-2.svg` — Adwokat diabła
+- `film-201190.svg` — Wonder Woman
 - `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
 - `film-21.svg` — Buntownik z wyboru
@@ -376,6 +367,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-471852.svg` — W pogoni
 - `film-473111.svg` — Moon
 - `film-476580.svg` — Gran Torino
+- `film-478475.svg` — Auta 2
 - `film-478702.svg` — Iron Man 2
 - `film-479133.svg` — To już jest koniec
 - `film-480582.svg` — Bronson
@@ -426,6 +418,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-602101.svg` — Top Gun: Maverick
 - `film-603930.svg` — Pod skórą
 - `film-604523.svg` — Kochankowie z Księżyca. Moonrise Kingdom
+- `film-606542.svg` — Piraci z Karaibów: Zemsta Salazara
 - `film-606582.svg` — Jak wytresować smoka 3
 - `film-608184.svg` — Wałęsa. Człowiek z nadziei
 - `film-612189.svg` — Chappie
@@ -445,6 +438,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-632733.svg` — Toy Story 4
 - `film-634314.svg` — The Kick
 - `film-634647.svg` — Rocketman
+- `film-637019.svg` — Miasto 44
 - `film-649608.svg` — Snowpiercer: Arka przyszłości
 - `film-650957.svg` — Smoleńsk
 - `film-651932.svg` — Kraina lodu
@@ -454,7 +448,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-659803.svg` — Assassin's Creed
 - `film-660.svg` — Gorączka
+- `film-660758.svg` — Gdzie jest Dory
 - `film-661817.svg` — Grand Budapest Hotel
+- `film-663259.svg` — Bodyguard Zawodowiec
 - `film-665.svg` — Jumanji
 - `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
 - `film-671.svg` — Leon zawodowiec
@@ -462,7 +458,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-6721.svg` — Kevin sam w domu
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
+- `film-682011.svg` — Kamienie na szaniec
 - `film-682170.svg` — W głowie się nie mieści
+- `film-682272.svg` — Kingsman: Tajne służby
 - `film-684049.svg` — Bóg nie umarł
 - `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
@@ -480,6 +478,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-711.svg` — Toy Story
+- `film-711933.svg` — Auta 3
 - `film-712896.svg` — Nowy początek
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
@@ -488,6 +487,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-719690.svg` — Hardcore Henry
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
+- `film-722146.svg` — Strażnicy Galaktyki vol. 2
 - `film-726200.svg` — Las samobójców
 - `film-729800.svg` — Minecraft: Film
 - `film-73.svg` — Jackie Brown

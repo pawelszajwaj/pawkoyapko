@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Miasto 44: płonąca Warszawa w sierpniu 1944 roku, nad ruinami kamienic unosi się gęsty dym w pomarańczowym świetle pożarów, na gruzach na pierwszym planie leży biało-czerwona opaska powstańcza, a obok uchylony właz do kanału -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a14"/><stop offset=".6" stop-color="#a84a1a"/><stop offset="1" stop-color="#e8903a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dym -->
+  <g fill="#3a2a24" opacity=".7"><ellipse cx="80" cy="40" rx="40" ry="14"/><ellipse cx="150" cy="34" rx="34" ry="12"/></g>
+  <!-- ruiny -->
+  <g fill="#1a0e0a"><path d="M56 100 V50 L64 44 L70 54 L76 48 V100Z"/><path d="M84 100 V60 L96 56 V100Z"/><path d="M120 100 V44 L128 40 L134 50 L140 46 V100Z"/><path d="M150 100 V58 L162 54 L170 62 V100Z"/><path d="M176 100 V66 L190 60 V100Z"/></g>
+  <g fill="#ff8a1a" opacity=".8"><rect x="62" y="62" width="4" height="6"/><rect x="88" y="70" width="4" height="6"/><rect x="126" y="56" width="4" height="6"/><rect x="156" y="70" width="4" height="6"/></g>
+  <g fill="#ff6a1a"><path d="M96 100 Q100 84 104 92 Q108 78 114 100Z"/></g>
+  <!-- gruzy -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a2a20"/>
+  <g fill="#4a3a2a"><path d="M10 104 L24 98 L34 104Z"/><path d="M150 106 L164 100 L176 106Z"/></g>
+  <!-- opaska -->
+  <g transform="translate(88 110) rotate(-10)"><rect x="-12" y="-4" width="24" height="4" fill="#f8f8f0"/><rect x="-12" y="0" width="24" height="4" fill="#d81a2a"/></g>
+  <!-- właz -->
+  <g transform="translate(132 110)"><ellipse rx="12" ry="4" fill="#0a0a0a"/><ellipse cx="4" cy="-3" rx="12" ry="4" fill="#4a4a48"/><g stroke="#2a2a28" stroke-width=".6"><path d="M-6 -3 H14 M4 -6 V0"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0806"/>
+</svg>

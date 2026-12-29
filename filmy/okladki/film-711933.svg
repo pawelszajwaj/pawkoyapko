@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Auta 3: szeroka, twarda plaża na Florydzie o świcie, na piasku wiją się długie, mokre ślady opon prowadzące ku morzu, w oddali stoi stary drewniany warsztat z blaszanym szyldem bez napisu, a na piasku na pierwszym planie leży srebrny stoper -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8ac8"/><stop offset=".6" stop-color="#f8b880"/><stop offset="1" stop-color="#ffe0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="70" cy="70" r="12" fill="#fff0c0"/>
+  <!-- morze -->
+  <path d="M0 70 H200 V84 H0Z" fill="#4a8ab0"/>
+  <path d="M0 82 Q40 78 80 82 T160 82 T200 82" stroke="#f8f8f8" stroke-width="1.4" fill="none"/>
+  <!-- warsztat -->
+  <g transform="translate(160 64)"><rect x="-16" y="4" width="32" height="20" fill="#8a6a4a"/><path d="M-18 4 L0 -6 L18 4Z" fill="#6a6a6a"/><rect x="-6" y="12" width="12" height="12" fill="#3a2a1a"/><rect x="-10" y="-14" width="20" height="8" fill="#c8a03a"/><path d="M-6 -6 V-2 M6 -6 V-2" stroke="#3a3a3a" stroke-width="1"/></g>
+  <!-- plaża -->
+  <path d="M0 84 H200 V200 H0Z" fill="#d8c09a"/>
+  <g stroke="#a8906a" stroke-width="2" fill="none" opacity=".8"><path d="M20 124 Q60 100 110 92 T200 86"/><path d="M32 124 Q70 104 116 96 T200 90"/></g>
+  <!-- stoper -->
+  <g transform="translate(96 110)"><circle r="7" fill="#c8ccd4"/><circle r="5.6" fill="#f8f8f4"/><rect x="-1.4" y="-10" width="2.8" height="3" fill="#a8acb4"/><path d="M5 -6 L7 -8" stroke="#a8acb4" stroke-width="1.4"/><path d="M0 0 L3 -3" stroke="#c81a1a" stroke-width=".8"/><g fill="#3a3a3a"><circle cy="-4.4" r=".4"/><circle cx="4.4" r=".4"/><circle cy="4.4" r=".4"/><circle cx="-4.4" r=".4"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a140a"/>
+</svg>

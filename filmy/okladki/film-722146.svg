@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Strażnicy Galaktyki vol. 2: żywa planeta w kosmosie mieniąca się tęczowymi kolorami, z jej powierzchni wyrastają złote, organiczne iglice pałacu, nad nią przelatuje flota złotych statków, a na kamieniu na pierwszym planie leży stary odtwarzacz kaset ze słuchawkami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a3a"/><stop offset="1" stop-color="#5a2a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="20" cy="40" r=".8"/><circle cx="60" cy="34" r=".8"/><circle cx="180" cy="40" r=".8"/><circle cx="150" cy="70" r=".8"/></g>
+  <!-- statki -->
+  <g fill="#e8c040"><path d="M60 40 L70 37 L68 40 L70 43Z"/><path d="M76 46 L84 44 L82 46 L84 48Z"/><path d="M150 36 L160 33 L158 36 L160 39Z"/></g>
+  <!-- planeta -->
+  <path d="M30 100 Q110 40 190 100Z" fill="#5ac8a8"/>
+  <path d="M50 100 Q110 56 170 100Z" fill="#e85aa8" opacity=".5"/>
+  <path d="M70 100 Q110 70 150 100Z" fill="#ffd23a" opacity=".4"/>
+  <!-- iglice -->
+  <g fill="#e8c040"><path d="M100 76 Q102 50 106 40 Q108 54 110 76Z"/><path d="M90 82 Q92 64 94 58 Q96 66 98 82Z"/><path d="M114 82 Q116 62 120 54 Q122 66 122 82Z"/></g>
+  <g fill="#fff8c0" opacity=".6"><path d="M105 46 L106 70 L107 46Z"/></g>
+  <!-- grunt -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a1a3a"/>
+  <ellipse cx="104" cy="110" rx="28" ry="6" fill="#3a2a4a"/>
+  <!-- walkman -->
+  <g transform="translate(104 104)"><rect x="-10" y="-6" width="20" height="12" rx="1.4" fill="#3a6ab0"/><rect x="-7" y="-4" width="12" height="7" fill="#1a1a2a"/><g fill="#c8ccd4"><circle cx="-4" cy="-.4" r="1.4"/><circle cx="2" cy="-.4" r="1.4"/></g><rect x="6" y="-4" width="3" height="3" fill="#e8c040"/><path d="M-10 -2 Q-22 -10 -16 -18 Q-10 -22 -4 -18" stroke="#1a1a1a" stroke-width="1" fill="none"/><g fill="#e85a3a"><circle cx="-17" cy="-17" r="2.4"/><circle cx="-3" cy="-17" r="2.4"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0612"/>
+</svg>

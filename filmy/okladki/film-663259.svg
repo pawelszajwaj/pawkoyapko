@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bodyguard Zawodowiec: kanał w Amsterdamie nocą, wąskie, krzywe kamieniczki ze schodkowymi szczytami odbijają się w wodzie, przez środek kanału pędzi motorówka zostawiając białą spienioną smugę, a na kamiennym nabrzeżu na pierwszym planie leżą kajdanki i lotnicze okulary przeciwsłoneczne -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1428"/><stop offset="1" stop-color="#2a3a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kamieniczki -->
+  <g>
+    <path d="M56 80 V44 H60 V40 H64 V36 H70 V40 H74 V44 H78 V80Z" fill="#5a3a2a"/>
+    <path d="M80 80 V48 L90 36 L100 48 V80Z" fill="#3a2a2a"/>
+    <path d="M102 80 V40 H106 V36 H110 V32 H116 V36 H120 V40 H124 V80Z" fill="#6a4a3a"/>
+    <path d="M126 80 V46 L136 38 L146 46 V80Z" fill="#4a3a3a"/>
+    <path d="M148 80 V42 H152 V38 H158 V42 H162 V80Z" fill="#5a4a3a"/>
+  </g>
+  <g fill="#ffd890"><rect x="62" y="50" width="4" height="5"/><rect x="70" y="62" width="4" height="5"/><rect x="88" y="54" width="4" height="5"/><rect x="108" y="46" width="4" height="5"/><rect x="116" y="60" width="4" height="5"/><rect x="132" y="54" width="4" height="5"/><rect x="152" y="50" width="4" height="5"/></g>
+  <!-- kanał -->
+  <path d="M0 80 H200 V100 H0Z" fill="#1a2a4a"/>
+  <g fill="#ffd890" opacity=".3"><rect x="62" y="84" width="4" height="6"/><rect x="108" y="86" width="4" height="6"/><rect x="152" y="84" width="4" height="6"/></g>
+  <!-- motorówka -->
+  <g transform="translate(110 90)"><path d="M-12 0 H10 L16 -4 L12 2 H-10Z" fill="#e8e8e8"/><rect x="-4" y="-4" width="8" height="4" fill="#3a4a5a"/><path d="M-12 1 Q-30 0 -60 4" stroke="#f8f8f8" stroke-width="2" fill="none" opacity=".7"/><path d="M-12 2 Q-28 4 -50 8" stroke="#f8f8f8" stroke-width="1" fill="none" opacity=".5"/></g>
+  <!-- nabrzeże -->
+  <path d="M0 98 H200 V200 H0Z" fill="#4a4a50"/>
+  <path d="M0 98 H200 V101 H0Z" fill="#6a6a70"/>
+  <!-- kajdanki -->
+  <g transform="translate(90 112)" fill="none" stroke="#c8ccd4" stroke-width="1.6"><circle cx="-5" r="4"/><circle cx="7" r="4"/><path d="M-1 0 H3" stroke-width="1"/></g>
+  <!-- okulary -->
+  <g transform="translate(126 110)"><path d="M-10 -2 Q-10 4 -5 4 Q-1 4 -1 -2Z M10 -2 Q10 4 5 4 Q1 4 1 -2Z" fill="#3a5a4a" stroke="#c8a050" stroke-width=".6"/><path d="M-1 -2 H1 M-10 -2 L-14 -4 M10 -2 L14 -4" stroke="#c8a050" stroke-width=".8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06080e"/>
+</svg>
