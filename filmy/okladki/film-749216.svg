@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Borderlands: wysuszona planeta-złomowisko w komiksowym stylu z grubymi konturami, wieże ze złomu, pancerny buggy pędzi przez pył, a w oddali ze skały wyrasta świecący łuk tajemniczego skarbca -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0d8"/><stop offset="1" stop-color="#ffd890"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="160" cy="40" r="10" fill="#fff8e0" stroke="#1a1a1a" stroke-width="2"/>
+  <!-- skała z łukiem skarbca -->
+  <path d="M100 98 L110 60 L130 50 L150 58 L164 98Z" fill="#c87a3a" stroke="#1a1a1a" stroke-width="2.4"/>
+  <path d="M120 98 V76 Q132 62 144 76 V98" fill="none" stroke="#3affd8" stroke-width="4"/>
+  <path d="M124 98 V78 Q132 68 140 78 V98Z" fill="#3affd8" opacity=".4"/>
+  <!-- wieże złomu -->
+  <g stroke="#1a1a1a" stroke-width="2.4">
+    <path d="M34 100 V54 L44 46 L52 56 V100Z" fill="#8a6a4a"/><path d="M36 64 H50 M36 76 H50" fill="none"/>
+    <path d="M58 100 V70 H74 V100Z" fill="#a85a3a"/>
+  </g>
+  <path d="M44 46 V36 L52 32" stroke="#1a1a1a" stroke-width="2" fill="none"/>
+  <!-- pustynia -->
+  <path d="M0 96 H200 V200 H0Z" fill="#e8a85a" stroke="#1a1a1a" stroke-width="2.4"/>
+  <!-- pył -->
+  <g fill="#f8d8a8" stroke="#1a1a1a" stroke-width="1.6"><circle cx="40" cy="104" r="8"/><circle cx="52" cy="100" r="6"/></g>
+  <!-- buggy -->
+  <g stroke="#1a1a1a" stroke-width="2.2" transform="translate(4 -6)">
+    <path d="M62 110 L70 100 H100 L112 106 L114 112 H62Z" fill="#ffd23a"/>
+    <path d="M76 100 L80 92 H94 L98 100" fill="none"/>
+    <circle cx="72" cy="114" r="6" fill="#2a2a2a"/><circle cx="104" cy="114" r="6" fill="#2a2a2a"/>
+    <path d="M100 96 L114 90" fill="none"/>
+  </g>
+  <path d="M0 128 H200 V200 H0Z" fill="#2a1a0e"/>
+</svg>

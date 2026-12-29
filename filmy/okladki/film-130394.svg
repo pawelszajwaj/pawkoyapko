@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dom (Hausu): psychodeliczny kolaż z lat 70. – różowo-pomarańczowe niebo z namalowanym zachodem, na wzgórzu stary japoński dom, nad nim w chmurach świecą ogromne zielone oczy białego kota, na trawie stoi samotne pianino -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5ab0"/><stop offset=".5" stop-color="#ff9a3a"/><stop offset="1" stop-color="#ffe85a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kocie oczy w chmurach -->
+  <path d="M54 52 Q100 26 148 52 Q100 66 54 52Z" fill="#fff" opacity=".85"/>
+  <g><ellipse cx="82" cy="48" rx="9" ry="6" fill="#3aff5a"/><ellipse cx="82" cy="48" rx="1.8" ry="5.4" fill="#0a0a0a"/><ellipse cx="120" cy="48" rx="9" ry="6" fill="#3aff5a"/><ellipse cx="120" cy="48" rx="1.8" ry="5.4" fill="#0a0a0a"/></g>
+  <path d="M60 40 L66 30 L72 40 M130 40 L136 30 L142 40" fill="#fff" opacity=".85"/>
+  <!-- wzgórze i dom -->
+  <path d="M0 104 Q60 80 120 86 T200 96 V200 H0Z" fill="#3a8a3a"/>
+  <g transform="translate(78 64)">
+    <path d="M0 26 V12 H40 V26Z" fill="#5a3a2a"/>
+    <path d="M-6 13 L6 0 H34 L46 13Z" fill="#2a1a1a"/>
+    <path d="M-6 13 Q-8 10 -10 12 M46 13 Q48 10 50 12" stroke="#2a1a1a" stroke-width="2" fill="none"/>
+    <rect x="6" y="15" width="8" height="8" fill="#ffd23a"/><rect x="26" y="15" width="8" height="8" fill="#ff3a3a"/>
+  </g>
+  <!-- pianino -->
+  <g transform="translate(126 96)">
+    <rect x="0" y="0" width="30" height="20" fill="#0a0a0a"/>
+    <rect x="2" y="10" width="26" height="4" fill="#fff"/>
+    <g fill="#0a0a0a"><rect x="5" y="10" width="1.6" height="2.4"/><rect x="9" y="10" width="1.6" height="2.4"/><rect x="15" y="10" width="1.6" height="2.4"/><rect x="19" y="10" width="1.6" height="2.4"/><rect x="23" y="10" width="1.6" height="2.4"/></g>
+    <path d="M2 20 V26 M28 20 V26" stroke="#0a0a0a" stroke-width="2"/>
+  </g>
+  <!-- kwiaty z wycinanki -->
+  <g fill="#ff3a8a"><circle cx="40" cy="104" r="3"/><circle cx="56" cy="110" r="2.6"/><circle cx="170" cy="104" r="3"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#1a0a1a"/>
+</svg>

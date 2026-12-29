@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mars Express: futurystyczne marsjańskie miasto pod przezroczystymi kopułami w rdzawym półmroku, między szklanymi wieżami suną latające auta, a w oddali na pustyni wznosi się kanciasta wieża centrum robotyki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a2a"/><stop offset=".6" stop-color="#a84a2a"/><stop offset="1" stop-color="#e8905a"/></linearGradient>
+    <linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8f0ff" stop-opacity=".45"/><stop offset="1" stop-color="#c8f0ff" stop-opacity=".1"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="160" cy="36" r="4" fill="#e8d8c8"/><circle cx="40" cy="44" r="2" fill="#e8d8c8"/>
+  <!-- wieża w oddali -->
+  <path d="M164 100 L170 54 L176 100Z" fill="#3a1a1a"/><rect x="168" y="62" width="4" height="2" fill="#3affd8"/>
+  <!-- pustynia -->
+  <path d="M0 98 Q60 92 120 98 T200 96 V200 H0Z" fill="#7a2a1a"/>
+  <!-- kopuły z miastem -->
+  <g>
+    <rect x="52" y="56" width="10" height="44" fill="#1a1a2a"/><rect x="66" y="44" width="12" height="56" fill="#2a2a3a"/><rect x="82" y="62" width="10" height="38" fill="#1a1a2a"/>
+    <rect x="116" y="70" width="8" height="30" fill="#1a1a2a"/><rect x="126" y="64" width="10" height="36" fill="#2a2a3a"/>
+  </g>
+  <g fill="#3affd8" opacity=".7"><rect x="68" y="50" width="8" height="1.6"/><rect x="68" y="60" width="8" height="1.6"/><rect x="54" y="66" width="6" height="1.6"/><rect x="128" y="72" width="6" height="1.6"/></g>
+  <path d="M40 100 Q40 30 98 30 Q104 30 108 32 Q112 100 112 100Z" fill="url(#k)" stroke="#c8f0ff" stroke-width=".8" stroke-opacity=".6"/>
+  <path d="M106 100 Q106 56 128 56 Q150 56 150 100Z" fill="url(#k)" stroke="#c8f0ff" stroke-width=".8" stroke-opacity=".6"/>
+  <!-- latające auta -->
+  <g fill="#e8e8f0"><path d="M84 52 H94 L92 55 H86Z"/><path d="M130 82 H138 L136 84 H132Z"/></g>
+  <path d="M84 53.5 H76 M130 83 H124" stroke="#3affd8" stroke-width="1" opacity=".8"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#1a0a0a"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nic śmiesznego: szary plan filmowy między blokami z wielkiej płyty, puste płócienne krzesło reżysera, kamera na wózku i przewrócony reflektor, a obok zapomniany klaps leżący na asfalcie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a8088"/><stop offset="1" stop-color="#c8c4b8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- bloki -->
+  <g fill="#9a9890"><rect x="20" y="34" width="56" height="80"/><rect x="130" y="44" width="56" height="70"/></g>
+  <g fill="#6a6a68"><rect x="24" y="40" width="8" height="6"/><rect x="38" y="40" width="8" height="6"/><rect x="52" y="40" width="8" height="6"/><rect x="66" y="40" width="6" height="6"/><rect x="24" y="52" width="8" height="6"/><rect x="38" y="52" width="8" height="6"/><rect x="52" y="52" width="8" height="6"/><rect x="24" y="64" width="8" height="6"/><rect x="52" y="64" width="8" height="6"/><rect x="134" y="50" width="8" height="6"/><rect x="148" y="50" width="8" height="6"/><rect x="162" y="50" width="8" height="6"/><rect x="176" y="50" width="6" height="6"/><rect x="134" y="62" width="8" height="6"/><rect x="162" y="62" width="8" height="6"/></g>
+  <rect x="38" y="64" width="8" height="6" fill="#ffd890"/>
+  <!-- asfalt -->
+  <path d="M0 108 H200 V200 H0Z" fill="#4a4a48"/>
+  <!-- krzesło reżysera -->
+  <g transform="translate(84 80)"><rect x="0" y="0" width="22" height="7" fill="#2a2a2a"/><rect x="0" y="14" width="22" height="4" fill="#2a2a2a"/><path d="M2 0 L2 32 M20 0 L20 32 M2 18 L20 32 M20 18 L2 32" stroke="#8a5a2a" stroke-width="2"/></g>
+  <!-- kamera na wózku -->
+  <g transform="translate(130 84)"><rect x="0" y="0" width="20" height="12" rx="2" fill="#1a1a1a"/><circle cx="-3" cy="6" r="5" fill="#1a1a1a"/><circle cx="-3" cy="6" r="2.4" fill="#5a7aa8"/><circle cx="6" cy="-5" r="5" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="16" cy="-5" r="5" fill="none" stroke="#1a1a1a" stroke-width="2"/><path d="M10 12 V24 M2 24 H18" stroke="#1a1a1a" stroke-width="2"/></g>
+  <!-- przewrócony reflektor -->
+  <g transform="rotate(70 62 104)"><rect x="54" y="92" width="16" height="12" fill="#2a2a2a"/><path d="M62 104 V122" stroke="#2a2a2a" stroke-width="2"/></g>
+  <!-- klaps -->
+  <g transform="rotate(-10 114 120)"><rect x="106" y="116" width="20" height="10" fill="#1a1a1a"/><path d="M106 116 L126 110 L126 113 L106 119Z" fill="#f0f0f0"/><path d="M110 115 L113 114 M116 113.4 L119 112.4 M122 111.6 L125 110.6" stroke="#1a1a1a" stroke-width="1.6"/><path d="M109 121 H123" stroke="#f0f0f0" stroke-width=".6"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#2a2a28"/>
+</svg>

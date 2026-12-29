@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 131 · brakuje: 19**
+**Gotowe: 141 · brakuje: 9**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-681.svg` | Nic śmiesznego | 1995 | Dramat, Komedia | obejrzane · ★8 |
-| `film-749216.svg` | Borderlands | 2024 | Akcja, Sci-Fi, Komedia | obejrzane · ★3 |
-| `film-868513.svg` | Deadpool & Wolverine | 2024 | Komedia, Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-7947.svg` | Super-bohaterowie (Mystery Men) | 1999 | Komedia, Przygodowy, Sci-Fi | obejrzane · ★3 |
-| `film-6938.svg` | Kłamca, kłamca (Liar Liar) | 1997 | Komedia | obejrzane · ★7 |
-| `film-10022041.svg` | Twisters | 2024 | Katastroficzny | obejrzane · ★5 |
-| `film-130394.svg` | Dom (Hausu) | 1977 | Fantasy, Horror, Komedia | obejrzane · ★8 |
-| `film-10036155.svg` | Mars Express. Świat, który nadejdzie (Mars Express) | 2023 | Sci-Fi, Thriller, Animacja dla dorosłych | obejrzane · ★8 |
-| `film-849788.svg` | Furiosa: Saga Mad Max (Furiosa: A Mad Max Saga) | 2024 | Sensacyjny, Sci-Fi | obejrzane · ★5 |
-| `film-10039432.svg` | Hit Man | 2023 | Komedia, Kryminał, Romans | obejrzane · ★5 |
 | `film-720886.svg` | Nice Guys. Równi goście (The Nice Guys) | 2016 | Komedia kryminalna | obejrzane · ★6 |
 | `film-95747.svg` | Mad Max: Na drodze gniewu (Mad Max: Fury Road) | 2015 | Sci-Fi, Sensacyjny | obejrzane · ★8 |
 | `film-10017592.svg` | Kaskader (The Fall Guy) | 2024 | Komedia rom., Akcja | obejrzane · ★6 |
@@ -41,6 +31,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10019588.svg` — Hipnoza
 - `film-10019714.svg` — Między nami żywiołami
 - `film-10021811.svg` — Naga broń
+- `film-10022041.svg` — Twisters
 - `film-10025565.svg` — Mickey 17
 - `film-10026782.svg` — Późna noc z diabłem
 - `film-10029625.svg` — Tron: Ares
@@ -48,6 +39,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10032826.svg` — Sonic 3: Szybki jak błyskawica
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
+- `film-10036155.svg` — Mars Express. Świat, który nadejdzie
+- `film-10039432.svg` — Hit Man
 - `film-10040091.svg` — Setki bobrów
 - `film-10042731.svg` — Iron Lung
 - `film-10044479.svg` — Wielki marsz
@@ -95,6 +88,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
+- `film-130394.svg` — Dom
 - `film-1333.svg` — Cela
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-144.svg` — Piąty element
@@ -140,14 +134,18 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-681.svg` — Nic śmiesznego
+- `film-6938.svg` — Kłamca, kłamca
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
+- `film-749216.svg` — Borderlands
 - `film-765124.svg` — Mama i tata
 - `film-7851.svg` — Mortal Kombat
 - `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
+- `film-7947.svg` — Super-bohaterowie
 - `film-795349.svg` — Shrek 5
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
@@ -157,8 +155,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-825.svg` — Szósty zmysł
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
+- `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-857724.svg` — Luca
 - `film-862867.svg` — Podejrzana
+- `film-868513.svg` — Deadpool & Wolverine
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-9190.svg` — Rocky
 - `film-94702.svg` — Puls
