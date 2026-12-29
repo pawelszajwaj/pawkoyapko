@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Podziemny krąg: wilgotna piwnica pod barem, z niskiego sufitu zwisa na kablu pojedyncza naga żarówka, betonowa podłoga lśni od kałuż, po ścianach biegną rury, a na mokrym betonie na pierwszym planie leży różowa kostka ręcznie robionego mydła -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0e0a"/><stop offset="1" stop-color="#3a3428"/></linearGradient>
+    <radialGradient id="s" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#fff0c0" stop-opacity=".35"/><stop offset="1" stop-color="#fff0c0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <rect width="200" height="200" fill="url(#s)"/>
+  <!-- rury -->
+  <g stroke="#2a261e" stroke-width="4"><path d="M0 40 H200 M0 50 H60 V96"/></g>
+  <g stroke="#3a3428" stroke-width="2"><path d="M150 34 V96 M170 34 V96"/></g>
+  <!-- ściany -->
+  <g stroke="#2a2620" stroke-width=".6"><path d="M0 70 H200 M30 50 V96 M90 50 V96 M130 50 V96"/></g>
+  <!-- żarówka -->
+  <path d="M104 28 V56" stroke="#1a1a1a" stroke-width=".8"/>
+  <path d="M101 56 H107 V60 H101Z" fill="#3a3a3a"/>
+  <ellipse cx="104" cy="65" rx="5" ry="6" fill="#fff8d0"/>
+  <circle cx="104" cy="65" r="14" fill="#fff0a0" opacity=".25"/>
+  <!-- podłoga z kałużami -->
+  <path d="M0 94 H200 V200 H0Z" fill="#3a3830"/>
+  <g fill="#6a6450" opacity=".6"><ellipse cx="60" cy="104" rx="22" ry="3"/><ellipse cx="150" cy="110" rx="26" ry="3"/></g>
+  <g fill="#fff8d0" opacity=".35"><ellipse cx="104" cy="100" rx="4" ry="1.4"/></g>
+<g transform="translate(0 -8)">
+  <!-- mydło -->
+  <g transform="translate(104 110) rotate(-8)"><path d="M-10 -4 H10 Q12 -4 12 -2 V3 Q12 5 10 5 H-10 Q-12 5 -12 3 V-2 Q-12 -4 -10 -4Z" fill="#f0a0b8"/><path d="M-10 -4 H10 Q12 -4 12 -2 H-12 Q-12 -4 -10 -4Z" fill="#f8c8d8"/></g>
+</g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060604"/>
+</svg>

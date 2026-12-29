@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 610 · brakuje: 27**
+**Gotowe: 620 · brakuje: 17**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-735683.svg` | Ostatnia rodzina | 2016 | Dramat, Biograficzny | obejrzane · ★9 |
-| `film-695409.svg` | Zaginiona dziewczyna (Gone Girl) | 2014 | Thriller | obejrzane · ★7 |
-| `film-693758.svg` | Avengers: Wojna bez granic (Avengers: Infinity War) | 2018 | Sci-Fi, Akcja | obejrzane · ★8 |
-| `film-500891.svg` | Incepcja (Inception) | 2010 | Thriller, Sci-Fi, Surrealistyczny | obejrzane · ★9 |
-| `film-482376.svg` | Doktor Strange (Doctor Strange) | 2016 | Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-259945.svg` | Prestiż (The Prestige) | 2006 | Thriller, Dramat | obejrzane · ★9 |
-| `film-107377.svg` | Mechanik (El Maquinista) | 2004 | Dramat, Thriller | obejrzane · ★6 |
-| `film-837.svg` | Podziemny krąg (Fight Club) | 1999 | Psychologiczny, Thriller | obejrzane · ★10 |
-| `film-118733.svg` | Amityville (The Amityville Horror) | 2005 | Horror | obejrzane · ★6 |
-| `film-1089.svg` | Ojciec chrzestny (The Godfather) | 1972 | Dramat, Gangsterski | obejrzane · ★7 |
 | `film-9509.svg` | Shrek | 2001 | Animacja, Familijny, Komedia | obejrzane · ★8 |
 | `film-137747.svg` | Bękarty wojny (Inglourious Basterds) | 2009 | Wojenny | obejrzane · ★8 |
 | `film-487211.svg` | Kac Vegas (The Hangover) | 2009 | Komedia | obejrzane · ★6 |
@@ -127,11 +117,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-106414.svg` — Zakładnik
 - `film-10701.svg` — Inni
 - `film-107101.svg` — Constantine
+- `film-107377.svg` — Mechanik
 - `film-107404.svg` — Piraci z Karaibów: Skrzynia umarlaka
 - `film-107535.svg` — Madagaskar
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-107642.svg` — Casino Royale
 - `film-1084.svg` — Dzikość serca
+- `film-1089.svg` — Ojciec chrzestny
 - `film-1090.svg` — Ojciec chrzestny II
 - `film-1092.svg` — Czas Apokalipsy
 - `film-1093.svg` — Zapach kobiety
@@ -152,6 +144,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1175.svg` — Znachor
 - `film-11815.svg` — Wykidajło
 - `film-11841.svg` — Władca Pierścieni: Powrót króla
+- `film-118733.svg` — Amityville
 - `film-119215.svg` — Szybcy i wściekli: Tokio Drift
 - `film-12032.svg` — Zoolander
 - `film-120749.svg` — Auta
@@ -215,6 +208,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-247603.svg` — Nacho Libre
 - `film-255725.svg` — Madagaskar 2
 - `film-259289.svg` — To nie jest kraj dla starych ludzi
+- `film-259945.svg` — Prestiż
 - `film-260505.svg` — Książę Persji: Piaski czasu
 - `film-269102.svg` — Mr. Nobody
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
@@ -320,6 +314,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-479133.svg` — To już jest koniec
 - `film-480582.svg` — Bronson
 - `film-481898.svg` — Ip Man
+- `film-482376.svg` — Doktor Strange
 - `film-4833.svg` — Człowiek z blizną
 - `film-483796.svg` — Merida Waleczna
 - `film-486991.svg` — Zombie SS
@@ -328,6 +323,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
 - `film-491715.svg` — Iron Man 3
 - `film-494685.svg` — Madagaskar 3
+- `film-500891.svg` — Incepcja
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
 - `film-504776.svg` — Igrzyska śmierci
@@ -437,8 +433,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-685183.svg` — Wielka Szóstka
 - `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
+- `film-693758.svg` — Avengers: Wojna bez granic
 - `film-6938.svg` — Kłamca, kłamca
 - `film-694378.svg` — Bogowie
+- `film-695409.svg` — Zaginiona dziewczyna
 - `film-697720.svg` — Fantastyczne zwierzęta i jak je znaleźć
 - `film-698144.svg` — John Wick
 - `film-698207.svg` — Twój Vincent
@@ -483,6 +481,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
 - `film-732548.svg` — Big Short
 - `film-734.svg` — Łowca androidów
+- `film-735683.svg` — Ostatnia rodzina
 - `film-736182.svg` — Manchester by the Sea
 - `film-736411.svg` — Baby Driver
 - `film-736723.svg` — Kraina lodu II
@@ -578,6 +577,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-836441.svg` — Thor: Miłość i grom
 - `film-836649.svg` — Najmro. Kocha, kradnie, szanuje
 - `film-836650.svg` — Co w duszy gra
+- `film-837.svg` — Podziemny krąg
 - `film-837070.svg` — Zielony Rycerz. Green Knight
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zaginiona dziewczyna: duży dom na przedmieściach w Missouri w bladym porannym świetle, frontowe drzwi stoją otworem, na trawniku stoi tabliczka agencji nieruchomości bez napisu, a na ganku na pierwszym planie leżą błękitna koperta i odłamki rozbitego szklanego stolika -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa0b8"/><stop offset="1" stop-color="#e0e4e8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dom -->
+  <g transform="translate(116 0)">
+    <rect x="-46" y="48" width="92" height="44" fill="#e8e4dc"/>
+    <path d="M-52 48 L0 24 L52 48Z" fill="#5a5e66"/>
+    <g fill="#5a7088"><rect x="-38" y="56" width="14" height="12"/><rect x="24" y="56" width="14" height="12"/><rect x="-38" y="74" width="14" height="12"/><rect x="24" y="74" width="14" height="12"/></g>
+    <rect x="-8" y="62" width="16" height="30" fill="#1a1a1a"/>
+    <path d="M-8 62 L-14 64 V94 L-8 92Z" fill="#3a5a8a"/>
+    <rect x="-14" y="90" width="28" height="4" fill="#c8c4bc"/>
+  </g>
+  <!-- trawnik i tabliczka -->
+  <path d="M0 92 H200 V200 H0Z" fill="#6a8a5a"/>
+  <g transform="translate(40 80)"><path d="M0 0 V18 M14 0 V18" stroke="#f8f8f8" stroke-width="1.4"/><path d="M-2 2 H16" stroke="#f8f8f8" stroke-width="1.4"/><rect x="0" y="4" width="14" height="9" fill="#c83a3a"/></g>
+  <!-- ganek -->
+  <path d="M40 98 H180 V124 H40Z" fill="#c8c0b0"/>
+  <g stroke="#a8a090" stroke-width=".6"><path d="M40 106 H180 M40 114 H180"/></g>
+  <!-- koperta i szkło -->
+  <g transform="translate(96 108) rotate(-8)"><rect x="-10" y="-6" width="20" height="12" fill="#8ac8f0"/><path d="M-10 -6 L0 1 L10 -6" stroke="#5aa0d0" stroke-width=".8" fill="none"/></g>
+  <g fill="#e8f8ff" opacity=".85"><path d="M120 106 L128 102 L126 110Z"/><path d="M130 110 L138 108 L134 114Z"/><path d="M116 112 L120 110 L119 116Z"/><path d="M140 104 L144 102 L143 106Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1010"/>
+</svg>

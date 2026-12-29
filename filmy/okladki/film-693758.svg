@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Avengers: Wojna bez granic: zrujnowana pomarańczowa planeta pod ciężkim niebem, w powietrzu zawisły pierścienie gruzu i przechylone szczątki dawnego miasta, a na płaskim kamieniu na pierwszym planie leży w rzędzie sześć lśniących, różnobarwnych kamieni, nad którymi unosi się szary pył -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2a2a"/><stop offset="1" stop-color="#e8904a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pierścienie gruzu -->
+  <g fill="none" stroke="#8a5a3a" stroke-width="2" opacity=".6"><ellipse cx="110" cy="44" rx="70" ry="10"/></g>
+  <g fill="#6a3a2a"><rect x="50" y="40" width="6" height="4"/><rect x="70" y="50" width="5" height="3"/><rect x="150" y="36" width="6" height="4"/><rect x="170" y="48" width="4" height="3"/></g>
+  <!-- przechylone szczątki miasta -->
+  <g fill="#3a2220"><path d="M60 96 L70 50 L80 52 L74 96Z"/><path d="M130 96 L150 56 L158 60 L144 96Z"/><path d="M96 96 V64 H108 V96Z"/></g>
+  <g fill="#ffb060" opacity=".6"><rect x="70" y="60" width="2" height="3"/><rect x="100" y="70" width="2" height="3"/><rect x="148" y="66" width="2" height="3"/></g>
+  <!-- grunt -->
+  <path d="M0 92 Q100 86 200 94 V200 H0Z" fill="#a85a2a"/>
+<g transform="translate(0 -10)">
+  <!-- kamień płaski -->
+  <ellipse cx="104" cy="108" rx="36" ry="7" fill="#6a3a2a"/>
+  <!-- klejnoty -->
+  <g transform="translate(104 104)">
+    <path d="M-25 0 L-22 -3 L-19 0 L-22 3Z" fill="#3a8aff"/>
+    <path d="M-15 0 L-12 -3 L-9 0 L-12 3Z" fill="#ffd23a"/>
+    <path d="M-5 0 L-2 -3 L1 0 L-2 3Z" fill="#e83a3a"/>
+    <path d="M5 0 L8 -3 L11 0 L8 3Z" fill="#c85aff"/>
+    <path d="M15 0 L18 -3 L21 0 L18 3Z" fill="#3ae86a"/>
+    <path d="M25 0 L28 -3 L31 0 L28 3Z" fill="#ff8a1a"/>
+    <ellipse cx="3" rx="34" ry="6" fill="#fff0c0" opacity=".15"/>
+  </g>
+  <g fill="#c8c0b8" opacity=".6"><circle cx="90" cy="92" r="1"/><circle cx="96" cy="86" r=".8"/><circle cx="110" cy="90" r="1"/><circle cx="118" cy="84" r=".8"/></g>
+</g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140a06"/>
+</svg>

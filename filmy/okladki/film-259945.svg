@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Prestiż: rozległe pole w górach Kolorado nocą, z trawy sterczą setki żarówek świecących same z siebie, za nimi stoi drewniane laboratorium, z którego wieży strzelają niebieskie wyładowania elektryczne, a na trawie na pierwszym planie stoi mała ptasia klatka z kanarkiem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05081a"/><stop offset="1" stop-color="#1a2a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 66 L40 44 L80 62 L120 40 L160 58 L200 46 V80 H0Z" fill="#14182a"/>
+  <!-- laboratorium -->
+  <g transform="translate(150 54)"><rect x="-16" y="10" width="32" height="20" fill="#2a2018"/><path d="M-18 10 L0 0 L18 10Z" fill="#1a140e"/><rect x="-2" y="-14" width="4" height="14" fill="#3a3a3a"/><circle cy="-16" r="3" fill="#5a5a5a"/></g>
+  <g stroke="#8ac8ff" stroke-width="1" fill="none"><path d="M150 -2 L144 4 L150 8 L140 16"/><path d="M152 -2 L160 6 L154 10 L164 18"/></g>
+  <circle cx="150" cy="38" r="12" fill="#8ac8ff" opacity=".2"/>
+  <!-- pole żarówek -->
+  <path d="M0 78 H200 V200 H0Z" fill="#14201a"/>
+  <g fill="#fff0a0">
+    <circle cx="10" cy="84" r="1.4"/><circle cx="24" cy="82" r="1.4"/><circle cx="38" cy="86" r="1.6"/><circle cx="52" cy="83" r="1.4"/><circle cx="66" cy="86" r="1.6"/><circle cx="80" cy="84" r="1.4"/><circle cx="94" cy="87" r="1.6"/><circle cx="108" cy="84" r="1.4"/><circle cx="122" cy="87" r="1.6"/><circle cx="136" cy="85" r="1.4"/><circle cx="164" cy="88" r="1.6"/><circle cx="178" cy="85" r="1.4"/><circle cx="192" cy="88" r="1.6"/>
+    <circle cx="16" cy="94" r="2"/><circle cx="36" cy="96" r="2"/><circle cx="56" cy="94" r="2"/><circle cx="76" cy="97" r="2"/><circle cx="96" cy="95" r="2"/><circle cx="116" cy="97" r="2"/><circle cx="136" cy="95" r="2"/><circle cx="156" cy="97" r="2"/><circle cx="176" cy="95" r="2"/><circle cx="196" cy="97" r="2"/>
+    <circle cx="8" cy="108" r="2.4"/><circle cx="32" cy="110" r="2.4"/><circle cx="58" cy="108" r="2.4"/><circle cx="144" cy="110" r="2.4"/><circle cx="168" cy="108" r="2.4"/><circle cx="192" cy="110" r="2.4"/>
+  </g>
+  <g fill="#fff0a0" opacity=".15"><ellipse cx="100" cy="92" rx="100" ry="10"/></g>
+  <!-- klatka -->
+  <g transform="translate(102 106)"><path d="M-9 10 V-6 Q-9 -14 0 -14 Q9 -14 9 -6 V10Z" fill="none" stroke="#c8a040" stroke-width="1"/><g stroke="#c8a040" stroke-width=".5"><path d="M-5 10 V-11 M0 10 V-14 M5 10 V-11"/></g><rect x="-10" y="9" width="20" height="2" fill="#c8a040"/><circle cy="-16" r="1.4" fill="none" stroke="#c8a040" stroke-width=".8"/><ellipse cx="0" cy="2" rx="3" ry="2.4" fill="#ffd23a"/><circle cx="2" cy="0" r="1.6" fill="#ffd23a"/><path d="M3.4 0 L5 .6 L3.4 1Z" fill="#e8883a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#040608"/>
+</svg>
