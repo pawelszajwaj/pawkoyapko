@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 220 · brakuje: 417**
+**Gotowe: 230 · brakuje: 407**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-3933.svg` | Armia ciemności (Army of Darkness) | 1992 | Komedia, Horror | obejrzane · ★6 |
-| `film-30710.svg` | Martwe zło 2 (Evil Dead II) | 1987 | Komedia, Horror | obejrzane · ★8 |
-| `film-856701.svg` | Bullet Train | 2022 | Komedia, Akcja | obejrzane · ★8 |
-| `film-124382.svg` | John Carter | 2012 | Przygodowy, Sci-Fi | obejrzane · ★7 |
-| `film-615.svg` | Upadłe anioły (Duo luo tian shi) | 1995 | Kryminał, Dramat | obejrzane · ★7 |
-| `film-719889.svg` | Player One (Ready Player One) | 2018 | Przygodowy, Sci-Fi | obejrzane · ★5 |
-| `film-698547.svg` | Shang-Chi i legenda dziesięciu pierścieni (Shang-Chi and the Legend of the Ten Rings) | 2021 | Fantasy, Akcja | obejrzane · ★7 |
-| `film-34825.svg` | Dzieci Triady (Lat sau san taam) | 1992 | Akcja, Thriller | obejrzane · ★8 |
-| `film-873373.svg` | Zbrodnie przyszłości (Crimes of the Future) | 2022 | Horror, Sci-Fi | obejrzane · ★1 |
-| `film-817417.svg` | Jojo Rabbit | 2019 | Dramat, Komedia, Wojenny | obejrzane · ★8 |
 | `film-778537.svg` | Minionki: Wejście Gru (Minions: The Rise of Gru) | 2022 | Animacja, Przygodowy, Komedia | obejrzane · ★6 |
 | `film-836441.svg` | Thor: Miłość i grom (Thor: Love and Thunder) | 2022 | Fantasy, Przygodowy | obejrzane · ★5 |
 | `film-856764.svg` | Elvis | 2022 | Muzyczny, Biograficzny, Dramat | obejrzane · ★5 |
@@ -512,6 +502,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-121881.svg` — Wysyp żywych trupów
+- `film-124382.svg` — John Carter
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
@@ -528,6 +519,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-219794.svg` — Flash
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
+- `film-30710.svg` — Martwe zło 2
 - `film-30840.svg` — Trzynaste piętro
 - `film-30896.svg` — Asterix i Obelix: Misja Kleopatra
 - `film-309678.svg` — Turecki Spiderman
@@ -551,7 +543,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34655.svg` — Grobowiec świetlików
 - `film-34658.svg` — Szkarłatny pilot
 - `film-346814.svg` — Paprika
+- `film-34825.svg` — Dzieci Triady
 - `film-390538.svg` — Fehérlófia
+- `film-3933.svg` — Armia ciemności
 - `film-3980.svg` — Avalon
 - `film-399746.svg` — Drive
 - `film-40252.svg` — Efekt motyla
@@ -577,6 +571,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-596885.svg` — John ginie na końcu
 - `film-603930.svg` — Pod skórą
 - `film-614165.svg` — Operacja Argo
+- `film-615.svg` — Upadłe anioły
 - `film-6223.svg` — Hot Shots!
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
@@ -584,9 +579,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-681.svg` — Nic śmiesznego
 - `film-6938.svg` — Kłamca, kłamca
+- `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-705791.svg` — Le Mans '66
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-719690.svg` — Hardcore Henry
+- `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
@@ -610,6 +607,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-806077.svg` — Strażnicy Galaktyki: Volume 3
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
+- `film-817417.svg` — Jojo Rabbit
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
@@ -626,6 +624,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-850581.svg` — Super Mario Bros. Film
 - `film-854369.svg` — Demon Slayer: Mugen Train
+- `film-856701.svg` — Bullet Train
 - `film-856901.svg` — Duchy Inisherin
 - `film-857724.svg` — Luca
 - `film-862.svg` — Zielona mila
@@ -636,6 +635,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-869679.svg` — Nie!
 - `film-870175.svg` — Kos
+- `film-873373.svg` — Zbrodnie przyszłości
 - `film-874687.svg` — Biedne istoty
 - `film-875647.svg` — Menu
 - `film-876242.svg` — Glass Onion: Film z serii "Na noże"

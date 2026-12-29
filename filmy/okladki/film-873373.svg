@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zbrodnie przyszłości: mroczna, wilgotna sala w opuszczonym greckim porcie, na środku stoi organiczny sarkofag chirurgiczny przypominający kość i chrząstkę, oświetlony z góry jedną lampą, obok na tacy leżą dziwne narzędzia i mały plastikowy batonik -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14100e"/><stop offset="1" stop-color="#2a2220"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#e8d8b0" stop-opacity=".5"/><stop offset="1" stop-color="#e8d8b0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <rect x="40" y="24" width="120" height="100" fill="url(#l)"/>
+  <!-- lampa -->
+  <path d="M100 24 V36" stroke="#3a3a3a" stroke-width="1"/><path d="M90 40 L110 40 L106 36 H94Z" fill="#5a5a50"/><ellipse cx="100" cy="41" rx="8" ry="1.6" fill="#fff4d0"/>
+  <!-- ściany z łuszczącą farbą -->
+  <g fill="#3a3028"><rect x="10" y="40" width="20" height="60"/><rect x="170" y="40" width="20" height="60"/></g>
+  <!-- sarkofag -->
+  <g transform="translate(100 82)">
+    <path d="M-44 10 Q-46 -8 -30 -12 Q0 -18 30 -12 Q46 -8 44 10 Q40 18 0 18 Q-40 18 -44 10Z" fill="#c8b8a0"/>
+    <path d="M-36 4 Q0 -6 36 4" stroke="#8a7a60" stroke-width="2" fill="none"/>
+    <g fill="#a8987a"><ellipse cx="-24" cy="-6" rx="5" ry="3"/><ellipse cx="0" cy="-10" rx="6" ry="3"/><ellipse cx="24" cy="-6" rx="5" ry="3"/></g>
+    <path d="M-30 18 Q-34 26 -28 30 M30 18 Q34 26 28 30" stroke="#a8987a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M-40 6 Q-50 0 -56 6 M40 6 Q50 0 56 6" stroke="#8a6a5a" stroke-width="2" fill="none"/>
+  </g>
+  <!-- taca -->
+  <path d="M138 108 H178 L174 114 H142Z" fill="#8a8a84"/>
+  <g stroke="#c8c8c0" stroke-width="1"><path d="M144 106 L154 102 M156 106 L164 100"/></g>
+  <rect x="166" y="104" width="8" height="3" fill="#5a3a2a"/>
+  <path d="M0 116 H200 V200 H0Z" fill="#1a1412"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#0a0806"/>
+</svg>

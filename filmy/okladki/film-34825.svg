@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dzieci Triady: korytarz szpitala w Hongkongu zasnuty dymem i pyłem po strzelaninie, rzędy pustych łóżek, migoczące światło, gołębie zrywające się do lotu, a na podłodze leżą łuski i porzucony biały pistolet -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a4a"/><stop offset="1" stop-color="#6a7a74"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okna z jasnym światłem -->
+  <g fill="#e8f0e0" opacity=".7"><rect x="30" y="34" width="20" height="30"/><rect x="90" y="34" width="20" height="30"/><rect x="150" y="34" width="20" height="30"/></g>
+  <g fill="#e8f0e0" opacity=".08"><path d="M30 64 L20 110 H60 L50 64Z M90 64 L80 110 H120 L110 64Z M150 64 L140 110 H180 L170 64Z"/></g>
+  <!-- łóżka -->
+  <g fill="#c8ccc8"><rect x="20" y="84" width="40" height="8"/><rect x="80" y="84" width="40" height="8"/><rect x="140" y="84" width="40" height="8"/></g>
+  <g stroke="#5a5a5a" stroke-width="1.4"><path d="M22 92 V102 M58 92 V102 M82 92 V102 M118 92 V102 M142 92 V102 M178 92 V102 M20 84 V76 M80 84 V76 M140 84 V76"/></g>
+  <!-- dym -->
+  <g fill="#c8ccc8" opacity=".25"><ellipse cx="60" cy="70" rx="40" ry="10"/><ellipse cx="150" cy="60" rx="40" ry="8"/></g>
+  <!-- gołębie -->
+  <g fill="#f0f0f0"><path d="M100 44 Q94 38 90 42 Q96 42 100 46 Q104 40 110 40 Q104 42 100 44Z"/><path d="M130 30 Q125 26 122 29 Q127 29 130 32 Q133 27 138 27 Q133 29 130 30Z"/><path d="M66 26 Q61 22 58 25 Q63 25 66 28 Q69 23 74 23 Q69 25 66 26Z"/></g>
+  <!-- podłoga -->
+  <path d="M0 104 H200 V200 H0Z" fill="#4a524e"/>
+  <g transform="translate(100 112) rotate(-14)"><path d="M-10 -2 H8 V2 H-4 L-6 8 H-10Z" fill="#f0f0f0"/></g>
+  <g fill="#c8a03a"><rect x="76" y="114" width="1.6" height="3"/><rect x="82" y="116" width="1.6" height="3" transform="rotate(30 83 117)"/><rect x="124" y="112" width="1.6" height="3"/><rect x="130" y="116" width="1.6" height="3"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141816"/>
+</svg>

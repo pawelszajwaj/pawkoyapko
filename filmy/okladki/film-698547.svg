@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Shang-Chi i legenda dziesięciu pierścieni: mistyczna dolina w bambusowym lesie we mgle, nad górskim jeziorem unosi się dziesięć świecących niebieskich obręczy ułożonych w krąg, a w wodzie odbija się czerwona chińska brama -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a5a"/><stop offset="1" stop-color="#b8d0c8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 80 L30 40 L50 64 L80 30 L110 70 L140 36 L170 60 L200 44 V90 H0Z" fill="#5a7a7a" opacity=".7"/>
+  <!-- pierścienie -->
+  <g fill="none" stroke="#5ae8ff" stroke-width="2.2">
+    <circle cx="100" cy="22" r="5"/><circle cx="117" cy="28" r="5"/><circle cx="126" cy="44" r="5"/><circle cx="121" cy="60" r="5"/><circle cx="107" cy="68" r="5"/><circle cx="93" cy="68" r="5"/><circle cx="79" cy="60" r="5"/><circle cx="74" cy="44" r="5"/><circle cx="83" cy="28" r="5"/><circle cx="100" cy="46" r="7"/>
+  </g>
+  <circle cx="100" cy="46" r="30" fill="#5ae8ff" opacity=".12"/>
+  <!-- bambus -->
+  <g stroke="#2a5a3a" stroke-width="3"><path d="M14 100 V30 M24 100 V40 M176 100 V30 M186 100 V44"/></g>
+  <g stroke="#1a3a2a" stroke-width="1"><path d="M12 50 H16 M12 70 H16 M22 60 H26 M174 52 H178 M184 66 H188"/></g>
+  <!-- jezioro -->
+  <path d="M0 88 H200 V200 H0Z" fill="#3a6a7a"/>
+  <!-- brama i odbicie -->
+  <g fill="#c82a1a"><path d="M76 74 Q100 70 124 74 V77 H76Z"/><rect x="80" y="80" width="40" height="2"/><rect x="82" y="77" width="3" height="11"/><rect x="115" y="77" width="3" height="11"/></g>
+  <g fill="#c82a1a" opacity=".35"><path d="M76 102 Q100 106 124 102 V99 H76Z"/><rect x="80" y="94" width="40" height="2"/><rect x="82" y="88" width="3" height="11"/><rect x="115" y="88" width="3" height="11"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1e22"/>
+</svg>

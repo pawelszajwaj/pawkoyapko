@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- John Carter: czerwona pustynia Marsa pod pomarańczowym niebem z dwoma księżycami, nad kanionem przelatuje długi statek o skrzydłach z żagli słonecznych, a na skale w dole leży kowbojski kapelusz i rewolwer z XIX wieku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3a1a"/><stop offset=".6" stop-color="#e8804a"/><stop offset="1" stop-color="#ffc88a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="50" cy="40" r="10" fill="#f0d8c0"/><circle cx="160" cy="34" r="5" fill="#e8c0a0"/>
+  <!-- statek -->
+  <g transform="translate(110 56)"><path d="M-30 4 H30 L24 10 H-24Z" fill="#5a3a2a"/><path d="M-20 4 L-34 -14 L-6 4Z M2 4 L-4 -18 L18 4Z M20 4 L30 -10 L34 4Z" fill="#ffe0a0" opacity=".85"/><path d="M-20 4 L-34 -14 M2 4 L-4 -18 M20 4 L30 -10" stroke="#5a3a2a" stroke-width=".8"/></g>
+  <!-- kanion -->
+  <path d="M0 74 L20 68 L40 76 H70 L80 90 H120 L130 74 H160 L180 66 L200 72 V200 H0Z" fill="#a8482a"/>
+  <path d="M70 76 L80 90 H120 L130 74" fill="#6a2a1a"/>
+  <path d="M0 96 Q100 90 200 98 V200 H0Z" fill="#c8603a"/>
+  <!-- skała z kapeluszem i rewolwerem -->
+  <g transform="translate(84 -6)">
+  <path d="M30 124 L36 106 H84 L90 124Z" fill="#8a3a1e"/>
+  <g transform="translate(48 104)"><ellipse cx="0" cy="0" rx="12" ry="3" fill="#5a3a1a"/><path d="M-6 0 Q-6 -8 0 -8 Q6 -8 6 0Z" fill="#5a3a1a"/><path d="M-6 -2 H6" stroke="#3a2a0a" stroke-width="1.2"/></g>
+  <g transform="translate(72 106) rotate(-10)"><rect x="-4" y="-2" width="16" height="3" fill="#5a5a5a"/><path d="M-4 -2 L-10 6 H-6 L-2 1Z" fill="#6a4a2a"/><circle cx="-2" cy="0" r="2" fill="#4a4a4a"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a100a"/>
+</svg>

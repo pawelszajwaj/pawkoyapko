@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Upadłe anioły: Hongkong nocą przez obiektyw szerokokątny, rozmazane zielone i czerwone neony, wąski korytarz stacji metra z kafelkami, mrugająca jarzeniówka i samotna szafa grająca w rogu, a za szybą przejeżdża rozmyty pociąg -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a14"/><stop offset="1" stop-color="#1a3a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kafelki w perspektywie -->
+  <path d="M0 20 L70 50 V96 L0 124Z" fill="#2a4a3a"/>
+  <g stroke="#1a3a2a" stroke-width=".6"><path d="M14 26 V118 M28 32 V112 M42 38 V108 M56 44 V102 M0 50 L70 62 M0 80 L70 78 M0 106 L70 90"/></g>
+  <!-- szyba z rozmytym pociągiem -->
+  <rect x="70" y="40" width="130" height="56" fill="#0a1410"/>
+  <g opacity=".8"><rect x="70" y="56" width="130" height="18" fill="#c8c8a0" opacity=".25"/><path d="M70 60 H200 M70 70 H200" stroke="#ffe8a0" stroke-width="2" opacity=".5"/><path d="M80 64 H200" stroke="#ff3a3a" stroke-width="1.2" opacity=".6"/></g>
+  <!-- jarzeniówka -->
+  <rect x="90" y="30" width="40" height="3" fill="#c8ffd8"/>
+  <path d="M90 34 L80 96 H140 L130 34Z" fill="#c8ffd8" opacity=".06"/>
+  <!-- neony -->
+  <g fill="#3aff8a"><rect x="150" y="26" width="30" height="3"/><rect x="150" y="32" width="18" height="3"/></g>
+  <rect x="24" y="30" width="16" height="3" fill="#ff3a5a" transform="rotate(16 32 32)"/>
+  <!-- szafa grająca -->
+  <g transform="translate(160 76)"><path d="M0 44 V8 Q0 -6 14 -6 Q28 -6 28 8 V44Z" fill="#5a2a1a"/><path d="M4 10 Q4 -2 14 -2 Q24 -2 24 10Z" fill="#ffd23a" opacity=".8"/><rect x="5" y="14" width="18" height="8" fill="#3aff8a" opacity=".6"/><rect x="6" y="26" width="16" height="14" fill="#c83a1a"/></g>
+  <!-- podłoga -->
+  <path d="M0 96 H200 V200 H0Z" fill="#14201a"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#060c08"/>
+</svg>
