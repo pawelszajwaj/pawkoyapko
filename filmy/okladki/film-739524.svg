@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pięć koszmarnych nocy: opuszczona pizzeria z lat 80. nocą, korytarz w szachownicę, porzucone automaty do gier i papierowe czapeczki, w głębi za uchylonymi drzwiami świecą dwie pary oczu, na pierwszym planie migający monitor stróża -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0812"/><stop offset="1" stop-color="#1e1428"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- korytarz -->
+  <path d="M40 28 L84 60 H116 L160 28Z" fill="#14101e"/>
+  <path d="M84 60 V96 H116 V60Z" fill="#05040a"/>
+  <path d="M84 60 L40 28 V120 L84 96Z" fill="#2a1a34"/><path d="M116 60 L160 28 V120 L116 96Z" fill="#241830"/>
+  <g fill="#5a3a6a" opacity=".6"><path d="M40 80 L84 76 V80 L40 86Z M160 80 L116 76 V80 L160 86Z"/></g>
+  <!-- oczy -->
+  <g fill="#ff3a2a"><circle cx="92" cy="74" r="1.4"/><circle cx="98" cy="74" r="1.4"/></g>
+  <g fill="#e8e8ff"><circle cx="106" cy="80" r="1.2"/><circle cx="111" cy="80" r="1.2"/></g>
+  <!-- podłoga w szachownicę -->
+  <path d="M40 120 L84 96 H116 L160 120Z" fill="#e8e0d0"/>
+  <g fill="#1a1420"><path d="M84 96 H92 L88 102 H78Z M100 96 H108 L110 102 H96Z M70 106 H82 L78 114 H62Z M96 102 H110 L112 114 H96Z M124 102 H136 L148 114 H128Z"/></g>
+  <!-- automat -->
+  <g transform="translate(46 72)"><rect x="0" y="0" width="16" height="34" fill="#3a1a5a"/><rect x="2" y="4" width="12" height="10" fill="#3ae8ff" opacity=".5"/><circle cx="6" cy="20" r="1.4" fill="#ff3a3a"/><circle cx="10" cy="20" r="1.4" fill="#ffd23a"/></g>
+  <!-- czapeczki -->
+  <path d="M130 112 L134 100 L138 112Z" fill="#ff5ab0"/><path d="M140 116 L145 104 L148 116Z" fill="#3ab0ff"/>
+  <!-- monitor -->
+  <g transform="translate(140 66)"><rect x="0" y="0" width="22" height="16" rx="2" fill="#2a2a2a"/><rect x="2" y="2" width="18" height="12" fill="#3a6a4a"/><path d="M2 6 H20 M2 10 H20" stroke="#8affaa" stroke-width=".5" opacity=".6"/><circle cx="17" cy="4" r="1" fill="#ff1a1a"/></g>
+  <path d="M0 120 H200 V200 H0Z" fill="#06040a"/>
+</svg>

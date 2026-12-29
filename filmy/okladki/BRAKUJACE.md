@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 160 · brakuje: 477**
+**Gotowe: 170 · brakuje: 467**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-739524.svg` | Pięć koszmarnych nocy (Five Nights at Freddy's) | 2023 | Horror | obejrzane · ★4 |
-| `film-219794.svg` | Flash (The Flash) | 2023 | Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-3980.svg` | Avalon | 2001 | Sci-Fi | obejrzane · ★5 |
-| `film-801191.svg` | SNAFU (Hidden Strike) | 2023 | Thriller | obejrzane · ★5 |
-| `film-754800.svg` | Barbie | 2023 | Fantasy, Komedia, Dramat | obejrzane · ★7 |
-| `film-10002817.svg` | Oppenheimer | 2023 | Dramat, Biograficzny | obejrzane · ★6 |
-| `film-832304.svg` | Mission: Impossible - Dead Reckoning - Part One | 2023 | Sensacyjny | obejrzane · ★6 |
-| `film-777.svg` | Cube | 1997 | Horror, Thriller, Sci-Fi | obejrzane · ★7 |
-| `film-93473.svg` | Śledząc (Following) | 1998 | Kryminał, Thriller | obejrzane · ★6 |
-| `film-862100.svg` | Uśmiechnięci przyjaciele (Smiling Friends) | 2020 | Komedia, Animacja, Krótkometrażowy | obejrzane · ★8 |
 | `film-191345.svg` | Zodiak (Zodiac) | 2007 | Dramat, Thriller, Kryminał | obejrzane · ★8 |
 | `film-763722.svg` | Szybcy i wściekli 10 (Fast X) | 2023 | Akcja | obejrzane · ★4 |
 | `film-5848.svg` | Gliniarz w przedszkolu (Kindergarten Cop) | 1990 | Komedia kryminalna | obejrzane · ★7 |
@@ -489,6 +479,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 
 ## Gotowe
 
+- `film-10002817.svg` — Oppenheimer
 - `film-10003481.svg` — Diuna: Część druga
 - `film-10004795.svg` — Trolle 3
 - `film-10007248.svg` — Civil War
@@ -573,6 +564,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-179.svg` — Szeregowiec Ryan
 - `film-187.svg` — Titanic
 - `film-196558.svg` — Na fali
+- `film-219794.svg` — Flash
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30840.svg` — Trzynaste piętro
@@ -594,6 +586,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34655.svg` — Grobowiec świetlików
 - `film-34658.svg` — Szkarłatny pilot
 - `film-390538.svg` — Fehérlófia
+- `film-3980.svg` — Avalon
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
@@ -620,15 +613,19 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
+- `film-739524.svg` — Pięć koszmarnych nocy
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
+- `film-754800.svg` — Barbie
 - `film-765124.svg` — Mama i tata
+- `film-777.svg` — Cube
 - `film-7851.svg` — Mortal Kombat
 - `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
 - `film-7947.svg` — Super-bohaterowie
 - `film-795349.svg` — Shrek 5
+- `film-801191.svg` — SNAFU
 - `film-805204.svg` — Czas krwawego księżyca
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
@@ -636,10 +633,12 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
 - `film-825.svg` — Szósty zmysł
+- `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-857724.svg` — Luca
+- `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-870175.svg` — Kos
@@ -647,5 +646,6 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-878158.svg` — Asteroid City
 - `film-9190.svg` — Rocky
+- `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls
 - `film-95747.svg` — Mad Max: Na drodze gniewu

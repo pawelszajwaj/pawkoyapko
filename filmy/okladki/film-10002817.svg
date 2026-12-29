@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Oppenheimer: przedświt nad pustynią Nowego Meksyku, z horyzontu wznosi się oślepiająca, wrząca kula ognia w pomarańczach i bieli, przed nią czarny szkielet stalowej wieży i druty ogrodzenia -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset=".7" stop-color="#3a1a14"/><stop offset="1" stop-color="#8a3a1a"/></linearGradient>
+    <radialGradient id="f" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#ffffff"/><stop offset=".25" stop-color="#fff0b0"/><stop offset=".55" stop-color="#ff8a1a"/><stop offset=".8" stop-color="#c82a0a" stop-opacity=".8"/><stop offset="1" stop-color="#5a0a0a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kula ognia -->
+  <circle cx="110" cy="76" r="48" fill="url(#f)"/>
+  <g fill="#ffb03a" opacity=".6"><circle cx="86" cy="64" r="8"/><circle cx="132" cy="58" r="9"/><circle cx="120" cy="94" r="7"/><circle cx="94" cy="92" r="6"/></g>
+  <!-- pustynia -->
+  <path d="M0 108 Q100 102 200 108 V200 H0Z" fill="#1a0e0a"/>
+  <!-- wieża -->
+  <g stroke="#0a0604" stroke-width="1.6" fill="none">
+    <path d="M50 110 L58 54 L66 110 M54 82 H62 M52 96 H64 M56 66 H60 M50 110 L62 82 M66 110 L54 82"/>
+    <rect x="54" y="50" width="8" height="5" fill="#0a0604"/>
+  </g>
+  <!-- ogrodzenie -->
+  <g stroke="#0a0604" stroke-width="1.2"><path d="M0 116 H200 M0 120 H200"/><path d="M20 110 V124 M60 110 V124 M100 110 V124 M140 110 V124 M180 110 V124" stroke-width="1.6"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#0a0604"/>
+</svg>

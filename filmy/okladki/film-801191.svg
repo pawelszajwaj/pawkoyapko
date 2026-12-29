@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- SNAFU: pustynna autostrada w Iraku w ostrym słońcu, kolumna białych autobusów eskortowana przez opancerzone terenówki pędzi ku płonącej rafinerii, nad którą wisi czarny dym -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8a86a"/><stop offset="1" stop-color="#f0dcb0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- rafineria z dymem -->
+  <path d="M130 60 Q120 40 140 28 Q156 18 150 6 M160 64 Q170 44 156 34" stroke="#2a2420" stroke-width="10" fill="none" opacity=".75"/>
+  <g fill="#4a3a2a"><rect x="128" y="62" width="10" height="26"/><rect x="144" y="56" width="6" height="32"/><rect x="156" y="66" width="12" height="22"/><path d="M174 88 V70 Q180 64 186 70 V88Z"/></g>
+  <g fill="#ff7a1a"><path d="M128 62 Q130 54 133 58 Q135 50 138 62Z"/><path d="M156 66 Q160 58 162 62 Q166 56 168 66Z"/></g>
+  <!-- pustynia -->
+  <path d="M0 86 H200 V200 H0Z" fill="#c8985a"/>
+  <!-- autostrada -->
+  <path d="M0 104 L200 90 V98 L0 116Z" fill="#4a4440"/>
+  <path d="M10 109 L30 107.6 M60 105.4 L80 104 M110 102 L130 100.6 M160 98.6 L180 97.2" stroke="#f0e0b0" stroke-width="1"/>
+  <!-- kolumna -->
+  <g transform="rotate(-4 100 100)">
+    <g fill="#f0f0e8"><rect x="54" y="94" width="26" height="10" rx="1"/><rect x="84" y="92" width="26" height="10" rx="1"/></g>
+    <g fill="#3a5a7a"><rect x="56" y="96" width="22" height="3"/><rect x="86" y="94" width="22" height="3"/></g>
+    <g fill="#5a5a40"><path d="M30 106 V100 L34 96 H46 L48 100 V106Z"/><path d="M114 100 V94 L118 90 H130 L132 94 V100Z"/></g>
+    <g fill="#1a1a1a"><circle cx="34" cy="107" r="2.4"/><circle cx="44" cy="107" r="2.4"/><circle cx="60" cy="105" r="2.4"/><circle cx="74" cy="105" r="2.4"/><circle cx="90" cy="103" r="2.4"/><circle cx="104" cy="103" r="2.4"/><circle cx="118" cy="101" r="2.4"/><circle cx="128" cy="101" r="2.4"/></g>
+  </g>
+  <circle cx="20" cy="112" r="10" fill="#e8c890" opacity=".7"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#2a1e10"/>
+</svg>

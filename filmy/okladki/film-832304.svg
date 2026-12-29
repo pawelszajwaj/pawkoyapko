@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mission: Impossible – Dead Reckoning: alpejska przepaść o zmierzchu, z urwanego mostu zwisa nad otchłanią wagon luksusowego pociągu, a z rampy na szczycie skały wylatuje w pustkę mały motocykl -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a7a"/><stop offset=".6" stop-color="#c88a7a"/><stop offset="1" stop-color="#e8c8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry w tle -->
+  <path d="M0 80 L30 50 L50 70 L80 40 L110 66 L140 44 L170 64 L200 50 V130 H0Z" fill="#7a7a9a"/>
+  <path d="M80 40 L88 50 L74 50Z M140 44 L148 54 L134 54Z" fill="#f0f0f8"/>
+  <!-- skała z rampą -->
+  <path d="M0 60 L30 56 L44 62 V200 H0Z" fill="#2a2430"/>
+  <path d="M30 56 L48 50" stroke="#5a4a3a" stroke-width="2"/>
+  <!-- motocykl w locie -->
+  <g transform="translate(66 42) rotate(-10)"><circle cx="-6" cy="4" r="3.4" fill="none" stroke="#0a0a10" stroke-width="1.4"/><circle cx="7" cy="4" r="3.4" fill="none" stroke="#0a0a10" stroke-width="1.4"/><path d="M-6 4 L0 -1 H6 L7 4" stroke="#0a0a10" stroke-width="1.6" fill="none"/><circle cx="1" cy="-6" r="2" fill="#0a0a10"/><path d="M0 -4 L3 0" stroke="#0a0a10" stroke-width="2"/></g>
+  <!-- prawa skała z mostem -->
+  <path d="M200 70 L168 74 L156 90 V200 H200Z" fill="#2a2430"/>
+  <path d="M156 78 H120" stroke="#4a3a3a" stroke-width="3"/>
+  <path d="M120 78 L116 82 M124 78 L122 84" stroke="#4a3a3a" stroke-width="1.6"/>
+  <!-- zwisający wagon -->
+  <g transform="rotate(68 122 80)"><rect x="122" y="74" width="40" height="12" rx="2" fill="#1a3a5a"/><g fill="#ffd890"><rect x="126" y="77" width="5" height="4"/><rect x="134" y="77" width="5" height="4"/><rect x="142" y="77" width="5" height="4"/><rect x="150" y="77" width="5" height="4"/></g><path d="M122 84 H162" stroke="#c8a050" stroke-width="1"/></g>
+  <!-- otchłań -->
+  <path d="M44 120 Q100 110 156 120 V200 H44Z" fill="#141220"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#0a0812"/>
+</svg>

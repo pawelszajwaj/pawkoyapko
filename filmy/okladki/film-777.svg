@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Cube: wnętrze sześciennego pokoju z kwadratowych świecących paneli w jaskrawym kolorze, w każdej ścianie właz prowadzący do kolejnego identycznego pokoju w innym kolorze, na podłodze kuli się mała postać -->
+  <defs>
+    <radialGradient id="n" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ff9a5a"/><stop offset="1" stop-color="#c84a1a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#3a1a0a"/>
+  <!-- ściany w perspektywie -->
+  <path d="M30 24 L70 50 V100 L30 126Z" fill="#c8601a"/>
+  <path d="M170 24 L130 50 V100 L170 126Z" fill="#c8601a"/>
+  <path d="M30 24 L70 50 H130 L170 24Z" fill="#e8803a"/>
+  <path d="M30 126 L70 100 H130 L170 126Z" fill="#a8481a"/>
+  <rect x="70" y="50" width="60" height="50" fill="url(#n)"/>
+  <!-- siatka paneli -->
+  <g stroke="#5a2a0a" stroke-width="1.2" fill="none">
+    <path d="M90 50 V100 M110 50 V100 M70 66 H130 M70 84 H130"/>
+    <path d="M30 58 L70 66 M30 92 L70 84 M50 37 V113 M170 58 L130 66 M170 92 L130 84 M150 37 V113 M83 50 L56 24 M117 50 L144 24 M83 100 L56 126 M117 100 L144 126"/>
+  </g>
+  <!-- właz w tylnej ścianie -->
+  <rect x="92" y="66" width="16" height="16" fill="#3a8ad8"/>
+  <rect x="96" y="70" width="8" height="8" fill="#8ad8ff"/>
+  <!-- właz w lewej ścianie -->
+  <path d="M42 68 L56 72 V86 L42 84Z" fill="#3ac85a"/>
+  <!-- postać -->
+  <g fill="#1a0a04"><circle cx="104" cy="104" r="2.6"/><path d="M100 106 Q104 104 108 106 L110 114 H98Z"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#1a0a04"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Flash: wnętrze wiru czasu, kręta kopuła z unoszącymi się kulami pełnymi scen z różnych światów, przez środek tunelu biegnie czerwono-złota błyskawica zostawiając łuk iskier -->
+  <defs>
+    <radialGradient id="n" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#fff0c0"/><stop offset=".25" stop-color="#e8903a"/><stop offset=".6" stop-color="#5a1a3a"/><stop offset="1" stop-color="#0a0410"/></radialGradient>
+    <radialGradient id="b" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#e8f4ff"/><stop offset="1" stop-color="#3a5aa8"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- spirale tunelu -->
+  <g fill="none" stroke="#ffd08a" stroke-width="1" opacity=".5"><ellipse cx="100" cy="76" rx="30" ry="20"/><ellipse cx="100" cy="76" rx="52" ry="36"/><ellipse cx="100" cy="76" rx="78" ry="54"/></g>
+  <!-- kule ze światami -->
+  <g><circle cx="44" cy="54" r="11" fill="url(#b)"/><circle cx="160" cy="48" r="9" fill="url(#b)"/><circle cx="152" cy="98" r="12" fill="url(#b)"/><circle cx="56" cy="100" r="8" fill="url(#b)"/></g>
+  <g fill="#2a3a6a" opacity=".7"><rect x="38" y="54" width="4" height="7"/><rect x="44" y="50" width="4" height="11"/><path d="M146 102 L152 94 L158 102Z"/><circle cx="160" cy="48" r="3"/></g>
+  <!-- błyskawica -->
+  <path d="M60 120 L86 92 L80 90 L108 62 L102 60 L136 30 L118 62 L124 64 L98 92 L104 94 Z" fill="#ffd23a"/>
+  <path d="M64 120 L88 96 L84 94 L106 68" stroke="#e82a1a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <g fill="#fff8c0"><circle cx="116" cy="52" r="1.4"/><circle cx="92" cy="80" r="1.2"/><circle cx="130" cy="40" r="1"/><circle cx="74" cy="104" r="1.2"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#0a0410"/>
+</svg>

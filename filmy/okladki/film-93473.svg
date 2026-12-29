@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Śledząc: czarno-biała londyńska ulica nocą, ceglane szeregowce i mokry bruk, pod latarnią idzie mężczyzna w płaszczu, a kilkanaście kroków za nim w cieniu sunie drugi; na pierwszym planie otwarte pudełko z czyimiś drobiazgami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a0a"/><stop offset="1" stop-color="#3a3a3a"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#f0f0f0" stop-opacity=".5"/><stop offset="1" stop-color="#f0f0f0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- szeregowce -->
+  <path d="M0 40 H70 L90 60 V110 H0Z" fill="#2a2a2a"/>
+  <g fill="#4a4a4a"><rect x="10" y="50" width="10" height="14"/><rect x="30" y="50" width="10" height="14"/><rect x="50" y="50" width="10" height="14"/><rect x="10" y="76" width="10" height="14"/><rect x="50" y="76" width="10" height="14"/></g>
+  <rect x="30" y="76" width="10" height="14" fill="#c8c8c8"/>
+  <!-- latarnia -->
+  <circle cx="134" cy="66" r="46" fill="url(#l)"/>
+  <path d="M134 110 V40" stroke="#1a1a1a" stroke-width="2"/><path d="M128 40 H140 L138 46 H130Z" fill="#e8e8e8"/>
+  <!-- bruk -->
+  <path d="M0 106 H200 V200 H0Z" fill="#1e1e1e"/>
+  <path d="M0 112 H200 M0 120 H200 M30 106 L20 128 M80 106 L76 128 M130 106 L134 128 M180 106 L190 128" stroke="#2e2e2e" stroke-width=".8"/>
+  <path d="M130 108 L128 128 H140 L138 108Z" fill="#e8e8e8" opacity=".15"/>
+  <!-- mężczyźni -->
+  <g fill="#0a0a0a">
+    <g transform="translate(142 86)"><circle cx="0" cy="0" r="3.2"/><path d="M-4 3 H4 L6 22 H-6Z"/></g>
+    <g transform="translate(98 90) scale(.85)"><circle cx="0" cy="0" r="3.2"/><path d="M-4 3 H4 L6 22 H-6Z"/></g>
+  </g>
+  <path d="M138 108 H150" stroke="#0a0a0a" stroke-width="2" opacity=".6"/>
+  <!-- pudełko z drobiazgami -->
+  <g transform="translate(54 112)"><path d="M-14 0 H14 V10 H-14Z" fill="#8a8a8a"/><path d="M-14 0 L-18 -6 H10 L14 0" fill="#6a6a6a"/><rect x="-10" y="-4" width="6" height="5" fill="#e8e8e8"/><circle cx="2" cy="-2" r="2.4" fill="#c8c8c8"/><rect x="6" y="-5" width="3" height="6" fill="#4a4a4a"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#0a0a0a"/>
+</svg>
