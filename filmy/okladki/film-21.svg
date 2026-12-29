@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Buntownik z wyboru: pusty korytarz uczelni w Bostonie późnym wieczorem, na ścianie wisi wielka zielona tablica pokryta kredowymi wzorami, grafami i strzałkami bez słów, pod nią stoi wiadro z mopem, a na parapecie okna z widokiem na jesienne drzewa leży kawałek kredy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a3a"/><stop offset="1" stop-color="#8a7a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno -->
+  <rect x="156" y="30" width="34" height="50" fill="#e8a050"/>
+  <g fill="#c85a1a"><circle cx="166" cy="56" r="8"/><circle cx="182" cy="50" r="7"/></g>
+  <path d="M173 30 V80 M156 55 H190" stroke="#4a3a2a" stroke-width="2"/>
+  <rect x="152" y="80" width="42" height="3" fill="#c8b8a0"/>
+  <rect x="166" y="78" width="6" height="2" fill="#f8f8f0"/>
+  <!-- tablica -->
+  <rect x="60" y="34" width="86" height="50" fill="#2a4a3a" stroke="#6a4a2a" stroke-width="3"/>
+  <g stroke="#e8f0e8" stroke-width=".8" fill="none" opacity=".85">
+    <circle cx="76" cy="48" r="3"/><circle cx="92" cy="58" r="3"/><circle cx="76" cy="68" r="3"/><circle cx="104" cy="44" r="3"/>
+    <path d="M79 49 L89 57 M76 51 V65 M95 57 L101 46 M79 68 L89 60"/>
+    <path d="M114 46 H136 M114 52 Q124 48 136 54 M114 60 H130 M114 66 Q120 62 126 68 T138 68 M114 74 H140"/>
+    <path d="M96 72 H108 M102 66 V78"/>
+  </g>
+  <!-- podłoga -->
+  <path d="M0 96 H200 V200 H0Z" fill="#6a5a44"/>
+  <g stroke="#5a4a34" stroke-width=".6"><path d="M0 104 H200 M0 114 H200"/></g>
+  <!-- wiadro i mop -->
+  <g transform="translate(96 104)"><path d="M-10 -8 H10 L8 8 H-8Z" fill="#e8c020"/><path d="M-10 -8 Q0 -16 10 -8" stroke="#5a5a5a" stroke-width=".8" fill="none"/><path d="M4 -8 L14 -40" stroke="#a88a5a" stroke-width="1.6"/><path d="M0 -8 Q4 -4 8 -8" stroke="#e8e0c8" stroke-width="2" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14100a"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wyspa tajemnic: skalista wyspa na wzburzonym Atlantyku podczas sztormu w 1954 roku, na szczycie stoi ponury ceglany szpital z wysokim murem, nad nim latarnia morska, a na drewnianym pomoście na pierwszym planie leży przemoczony kapelusz i pudełko zapałek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2028"/><stop offset="1" stop-color="#4a5a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wyspa -->
+  <path d="M50 90 L70 60 L100 54 L150 56 L176 70 L190 90Z" fill="#2a2a24"/>
+  <!-- szpital -->
+  <g transform="translate(116 40)"><rect x="-30" y="6" width="54" height="16" fill="#6a3a2a"/><g fill="#2a1a14"><rect x="-26" y="10" width="4" height="5"/><rect x="-18" y="10" width="4" height="5"/><rect x="-10" y="10" width="4" height="5"/><rect x="-2" y="10" width="4" height="5"/><rect x="6" y="10" width="4" height="5"/><rect x="14" y="10" width="4" height="5"/></g><rect x="-32" y="20" width="58" height="4" fill="#4a4a44"/></g>
+  <!-- latarnia -->
+  <g transform="translate(160 48)"><path d="M-3 18 L-2 0 H2 L3 18Z" fill="#c8c0b8"/><rect x="-3" y="-4" width="6" height="4" fill="#ffe8a0"/><path d="M3 -2 L40 -10 V6Z" fill="#ffe8a0" opacity=".2"/></g>
+  <!-- deszcz -->
+  <g stroke="#8a9aaa" stroke-width=".5" opacity=".5"><path d="M20 30 L14 50 M60 30 L54 50 M100 30 L94 50 M140 70 L134 90 M30 70 L24 90 M180 30 L174 50"/></g>
+  <!-- morze -->
+  <path d="M0 84 Q20 78 40 86 T80 84 T120 88 T160 84 T200 86 V200 H0Z" fill="#2a3a40"/>
+  <g stroke="#c8d8d8" stroke-width="1" fill="none" opacity=".6"><path d="M10 88 Q20 84 30 88 M150 90 Q160 86 170 90"/></g>
+  <!-- pomost -->
+  <path d="M0 100 H200 V200 H0Z" fill="#4a3a2a"/>
+  <g stroke="#3a2a1a" stroke-width="1"><path d="M0 108 H200 M0 116 H200"/></g>
+  <g transform="translate(90 108)"><ellipse cx="0" cy="2" rx="12" ry="2.6" fill="#3a3a3a"/><path d="M-7 2 Q-7 -6 0 -6 Q7 -6 7 2Z" fill="#3a3a3a"/><rect x="-7" y="-1" width="14" height="1.6" fill="#1a1a1a"/></g>
+  <g transform="translate(130 112) rotate(10)"><rect x="-6" y="-3" width="12" height="6" fill="#c8a050"/><rect x="-6" y="-3" width="5" height="6" fill="#c81a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0c0e"/>
+</svg>

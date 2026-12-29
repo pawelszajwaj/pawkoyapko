@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Hot Fuzz – Ostre psy: idylliczne angielskie miasteczko w słońcu, przy brukowanej uliczce stoi kamienny kościół, kwietne rabaty i łabędź na stawie, a na murku na pierwszym planie leży policyjny hełm angielskiego bobby'ego obok rozdeptanej pomarańczowej szyszki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0f0"/><stop offset="1" stop-color="#d8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kościół -->
+  <g transform="translate(120 40)"><rect x="-12" y="20" width="44" height="30" fill="#c8b898"/><path d="M-14 20 L10 6 L34 20Z" fill="#6a5a4a"/><rect x="-24" y="0" width="14" height="50" fill="#c8b898"/><g fill="#c8b898"><rect x="-24" y="-4" width="3" height="4"/><rect x="-18" y="-4" width="3" height="4"/><rect x="-13" y="-4" width="3" height="4"/></g><path d="M-20 14 V8 Q-17 4 -14 8 V14Z" fill="#3a2a1a"/><path d="M8 50 V38 Q12 34 16 38 V50Z" fill="#3a2a1a"/></g>
+  <!-- staw i łabędź -->
+  <ellipse cx="74" cy="88" rx="20" ry="5" fill="#4a8ac8"/>
+  <g transform="translate(76 84)"><path d="M-6 2 Q0 4 6 2 Q4 -2 -4 -2Z" fill="#f8f8f8"/><path d="M4 0 Q6 -6 4 -8" stroke="#f8f8f8" stroke-width="1.4" fill="none"/><path d="M4 -8 L7 -7" stroke="#ff8a1a" stroke-width="1"/></g>
+  <!-- rabaty -->
+  <path d="M0 90 H200 V100 H0Z" fill="#4a9a3a"/>
+  <g><circle cx="110" cy="92" r="1.6" fill="#ff4a6a"/><circle cx="118" cy="94" r="1.6" fill="#ffd23a"/><circle cx="126" cy="92" r="1.6" fill="#ff4a6a"/><circle cx="160" cy="94" r="1.6" fill="#c84aff"/><circle cx="170" cy="92" r="1.6" fill="#ffd23a"/></g>
+  <!-- murek -->
+  <path d="M0 98 H200 V200 H0Z" fill="#a89a80"/>
+  <g stroke="#8a7a60" stroke-width=".6"><path d="M0 106 H200 M0 114 H200 M20 98 V106 M50 98 V106 M80 98 V106 M110 98 V106 M140 98 V106 M170 98 V106 M35 106 V114 M65 106 V114 M95 106 V114 M125 106 V114 M155 106 V114"/></g>
+  <!-- hełm -->
+  <g transform="translate(96 106)"><path d="M-8 4 Q-9 -6 -4 -12 Q0 -16 4 -12 Q9 -6 8 4Z" fill="#1a1a3a"/><ellipse cx="0" cy="4" rx="11" ry="2" fill="#1a1a3a"/><path d="M0 -4 L-2.4 -1 L0 2 L2.4 -1Z" fill="#c8ccd4"/><circle cx="0" cy="-14" r="1.4" fill="#c8ccd4"/></g>
+  <g transform="translate(134 110)"><ellipse rx="5" ry="3" fill="#c86a1a"/><g stroke="#8a4a1a" stroke-width=".6"><path d="M-3 -1 L3 1 M-3 1 L3 -1"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14140c"/>
+</svg>

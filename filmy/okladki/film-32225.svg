@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pianista: zrujnowana Warszawa zimą 1944 roku, wśród wypalonych szkieletów kamienic sypie śnieg, w opuszczonym pokoju z rozbitym oknem stoi stary fortepian przykryty kurzem, a na klawiszach leży puszka konserw i klucz do niej -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4e58"/><stop offset="1" stop-color="#9aa0a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ruiny -->
+  <g fill="#3a3a40"><path d="M50 100 V50 L58 44 L64 52 L70 46 V100Z"/><path d="M140 100 V40 L148 48 L156 36 L164 46 V100Z"/><path d="M176 100 V60 L186 54 L196 64 V100Z"/></g>
+  <g fill="#6a6e78"><rect x="54" y="58" width="4" height="6"/><rect x="62" y="70" width="4" height="6"/><rect x="146" y="54" width="4" height="6"/><rect x="156" y="66" width="4" height="6"/></g>
+  <!-- śnieg -->
+  <g fill="#f0f4f8"><circle cx="20" cy="40" r="1"/><circle cx="80" cy="34" r="1"/><circle cx="120" cy="50" r="1"/><circle cx="180" cy="40" r="1"/><circle cx="100" cy="70" r="1"/><circle cx="40" cy="80" r="1"/><circle cx="170" cy="80" r="1"/><circle cx="130" cy="30" r="1"/></g>
+  <!-- fortepian -->
+  <g transform="translate(106 74)">
+    <path d="M-30 6 H28 Q36 6 36 14 V18 H-30Z" fill="#1a1a1e"/>
+    <path d="M-30 6 L16 -14 L28 6Z" fill="#2a2a2e"/>
+    <rect x="-30" y="14" width="34" height="5" fill="#e8e4d8"/>
+    <g fill="#1a1a1a"><rect x="-27" y="14" width="1.6" height="3"/><rect x="-22" y="14" width="1.6" height="3"/><rect x="-16" y="14" width="1.6" height="3"/><rect x="-10" y="14" width="1.6" height="3"/><rect x="-5" y="14" width="1.6" height="3"/></g>
+    <path d="M-28 19 V28 M30 19 V28" stroke="#1a1a1e" stroke-width="2"/>
+    <path d="M-30 6 L16 -14 L28 6" fill="none" stroke="#e8ecf0" stroke-width=".8" opacity=".6"/>
+    <g transform="translate(-6 12)"><rect x="-4" y="-4" width="8" height="5" rx="1" fill="#a8a8a0"/><path d="M4 -2 H8" stroke="#a8a8a0" stroke-width=".8"/></g>
+  </g>
+  <!-- gruz i śnieg -->
+  <path d="M0 98 H200 V200 H0Z" fill="#c8ccd4"/>
+  <g fill="#6a6a70"><path d="M30 104 L40 98 L50 104Z"/><path d="M150 108 L162 100 L172 108Z"/><rect x="70" y="106" width="10" height="4" transform="rotate(-10 75 108)"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#101216"/>
+</svg>

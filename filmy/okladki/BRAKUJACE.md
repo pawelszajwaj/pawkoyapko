@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 450 · brakuje: 187**
+**Gotowe: 460 · brakuje: 177**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-21.svg` | Buntownik z wyboru (Good Will Hunting) | 1997 | Dramat obyczajowy | obejrzane · ★9 |
-| `film-32225.svg` | Pianista (The Pianist) | 2002 | Biograficzny, Dramat, Wojenny | obejrzane · ★8 |
-| `film-565637.svg` | Dziewczyna z tatuażem (The Girl with the Dragon Tattoo) | 2011 | Thriller, Kryminał | obejrzane · ★7 |
-| `film-464256.svg` | Wyspa tajemnic (Shutter Island) | 2010 | Dramat, Thriller | obejrzane · ★8 |
-| `film-7656.svg` | Memento | 2000 | Kryminał, Thriller | obejrzane · ★9 |
-| `film-227672.svg` | Hot Fuzz - Ostre psy (Hot Fuzz) | 2007 | Komedia kryminalna | obejrzane · ★7 |
-| `film-831653.svg` | Tenet | 2020 | Thriller, Akcja, Sci-Fi | obejrzane · ★8 |
-| `film-816099.svg` | Kłamstewko (The Farewell) | 2019 | Komedia, Dramat | obejrzane · ★8 |
-| `film-586583.svg` | Zjawa (The Revenant) | 2015 | Dramat, Przygodowy, Western | obejrzane · ★8 |
-| `film-671.svg` | Leon zawodowiec (Léon) | 1994 | Dramat, Kryminał | obejrzane · ★6 |
 | `film-33288.svg` | Spirited Away: W krainie Bogów (Sen to Chihiro no Kamikakushi) | 2001 | Przygodowy, Fantasy, Anime | obejrzane · ★8 |
 | `film-519906.svg` | Venom | 2018 | Akcja, Sci-Fi | obejrzane · ★7 |
 | `film-730659.svg` | Fantastyczne zwierzęta: Zbrodnie Grindelwalda (Fantastic Beasts: The Crimes of Grindelwald) | 2018 | Familijny, Przygodowy, Fantasy | obejrzane · ★6 |
@@ -343,8 +333,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-2.svg` — Adwokat diabła
 - `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
+- `film-21.svg` — Buntownik z wyboru
 - `film-219794.svg` — Flash
 - `film-220748.svg` — Scott Pilgrim kontra świat
+- `film-227672.svg` — Hot Fuzz - Ostre psy
 - `film-239166.svg` — Aż poleje się krew
 - `film-247603.svg` — Nacho Libre
 - `film-259289.svg` — To nie jest kraj dla starych ludzi
@@ -367,6 +359,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-31864.svg` — Piękny umysł
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
+- `film-32225.svg` — Pianista
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
 - `film-32358.svg` — 8 Mila
 - `film-32375.svg` — Equilibrium
@@ -410,6 +403,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-451244.svg` — Skyfall
 - `film-453210.svg` — Percy Jackson i Bogowie Olimpijscy: Złodziej Pioruna
 - `film-461946.svg` — Zapaśnik
+- `film-464256.svg` — Wyspa tajemnic
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-469476.svg` — Diuna
 - `film-471852.svg` — W pogoni
@@ -448,9 +442,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-558178.svg` — Avatar: Istota wody
 - `film-560109.svg` — Pasażer
 - `film-564527.svg` — Zoolander No. 2
+- `film-565637.svg` — Dziewczyna z tatuażem
 - `film-569908.svg` — Looper - Pętla czasu
 - `film-574322.svg` — Jak wytresować smoka 2
 - `film-5848.svg` — Gliniarz w przedszkolu
+- `film-586583.svg` — Zjawa
 - `film-59.svg` — Godziny szczytu
 - `film-596885.svg` — John ginie na końcu
 - `film-5982.svg` — Gwiezdne wojny: Część III - Zemsta Sithów
@@ -488,6 +484,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-661817.svg` — Grand Budapest Hotel
 - `film-665.svg` — Jumanji
 - `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
+- `film-671.svg` — Leon zawodowiec
 - `film-671050.svg` — Gwiezdne wojny: Skywalker. Odrodzenie
 - `film-6721.svg` — Kevin sam w domu
 - `film-678.svg` — Mumia
@@ -536,6 +533,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-764039.svg` — Zimna wojna
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
+- `film-7656.svg` — Memento
 - `film-772.svg` — Las Vegas Parano
 - `film-772700.svg` — Najlepszy
 - `film-774267.svg` — The Eleven O'Clock
@@ -560,6 +558,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-808863.svg` — Boże Ciało
 - `film-8106.svg` — Nienawiść
 - `film-811327.svg` — Nimona
+- `film-816099.svg` — Kłamstewko
 - `film-816343.svg` — Mutafukaz
 - `film-817417.svg` — Jojo Rabbit
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
@@ -575,6 +574,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-827794.svg` — Nieplanowane
 - `film-828206.svg` — Free Guy
 - `film-831520.svg` — John Wick 4
+- `film-831653.svg` — Tenet
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-835469.svg` — Ojciec

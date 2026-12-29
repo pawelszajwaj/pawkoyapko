@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dziewczyna z tatuażem: mroźna szwedzka wyspa zimą w lodowatym, szarym świetle, nad zamarzniętą wodą prowadzi długi most do odległej rezydencji wśród sosen, a na śniegu na pierwszym planie leżą motocyklowy kask i stary laptop z oszronioną klapą -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a7a"/><stop offset="1" stop-color="#c8d4dc"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wyspa -->
+  <path d="M110 70 Q150 56 200 64 V80 H110Z" fill="#3a4a4a"/>
+  <g fill="#1a2a2a"><path d="M130 66 L134 50 L138 66Z"/><path d="M178 62 L182 44 L186 62Z"/><path d="M190 64 L194 50 L198 64Z"/></g>
+  <g transform="translate(160 58)"><rect x="-10" y="0" width="20" height="8" fill="#e8e0d0"/><path d="M-12 0 L0 -6 L12 0Z" fill="#3a3a3a"/><rect x="-6" y="2" width="3" height="3" fill="#ffe8a0"/></g>
+  <!-- lód -->
+  <path d="M0 76 H200 V100 H0Z" fill="#a8b8c8"/>
+  <!-- most -->
+  <path d="M40 92 L120 74" stroke="#4a4a4a" stroke-width="3"/>
+  <g stroke="#4a4a4a" stroke-width="1"><path d="M60 88 V96 M80 84 V92 M100 79 V87"/></g>
+  <!-- śnieg -->
+  <path d="M0 96 Q100 90 200 98 V200 H0Z" fill="#eef2f6"/>
+  <!-- kask -->
+  <g transform="translate(86 108)"><path d="M-10 4 Q-10 -10 2 -10 Q12 -8 12 4Z" fill="#0a0a0a"/><path d="M0 -4 H12 V2 H2Z" fill="#3a4a5a"/></g>
+  <!-- laptop -->
+  <g transform="translate(130 110)"><path d="M-14 4 H14 L12 0 H-12Z" fill="#3a3a40"/><path d="M-12 0 L-10 -14 H10 L12 0Z" fill="#2a2a30"/><path d="M-9 -12 H9 L10 -2 H-10Z" fill="#c8dcf0" opacity=".5"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0c1014"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Leon zawodowiec: ciasne nowojorskie mieszkanie z zasłoniętymi żaluzjami, przez szpary wpadają paski ciepłego światła, na parapecie stoi doniczkowa roślina z błyszczącymi liśćmi, obok szklanka mleka, a na krześle leży czapka i okrągłe ciemne okulary -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a24"/><stop offset="1" stop-color="#4a4234"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z żaluzjami -->
+  <rect x="64" y="30" width="80" height="56" fill="#ffd890"/>
+  <g fill="#3a3428"><rect x="64" y="30" width="80" height="4"/><rect x="64" y="38" width="80" height="4"/><rect x="64" y="46" width="80" height="4"/><rect x="64" y="54" width="80" height="4"/><rect x="64" y="62" width="80" height="4"/><rect x="64" y="70" width="80" height="4"/><rect x="64" y="78" width="80" height="4"/></g>
+  <g fill="#ffd890" opacity=".15"><path d="M64 36 L30 120 H60 L144 36Z"/></g>
+  <rect x="60" y="86" width="88" height="4" fill="#5a4a3a"/>
+  <!-- roślina -->
+  <g transform="translate(118 86)"><path d="M-6 0 L-5 -8 H5 L6 0Z" fill="#a85a2a"/><g fill="#2a7a3a"><ellipse cx="-6" cy="-14" rx="4" ry="7" transform="rotate(-30 -6 -14)"/><ellipse cx="6" cy="-14" rx="4" ry="7" transform="rotate(30 6 -14)"/><ellipse cx="0" cy="-18" rx="4" ry="8"/><ellipse cx="-10" cy="-8" rx="3" ry="5" transform="rotate(-60 -10 -8)"/></g><g fill="#8ae8a0" opacity=".5"><ellipse cx="0" cy="-20" rx="1" ry="3"/></g></g>
+  <!-- mleko -->
+  <g transform="translate(90 84)"><rect x="-3" y="-8" width="6" height="8" fill="#f8f8f4"/><rect x="-3.4" y="-9" width="6.8" height="1" fill="#e8e8f0" opacity=".6"/></g>
+  <!-- podłoga -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a3024"/>
+  <!-- krzesło -->
+  <g transform="translate(100 104)"><rect x="-14" y="-2" width="28" height="3" fill="#5a3a24"/><path d="M-12 1 V14 M12 1 V14 M12 -2 V-22" stroke="#5a3a24" stroke-width="2"/><g transform="translate(-4 -4)"><path d="M-8 2 Q-8 -4 0 -4 Q8 -4 8 2Z" fill="#2a2a2a"/><path d="M4 0 H12" stroke="#2a2a2a" stroke-width="2"/></g><g transform="translate(-6 8)"><circle cx="-3" r="2.4" fill="#0a0a0a"/><circle cx="3" r="2.4" fill="#0a0a0a"/><path d="M-1 0 H1" stroke="#8a8a8a" stroke-width=".6"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0a06"/>
+</svg>

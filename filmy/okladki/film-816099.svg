@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kłamstewko: chiński blok mieszkalny w Changchun w szarym, ciepłym świetle, w oknie kuchni para unosi się nad garnkiem, na balkonie wisi pranie, a na okrągłym stole na pierwszym planie stoją miski z pierożkami, pałeczki i zapieczętowana koperta z wynikami badań -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a9aa8"/><stop offset="1" stop-color="#d8d8c8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- blok -->
+  <rect x="58" y="28" width="110" height="64" fill="#c8b8a0"/>
+  <g fill="#6a7a8a"><rect x="66" y="34" width="16" height="12"/><rect x="92" y="34" width="16" height="12"/><rect x="144" y="34" width="16" height="12"/><rect x="66" y="56" width="16" height="12"/><rect x="144" y="56" width="16" height="12"/><rect x="92" y="78" width="16" height="12"/><rect x="118" y="78" width="16" height="12"/></g>
+  <rect x="118" y="34" width="16" height="12" fill="#ffd890"/>
+  <g fill="#fff" opacity=".6"><ellipse cx="126" cy="32" rx="4" ry="2"/><ellipse cx="128" cy="28" rx="3" ry="1.6"/></g>
+  <!-- balkon z praniem -->
+  <rect x="88" y="56" width="50" height="14" fill="#a89880"/>
+  <path d="M90 58 H136" stroke="#5a5a5a" stroke-width=".4"/>
+  <g><rect x="94" y="58" width="6" height="8" fill="#e83a3a"/><rect x="104" y="58" width="8" height="6" fill="#f8f8f0"/><rect x="116" y="58" width="6" height="9" fill="#3a6ab0"/><rect x="126" y="58" width="6" height="6" fill="#ffd23a"/></g>
+  <!-- stół -->
+  <path d="M0 96 H200 V200 H0Z" fill="#8a3a2a"/>
+  <ellipse cx="110" cy="110" rx="60" ry="10" fill="#a84a3a"/>
+  <g transform="translate(88 106)"><ellipse rx="10" ry="3" fill="#f0f0f0"/><g fill="#f8f0e0"><ellipse cx="-4" cy="-1" rx="3" ry="2"/><ellipse cx="2" cy="-2" rx="3" ry="2"/><ellipse cx="5" cy="0" rx="3" ry="2"/></g><path d="M-6 -3 Q-4 -1 -2 -3 M0 -4 Q2 -2 4 -4" stroke="#d8c8a8" stroke-width=".4" fill="none"/></g>
+  <path d="M104 104 L118 100 M104 106 L118 102" stroke="#c8a060" stroke-width="1"/>
+  <g transform="translate(134 110) rotate(-8)"><rect x="-10" y="-5" width="20" height="10" fill="#f8f4e8"/><path d="M-10 -5 L0 1 L10 -5" stroke="#c8c0a8" stroke-width=".6" fill="none"/><circle cy="1" r="1.6" fill="#c81a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0c08"/>
+</svg>
