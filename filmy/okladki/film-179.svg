@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Szeregowiec Ryan: szara plaża w Normandii o świcie, stalowe zapory-jeże w przyboju, barki desantowe w dymie, wysoki klif w mgle -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4040"/><stop offset=".6" stop-color="#8a8e84"/><stop offset="1" stop-color="#b8b8a8"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8d8cc" stop-opacity="0"/><stop offset=".5" stop-color="#d8d8cc" stop-opacity=".5"/><stop offset="1" stop-color="#d8d8cc" stop-opacity="0"/></linearGradient>
+    <radialGradient id="o" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb060" stop-opacity=".8"/><stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/></radialGradient>
+    <g id="j" stroke="#141614" stroke-width="2.6" stroke-linecap="round"><path d="M-8 6 L8 -6 M-8 -6 L8 6 M0 -9 V8"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- klif -->
+  <path d="M0 80 L30 66 L60 70 L90 60 L130 66 L160 58 L200 64 V100 H0Z" fill="#5a5e56"/>
+  <rect y="60" width="200" height="40" fill="url(#m)"/>
+  <circle cx="128" cy="78" r="16" fill="url(#o)"/>
+  <!-- dym -->
+  <path d="M120 78 Q112 64 124 56 Q122 44 136 42 Q140 52 148 54 Q152 66 140 74Z" fill="#4a4e48" opacity=".6"/>
+  <!-- morze -->
+  <path d="M0 100 H200 V130 H0Z" fill="#4a5450"/>
+  <path d="M0 104 H200 M0 112 H200 M0 120 H200" stroke="#a8b0a8" stroke-width=".8" opacity=".5" stroke-dasharray="10 6"/>
+  <!-- barki -->
+  <g fill="#2a2e2a"><path d="M30 104 H58 V96 H34Z"/><path d="M150 106 H178 V98 H154Z"/><path d="M96 100 H114 V95 H99Z"/></g>
+  <!-- jeże -->
+  <use href="#j" transform="translate(50 120)"/><use href="#j" transform="translate(84 116) scale(.8)"/><use href="#j" transform="translate(120 122) scale(1.1)"/><use href="#j" transform="translate(150 118) scale(.9)"/><use href="#j" transform="translate(70 128) scale(1.2)"/>
+  <!-- piasek -->
+  <path d="M0 132 Q100 124 200 134 V200 H0Z" fill="#6a6858"/>
+  <path d="M0 150 H200 V200 H0Z" fill="#2a2a24"/>
+  <!-- żołnierze sylwetki -->
+  <g fill="#141614"><circle cx="100" cy="124" r="2.4"/><path d="M98 126 L104 126 L106 136 H96Z"/><path d="M104 128 L112 124" stroke="#141614" stroke-width="1.2"/><circle cx="140" cy="128" r="2"/><path d="M138 130 H143 L144 138 H137Z"/></g>
+  <rect y="96" width="200" height="40" fill="url(#m)" opacity=".7"/>
+</svg>

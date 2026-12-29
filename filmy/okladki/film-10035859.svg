@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zniknięcia: ciche przedmieście w środku nocy, zegar na ganku, dziecko biegnie przez trawnik z rozpostartymi rękami w ciemność, latarnie stoją w równym rzędzie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#02040a"/><stop offset=".7" stop-color="#0e1a2e"/><stop offset="1" stop-color="#1a2a3a"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe8b0" stop-opacity=".7"/><stop offset="1" stop-color="#ffe8b0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="150" cy="44" r="7" fill="#dfe4ea" opacity=".85"/>
+  <!-- domy -->
+  <g fill="#060a14">
+    <path d="M20 112 V86 L40 72 L60 86 V112Z"/><path d="M66 112 V90 L84 78 L102 90 V112Z"/><path d="M110 112 V84 L132 70 L154 84 V112Z"/><path d="M160 112 V90 L176 80 L192 90 V112Z"/>
+  </g>
+  <g fill="#ffd890" opacity=".85"><rect x="28" y="94" width="6" height="6"/><rect x="138" y="92" width="6" height="6" opacity=".5"/></g>
+  <!-- latarnie -->
+  <g><circle cx="62" cy="80" r="12" fill="url(#l)"/><path d="M62 118 V80" stroke="#060a14" stroke-width="1.6"/><circle cx="62" cy="80" r="1.6" fill="#fff0c8"/>
+     <circle cx="108" cy="82" r="10" fill="url(#l)"/><path d="M108 118 V82" stroke="#060a14" stroke-width="1.4"/><circle cx="108" cy="82" r="1.4" fill="#fff0c8"/>
+     <circle cx="156" cy="80" r="12" fill="url(#l)"/><path d="M156 118 V80" stroke="#060a14" stroke-width="1.6"/><circle cx="156" cy="80" r="1.6" fill="#fff0c8"/></g>
+  <!-- trawniki -->
+  <path d="M0 112 H200 V200 H0Z" fill="#0a1410"/>
+  <path d="M0 118 H200" stroke="#1a2a24" stroke-width="2"/>
+  <!-- dziecko biegnące z rozpostartymi rękami -->
+  <g fill="#02040a">
+    <circle cx="96" cy="94" r="4"/>
+    <path d="M93 98 H99 L101 112 H91Z"/>
+    <path d="M93 100 L78 104 M99 100 L114 96" stroke="#02040a" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M93 112 L86 122 M99 112 L104 122" stroke="#02040a" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="96" cy="124" rx="14" ry="2" fill="#2a4a5a" opacity=".5"/>
+  <!-- ślady w rosie -->
+  <g fill="#3a5a5a" opacity=".6"><ellipse cx="80" cy="132" rx="2" ry="1"/><ellipse cx="70" cy="138" rx="2" ry="1"/><ellipse cx="62" cy="146" rx="2" ry="1"/></g>
+</svg>

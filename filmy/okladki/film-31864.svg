@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Piękny umysł: gotyckie okno uczelni nocą, na szybach świecą wzory z połączonych punktów, jakby myśli rysowały konstelacje; za oknem wieża kampusu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e1e"/><stop offset="1" stop-color="#1e2a4a"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2a4a"/><stop offset="1" stop-color="#3a4a6a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe8a0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe8a0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#2a1e18"/>
+  <!-- okno gotyckie -->
+  <path d="M46 132 V64 Q46 30 100 26 Q154 30 154 64 V132Z" fill="url(#n)"/>
+  <!-- wieża kampusu za oknem -->
+  <path d="M112 132 V76 L120 60 L128 76 V132Z" fill="#0a0e1a"/><rect x="117" y="84" width="6" height="8" fill="#ffd27a" opacity=".6"/>
+  <path d="M46 116 Q80 108 110 114 Q140 106 154 112 V132 H46Z" fill="#0a0e1a"/>
+  <!-- świecące wzory na szybie -->
+  <circle cx="84" cy="72" r="30" fill="url(#g)"/>
+  <g stroke="#ffe8a0" stroke-width=".9" fill="none" opacity=".9">
+    <path d="M60 60 L72 50 L88 56 L84 72 L68 76 Z M88 56 L102 46 L110 60 L96 70 L84 72"/>
+    <path d="M68 76 L64 94 L80 100 L96 88 L96 70 M80 100 L92 108"/>
+    <path d="M110 60 L126 54 L136 66 M136 66 L130 82 L114 84"/>
+  </g>
+  <g fill="#fff6d0"><circle cx="60" cy="60" r="1.6"/><circle cx="72" cy="50" r="1.6"/><circle cx="88" cy="56" r="1.6"/><circle cx="84" cy="72" r="1.6"/><circle cx="68" cy="76" r="1.6"/><circle cx="102" cy="46" r="1.6"/><circle cx="110" cy="60" r="1.6"/><circle cx="96" cy="70" r="1.6"/><circle cx="64" cy="94" r="1.6"/><circle cx="80" cy="100" r="1.6"/><circle cx="96" cy="88" r="1.6"/><circle cx="92" cy="108" r="1.6"/><circle cx="126" cy="54" r="1.4"/><circle cx="136" cy="66" r="1.4"/><circle cx="130" cy="82" r="1.4"/><circle cx="114" cy="84" r="1.4"/></g>
+  <!-- szprosy -->
+  <g stroke="#2a1e18" stroke-width="3" fill="none"><path d="M100 26 V132 M46 80 H154"/><path d="M46 132 V64 Q46 30 100 26 Q154 30 154 64 V132Z" stroke-width="5"/></g>
+  <!-- parapet i ściana -->
+  <rect x="36" y="132" width="128" height="8" fill="#4a3428"/>
+  <path d="M0 140 H200 V200 H0Z" fill="#140e0a"/>
+  <path d="M0 0 H36 V200 H0Z M164 0 H200 V200 H164Z" fill="#1a120e" opacity=".6"/>
+</svg>

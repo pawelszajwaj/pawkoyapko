@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wielki Gatsby: art déco w złocie i czerni, rozświetlona rezydencja na przyjęciu, fajerwerki, przez zatokę mruga zielone światło na końcu pomostu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070a"/><stop offset=".7" stop-color="#14202a"/><stop offset="1" stop-color="#1a3038"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c8ffd0"/><stop offset=".3" stop-color="#3aff6a" stop-opacity=".7"/><stop offset="1" stop-color="#3aff6a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b0"/><stop offset="1" stop-color="#c8962a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- promienie art déco -->
+  <g stroke="#c8962a" stroke-width=".8" opacity=".45"><path d="M100 96 L40 30 M100 96 L64 28 M100 96 L88 28 M100 96 L112 28 M100 96 L136 28 M100 96 L160 30"/></g>
+  <!-- fajerwerki -->
+  <g stroke="#ffe08a" stroke-width="1" stroke-linecap="round">
+    <path d="M64 44 l0 -8 M64 44 l6 -6 M64 44 l8 0 M64 44 l6 6 M64 44 l0 8 M64 44 l-6 6 M64 44 l-8 0 M64 44 l-6 -6"/>
+  </g>
+  <g stroke="#ff8ac8" stroke-width="1" stroke-linecap="round"><path d="M142 40 l0 -6 M142 40 l5 -4 M142 40 l6 0 M142 40 l5 4 M142 40 l0 6 M142 40 l-5 4 M142 40 l-6 0 M142 40 l-5 -4"/></g>
+  <!-- rezydencja -->
+  <path d="M46 102 V76 H62 V66 L100 50 L138 66 V76 H154 V102Z" fill="#0c0e12"/>
+  <path d="M96 50 V40 H104 V50" fill="#0c0e12"/>
+  <g fill="url(#z)">
+    <rect x="52" y="82" width="5" height="8"/><rect x="62" y="82" width="5" height="8"/><rect x="72" y="72" width="5" height="8"/><rect x="82" y="72" width="5" height="8"/><rect x="92" y="72" width="5" height="8"/>
+    <rect x="103" y="72" width="5" height="8"/><rect x="113" y="72" width="5" height="8"/><rect x="123" y="72" width="5" height="8"/><rect x="133" y="82" width="5" height="8"/><rect x="143" y="82" width="5" height="8"/>
+    <rect x="94" y="88" width="12" height="14"/>
+  </g>
+  <!-- woda zatoki -->
+  <rect y="102" width="200" height="98" fill="#06100e"/>
+  <path d="M94 104 V124 M106 104 V122 M70 106 V118 M130 106 V118" stroke="#ffd27a" stroke-width="2" opacity=".3" stroke-dasharray="2 3"/>
+  <!-- pomost i zielone światło -->
+  <path d="M96 120 H150 V123 H96Z" fill="#0c1814"/><path d="M102 123 V130 M116 123 V130 M130 123 V130 M144 123 V130" stroke="#0c1814" stroke-width="1.6"/>
+  <rect x="146" y="106" width="2" height="14" fill="#0c1814"/>
+  <circle cx="147" cy="105" r="14" fill="url(#g)"/><circle cx="147" cy="105" r="2.2" fill="#d0ffd8"/>
+  <path d="M147 124 V146" stroke="#3aff6a" stroke-width="2" opacity=".35"/>
+  <!-- złota rama -->
+  <path d="M36 0 V200 M164 0 V200" stroke="#c8962a" stroke-width=".8" opacity=".5"/>
+</svg>

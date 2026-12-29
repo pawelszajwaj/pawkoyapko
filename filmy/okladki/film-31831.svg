@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- K-PAX: trawnik przed szpitalem nocą, mężczyzna w ciemnych okularach patrzy w gwiaździste niebo, jedna gwiazda świeci mocniej i sięga ku niemu promieniem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05061a"/><stop offset=".65" stop-color="#1a2a5a"/><stop offset="1" stop-color="#4a5a8a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff"/><stop offset=".2" stop-color="#c8e0ff" stop-opacity=".9"/><stop offset="1" stop-color="#8ab0ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0ecff" stop-opacity=".5"/><stop offset="1" stop-color="#e0ecff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="40" cy="40" r=".8"/><circle cx="58" cy="62" r=".6"/><circle cx="80" cy="36" r="1"/><circle cx="96" cy="70" r=".6"/><circle cx="160" cy="80" r=".7"/><circle cx="150" cy="50" r=".6"/><circle cx="44" cy="90" r=".7"/><circle cx="70" cy="84" r=".5"/><circle cx="168" cy="100" r=".6"/></g>
+  <!-- gwiazda K-PAX z promieniem -->
+  <path d="M132 42 L94 116 H104Z" fill="url(#p)"/>
+  <circle cx="132" cy="42" r="20" fill="url(#g)"/>
+  <path d="M132 30 V54 M120 42 H144" stroke="#fff" stroke-width=".8"/>
+  <!-- szpital -->
+  <path d="M20 118 V84 H70 V118Z M150 118 V90 H184 V118Z" fill="#141a34"/>
+  <g fill="#e8f0d0" opacity=".7"><rect x="26" y="90" width="6" height="5"/><rect x="38" y="90" width="6" height="5" opacity=".4"/><rect x="50" y="98" width="6" height="5"/><rect x="26" y="104" width="6" height="5" opacity=".5"/><rect x="156" y="96" width="6" height="5"/><rect x="168" y="104" width="6" height="5" opacity=".5"/></g>
+  <!-- drzewo -->
+  <path d="M76 118 V96" stroke="#0a0e22" stroke-width="2.4"/><circle cx="76" cy="90" r="10" fill="#0a0e22"/>
+  <!-- trawnik -->
+  <path d="M0 116 Q100 108 200 118 V200 H0Z" fill="#0c1428"/>
+  <!-- mężczyzna patrzący w górę -->
+  <g fill="#05081a">
+    <circle cx="100" cy="98" r="4.4"/><path d="M94 104 H106 L108 126 H92Z"/>
+    <path d="M95 106 L90 118 M105 106 L110 118" stroke="#05081a" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <path d="M97 96 H103" stroke="#2a3a6a" stroke-width="1.2"/>
+  <ellipse cx="100" cy="127" rx="16" ry="2" fill="#c8e0ff" opacity=".25"/>
+</svg>

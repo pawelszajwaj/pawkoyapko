@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 41 · brakuje: 174**
+**Gotowe: 51 · brakuje: 164**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-544545.svg` | Jesteś Bogiem | 2012 | Biograficzny, Dramat, Muzyczny | do obejrzenia |
-| `film-506934.svg` | Wielki Gatsby (The Great Gatsby) | 2013 | Melodramat | do obejrzenia |
-| `film-31831.svg` | K-PAX | 2001 | Dramat | do obejrzenia |
-| `film-468296.svg` | Slumdog. Milioner z ulicy (Slumdog Millionaire) | 2008 | Dramat | do obejrzenia |
-| `film-124613.svg` | Kod da Vinci (The Da Vinci Code) | 2006 | Thriller | do obejrzenia |
-| `film-40252.svg` | Efekt motyla (The Butterfly Effect) | 2004 | Thriller, Sci-Fi | do obejrzenia |
-| `film-31864.svg` | Piękny umysł (A Beautiful Mind) | 2001 | Biograficzny, Dramat | do obejrzenia |
-| `film-187.svg` | Titanic | 1997 | Melodramat, Katastroficzny | do obejrzenia |
-| `film-179.svg` | Szeregowiec Ryan (Saving Private Ryan) | 1998 | Dramat, Wojenny | do obejrzenia |
-| `film-10035859.svg` | Zniknięcia (Weapons) | 2025 | Horror | obejrzane · ★6 |
 | `film-825.svg` | Szósty zmysł (The Sixth Sense) | 1999 | Thriller | obejrzane · ★7 |
 | `film-10090550.svg` | Normal | 2025 | Akcja, Kryminał, Czarna komedia | obejrzane · ★5 |
 | `film-4185.svg` | Wielka draka w chińskiej dzielnicy (Big Trouble in Little China) | 1986 | Fantasy, Komedia, Akcja | obejrzane · ★9 |
@@ -189,6 +179,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10011435.svg` — Morska bestia
 - `film-10019588.svg` — Hipnoza
 - `film-10033704.svg` — Witajcie w Hope
+- `film-10035859.svg` — Zniknięcia
 - `film-10048611.svg` — Baw się dobrze i przeżyj
 - `film-10075493.svg` — Dziki Koń Dziewięć
 - `film-10105493.svg` — Sunlight
@@ -201,21 +192,30 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-11815.svg` — Wykidajło
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
+- `film-124613.svg` — Kod da Vinci
 - `film-1333.svg` — Cela
 - `film-144.svg` — Piąty element
 - `film-177777.svg` — Swing Girls
+- `film-179.svg` — Szeregowiec Ryan
+- `film-187.svg` — Titanic
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-309678.svg` — Turecki Spiderman
 - `film-31041.svg` — Obłędny rycerz
 - `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31419.svg` — Helikopter w ogniu
 - `film-31686.svg` — Dzień próby
+- `film-31831.svg` — K-PAX
+- `film-31864.svg` — Piękny umysł
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-335872.svg` — Wielkie kino
 - `film-390538.svg` — Fehérlófia
+- `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
 - `film-4292.svg` — Bohater ostatniej akcji
+- `film-468296.svg` — Slumdog. Milioner z ulicy
+- `film-506934.svg` — Wielki Gatsby
+- `film-544545.svg` — Jesteś Bogiem
 - `film-596885.svg` — John ginie na końcu
 - `film-614165.svg` — Operacja Argo
 - `film-658802.svg` — Przełęcz ocalonych
