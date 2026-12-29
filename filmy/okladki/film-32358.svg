@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 8 Mila: zimowy Detroit w szarym świetle, wzdłuż pustej ulicy stoi rząd opuszczonych drewnianych domów z zabitymi oknami, przed jednym pali się ognisko w beczce, na schodach leży mikrofon na kablu i zeszyt z notatkami, a nad wszystkim wznosi się ciemny komin fabryki samochodów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4e58"/><stop offset="1" stop-color="#8a8e94"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fabryka -->
+  <g fill="#3a3e44"><rect x="150" y="50" width="50" height="40"/><rect x="164" y="24" width="8" height="30"/><rect x="180" y="30" width="8" height="24"/></g>
+  <path d="M168 24 Q160 14 170 6 M184 30 Q178 20 186 12" stroke="#a8acb4" stroke-width="3" fill="none" opacity=".5"/>
+  <!-- domy -->
+  <g><path d="M60 98 V64 L80 50 L100 64 V98Z" fill="#6a5a4a"/><path d="M104 98 V68 L122 56 L140 68 V98Z" fill="#5a4a40"/></g>
+  <g fill="#c8b890"><rect x="66" y="72" width="10" height="10"/><rect x="84" y="72" width="10" height="10"/><rect x="112" y="74" width="10" height="10"/></g>
+  <g stroke="#5a4030" stroke-width="1.4"><path d="M66 72 L76 82 M76 72 L66 82 M84 72 L94 82 M112 74 L122 84"/></g>
+  <rect x="126" y="78" width="8" height="20" fill="#2a1e18"/>
+  <!-- śnieg -->
+  <path d="M0 98 H200 V200 H0Z" fill="#c8ccd4"/>
+  <!-- beczka z ogniem -->
+  <g transform="translate(150 100)"><rect x="-7" y="-2" width="14" height="16" fill="#3a2a2a"/><path d="M-5 -2 Q-5 -12 0 -16 Q2 -8 5 -12 Q7 -4 5 -2Z" fill="#ff7a1a"/><circle cx="0" cy="-6" r="14" fill="#ff7a1a" opacity=".15"/></g>
+  <!-- mikrofon i zeszyt -->
+  <g transform="translate(88 112)"><rect x="-1.4" y="-2" width="12" height="3" rx="1.4" fill="#2a2a2a" transform="rotate(-10)"/><circle cx="-2" cy="0" r="3" fill="#5a5a5a"/><path d="M10 -1 Q20 6 30 0" stroke="#1a1a1a" stroke-width="1" fill="none"/></g>
+  <g transform="translate(116 114) rotate(8)"><rect x="-8" y="-5" width="16" height="10" fill="#f0f0e8"/><g stroke="#3a3a8a" stroke-width=".4"><path d="M-6 -2 H6 M-6 0 H4 M-6 2 H6"/></g><path d="M-8 -5 V5" stroke="#1a1a1a" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14161a"/>
+</svg>

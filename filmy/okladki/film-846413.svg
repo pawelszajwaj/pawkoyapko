@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- O wszystko zadbam: sterylne biuro opiekunki prawnej w pastelowych barwach, na tablicy korkowej wiszą rzędy zdjęć-polaroidów z pustymi ramkami powiązane kolorowymi nitkami, na idealnie czystym biurku stoi waporyzator i leży plik akt opiekuńczych, a obok stoi pudełeczko z czerwonymi pinezkami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8c8d0"/><stop offset="1" stop-color="#f8e8e8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- tablica korkowa -->
+  <rect x="64" y="32" width="120" height="58" fill="#c8a070"/>
+  <rect x="64" y="32" width="120" height="58" fill="none" stroke="#8a6a3a" stroke-width="2"/>
+  <g fill="#f8f8f4"><rect x="72" y="38" width="16" height="18"/><rect x="96" y="40" width="16" height="18"/><rect x="122" y="38" width="16" height="18"/><rect x="148" y="40" width="16" height="18"/><rect x="84" y="64" width="16" height="18"/><rect x="112" y="66" width="16" height="18"/><rect x="140" y="64" width="16" height="18"/></g>
+  <g fill="#d8dce4"><rect x="74" y="40" width="12" height="11"/><rect x="98" y="42" width="12" height="11"/><rect x="124" y="40" width="12" height="11"/><rect x="150" y="42" width="12" height="11"/><rect x="86" y="66" width="12" height="11"/><rect x="114" y="68" width="12" height="11"/><rect x="142" y="66" width="12" height="11"/></g>
+  <g stroke="#e81a3a" stroke-width=".8" fill="none"><path d="M80 38 L104 40 L130 38 L156 40 M92 64 L120 66 L148 64 M80 56 L92 64 M156 58 L148 64"/></g>
+  <g fill="#e81a3a"><circle cx="80" cy="38" r="1.4"/><circle cx="104" cy="40" r="1.4"/><circle cx="130" cy="38" r="1.4"/><circle cx="156" cy="40" r="1.4"/><circle cx="92" cy="64" r="1.4"/><circle cx="120" cy="66" r="1.4"/><circle cx="148" cy="64" r="1.4"/></g>
+  <!-- biurko -->
+  <rect x="50" y="98" width="150" height="5" fill="#f8f8f8"/>
+  <path d="M0 103 H200 V200 H0Z" fill="#c8a8b0"/>
+  <!-- akta -->
+  <g transform="translate(110 94)"><rect x="-16" y="-3" width="32" height="6" fill="#f0e0b0"/><rect x="-16" y="-6" width="32" height="3" fill="#e8d0a0"/><rect x="-14" y="-8" width="10" height="2" fill="#e8d0a0"/></g>
+  <!-- waporyzator -->
+  <g transform="translate(150 92)"><rect x="-2" y="-8" width="4" height="14" rx="1.4" fill="#2a2a2a"/><rect x="-1.4" y="-10" width="2.8" height="3" fill="#c8a050"/><path d="M0 -12 Q-4 -18 0 -22 Q4 -26 0 -30" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/></g>
+  <!-- szpilki -->
+  <g transform="translate(176 94)"><rect x="-6" y="-3" width="12" height="6" fill="#f8f8f8" stroke="#c8c8c8" stroke-width=".5"/><g fill="#e81a3a"><circle cx="-3" cy="-4" r="1.2"/><circle cx="0" cy="-5" r="1.2"/><circle cx="3" cy="-4" r="1.2"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1a1e"/>
+</svg>

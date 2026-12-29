@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Co w duszy gra: nocna nowojorska ulica w deszczu, z otwartego okna piwnicznego klubu jazzowego bije ciepłe światło, na mokrym chodniku stoi samotny fortepianowy taboret, a nad dachami unosi się w niebo spirala lekkich, pastelowych świecących kuleczek jak dusze w drodze do gwiazd -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a4a"/><stop offset="1" stop-color="#3a3a7a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- spirala dusz -->
+  <path d="M110 70 Q90 60 104 46 Q124 34 140 44 Q150 54 136 58" stroke="#c8f0ff" stroke-width=".6" fill="none" opacity=".5"/>
+  <g><circle cx="110" cy="70" r="3" fill="#8affd8"/><circle cx="96" cy="56" r="3" fill="#a8e8ff"/><circle cx="104" cy="46" r="2.6" fill="#c8b8ff"/><circle cx="120" cy="38" r="2.4" fill="#8affd8"/><circle cx="138" cy="42" r="2.2" fill="#a8e8ff"/><circle cx="146" cy="52" r="2" fill="#c8b8ff"/><circle cx="136" cy="58" r="1.6" fill="#8affd8"/></g>
+  <g fill="#fff" opacity=".7"><circle cx="160" cy="30" r=".8"/><circle cx="70" cy="36" r=".8"/><circle cx="180" cy="46" r=".8"/></g>
+  <!-- kamienice -->
+  <g fill="#2a2440"><rect x="0" y="54" width="60" height="46"/><rect x="150" y="62" width="50" height="38"/></g>
+  <g fill="#ffd890" opacity=".6"><rect x="10" y="62" width="6" height="8"/><rect x="40" y="62" width="6" height="8"/><rect x="160" y="70" width="6" height="8"/><rect x="180" y="70" width="6" height="8"/></g>
+  <!-- chodnik -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a2a3a"/>
+  <!-- okno klubu -->
+  <rect x="70" y="100" width="40" height="10" fill="#ffb84a"/>
+  <path d="M70 110 L56 124 H124 L110 110Z" fill="#ffb84a" opacity=".2"/>
+  <g stroke="#2a1a0a" stroke-width="1"><path d="M80 100 V110 M90 100 V110 M100 100 V110"/></g>
+  <!-- taboret -->
+  <g transform="translate(140 104)"><ellipse cx="0" cy="0" rx="8" ry="2.4" fill="#1a1a1a"/><rect x="-6" y="0" width="12" height="3" fill="#2a2a2a"/><path d="M-5 3 V14 M5 3 V14" stroke="#1a1a1a" stroke-width="1.6"/></g>
+  <!-- deszcz -->
+  <g stroke="#a8b8e8" stroke-width=".5" opacity=".4"><path d="M20 30 L18 44 M60 74 L58 88 M170 30 L168 44 M184 84 L182 98"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0a1a"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- V jak Vendetta: Londyn nocą piątego listopada, nad neogotyckim gmachem parlamentu nad Tamizą rozkwitają czerwone fajerwerki, na kamiennych schodach leży czerwona róża, obok rząd przewracających się czarnych kostek domina układających się w spiralę -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="1" stop-color="#2a1a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fajerwerki -->
+  <g stroke="#ff3a2a" stroke-width="1.2"><path d="M140 34 V22 M140 34 L150 28 M140 34 L150 40 M140 34 V46 M140 34 L130 40 M140 34 L130 28"/></g>
+  <g stroke="#ffd23a" stroke-width="1"><path d="M90 40 V32 M90 40 L97 36 M90 40 L97 44 M90 40 V48 M90 40 L83 44 M90 40 L83 36"/></g>
+  <circle cx="140" cy="34" r="16" fill="#ff3a2a" opacity=".15"/>
+  <!-- parlament -->
+  <g fill="#2a2430">
+    <rect x="70" y="66" width="130" height="24"/>
+    <rect x="76" y="46" width="12" height="20"/><path d="M76 46 L82 36 L88 46Z"/>
+    <rect x="170" y="40" width="14" height="26"/><path d="M170 40 L177 26 L184 40Z"/>
+    <g><path d="M96 66 V58 L99 54 L102 58 V66Z M110 66 V58 L113 54 L116 58 V66Z M124 66 V58 L127 54 L130 58 V66Z M138 66 V58 L141 54 L144 58 V66Z M152 66 V58 L155 54 L158 58 V66Z"/></g>
+  </g>
+  <circle cx="177" cy="48" r="3" fill="#ffd890"/>
+  <g fill="#ffb84a" opacity=".6"><rect x="78" y="72" width="2" height="5"/><rect x="92" y="72" width="2" height="5"/><rect x="106" y="72" width="2" height="5"/><rect x="120" y="72" width="2" height="5"/><rect x="134" y="72" width="2" height="5"/><rect x="148" y="72" width="2" height="5"/><rect x="162" y="72" width="2" height="5"/><rect x="176" y="72" width="2" height="5"/><rect x="190" y="72" width="2" height="5"/></g>
+  <!-- rzeka -->
+  <path d="M0 90 H200 V100 H0Z" fill="#14142a"/>
+  <!-- schody -->
+  <path d="M0 98 H200 V200 H0Z" fill="#3a3640"/>
+  <g stroke="#2a2630" stroke-width="1"><path d="M0 106 H200 M0 114 H200"/></g>
+  <!-- róża -->
+  <g transform="translate(160 101) rotate(-14)"><path d="M-14 0 H6" stroke="#2a5a2a" stroke-width="1.2"/><path d="M-6 0 L-9 -3" stroke="#2a5a2a" stroke-width="1"/><circle cx="8" cy="0" r="4" fill="#c81a2a"/><path d="M6 -1 Q8 -3 10 -1" stroke="#8a0a14" stroke-width=".8" fill="none"/></g>
+  <!-- domino -->
+  <g transform="translate(10 -8)" fill="#0a0a0a" stroke="#5a5a5a" stroke-width=".4"><rect x="70" y="104" width="4" height="10"/><rect x="78" y="104" width="4" height="10" transform="rotate(12 80 114)"/><rect x="86" y="105" width="4" height="10" transform="rotate(30 88 115)"/><rect x="94" y="108" width="4" height="10" transform="rotate(55 96 118)"/><rect x="100" y="112" width="4" height="10" transform="rotate(80 102 122)"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06060a"/>
+</svg>

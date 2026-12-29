@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dzień świra: ciasne mieszkanie w szarym warszawskim bloku o poranku, na kuchennym blacie stoi idealnie równo ustawiony rząd sześciu kubków i jajko na miękko w kieliszku, zegar ścienny wskazuje wczesną godzinę, a za oknem widać identyczne bloki i kosiarkę na trawniku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a9a8a"/><stop offset="1" stop-color="#c8ccc0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kafelki -->
+  <g stroke="#a8aca0" stroke-width=".5"><path d="M0 40 H200 M0 52 H200 M0 64 H200 M0 76 H200 M20 28 V90 M40 28 V90 M60 28 V90 M80 28 V90 M100 28 V90 M120 28 V90 M140 28 V90 M160 28 V90 M180 28 V90"/></g>
+  <!-- okno -->
+  <rect x="120" y="32" width="60" height="44" fill="#c8d8e8"/>
+  <g fill="#9a9a9a"><rect x="124" y="40" width="20" height="36"/><rect x="152" y="46" width="24" height="30"/></g>
+  <g fill="#7a7a7a"><rect x="127" y="44" width="4" height="3"/><rect x="135" y="44" width="4" height="3"/><rect x="127" y="52" width="4" height="3"/><rect x="135" y="52" width="4" height="3"/><rect x="156" y="50" width="4" height="3"/><rect x="166" y="50" width="4" height="3"/><rect x="156" y="58" width="4" height="3"/><rect x="166" y="58" width="4" height="3"/></g>
+  <path d="M150 32 V76 M120 54 H180" stroke="#f0f0f0" stroke-width="2"/>
+  <!-- zegar -->
+  <g transform="translate(90 46)"><circle r="9" fill="#f8f8f0" stroke="#3a3a3a" stroke-width="1.2"/><path d="M0 0 V-6 M0 0 L5 2" stroke="#1a1a1a" stroke-width="1"/></g>
+  <!-- blat -->
+  <rect x="60" y="86" width="140" height="6" fill="#c8b890"/>
+  <path d="M0 92 H200 V200 H0Z" fill="#5a6a5a"/>
+  <!-- kubki -->
+  <g fill="#f0f0f0" stroke="#8a8a8a" stroke-width=".5"><rect x="70" y="76" width="8" height="10"/><rect x="82" y="76" width="8" height="10"/><rect x="94" y="76" width="8" height="10"/><rect x="106" y="76" width="8" height="10"/><rect x="118" y="76" width="8" height="10"/><rect x="130" y="76" width="8" height="10"/></g>
+  <g fill="none" stroke="#f0f0f0" stroke-width="1.2"><path d="M78 79 Q81 81 78 84 M90 79 Q93 81 90 84 M102 79 Q105 81 102 84 M114 79 Q117 81 114 84 M126 79 Q129 81 126 84 M138 79 Q141 81 138 84"/></g>
+  <!-- jajko -->
+  <g transform="translate(158 82)"><path d="M-4 4 L-3 0 H3 L4 4Z" fill="#3a6ab0"/><ellipse cx="0" cy="-3" rx="3.4" ry="4.4" fill="#f8f0e0"/><path d="M-3.4 -4 L-2 -6 L0 -4 L2 -6 L3.4 -4" fill="#ffd23a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141814"/>
+</svg>

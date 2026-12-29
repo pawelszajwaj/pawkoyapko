@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Scott Pilgrim kontra świat: zimowy Toronto w stylistyce gry wideo z lat 90., zaśnieżona ulica z pikselowymi płatkami śniegu, na chodniku stoi gitara basowa oparta o wzmacniacz, nad nią wiszą kolorowe pikselowe monety i pasek życia, a z rozbitego bałwana wypada nagroda w postaci błyszczącej gwiazdki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a8a"/><stop offset="1" stop-color="#8a6ad8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pasek życia i monety -->
+  <rect x="80" y="34" width="80" height="8" fill="#1a1a2a"/><rect x="82" y="36" width="54" height="4" fill="#3aff6a"/>
+  <g fill="#ffd23a"><rect x="76" y="54" width="6" height="8"/><rect x="92" y="50" width="6" height="8"/><rect x="108" y="54" width="6" height="8"/><rect x="124" y="50" width="6" height="8"/></g>
+  <g fill="#c89a1a"><rect x="78" y="56" width="2" height="4"/><rect x="94" y="52" width="2" height="4"/><rect x="110" y="56" width="2" height="4"/><rect x="126" y="52" width="2" height="4"/></g>
+  <!-- budynki -->
+  <g fill="#2a1a5a"><rect x="0" y="60" width="30" height="40"/><rect x="160" y="54" width="40" height="46"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="6" y="68" width="6" height="6"/><rect x="166" y="62" width="6" height="6"/><rect x="180" y="74" width="6" height="6"/></g>
+  <!-- pikselowy śnieg -->
+  <g fill="#fff"><rect x="40" y="40" width="3" height="3"/><rect x="62" y="70" width="3" height="3"/><rect x="146" y="44" width="3" height="3"/><rect x="170" y="36" width="3" height="3"/><rect x="140" y="80" width="3" height="3"/><rect x="20" y="50" width="3" height="3"/></g>
+  <!-- ulica ze śniegiem -->
+  <path d="M0 98 H200 V200 H0Z" fill="#e8ecff"/>
+  <!-- wzmacniacz i bas -->
+  <g transform="translate(84 74)"><rect x="0" y="6" width="26" height="22" fill="#1a1a1a"/><rect x="3" y="10" width="20" height="14" fill="#3a3a3a"/><circle cx="13" cy="17" r="5" fill="#2a2a2a"/><g fill="#c8c8c8"><circle cx="5" cy="8" r=".8"/><circle cx="9" cy="8" r=".8"/></g></g>
+  <g transform="translate(120 70) rotate(14)"><ellipse cx="0" cy="22" rx="7" ry="9" fill="#e82a3a"/><rect x="-1.4" y="-10" width="2.8" height="30" fill="#5a3a1a"/><rect x="-2.4" y="-14" width="4.8" height="5" fill="#1a1a1a"/></g>
+  <!-- rozbity bałwan i gwiazdka -->
+  <g transform="translate(160 110)" fill="#fff" stroke="#c8ccd8" stroke-width=".6"><rect x="-10" y="-4" width="8" height="8"/><rect x="2" y="-2" width="8" height="6"/><rect x="-4" y="-12" width="6" height="6"/></g>
+  <g transform="translate(160 92)"><path d="M0 -7 L2 -2 L7 -2 L3 1 L5 6 L0 3 L-5 6 L-3 1 L-7 -2 L-2 -2Z" fill="#ffd23a"/><circle r="10" fill="#ffd23a" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14102a"/>
+</svg>

@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 360 · brakuje: 277**
+**Gotowe: 370 · brakuje: 267**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-220748.svg` | Scott Pilgrim kontra świat (Scott Pilgrim vs. the World) | 2010 | Fantasy, Przygodowy, Komedia | obejrzane · ★7 |
-| `film-31413.svg` | Dzień świra | 2002 | Dramat, Komedia, Psychologiczny | obejrzane · ★8 |
-| `film-32358.svg` | 8 Mila (8 Mile) | 2002 | Biograficzny, Dramat obyczajowy, Muzyczny | obejrzane · ★7 |
-| `film-11398.svg` | Upadek (Falling Down) | 1993 | Thriller | obejrzane · ★7 |
-| `film-650957.svg` | Smoleńsk | 2016 | Dramat | obejrzane · ★1 |
-| `film-1019.svg` | Lot nad kukułczym gniazdem (One Flew Over the Cuckoo's Nest) | 1975 | Dramat, Psychologiczny | obejrzane · ★9 |
-| `film-836650.svg` | Co w duszy gra (Soul) | 2020 | Przygodowy, Animacja, Komedia | obejrzane · ★7 |
-| `film-1210.svg` | 12 małp (Twelve Monkeys) | 1995 | Dramat, Sci-Fi | obejrzane · ★8 |
-| `film-180040.svg` | V jak Vendetta (V for Vendetta) | 2005 | Sci-Fi, Thriller | obejrzane · ★6 |
-| `film-846413.svg` | O wszystko zadbam (I Care a Lot) | 2020 | Kryminał, Thriller, Czarna komedia | obejrzane · ★5 |
 | `film-1028.svg` | Bez twarzy (Face/Off) | 1997 | Sensacyjny, Thriller | obejrzane · ★7 |
 | `film-772.svg` | Las Vegas Parano (Fear and Loathing in Las Vegas) | 1998 | Surrealistyczny, Komedia, Dramat | obejrzane · ★8 |
 | `film-824381.svg` | Guns Akimbo | 2019 | Akcja, Komedia | obejrzane · ★7 |
@@ -358,6 +348,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-10133825.svg` — Zobaczysz wszystko
 - `film-101563.svg` — Goniec
+- `film-1019.svg` — Lot nad kukułczym gniazdem
 - `film-10213.svg` — Święci z Bostonu
 - `film-1027.svg` — Chinatown
 - `film-1029.svg` — Kasyno
@@ -376,6 +367,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-109978.svg` — O dwóch takich, co poszli w miasto
 - `film-112584.svg` — Sin City - Miasto grzechu
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
+- `film-11398.svg` — Upadek
 - `film-1142.svg` — Psy
 - `film-114802.svg` — Playtime
 - `film-115059.svg` — Oldboy
@@ -385,6 +377,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-119215.svg` — Szybcy i wściekli: Tokio Drift
 - `film-12032.svg` — Zoolander
 - `film-12077.svg` — Ściśle tajne
+- `film-1210.svg` — 12 małp
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-121881.svg` — Wysyp żywych trupów
 - `film-124382.svg` — John Carter
@@ -403,6 +396,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-144.svg` — Piąty element
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
+- `film-180040.svg` — V jak Vendetta
 - `film-187.svg` — Titanic
 - `film-191345.svg` — Zodiak
 - `film-192246.svg` — Pingwiny: przygoda na wyspie
@@ -411,6 +405,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
 - `film-219794.svg` — Flash
+- `film-220748.svg` — Scott Pilgrim kontra świat
 - `film-239166.svg` — Aż poleje się krew
 - `film-247603.svg` — Nacho Libre
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
@@ -423,6 +418,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-309678.svg` — Turecki Spiderman
 - `film-31041.svg` — Obłędny rycerz
 - `film-31407.svg` — Pieśni z drugiego piętra
+- `film-31413.svg` — Dzień świra
 - `film-31419.svg` — Helikopter w ogniu
 - `film-31686.svg` — Dzień próby
 - `film-31828.svg` — Płatny morderca
@@ -431,6 +427,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
+- `film-32358.svg` — 8 Mila
 - `film-32375.svg` — Equilibrium
 - `film-32599.svg` — Telefon
 - `film-32698.svg` — Jackie Chan: Pierwsze uderzenie
@@ -514,6 +511,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-634314.svg` — The Kick
 - `film-649608.svg` — Snowpiercer: Arka przyszłości
+- `film-650957.svg` — Smoleńsk
 - `film-653.svg` — Festen
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
@@ -591,6 +589,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-836440.svg` — Doktor Strange w multiwersum obłędu
 - `film-836441.svg` — Thor: Miłość i grom
 - `film-836649.svg` — Najmro. Kocha, kradnie, szanuje
+- `film-836650.svg` — Co w duszy gra
 - `film-837070.svg` — Zielony Rycerz. Green Knight
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
@@ -600,6 +599,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
 - `film-843869.svg` — Świnia
+- `film-846413.svg` — O wszystko zadbam
 - `film-847413.svg` — Tick, Tick... Boom!
 - `film-848389.svg` — Nieznośny ciężar wielkiego talentu
 - `film-848506.svg` — Zaułek koszmarów

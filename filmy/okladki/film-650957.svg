@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Smoleńsk: gęsta, mleczna mgła nad brzozowym lasem wczesnym kwietniowym rankiem, z oparów wyłaniają się białe pnie i nagie gałęzie, na mokrej trawie leżą biało-czerwone kwiaty i palą się znicze -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8b0b4"/><stop offset="1" stop-color="#dce0e0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- brzozy w mgle -->
+  <g fill="#e8e8e4" opacity=".55"><rect x="60" y="30" width="4" height="70"/><rect x="150" y="34" width="4" height="66"/><rect x="180" y="30" width="3" height="70"/></g>
+  <g fill="#f4f4f0"><rect x="86" y="26" width="6" height="76"/><rect x="124" y="28" width="6" height="74"/></g>
+  <g fill="#3a3a3a"><rect x="86" y="40" width="6" height="1.4"/><rect x="86" y="58" width="6" height="1.4"/><rect x="86" y="76" width="6" height="1.4"/><rect x="124" y="46" width="6" height="1.4"/><rect x="124" y="66" width="6" height="1.4"/><rect x="124" y="84" width="6" height="1.4"/></g>
+  <g stroke="#5a5a5a" stroke-width=".8" fill="none"><path d="M89 40 L78 30 M89 52 L100 40 M127 44 L138 34 M127 56 L116 46"/></g>
+  <!-- mgła -->
+  <rect x="0" y="60" width="200" height="40" fill="#f0f0f0" opacity=".5"/>
+  <!-- trawa -->
+  <path d="M0 98 H200 V200 H0Z" fill="#6a7a5a"/>
+  <!-- kwiaty -->
+  <g transform="translate(110 108)"><path d="M-6 6 L-4 -4 M0 6 V-6 M6 6 L4 -4" stroke="#3a5a2a" stroke-width=".8"/><g fill="#f8f8f8"><circle cx="-4" cy="-5" r="2.4"/><circle cx="4" cy="-5" r="2.4"/></g><circle cx="0" cy="-7" r="2.4" fill="#d81a2a"/></g>
+  <!-- znicze -->
+  <g transform="translate(80 112)"><rect x="-3" y="-4" width="6" height="8" fill="#c81a2a" opacity=".85"/><ellipse cx="0" cy="-6" rx="1.2" ry="2" fill="#ffd23a"/><circle cx="0" cy="-5" r="6" fill="#ffd23a" opacity=".2"/></g>
+  <g transform="translate(140 114)"><rect x="-3" y="-4" width="6" height="8" fill="#f0f0f0" opacity=".85"/><ellipse cx="0" cy="-6" rx="1.2" ry="2" fill="#ffd23a"/><circle cx="0" cy="-5" r="6" fill="#ffd23a" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#141810"/>
+</svg>

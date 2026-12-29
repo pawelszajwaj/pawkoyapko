@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 12 małp: Filadelfia przyszłości pokryta śniegiem i opuszczona przez ludzi, po pustej ulicy przy zrujnowanym ratuszu przechadza się niedźwiedź, a na murze widnieje graffiti z kręgiem dwunastu czerwonych małp trzymających się za ręce bez napisów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5a6a"/><stop offset="1" stop-color="#a8a8b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ratusz -->
+  <g fill="#6a6058"><rect x="110" y="50" width="70" height="50"/><rect x="134" y="26" width="22" height="24"/><path d="M134 26 L145 12 L156 26Z"/></g>
+  <circle cx="145" cy="36" r="4" fill="#d8d0c0"/>
+  <g fill="#3a3430"><rect x="116" y="60" width="8" height="10"/><rect x="130" y="60" width="8" height="10"/><rect x="152" y="60" width="8" height="10"/><rect x="166" y="60" width="8" height="10"/><rect x="138" y="80" width="14" height="20"/></g>
+  <!-- mur z graffiti -->
+  <rect x="64" y="56" width="40" height="44" fill="#8a8078"/>
+  <g transform="translate(84 76)" fill="#c81a1a">
+    <circle cx="0" cy="-12" r="2.4"/><circle cx="6" cy="-10.4" r="2.4"/><circle cx="10.4" cy="-6" r="2.4"/><circle cx="12" cy="0" r="2.4"/><circle cx="10.4" cy="6" r="2.4"/><circle cx="6" cy="10.4" r="2.4"/><circle cx="0" cy="12" r="2.4"/><circle cx="-6" cy="10.4" r="2.4"/><circle cx="-10.4" cy="6" r="2.4"/><circle cx="-12" cy="0" r="2.4"/><circle cx="-10.4" cy="-6" r="2.4"/><circle cx="-6" cy="-10.4" r="2.4"/>
+    <circle r="12" fill="none" stroke="#c81a1a" stroke-width="1.4"/>
+  </g>
+  <!-- śnieg -->
+  <path d="M0 98 Q100 94 200 100 V200 H0Z" fill="#e8ecf0"/>
+  <!-- niedźwiedź -->
+  <g transform="translate(130 104)" fill="#3a2a20"><ellipse cx="0" cy="0" rx="14" ry="7"/><circle cx="14" cy="-3" r="5"/><circle cx="16" cy="-8" r="1.6"/><rect x="-10" y="4" width="4" height="8"/><rect x="-2" y="4" width="4" height="8"/><rect x="6" y="4" width="4" height="8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14141a"/>
+</svg>
