@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Stowarzyszenie Umarłych Poetów: jesienny las w mglistym zmierzchu, w skale mała jaskinia rozświetlona świecami, w oddali wieża szkoły z internatem, klucz dzikich gęsi na niebie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3050"/><stop offset=".55" stop-color="#9a7a8a"/><stop offset="1" stop-color="#e8b888"/></linearGradient>
+    <radialGradient id="c" cx=".5" cy=".6" r=".6"><stop offset="0" stop-color="#ffe8a8"/><stop offset=".5" stop-color="#ff9a3a" stop-opacity=".7"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8d8d0" stop-opacity="0"/><stop offset=".5" stop-color="#e8d8d0" stop-opacity=".5"/><stop offset="1" stop-color="#e8d8d0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- gęsi -->
+  <path d="M112 40 l4 -3 l4 3 M120 46 l4 -3 l4 3 M128 52 l4 -3 l4 3 M104 46 l4 -3 l4 3 M96 52 l4 -3 l4 3" stroke="#2a2030" stroke-width="1" fill="none"/>
+  <!-- szkoła z wieżą -->
+  <path d="M130 92 V70 H138 V58 L142 50 L146 58 V70 H160 V92Z" fill="#5a4a5a"/>
+  <g fill="#ffd890" opacity=".8"><rect x="141" y="62" width="2" height="3"/><rect x="134" y="78" width="2" height="3"/><rect x="152" y="78" width="2" height="3"/></g>
+  <rect y="78" width="200" height="30" fill="url(#m)"/>
+  <!-- jesienne drzewa -->
+  <g>
+    <path d="M36 110 V76" stroke="#2a1a1a" stroke-width="2"/><circle cx="36" cy="72" r="14" fill="#c84a1e"/>
+    <path d="M58 110 V84" stroke="#2a1a1a" stroke-width="1.6"/><circle cx="58" cy="80" r="10" fill="#e8a02a"/>
+    <path d="M166 110 V80" stroke="#2a1a1a" stroke-width="2"/><circle cx="166" cy="76" r="13" fill="#a83a1a"/>
+  </g>
+  <!-- skała z jaskinią -->
+  <path d="M60 128 Q62 92 100 84 Q138 92 142 128Z" fill="#3a2a2a"/>
+  <path d="M84 128 Q84 104 100 100 Q116 104 116 128Z" fill="#140c0c"/>
+  <circle cx="100" cy="116" r="22" fill="url(#c)"/>
+  <g fill="#fff0c8"><rect x="94" y="116" width="2" height="7"/><rect x="100" y="114" width="2" height="9"/><rect x="106" y="117" width="2" height="6"/></g>
+  <g fill="#ffd060"><ellipse cx="95" cy="114.5" rx="1" ry="2"/><ellipse cx="101" cy="112.5" rx="1" ry="2"/><ellipse cx="107" cy="115.5" rx="1" ry="2"/></g>
+  <!-- ściółka z liśćmi -->
+  <path d="M0 122 Q100 114 200 124 V200 H0Z" fill="#2a1810"/>
+  <g fill="#e8a02a" opacity=".8"><circle cx="30" cy="132" r="1.6"/><circle cx="50" cy="140" r="1.4"/><circle cx="150" cy="134" r="1.6"/><circle cx="170" cy="142" r="1.4"/><circle cx="124" cy="146" r="1.2"/></g>
+  <g fill="#c84a1e"><circle cx="76" cy="66" r="1.4"/><circle cx="140" cy="100" r="1.2"/><circle cx="44" cy="100" r="1.3"/></g>
+</svg>

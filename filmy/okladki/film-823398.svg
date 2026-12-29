@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Łowca potworów: pustynia w burzy piaskowej, spod wydmy wynurza się ogromny rogaty potwór, przed nim mała żołnierka z bronią i zepsuty wojskowy wóz -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3a2a"/><stop offset=".5" stop-color="#c8945a"/><stop offset="1" stop-color="#f0c888"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0d0a0" stop-opacity="0"/><stop offset=".5" stop-color="#f0d0a0" stop-opacity=".5"/><stop offset="1" stop-color="#f0d0a0" stop-opacity="0"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a2a"/><stop offset="1" stop-color="#2a1a12"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="60" cy="50" r="12" fill="#fff0d0" opacity=".6"/>
+  <!-- potwór z rogami -->
+  <path d="M70 118 Q66 84 88 70 Q108 60 130 68 Q150 78 152 104 L150 118Z" fill="url(#b)"/>
+  <path d="M96 70 Q86 46 64 40 Q80 54 88 72Z M120 66 Q132 42 156 38 Q138 52 128 70Z" fill="#e8d8b8"/>
+  <path d="M96 70 Q86 46 64 40 Q80 54 88 72Z M120 66 Q132 42 156 38 Q138 52 128 70Z" fill="none" stroke="#3a2418" stroke-width=".8"/>
+  <path d="M84 88 L94 84 M130 84 L140 88" stroke="#ffcc3a" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M94 100 L100 94 L106 100 L112 94 L118 100 L124 94 L130 100" stroke="#e8d8b8" stroke-width="1.4" fill="none"/>
+  <path d="M70 92 L60 98 L66 104 M150 92 L160 96 L156 104" stroke="#2a1a12" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- tumany piasku -->
+  <rect y="76" width="200" height="30" fill="url(#p)"/>
+  <!-- wydma -->
+  <path d="M0 116 Q60 100 120 114 Q170 124 200 112 V200 H0Z" fill="#a8743a"/>
+  <path d="M60 118 Q90 104 130 116" stroke="#e8b878" stroke-width="2" fill="none"/>
+  <!-- wóz wojskowy -->
+  <g fill="#2a2418" transform="rotate(-6 46 122)"><path d="M28 126 V116 H50 L56 110 H66 V126Z"/><circle cx="36" cy="128" r="4.4"/><circle cx="58" cy="128" r="4.4"/><path d="M44 116 V108 H48 V116" /></g>
+  <!-- żołnierka -->
+  <g fill="#1a140e"><circle cx="138" cy="106" r="3.2"/><path d="M135 110 H141 L142 124 H134Z"/><path d="M135 126 L133 132 M141 126 L143 132" stroke="#1a140e" stroke-width="2.2"/><path d="M140 114 L128 110" stroke="#1a140e" stroke-width="2"/></g>
+  <path d="M0 150 H200 V200 H0Z" fill="#3a2414" opacity=".7"/>
+  <path d="M0 60 Q50 54 100 60 T200 58 M0 140 Q60 134 120 140 T200 138" stroke="#f0d0a0" stroke-width="2" opacity=".3" fill="none"/>
+</svg>

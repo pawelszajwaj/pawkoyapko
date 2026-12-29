@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Podejrzana: mglisty górski szczyt nad morzem w zielononiebieskich odcieniach, stroma skała ginie w chmurach, w dole fale; z boku przez lornetkę widać okno z ciepłym światłem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a3a4a"/><stop offset=".6" stop-color="#6a9aa0"/><stop offset="1" stop-color="#c8dcd8"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f0ec" stop-opacity="0"/><stop offset=".5" stop-color="#e8f0ec" stop-opacity=".65"/><stop offset="1" stop-color="#e8f0ec" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a2a2e"/><stop offset=".5" stop-color="#3a5a5a"/><stop offset="1" stop-color="#14222a"/></linearGradient>
+    <clipPath id="l"><circle cx="138" cy="50" r="15"/><circle cx="164" cy="50" r="15"/></clipPath>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- szczyt -->
+  <path d="M30 140 L58 66 L70 56 L78 40 L86 52 L94 48 L112 84 L130 140Z" fill="url(#r)"/>
+  <path d="M78 40 L74 62 L66 90 M94 48 L100 74" stroke="#5a7a7a" stroke-width="1" fill="none"/>
+  <rect y="60" width="200" height="34" fill="url(#m)"/>
+  <rect y="96" width="200" height="30" fill="url(#m)"/>
+  <!-- morze -->
+  <path d="M0 126 H200 V200 H0Z" fill="#14303a"/>
+  <path d="M10 132 Q20 128 30 132 T50 132 M120 136 Q130 132 140 136 T160 136 M60 146 Q70 142 80 146 T100 146" stroke="#c8dcd8" stroke-width="1" fill="none" opacity=".7"/>
+  <g transform="translate(-18 4)">
+  <!-- widok przez lornetkę -->
+  <g clip-path="url(#l)">
+    <rect x="120" y="30" width="62" height="40" fill="#2a3a4a"/>
+    <rect x="132" y="40" width="40" height="24" fill="#4a5a6a"/>
+    <rect x="140" y="44" width="12" height="14" fill="#ffd890"/><rect x="156" y="44" width="12" height="14" fill="#ffd890" opacity=".5"/>
+    <path d="M146 44 V58 M140 51 H152" stroke="#5a4a3a" stroke-width=".8"/>
+    <g fill="#3a2a2a"><circle cx="160" cy="49" r="2"/><path d="M157 58 Q160 52 163 58Z"/></g>
+  </g>
+  <g fill="none" stroke="#0a1418" stroke-width="2.4"><circle cx="138" cy="50" r="15"/><circle cx="164" cy="50" r="15"/></g>
+  </g>
+  <!-- mewa -->
+  <path d="M40 46 q4 -4 8 0 q4 -4 8 0" stroke="#1a2a2e" stroke-width="1" fill="none"/>
+</svg>

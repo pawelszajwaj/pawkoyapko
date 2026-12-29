@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Resident Evil: deszczowa noc, płonące miasto na horyzoncie, kurier z paczką ze znakiem zagrożenia biologicznego stoi na pustej ulicy, z ciemnych bram wyciągają się ręce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05080a"/><stop offset=".6" stop-color="#2a1a14"/><stop offset="1" stop-color="#8a3a14"/></linearGradient>
+    <radialGradient id="o" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#ff8a2a" stop-opacity=".9"/><stop offset="1" stop-color="#ff5a1a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#d8ffe0" stop-opacity=".6"/><stop offset="1" stop-color="#8ac8a0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <ellipse cx="110" cy="106" rx="90" ry="40" fill="url(#o)"/>
+  <!-- płonące miasto -->
+  <path d="M40 106 V82 H50 V70 H58 V86 H70 V64 H80 V90 H96 V74 H108 V86 H120 V60 H130 V84 H146 V72 H158 V106Z" fill="#14080a"/>
+  <path d="M74 64 Q70 54 78 48 Q80 56 84 54 Q82 60 80 64Z M124 60 Q120 48 130 42 Q130 50 134 50 Q132 56 130 60Z" fill="#ff8a2a"/>
+  <path d="M76 50 Q66 34 80 22 M126 44 Q120 28 134 18" stroke="#2a1a14" stroke-width="6" fill="none" opacity=".6"/>
+  <!-- ulica -->
+  <path d="M0 106 H200 V200 H0Z" fill="#0a0808"/>
+  <path d="M100 106 L60 200 M100 106 L140 200" stroke="#2a2420" stroke-width="1"/>
+  <!-- bramy z rękami -->
+  <path d="M0 40 H36 V140 H0Z M164 40 H200 V140 H164Z" fill="#0c0a0a"/>
+  <rect x="14" y="86" width="16" height="30" fill="#050404"/><rect x="170" y="90" width="16" height="30" fill="#050404"/>
+  <g stroke="#5a6a5a" stroke-width="2" stroke-linecap="round" fill="none"><path d="M30 98 L42 96 M42 96 l3 -2 M42 96 l3 1 M30 106 L40 108"/><path d="M170 102 L160 100 M160 100 l-3 -2 M160 100 l-3 1"/></g>
+  <!-- latarnia -->
+  <circle cx="100" cy="72" r="18" fill="url(#l)"/>
+  <!-- kurier z paczką -->
+  <g fill="#050404">
+    <circle cx="100" cy="92" r="4"/><path d="M96 90 Q100 84 104 90Z"/>
+    <path d="M95 97 H105 L106 118 H94Z"/>
+    <path d="M96 118 L94 130 M104 118 L106 130" stroke="#050404" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="98" y="102" width="16" height="12" fill="#b8925a"/>
+  <path d="M106 104 a2 2 0 1 0 .1 0 M106 108 l-3 3 M106 108 l3 3 M106 108 v-3" stroke="#c81a1a" stroke-width="1" fill="none"/>
+  <circle cx="106" cy="108" r="3.4" fill="none" stroke="#c81a1a" stroke-width=".8"/>
+  <!-- deszcz -->
+  <path d="M50 20 l-3 12 M80 30 l-3 12 M130 16 l-3 12 M150 40 l-3 12 M60 60 l-3 12 M110 50 l-3 12 M140 80 l-3 12 M70 120 l-3 12 M130 130 l-3 12 M40 150 l-3 12 M160 150 l-3 12" stroke="#c8d0d8" stroke-width=".7" opacity=".5"/>
+</svg>

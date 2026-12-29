@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Tajny agent: Recife 1977 w tygodniu karnawału, kolorowe kolonialne fasady, serpentyny nad ulicą, żółty garbus z kierowcą w ciemnych okularach; w zatoce za domami płetwa rekina -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a8ab0"/><stop offset=".6" stop-color="#7ad0d8"/><stop offset="1" stop-color="#f0e0a8"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8ab0"/><stop offset="1" stop-color="#1a5a7a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zatoka z płetwą -->
+  <rect y="56" width="200" height="20" fill="url(#m)"/>
+  <path d="M146 66 L156 54 L158 66Z" fill="#2a3a4a"/><path d="M140 67 Q150 64 164 67" stroke="#e8f8ff" stroke-width=".8" fill="none"/>
+  <!-- fasady -->
+  <g>
+    <rect x="20" y="64" width="34" height="56" fill="#f0a8c8"/><rect x="54" y="72" width="30" height="48" fill="#ffd25a"/>
+    <rect x="116" y="70" width="30" height="50" fill="#7ac8a0"/><rect x="146" y="62" width="34" height="58" fill="#f08a5a"/>
+    <path d="M20 64 H54 V60 H20Z M146 62 H180 V58 H146Z" fill="#fff6e8"/>
+  </g>
+  <g fill="#fff6e8">
+    <rect x="26" y="72" width="8" height="12" rx="4"/><rect x="40" y="72" width="8" height="12" rx="4"/><rect x="60" y="80" width="7" height="11" rx="3.5"/><rect x="72" y="80" width="7" height="11" rx="3.5"/>
+    <rect x="122" y="78" width="7" height="11" rx="3.5"/><rect x="134" y="78" width="7" height="11" rx="3.5"/><rect x="152" y="70" width="8" height="12" rx="4"/><rect x="166" y="70" width="8" height="12" rx="4"/>
+  </g>
+  <path d="M84 120 V84 H116 V120Z" fill="#c8d8e8"/>
+  <!-- serpentyny i konfetti -->
+  <g fill="none" stroke-width="1.6"><path d="M20 50 Q60 64 100 48 Q140 64 180 50" stroke="#e83a6a"/><path d="M20 44 Q60 56 100 40 Q140 56 180 42" stroke="#ffd23a"/></g>
+  <g><circle cx="44" cy="40" r="1.6" fill="#3ac8e8"/><circle cx="76" cy="36" r="1.6" fill="#e83a6a"/><circle cx="128" cy="38" r="1.6" fill="#3ae87a"/><circle cx="160" cy="34" r="1.6" fill="#ffd23a"/><rect x="104" y="30" width="3" height="2" fill="#e83a6a"/><rect x="60" y="54" width="3" height="2" fill="#3ac8e8"/></g>
+  <!-- ulica -->
+  <path d="M0 120 H200 V200 H0Z" fill="#3a3030"/>
+  <!-- żółty garbus -->
+  <g>
+    <path d="M60 132 Q60 118 74 112 Q88 98 106 100 Q124 102 132 116 Q142 120 142 132Z" fill="#ffcc1a"/>
+    <path d="M80 112 Q90 104 100 104 V114 H78Z M104 104 Q118 104 124 114 H104Z" fill="#2a3a4a"/>
+    <circle cx="80" cy="134" r="8" fill="#1a1414"/><circle cx="80" cy="134" r="3" fill="#a8a8b0"/>
+    <circle cx="124" cy="134" r="8" fill="#1a1414"/><circle cx="124" cy="134" r="3" fill="#a8a8b0"/>
+    <path d="M58 128 H144" stroke="#c8c8d0" stroke-width="1.6"/>
+  </g>
+  <g fill="#1a1414"><circle cx="112" cy="108" r="3.2"/><path d="M107 114 Q112 110 117 114Z"/></g>
+  <path d="M109 107 H115" stroke="#000" stroke-width="1.6"/>
+</svg>

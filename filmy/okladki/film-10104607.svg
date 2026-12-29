@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Digger: wieża wiertnicza tryska czarną ropą w czerwone, burzowe niebo, woda zalewa równinę, na szczycie wieży maleńki magnat w garniturze pozuje z rozłożonymi rękami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a0a"/><stop offset=".5" stop-color="#8a2a1a"/><stop offset=".85" stop-color="#f08a3a"/><stop offset="1" stop-color="#ffc870"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a3a"/><stop offset="1" stop-color="#0c0606"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmura burzowa -->
+  <path d="M20 46 Q30 30 50 36 Q60 22 80 30 Q96 20 108 32 Q126 26 136 38 Q156 34 170 48 Q150 56 120 52 Q90 60 60 52 Q40 56 20 46Z" fill="#2a1010" opacity=".8"/>
+  <!-- gejzer ropy -->
+  <path d="M100 66 Q92 54 96 40 Q86 36 88 28 Q100 32 100 40 Q100 28 112 26 Q114 36 104 42 Q110 54 102 66Z" fill="#0a0606"/>
+  <g fill="#0a0606"><circle cx="84" cy="44" r="2.4"/><circle cx="118" cy="40" r="2"/><circle cx="78" cy="56" r="1.6"/><circle cx="124" cy="54" r="1.8"/><ellipse cx="90" cy="64" rx="1.4" ry="2.4"/><ellipse cx="112" cy="70" rx="1.4" ry="2.4"/></g>
+  <!-- wieża wiertnicza -->
+  <g stroke="#140a08" stroke-width="2" fill="none">
+    <path d="M84 120 L98 66 H102 L116 120"/>
+    <path d="M88 106 H112 M91 92 H109 M94 80 H106 M88 106 L109 92 M112 106 L91 92 M91 92 L106 80 M109 92 L94 80"/>
+  </g>
+  <rect x="94" y="64" width="12" height="3" fill="#140a08"/>
+  <!-- magnat na szczycie -->
+  <g fill="#140a08"><circle cx="100" cy="56" r="2.4"/><path d="M98 58 H102 L103 64 H97Z"/><path d="M97 59 L91 56 M103 59 L109 56" stroke="#140a08" stroke-width="1.4"/></g>
+  <!-- równina zalewana wodą -->
+  <path d="M0 116 H200 V200 H0Z" fill="url(#w)"/>
+  <path d="M10 124 H70 M120 128 H190 M30 136 H110" stroke="#ffc870" stroke-width="1" opacity=".5"/>
+  <!-- tonące słupy i dachy -->
+  <path d="M30 122 V112 L38 106 L46 112 V122Z M150 122 V110 L160 104 L170 110 V122Z" fill="#2a1414"/>
+  <path d="M60 126 V100 M58 102 H62 M140 126 V104" stroke="#2a1414" stroke-width="1.4"/>
+  <!-- plama ropy na wodzie -->
+  <ellipse cx="100" cy="126" rx="40" ry="6" fill="#0a0606" opacity=".85"/>
+  <path d="M70 126 Q100 122 130 126" stroke="#8a5ac8" stroke-width=".8" opacity=".6" fill="none"/>
+</svg>

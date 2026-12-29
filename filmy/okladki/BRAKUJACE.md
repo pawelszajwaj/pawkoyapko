@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 61 · brakuje: 154**
+**Gotowe: 71 · brakuje: 144**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-1262.svg` | Stowarzyszenie Umarłych Poetów (Dead Poets Society) | 1989 | Dramat | obejrzane · ★8 |
-| `film-10104607.svg` | Digger | 2026 | Czarna komedia | obejrzane · ★7 |
-| `film-10075167.svg` | Resident Evil | 2026 | Horror | obejrzane · ★7 |
-| `film-10099388.svg` | Backrooms. Bez wyjścia (Backrooms) | 2026 | Sci-Fi, Horror | obejrzane · ★7 |
-| `film-10093937.svg` | Super Mario Galaxy Film (The Super Mario Galaxy Movie) | 2026 | Komedia, Animacja, Przygodowy | obejrzane · ★5 |
-| `film-10075964.svg` | Tajny agent (O Agente Secreto) | 2025 | Thriller | obejrzane · ★7 |
-| `film-823398.svg` | Łowca potworów (Monster Hunter) | 2020 | Fantasy, Akcja | obejrzane · ★3 |
-| `film-862867.svg` | Podejrzana (Heojil kyolshim) | 2022 | Romans, Kryminał | obejrzane · ★5 |
-| `film-10047841.svg` | Projekt Hail Mary (Project Hail Mary) | 2026 | Sci-Fi | obejrzane · ★8 |
-| `film-10056999.svg` | Wielki Marty (Marty Supreme) | 2025 | Dramat, Sportowy, Komedia | obejrzane · ★10 |
 | `film-107587.svg` | Sekretne życie Waltera Mitty (The Secret Life of Walter Mitty) | 2013 | Fantasy, Komedia, Dramat | obejrzane · ★7 |
 | `film-877096.svg` | Żywy czy martwy: Film z serii "Na noże" (Wake Up Dead Man: A Knives Out Mystery) | 2025 | Dramat, Komedia, Kryminał | obejrzane · ★7 |
 | `film-34184.svg` | Statek miłości (Boat Trip) | 2002 | Komedia | obejrzane · ★5 |
@@ -171,10 +161,17 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10019588.svg` — Hipnoza
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
+- `film-10047841.svg` — Projekt Hail Mary
 - `film-10048611.svg` — Baw się dobrze i przeżyj
+- `film-10056999.svg` — Wielki Marty
 - `film-10057628.svg` — Lalka
+- `film-10075167.svg` — Resident Evil
 - `film-10075493.svg` — Dziki Koń Dziewięć
+- `film-10075964.svg` — Tajny agent
 - `film-10090550.svg` — Normal
+- `film-10093937.svg` — Super Mario Galaxy Film
+- `film-10099388.svg` — Backrooms. Bez wyjścia
+- `film-10104607.svg` — Digger
 - `film-10105493.svg` — Sunlight
 - `film-10107735.svg` — Koniec
 - `film-10115409.svg` — Primetime
@@ -188,6 +185,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-124613.svg` — Kod da Vinci
+- `film-1262.svg` — Stowarzyszenie Umarłych Poetów
 - `film-1333.svg` — Cela
 - `film-144.svg` — Piąty element
 - `film-177777.svg` — Swing Girls
@@ -224,6 +222,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-816343.svg` — Mutafukaz
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
+- `film-823398.svg` — Łowca potworów
 - `film-825.svg` — Szósty zmysł
+- `film-862867.svg` — Podejrzana
 - `film-9190.svg` — Rocky
 - `film-94702.svg` — Puls
