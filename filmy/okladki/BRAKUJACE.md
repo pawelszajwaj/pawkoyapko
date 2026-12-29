@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 260 · brakuje: 377**
+**Gotowe: 270 · brakuje: 367**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-875499.svg` | Belle (Belle: Ryū to Sobakasu no Hime) | 2021 | Sci-Fi, Anime | obejrzane · ★7 |
-| `film-247603.svg` | Nacho Libre | 2006 | Sportowy, Komedia | obejrzane · ★6 |
-| `film-504.svg` | Osiem milimetrów (8MM) | 1999 | Thriller | obejrzane · ★7 |
-| `film-870351.svg` | Red Rocket | 2021 | Dramat, Komedia | obejrzane · ★8 |
-| `film-836649.svg` | Najmro. Kocha, kradnie, szanuje | 2021 | Komedia, Akcja | obejrzane · ★7 |
-| `film-875490.svg` | Drive My Car | 2021 | Dramat | obejrzane · ★7 |
-| `film-441997.svg` | Rock'N'Rolla (RocknRolla) | 2008 | Kryminał | obejrzane · ★7 |
-| `film-127025.svg` | Wojna światów (War of the Worlds) | 2005 | Dramat, Sci-Fi | obejrzane · ★7 |
-| `film-794077.svg` | Chiński łącznik (Zhong Guo Tui Xiao Yuan) | 2017 | Dramat, Wojenny, Akcja | obejrzane · ★2 |
-| `film-1326.svg` | Przekręt (Snatch) | 2000 | Komedia kryminalna | obejrzane · ★8 |
 | `film-626318.svg` | Batman (The Batman) | 2022 | Kryminał, Akcja, Dramat, Sci-Fi | obejrzane · ★9 |
 | `film-1027.svg` | Chinatown | 1974 | Film-Noir, Kryminał | obejrzane · ★7 |
 | `film-859721.svg` | Nasze magiczne Encanto (Encanto) | 2021 | Musical, Animacja, Przygodowy, Familijny | obejrzane · ★6 |
@@ -480,7 +470,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
+- `film-127025.svg` — Wojna światów
 - `film-130394.svg` — Dom
+- `film-1326.svg` — Przekręt
 - `film-1333.svg` — Cela
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-144.svg` — Piąty element
@@ -492,6 +484,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-196558.svg` — Na fali
 - `film-207.svg` — Żołnierze kosmosu
 - `film-219794.svg` — Flash
+- `film-247603.svg` — Nacho Libre
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30710.svg` — Martwe zło 2
@@ -530,11 +523,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-418967.svg` — Kod nieśmiertelności
 - `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
+- `film-441997.svg` — Rock'N'Rolla
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-473111.svg` — Moon
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
+- `film-504.svg` — Osiem milimetrów
 - `film-506934.svg` — Wielki Gatsby
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
@@ -590,6 +585,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-7851.svg` — Mortal Kombat
 - `film-787414.svg` — Tour de doping
 - `film-792556.svg` — John Wick 3
+- `film-794077.svg` — Chiński łącznik
 - `film-7947.svg` — Super-bohaterowie
 - `film-795349.svg` — Shrek 5
 - `film-801191.svg` — SNAFU
@@ -609,6 +605,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-836440.svg` — Doktor Strange w multiwersum obłędu
 - `film-836441.svg` — Thor: Miłość i grom
+- `film-836649.svg` — Najmro. Kocha, kradnie, szanuje
 - `film-837508.svg` — Gladiator II
 - `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
 - `film-841602.svg` — Wiking
@@ -634,9 +631,12 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-869679.svg` — Nie!
 - `film-870175.svg` — Kos
+- `film-870351.svg` — Red Rocket
 - `film-8716.svg` — Pocałunek wampira
 - `film-873373.svg` — Zbrodnie przyszłości
 - `film-874687.svg` — Biedne istoty
+- `film-875490.svg` — Drive My Car
+- `film-875499.svg` — Belle
 - `film-875647.svg` — Menu
 - `film-876242.svg` — Glass Onion: Film z serii "Na noże"
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"

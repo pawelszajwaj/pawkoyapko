@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Belle: wirtualny świat U – nieskończone miasto z białych wież unoszących się w różowo-błękitnej przestrzeni, na ogromnym latającym wielorybie pokrytym głośnikami stoi mała scena z kwiatami, a w dole po prawdziwej rzece na japońskiej wsi płynie zwykły kajak -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9ac8"/><stop offset=".6" stop-color="#a8c8ff"/><stop offset="1" stop-color="#e8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieże -->
+  <g fill="#fff" opacity=".85"><rect x="20" y="30" width="6" height="50"/><rect x="32" y="40" width="4" height="40"/><rect x="164" y="26" width="6" height="54"/><rect x="176" y="38" width="4" height="42"/><rect x="46" y="50" width="3" height="30"/><rect x="152" y="48" width="3" height="32"/></g>
+  <!-- wieloryb -->
+  <g transform="translate(100 52)">
+    <path d="M-40 4 Q-36 -10 -6 -12 Q24 -12 34 -4 L50 -14 L46 2 L52 14 L34 6 Q20 14 -6 14 Q-36 14 -40 4Z" fill="#5a6ab0"/>
+    <g fill="#2a3a7a"><circle cx="-20" cy="2" r="3"/><circle cx="-8" cy="4" r="3"/><circle cx="4" cy="4" r="3"/><circle cx="16" cy="2" r="3"/></g>
+    <path d="M-10 -12 H10 V-16 H-10Z" fill="#f0e8f8"/>
+    <g fill="#ff5a8a"><circle cx="-8" cy="-17" r="2"/><circle cx="-2" cy="-18" r="2"/><circle cx="4" cy="-17" r="2"/><circle cx="9" cy="-18" r="2"/></g>
+  </g>
+  <!-- prawdziwy świat -->
+  <path d="M0 88 Q50 80 100 88 T200 86 V200 H0Z" fill="#5a8a4a"/>
+  <path d="M60 92 Q100 88 140 96 L150 124 H40Z" fill="#5a9ac8"/>
+  <g transform="translate(96 108)"><path d="M-10 0 Q0 4 10 0 L8 -2 H-8Z" fill="#ffd23a"/></g>
+  <g fill="#3a6a3a"><circle cx="24" cy="92" r="8"/><circle cx="176" cy="92" r="8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a2a1a"/>
+</svg>

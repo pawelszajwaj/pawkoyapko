@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Przekręt: brudna przyczepa kempingowa na cygańskim obozowisku w szarym brytyjskim świetle, na ziemi ring z liny, obok pod budą siedzi pies z piszczącą zabawką, a w powietrzu leci ogromny diament, rzucający tęczowe refleksy -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a7078"/><stop offset="1" stop-color="#a8a8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- diament -->
+  <g transform="translate(110 46)">
+    <path d="M-14 -6 L-8 -12 H8 L14 -6 L0 12Z" fill="#e8f8ff"/>
+    <path d="M-14 -6 H14 M-8 -12 L-4 -6 L0 12 L4 -6 L8 -12 M-4 -6 L0 -12 L4 -6" stroke="#8ac8e8" stroke-width=".7" fill="none"/>
+    <path d="M14 -2 L40 -6 M14 0 L38 6 M-14 -2 L-40 -8" stroke="#ff8ad8" stroke-width=".8" opacity=".7"/>
+    <path d="M14 -1 L40 0 M-14 -1 L-40 0" stroke="#8ae8ff" stroke-width=".8" opacity=".7"/>
+  </g>
+  <!-- przyczepa -->
+  <g transform="translate(110 68)"><rect x="0" y="0" width="64" height="30" rx="6" fill="#d8d0b8"/><rect x="0" y="12" width="64" height="4" fill="#8a3a2a"/><rect x="8" y="4" width="16" height="8" fill="#5a6a7a"/><rect x="40" y="10" width="12" height="20" fill="#6a5a4a"/><circle cx="24" cy="31" r="5" fill="#2a2a2a"/></g>
+  <!-- ziemia -->
+  <path d="M0 98 H200 V200 H0Z" fill="#6a5a44"/>
+  <!-- ring z liny -->
+  <path d="M10 116 L30 100 H90 L100 116Z" fill="none" stroke="#c8a870" stroke-width="1.4"/>
+  <g stroke="#5a4a3a" stroke-width="1.4"><path d="M30 100 V90 M90 100 V90 M10 116 V106 M100 116 V106"/></g>
+  <!-- pies z zabawką -->
+  <g transform="translate(150 108)"><path d="M-10 -10 H10 L12 -2 V4 H-12 V-2Z" fill="#6a4a2a"/><path d="M-10 -10 L0 -16 L10 -10Z" fill="#5a3a1a"/><rect x="-5" y="-4" width="10" height="8" fill="#1a1a1a"/>
+    <g transform="translate(-20 0)" fill="#c8a080"><ellipse cx="0" cy="0" rx="6" ry="3.4"/><circle cx="5" cy="-3" r="3"/><path d="M4 -6 L3 -9 L6 -6Z"/><path d="M-4 3 V6 M3 3 V6" stroke="#c8a080" stroke-width="1.4"/><circle cx="9" cy="-1" r="1.6" fill="#ff5ab0"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e1a14"/>
+</svg>
