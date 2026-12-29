@@ -41,6 +41,9 @@ body{color:#f1ecea;overflow-x:hidden}
 .regal-dol{justify-content:center;border-top:1px solid #000;padding:.3rem .6rem}
 .dzial{font-family:var(--krzyk);font-weight:900;font-size:.85rem;letter-spacing:.08em;color:#fff;background:var(--czerwien);padding:.35rem .6rem;border-radius:2px}
 .ile{font-size:.85rem;color:#b9b2b0}
+.szukaj{font:.85rem system-ui,sans-serif;color:#f1ecea;background:#111;border:1px solid #3a3a3e;border-radius:3px;padding:.5rem .7rem;width:17rem;max-width:100%;min-width:0}
+.szukaj:focus{outline:none;border-color:var(--czerwien);box-shadow:0 0 0 2px rgba(208,18,27,.35)}
+.szukaj::placeholder{color:#7d7775}
 .przyciski{display:flex;gap:.4rem;margin-left:auto}
 .btn{font:900 .72rem/1 var(--krzyk);letter-spacing:.04em;text-transform:uppercase;cursor:pointer;padding:.6rem .8rem;border-radius:3px;
   color:#eee;background:#2c2c2f;border:1px solid #3d3d41;transition:background .15s}

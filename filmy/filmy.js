@@ -5,7 +5,7 @@
 // dane z /filmy/filmweb/dane.json, który codziennie odświeża tools/filmweb_fetch.py).
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = s => String(s || '').toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pad = n => String(n).padStart(2, '0');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -421,6 +421,7 @@ function rysuj(){
   if (ZAPLECZE){
     rysujDzialy();
     $('losuj').hidden = dzial !== 'chce';
+    $('ile').textContent = !szukane ? opisZaplecza : kolejnosc.length ? `znaleziono: ${kolejnosc.length}` : 'nic tu nie ma';
     $('losuj').disabled = !kolejnosc.length;
     return;
   }
@@ -431,6 +432,7 @@ function rysuj(){
 const naStrone = s => { strona = s; rysuj(); };
 
 // ---------- dane ----------
+let szukane = '', opisZaplecza = '';
 function zbudujZaplecze(){
   const d = zaplecze || {obejrzane: [], chce: [], tytuly: {}};
   const film = (x, chce) => {
@@ -451,6 +453,12 @@ function zbudujZaplecze(){
     chce: wszystkie.filter(f => f.typ === 'film' && f.status !== 'obejrzane'),
     obejrzane: wszystkie.filter(f => f.typ === 'film' && f.status === 'obejrzane'),
   };
+  if (szukane){
+    // wszystkie słowa muszą pasować: tytuł (polski i oryginalny), rok, reżyser, obsada, gatunek, mój komentarz
+    const slowa = norm(szukane).split(' ').filter(Boolean);
+    const pasuje = f => { const t = ' ' + norm([f.tytul, f.pl, f.rok, f.rezyser, ...(f.obsada || []), f.gatunek, f.notatka].join(' ')); return slowa.every(w => t.includes(w)); };
+    for (const k in wDziale) wDziale[k] = wDziale[k].filter(pasuje);
+  }
   liczby = Object.fromEntries(Object.entries(wDziale).map(([k, v]) => [k, v.length]));
   kolejnosc = wDziale[dzial].map(f => f.id);
 }
@@ -692,6 +700,14 @@ $('dzialy')?.addEventListener('click', e => {
   dzial = b.dataset.dzial; strona = 0;
   zbuduj(); rysuj();
 });
+$('szukaj')?.addEventListener('input', e => {
+  szukane = e.target.value.trim(); strona = 0;
+  zbuduj();
+  // nic w tym dziale, a w drugim coś jest → przejdź tam
+  const inny = Object.keys(DZIALY).find(k => liczby[k]);
+  if (!kolejnosc.length && inny){ dzial = inny; zbuduj(); }
+  rysuj();
+});
 addEventListener('keydown', e => {
   if (document.querySelector('dialog[open]') || e.target.closest('input,textarea')) return;
   if (e.key === 'ArrowRight' && !$('dalej').disabled) naStrone(strona + 1);
@@ -743,7 +759,7 @@ new ResizeObserver(() => {
       zaplecze = dane;
       okladki = new Set(spis.gotowe || []);
       okladkiWersja = String(okladki.size);  // nowa okładka w spisie → przeglądarka pobierze pliki od nowa
-      if (zaplecze.zaktualizowano) $('ile').textContent = `z Filmwebu · ${new Date(zaplecze.zaktualizowano).toLocaleDateString('pl-PL')}`;
+      if (zaplecze.zaktualizowano) opisZaplecza = `z Filmwebu · ${new Date(zaplecze.zaktualizowano).toLocaleDateString('pl-PL')}`;
     } else {
       const [d, fw] = await Promise.all([
         fetch('/filmy/filmy.json', {cache: 'no-cache'}).then(r => r.json()),
