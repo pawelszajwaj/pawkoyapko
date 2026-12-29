@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Cast Away – poza światem: bezludna wysepka na Pacyfiku pod palącym słońcem, na białym piasku leży kilka nierozpakowanych paczek kurierskich, obok porzucona siatkówkowa piłka z czerwonym odciskiem dłoni, a przy wodzie stoi prowizoryczna tratwa z żaglem z plandeki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa8e8"/><stop offset="1" stop-color="#d8f4ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="150" cy="40" r="10" fill="#fff8d0"/>
+  <!-- morze -->
+  <path d="M0 74 H200 V92 H0Z" fill="#1a9ac8"/>
+  <path d="M0 86 Q20 82 40 86 T80 86" stroke="#e8f8ff" stroke-width="1" fill="none"/>
+  <!-- skała z palmą -->
+  <path d="M60 90 Q70 60 96 56 Q110 60 110 90Z" fill="#6a6a5a"/>
+  <path d="M88 60 Q86 40 92 30" stroke="#5a4a2a" stroke-width="2" fill="none"/>
+  <path d="M92 30 Q80 24 74 28 Q84 26 92 30 Q100 22 110 26 Q100 26 92 30Z" fill="#2a8a3a"/>
+  <!-- tratwa -->
+  <g transform="translate(154 86)"><rect x="-14" y="0" width="28" height="4" fill="#8a6a3a"/><path d="M0 0 V-22" stroke="#5a4a2a" stroke-width="1.4"/><path d="M0 -20 L14 -6 H0Z" fill="#c8c0a0"/></g>
+  <!-- plaża -->
+  <path d="M0 88 Q100 84 200 90 V200 H0Z" fill="#f8ecc8"/>
+  <!-- paczki -->
+  <g><rect x="60" y="100" width="18" height="12" fill="#c8a070"/><path d="M60 106 H78 M69 100 V112" stroke="#a88050" stroke-width="1"/><rect x="66" y="94" width="12" height="8" fill="#b8905a"/></g>
+  <!-- piłka -->
+  <g transform="translate(110 106)"><circle r="8" fill="#f8f8f0"/><g stroke="#c8c0b0" stroke-width=".6" fill="none"><path d="M-8 0 Q0 -4 8 0 M-4 -7 Q0 0 -4 7 M4 -7 Q8 0 4 7"/></g><path d="M-3 -2 Q-4 2 -1 4 Q2 4 3 1 L4 -3 L2 -1 L2 -4 L0 -1 L-1 -4 L-1 -1Z" fill="#c81a1a" opacity=".85"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a160c"/>
+</svg>

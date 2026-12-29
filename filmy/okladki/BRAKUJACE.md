@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 490 · brakuje: 147**
+**Gotowe: 500 · brakuje: 137**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-142402.svg` | Harry Potter i Książę Półkrwi (Harry Potter and the Half-Blood Prince) | 2009 | Familijny, Przygodowy, Fantasy | obejrzane · ★8 |
-| `film-1146.svg` | Vabank | 1981 | Komedia kryminalna | obejrzane · ★8 |
-| `film-375629.svg` | Interstellar | 2014 | Sci-Fi | obejrzane · ★10 |
-| `film-494685.svg` | Madagaskar 3 (Madagascar 3: Europe's Most Wanted) | 2012 | Animacja, Przygodowy, Komedia, Familijny | obejrzane · ★6 |
-| `film-478702.svg` | Iron Man 2 | 2010 | Sci-Fi, Akcja | obejrzane · ★6 |
-| `film-459974.svg` | Siedem dusz (Seven Pounds) | 2008 | Dramat | obejrzane · ★6 |
-| `film-125973.svg` | Shrek Trzeci (Shrek the Third) | 2007 | Animacja, Familijny, Komedia | obejrzane · ★7 |
-| `film-1470.svg` | Cast Away - poza światem (Cast Away) | 2000 | Dramat | obejrzane · ★8 |
-| `film-34281.svg` | Spider-Man 2 | 2004 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-9695.svg` | Spider-Man | 2002 | Akcja, Sci-Fi | obejrzane · ★7 |
 | `film-138713.svg` | Spider-Man 3 | 2007 | Akcja, Sci-Fi | obejrzane · ★7 |
 | `film-30588.svg` | Szybcy i wściekli (The Fast and the Furious) | 2001 | Akcja | obejrzane · ★8 |
 | `film-95492.svg` | Ja, robot (I, Robot) | 2004 | Thriller, Sci-Fi | obejrzane · ★8 |
@@ -258,6 +248,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
 - `film-11398.svg` — Upadek
 - `film-1142.svg` — Psy
+- `film-1146.svg` — Vabank
 - `film-1147.svg` — Vabank II, czyli riposta
 - `film-114802.svg` — Playtime
 - `film-115059.svg` — Oldboy
@@ -281,6 +272,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-124382.svg` — John Carter
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
+- `film-125973.svg` — Shrek Trzeci
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
 - `film-1267.svg` — Missisipi w ogniu
 - `film-1270.svg` — Szklana pułapka
@@ -295,7 +287,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-133588.svg` — 13. dzielnica
 - `film-136005.svg` — Infiltracja
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
+- `film-142402.svg` — Harry Potter i Książę Półkrwi
 - `film-144.svg` — Piąty element
+- `film-1470.svg` — Cast Away - poza światem
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
 - `film-180040.svg` — V jak Vendetta
@@ -352,6 +346,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
+- `film-34281.svg` — Spider-Man 2
 - `film-34317.svg` — Jesus Christ Superstar
 - `film-34359.svg` — Memories
 - `film-34393.svg` — Battle Royale
@@ -363,6 +358,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-35914.svg` — 28 dni później
 - `film-36447.svg` — Ostatni samuraj
 - `film-37511.svg` — Tożsamość
+- `film-375629.svg` — Interstellar
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
 - `film-394398.svg` — Wielki Mike. The Blind Side
@@ -381,6 +377,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-441997.svg` — Rock'N'Rolla
 - `film-451244.svg` — Skyfall
 - `film-453210.svg` — Percy Jackson i Bogowie Olimpijscy: Złodziej Pioruna
+- `film-459974.svg` — Siedem dusz
 - `film-461946.svg` — Zapaśnik
 - `film-464256.svg` — Wyspa tajemnic
 - `film-468296.svg` — Slumdog. Milioner z ulicy
@@ -388,6 +385,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-471852.svg` — W pogoni
 - `film-473111.svg` — Moon
 - `film-476580.svg` — Gran Torino
+- `film-478702.svg` — Iron Man 2
 - `film-479133.svg` — To już jest koniec
 - `film-480582.svg` — Bronson
 - `film-481898.svg` — Ip Man
@@ -396,6 +394,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
 - `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
+- `film-494685.svg` — Madagaskar 3
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
 - `film-506756.svg` — Mroczny Rycerz powstaje
@@ -645,6 +644,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-94702.svg` — Puls
 - `film-94738.svg` — W 80 dni dookoła świata
 - `film-95747.svg` — Mad Max: Na drodze gniewu
+- `film-9695.svg` — Spider-Man
 - `film-971.svg` — Księżniczka Mononoke
 - `film-9877.svg` — Super Mario Bros.
 - `film-99027.svg` — Skazany na bluesa

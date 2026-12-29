@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Interstellar: bezkresne pole kukurydzy na amerykańskiej prerii, od horyzontu nadciąga ogromna, brunatna ściana burzy pyłowej, przed nią stoi drewniany dom farmy i stary pickup, a na ganku na pierwszym planie leży zegarek na rękę ze wskazówką drgającą w kurzu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa8c0"/><stop offset="1" stop-color="#e0d0a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- burza pyłowa -->
+  <path d="M0 80 Q10 40 40 50 Q60 26 90 40 Q120 22 150 38 Q180 28 200 44 V84 H0Z" fill="#8a6a4a"/>
+  <path d="M0 84 Q20 60 50 66 Q80 52 110 62 Q140 50 170 60 Q190 56 200 62 V86 H0Z" fill="#a8845a"/>
+  <!-- dom -->
+  <g transform="translate(128 64)"><rect x="-16" y="6" width="32" height="20" fill="#e8e0d0"/><path d="M-20 6 L0 -6 L20 6Z" fill="#6a5a4a"/><rect x="-10" y="12" width="6" height="6" fill="#5a6a7a"/><rect x="4" y="12" width="6" height="6" fill="#5a6a7a"/><rect x="-18" y="24" width="36" height="2" fill="#a89a80"/></g>
+  <!-- pickup -->
+  <g transform="translate(76 82)"><path d="M0 10 V4 H16 V10Z" fill="#4a6a8a"/><path d="M16 10 V0 L20 -2 H28 L32 4 V10Z" fill="#4a6a8a"/><path d="M22 -1 H28 L30 3 H20Z" fill="#c8d8e0"/><circle cx="7" cy="11" r="3" fill="#1a1a1a"/><circle cx="26" cy="11" r="3" fill="#1a1a1a"/></g>
+  <!-- kukurydza -->
+  <path d="M0 90 H200 V200 H0Z" fill="#7a8a3a"/>
+  <g stroke="#5a7a2a" stroke-width="1.4"><path d="M6 108 V90 M14 110 V88 M22 108 V90 M30 112 V90 M150 108 V90 M158 110 V88 M166 108 V90 M174 112 V90 M182 108 V90 M190 110 V88 M198 108 V90"/></g>
+  <g fill="#e8c860"><ellipse cx="14" cy="94" rx="1.4" ry="3"/><ellipse cx="166" cy="96" rx="1.4" ry="3"/><ellipse cx="190" cy="94" rx="1.4" ry="3"/></g>
+  <!-- ganek -->
+  <path d="M40 104 H160 V124 H40Z" fill="#8a6a4a"/>
+  <g stroke="#6a4a2a" stroke-width=".8"><path d="M40 110 H160 M40 116 H160"/></g>
+  <g fill="#c8a878" opacity=".5"><ellipse cx="80" cy="106" rx="20" ry="2"/><ellipse cx="130" cy="108" rx="16" ry="1.4"/></g>
+  <!-- zegarek -->
+  <g transform="translate(104 110)"><path d="M-12 0 H-6 M6 0 H12" stroke="#3a2a1a" stroke-width="3"/><circle r="6" fill="#c8ccd4"/><circle r="4.6" fill="#f8f4e8"/><path d="M0 0 V-3.4 M0 0 L2.4 1.4" stroke="#1a1a1a" stroke-width=".7"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14100a"/>
+</svg>

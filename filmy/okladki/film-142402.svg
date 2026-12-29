@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Harry Potter i Książę Półkrwi: mroczna sala lekcyjna eliksirów w zamkowych lochach, przez wąskie okno widać zamek na urwisku pod burzowym niebem, na stole leży zniszczony stary podręcznik z gęstymi odręcznymi bazgrołami na marginesach, a obok bulgocze kociołek i stoi maleńka fiolka ze złotym, migoczącym płynem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14201c"/><stop offset="1" stop-color="#2a3a30"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno -->
+  <path d="M130 30 H170 V80 H130Z M130 30 Q150 18 170 30" fill="#3a4a5a"/>
+  <g fill="#1a1e24"><path d="M134 80 L138 60 L146 56 L150 46 L154 56 L162 60 L166 80Z"/><rect x="148" y="40" width="4" height="12"/></g>
+  <g fill="#ffd890"><rect x="144" y="64" width="2" height="2"/><rect x="154" y="66" width="2" height="2"/></g>
+  <path d="M150 28 V80 M130 54 H170" stroke="#3a3a30" stroke-width="2"/>
+  <!-- półki ze słojami -->
+  <rect x="56" y="44" width="56" height="2" fill="#4a3a24"/>
+  <g><rect x="60" y="34" width="6" height="10" fill="#5a8a6a" opacity=".7"/><rect x="70" y="36" width="6" height="8" fill="#8a5a8a" opacity=".7"/><rect x="80" y="32" width="6" height="12" fill="#6a8aa8" opacity=".7"/><rect x="92" y="36" width="8" height="8" fill="#a88a4a" opacity=".7"/></g>
+  <!-- kociołek -->
+  <g transform="translate(76 86)"><path d="M-14 -6 Q-16 10 0 12 Q16 10 14 -6Z" fill="#1a1a1a"/><ellipse cy="-6" rx="14" ry="3" fill="#3aa86a"/><g fill="#8affb0" opacity=".6"><circle cx="-4" cy="-8" r="1.4"/><circle cx="4" cy="-10" r="1"/></g><path d="M-2 -10 Q-6 -20 0 -28" stroke="#8ac8a0" stroke-width="2" fill="none" opacity=".4"/></g>
+  <!-- stół -->
+  <path d="M0 96 H200 V200 H0Z" fill="#3a2a1a"/>
+  <!-- podręcznik -->
+  <g transform="translate(116 106) rotate(-6)"><path d="M-20 -8 L0 -6 L20 -8 V6 L0 8 L-20 6Z" fill="#e8dcc0"/><path d="M0 -6 V8" stroke="#8a7a5a" stroke-width=".8"/><g stroke="#2a2a4a" stroke-width=".5" fill="none"><path d="M-18 -5 Q-14 -6 -10 -4 T-2 -5 M-18 -2 Q-12 -3 -6 -1 M-18 1 Q-14 0 -10 2 M2 -5 Q8 -7 12 -4 M4 -2 Q10 -3 18 -2 M2 2 Q6 0 10 3 T18 2 M-16 4 Q-10 3 -4 5"/></g></g>
+  <!-- fiolka -->
+  <g transform="translate(150 104)"><path d="M-3 -8 H3 V-4 Q6 0 4 6 H-4 Q-6 0 -3 -4Z" fill="#ffd23a" opacity=".9"/><rect x="-2" y="-10" width="4" height="2" fill="#8a5a2a"/><circle r="10" fill="#ffd23a" opacity=".2"/><g fill="#fff8d0"><circle cx="-1" cy="0" r=".6"/><circle cx="1" cy="3" r=".6"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0c08"/>
+</svg>

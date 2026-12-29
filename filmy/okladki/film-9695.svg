@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Spider-Man: nocny Nowy Jork nad East River, na stalowych linach wysoko nad wodą wisi czerwony wagonik kolejki linowej, w tle rozświetlony most, a na dachu z wieżą ciśnień na pierwszym planie leży pomarańczowa, świecąca kula w kształcie dyni -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset="1" stop-color="#3a2a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- most -->
+  <g stroke="#5a6a8a" stroke-width="1.4" opacity=".7"><path d="M120 50 V80 M170 50 V80 M100 80 Q145 50 200 80" fill="none"/></g>
+  <path d="M90 78 H200" stroke="#5a6a8a" stroke-width="2"/>
+  <g fill="#ffd890"><circle cx="110" cy="78" r=".8"/><circle cx="130" cy="78" r=".8"/><circle cx="150" cy="78" r=".8"/><circle cx="170" cy="78" r=".8"/><circle cx="190" cy="78" r=".8"/></g>
+  <!-- rzeka -->
+  <path d="M0 80 H200 V96 H0Z" fill="#1a1a3a"/>
+  <!-- liny i wagonik -->
+  <path d="M0 30 L200 50 M0 34 L200 54" stroke="#8a8a9a" stroke-width=".6"/>
+  <g transform="translate(100 44)"><path d="M0 -4 V4" stroke="#8a8a9a" stroke-width="1"/><rect x="-12" y="4" width="24" height="16" rx="2" fill="#c81a1a"/><g fill="#ffe8a0"><rect x="-9" y="7" width="5" height="6"/><rect x="-2" y="7" width="5" height="6"/><rect x="5" y="7" width="4" height="6"/></g></g>
+  <!-- dach -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a2430"/>
+  <!-- wieża ciśnień -->
+  <g transform="translate(160 74)"><path d="M-10 -10 Q0 -16 10 -10 V10 H-10Z" fill="#5a3a2a"/><g stroke="#3a2a1a" stroke-width=".6"><path d="M-10 -4 H10 M-10 2 H10"/></g><path d="M-8 10 L-10 22 M8 10 L10 22 M-9 16 H9" stroke="#3a2a1a" stroke-width="1.4"/></g>
+  <!-- dynia -->
+  <g transform="translate(96 108)"><ellipse rx="8" ry="7" fill="#ff8a1a"/><g stroke="#c85a0a" stroke-width=".8" fill="none"><path d="M-4 -6 Q-6 0 -4 6 M4 -6 Q6 0 4 6 M0 -7 V7"/></g><rect x="-1" y="-10" width="2" height="3" fill="#3a3a3a"/><g fill="#ffe84a"><path d="M-5 -2 L-3 -4 L-1 -2Z"/><path d="M1 -2 L3 -4 L5 -2Z"/><path d="M-4 2 Q0 5 4 2Z"/></g><circle r="14" fill="#ff8a1a" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#08060c"/>
+</svg>

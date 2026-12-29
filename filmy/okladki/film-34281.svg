@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Spider-Man 2: nadziemna kolejka mknie nocą po wiadukcie między wieżowcami Nowego Jorku, z jej rozbitej przedniej szyby sypie się szkło, iskry tryskają spod kół na zakręcie, a na torach przed nią zostały już tylko rozwiane w powietrzu białe nici -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1428"/><stop offset="1" stop-color="#3a3a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieżowce -->
+  <g fill="#1a2030"><rect x="0" y="30" width="30" height="70"/><rect x="34" y="40" width="22" height="60"/><rect x="150" y="26" width="24" height="74"/><rect x="178" y="40" width="22" height="60"/></g>
+  <g fill="#ffd890" opacity=".5"><rect x="6" y="40" width="3" height="3"/><rect x="18" y="56" width="3" height="3"/><rect x="40" y="50" width="3" height="3"/><rect x="156" y="36" width="3" height="3"/><rect x="164" y="60" width="3" height="3"/><rect x="186" y="50" width="3" height="3"/></g>
+  <!-- wiadukt -->
+  <path d="M0 80 H200 V86 H0Z" fill="#3a3a44"/>
+  <g fill="#3a3a44"><rect x="40" y="86" width="6" height="14"/><rect x="120" y="86" width="6" height="14"/></g>
+  <!-- kolejka -->
+  <g transform="translate(60 56)">
+    <rect x="0" y="0" width="80" height="22" rx="3" fill="#c8ccd4"/>
+    <rect x="72" y="2" width="10" height="18" rx="2" fill="#a8acb4"/>
+    <g fill="#ffe8a0"><rect x="6" y="4" width="10" height="8"/><rect x="20" y="4" width="10" height="8"/><rect x="34" y="4" width="10" height="8"/><rect x="48" y="4" width="10" height="8"/></g>
+    <rect x="74" y="4" width="6" height="8" fill="#1a1a2a"/>
+    <path d="M0 16 H80" stroke="#c81a1a" stroke-width="2"/>
+    <g fill="#c8e8ff"><path d="M84 6 l3 -2 l1 3Z"/><path d="M88 12 l3 -1 l-1 3Z"/><path d="M86 2 l2 -2 l2 2Z"/></g>
+  </g>
+  <!-- iskry -->
+  <g stroke="#ffd23a" stroke-width=".8"><path d="M70 80 L62 76 M76 80 L70 74 M130 80 L136 74 M134 80 L142 78"/></g>
+  <!-- nici -->
+  <g stroke="#f0f0f8" stroke-width=".6" opacity=".7" fill="none"><path d="M150 82 Q170 60 196 40 M150 82 Q172 70 200 66 M150 82 Q160 50 170 28"/></g>
+  <!-- ulica -->
+  <path d="M0 98 H200 V200 H0Z" fill="#1a1a24"/>
+  <g fill="#c8e8ff" opacity=".6"><path d="M96 110 l3 -2 l1 3Z"/><path d="M120 106 l2 -2 l2 2Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06060c"/>
+</svg>
