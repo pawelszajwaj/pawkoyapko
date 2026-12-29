@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Lalka: Warszawa ok. 1878 o zmierzchu, ulica z latarniami gazowymi i dorożką, oświetlona witryna sklepu z porcelanową lalką, nad dachami balon -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2440"/><stop offset=".55" stop-color="#8a5a6a"/><stop offset="1" stop-color="#e0a878"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe8b0" stop-opacity=".9"/><stop offset="1" stop-color="#ffc870" stop-opacity="0"/></radialGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c8"/><stop offset="1" stop-color="#e8a858"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- balon -->
+  <path d="M136 30 Q124 30 124 44 Q124 54 134 60 H140 Q150 54 150 44 Q150 30 136 30Z" fill="#c8a060"/>
+  <path d="M137 30 Q130 44 134 60 M137 30 Q144 44 140 60" stroke="#8a6a3a" stroke-width=".8" fill="none"/>
+  <path d="M134 60 L135 66 M140 60 L139 66" stroke="#3a2a2a" stroke-width=".6"/><rect x="134" y="66" width="6" height="4" fill="#3a2a2a"/>
+  <!-- kamienice -->
+  <g fill="#2a1e28">
+    <path d="M20 120 V60 H52 V120Z"/><path d="M52 120 V70 H80 L86 64 L92 70 V120Z"/>
+    <path d="M108 120 V66 H140 V120Z"/><path d="M140 120 V58 L156 50 L172 58 V120Z"/>
+  </g>
+  <g fill="#ffd890" opacity=".75"><rect x="26" y="68" width="5" height="8"/><rect x="40" y="68" width="5" height="8"/><rect x="58" y="78" width="5" height="8"/><rect x="114" y="74" width="5" height="8"/><rect x="128" y="74" width="5" height="8" opacity=".5"/><rect x="150" y="66" width="5" height="8"/><rect x="160" y="80" width="5" height="8"/></g>
+  <!-- witryna sklepu z lalką -->
+  <rect x="58" y="94" width="28" height="22" fill="url(#w)"/>
+  <path d="M56 92 H88" stroke="#5a3a2a" stroke-width="3"/>
+  <g fill="#3a2a2a"><circle cx="72" cy="100" r="2.6"/><path d="M68 104 Q72 102 76 104 L78 114 H66Z"/></g>
+  <path d="M68 104 Q72 102 76 104 L78 114 H66Z" fill="#e8c8d0" opacity=".7"/>
+  <!-- latarnie gazowe -->
+  <g><circle cx="100" cy="86" r="10" fill="url(#l)"/><path d="M100 120 V88" stroke="#1a1218" stroke-width="1.6"/><path d="M97 82 H103 L102 90 H98Z" fill="#ffe8b0"/>
+     <circle cx="176" cy="88" r="10" fill="url(#l)"/><path d="M176 120 V90" stroke="#1a1218" stroke-width="1.6"/><path d="M173 84 H179 L178 92 H174Z" fill="#ffe8b0"/></g>
+  <!-- bruk -->
+  <path d="M0 120 H200 V200 H0Z" fill="#1a1218"/>
+  <path d="M0 126 H200 M0 136 H200" stroke="#3a2a30" stroke-width=".8"/>
+  <!-- dorożka -->
+  <g fill="#0c080c">
+    <path d="M118 128 H144 V114 Q144 108 136 108 H124 Q118 108 118 114Z"/>
+    <circle cx="124" cy="130" r="6" fill="none" stroke="#0c080c" stroke-width="1.6"/><circle cx="140" cy="130" r="6" fill="none" stroke="#0c080c" stroke-width="1.6"/>
+    <path d="M118 118 L104 120"  stroke="#0c080c" stroke-width="1.4"/>
+    <ellipse cx="96" cy="118" rx="9" ry="4"/><path d="M89 116 L84 108 L80 109 L81 112 L86 114Z"/><path d="M90 120 V130 M94 121 V131 M100 121 V130 M103 120 V129" stroke="#0c080c" stroke-width="1.6"/>
+  </g>
+</svg>

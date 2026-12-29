@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wielka draka w chińskiej dzielnicy: wielka ciężarówka wjeżdża w deszczu do zaułka, światła reflektorów, nad nią unoszą się trzy postacie w szerokich kapeluszach, z rąk strzelają pioruny -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#2a0a3a"/><stop offset="1" stop-color="#0a2a2a"/></linearGradient>
+    <linearGradient id="h" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff6d0" stop-opacity=".6"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></linearGradient>
+    <radialGradient id="e" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#bfffe8"/><stop offset=".4" stop-color="#3affc8" stop-opacity=".5"/><stop offset="1" stop-color="#3affc8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany zaułka -->
+  <path d="M0 0 H44 L62 120 H0Z M200 0 H156 L138 120 H200Z" fill="#12061a"/>
+  <rect x="20" y="40" width="10" height="26" fill="#ff2e63" opacity=".8"/><rect x="170" y="54" width="10" height="20" fill="#3affc8" opacity=".7"/>
+  <g transform="translate(0 14)">
+  <!-- trzy postacie w kapeluszach -->
+  <circle cx="100" cy="50" r="34" fill="url(#e)"/>
+  <g fill="#05020a">
+    <path d="M70 46 L82 40 L94 46Z"/><path d="M76 46 H88 L92 72 H72Z"/>
+    <path d="M88 36 L100 30 L112 36Z"/><path d="M94 36 H106 L110 64 H90Z"/>
+    <path d="M106 46 L118 40 L130 46Z"/><path d="M112 46 H124 L128 72 H108Z"/>
+  </g>
+  <g stroke="#e8f8ff" stroke-width="1.4" fill="none">
+    <path d="M72 56 L60 62 L64 66 L50 74"/><path d="M128 56 L140 60 L136 64 L152 70"/><path d="M100 34 L98 26 L102 24 L100 16"/>
+  </g>
+  <g stroke="#3affc8" stroke-width="4" fill="none" opacity=".3"><path d="M72 56 L60 62 L64 66 L50 74"/><path d="M128 56 L140 60 L136 64 L152 70"/></g>
+  </g>
+  <!-- światła reflektorów -->
+  <path d="M70 120 L56 80 H144 L130 120Z" fill="url(#h)" opacity=".5"/>
+  <!-- ciężarówka od frontu -->
+  <path d="M66 140 V104 Q66 96 74 96 H126 Q134 96 134 104 V140Z" fill="#1a1a22"/>
+  <path d="M72 100 H128 V114 H72Z" fill="#3a4a6a"/>
+  <path d="M100 100 V114" stroke="#1a1a22" stroke-width="2"/>
+  <rect x="78" y="120" width="44" height="12" fill="#5a5a66"/><path d="M80 123 H120 M80 126 H120 M80 129 H120" stroke="#2a2a32" stroke-width="1"/>
+  <circle cx="72" cy="124" r="5" fill="#fff6d0"/><circle cx="128" cy="124" r="5" fill="#fff6d0"/>
+  <rect x="68" y="90" width="4" height="10" fill="#8a8a96"/><rect x="128" y="90" width="4" height="10" fill="#8a8a96"/>
+  <!-- mokry bruk -->
+  <path d="M0 120 H200 V200 H0Z" fill="#06030c" opacity=".4"/>
+  <path d="M0 140 H200 V200 H0Z" fill="#06030c"/>
+  <path d="M72 142 V170 M128 142 V170" stroke="#fff6d0" stroke-width="4" opacity=".2"/>
+  <!-- deszcz -->
+  <path d="M30 20 l-4 14 M60 10 l-4 14 M150 20 l-4 14 M176 90 l-4 14 M40 90 l-4 14 M120 80 l-4 14 M86 84 l-4 14 M160 130 l-4 14 M20 130 l-4 14" stroke="#c8d8ff" stroke-width=".7" opacity=".5"/>
+</svg>

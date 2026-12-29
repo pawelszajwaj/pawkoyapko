@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mortal Kombat: kamienny most bez barierek nad otchłanią najeżoną kolcami, fioletowa noc, wielki blady księżyc, na moście dwie sylwetki w pozycji do walki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a1458"/><stop offset="1" stop-color="#1a0828"/></linearGradient>
+    <radialGradient id="k" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4f0ff"/><stop offset=".7" stop-color="#c8b8f0"/><stop offset="1" stop-color="#8a6ad0"/></radialGradient>
+    <radialGradient id="p" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c8b8ff" stop-opacity=".45"/><stop offset="1" stop-color="#c8b8ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0828"/><stop offset="1" stop-color="#05020a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="100" cy="56" r="46" fill="url(#p)"/>
+  <circle cx="100" cy="56" r="26" fill="url(#k)"/>
+  <path d="M90 48 a4 3 0 1 0 .1 0 M108 62 a5 3 0 1 0 .1 0" fill="#a898d0" opacity=".6"/>
+  <!-- iglice skał w oddali -->
+  <path d="M0 96 L14 60 L22 90 L30 70 L38 96Z M162 96 L170 66 L178 92 L188 58 L200 96Z" fill="#1e0a30"/>
+  <!-- most -->
+  <path d="M0 96 H200 V104 H0Z" fill="#2a1a3a"/>
+  <path d="M0 104 H200 V108 H0Z" fill="#14081e"/>
+  <path d="M30 104 V112 M70 104 V112 M110 104 V112 M150 104 V112 M190 104 V112" stroke="#14081e" stroke-width="3"/>
+  <!-- dwie sylwetki w pozycji do walki -->
+  <g fill="#05020a">
+    <circle cx="78" cy="74" r="3.6"/><path d="M75 78 H81 L82 88 L86 96 H82 L78 90 L74 96 H70 L74 88Z"/>
+    <path d="M81 80 L88 78 M76 80 L82 74" stroke="#05020a" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="122" cy="72" r="3.6"/><path d="M119 76 H125 L126 88 L130 96 H126 L122 90 L118 96 H114 L118 88Z"/>
+    <path d="M119 78 L112 74 M124 78 L116 80" stroke="#05020a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- otchłań z kolcami -->
+  <rect y="108" width="200" height="92" fill="url(#o)"/>
+  <g fill="#3a2a4a">
+    <path d="M10 200 L16 136 L22 200Z M30 200 L34 150 L38 200Z M50 200 L57 128 L64 200Z M74 200 L78 146 L82 200Z M92 200 L98 132 L104 200Z M116 200 L120 150 L124 200Z M134 200 L141 126 L148 200Z M158 200 L162 144 L166 200Z M176 200 L182 134 L188 200Z"/>
+  </g>
+  <g fill="#8a7aa8" opacity=".6"><path d="M16 136 L18 150 L15 150Z M57 128 L60 146 L56 146Z M98 132 L101 148 L97 148Z M141 126 L144 144 L140 144Z M182 134 L185 150 L181 150Z"/></g>
+</svg>

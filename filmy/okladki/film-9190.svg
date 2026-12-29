@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Rocky: świt nad Filadelfią, szerokie kamienne schody prowadzące do muzeum z kolumnami, na górze schodów mała postać w dresie z uniesionymi pięściami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a7a"/><stop offset=".45" stop-color="#d88a7a"/><stop offset=".75" stop-color="#ffc88a"/><stop offset="1" stop-color="#ffe0b0"/></linearGradient>
+    <radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d0"/><stop offset=".5" stop-color="#ffd890" stop-opacity=".7"/><stop offset="1" stop-color="#ffd890" stop-opacity="0"/></radialGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a89080"/><stop offset="1" stop-color="#3a2a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="140" cy="58" r="40" fill="url(#s)"/>
+  <!-- miasto w dali za schodami -->
+  <path d="M0 76 V60 H12 V52 H20 V64 H30 V76Z M170 76 V54 H180 V44 H188 V58 H200 V76Z" fill="#7a6a8a" opacity=".7"/>
+  <!-- muzeum z kolumnami -->
+  <path d="M40 76 L100 58 L160 76Z" fill="#c8a890"/>
+  <rect x="44" y="76" width="112" height="6" fill="#b89880"/>
+  <g fill="#d8bca4"><rect x="50" y="82" width="5" height="22"/><rect x="62" y="82" width="5" height="22"/><rect x="74" y="82" width="5" height="22"/><rect x="86" y="82" width="5" height="22"/><rect x="109" y="82" width="5" height="22"/><rect x="121" y="82" width="5" height="22"/><rect x="133" y="82" width="5" height="22"/><rect x="145" y="82" width="5" height="22"/></g>
+  <rect x="44" y="82" width="112" height="22" fill="#5a4040" opacity=".35"/>
+  <!-- schody -->
+  <path d="M30 104 H170 L200 200 H0Z" fill="url(#st)"/>
+  <g stroke="#3a2a2a" stroke-width="1" opacity=".55"><path d="M28 110 H172 M25 118 H175 M22 127 H178 M18 137 H182 M14 148 H186 M9 160 H191 M4 174 H196"/></g>
+  <!-- postać z uniesionymi pięściami -->
+  <g fill="#1a1218">
+    <circle cx="100" cy="88" r="3.6"/>
+    <path d="M96 92 H104 L105 104 H95Z"/>
+    <path d="M96 93 L90 82 M104 93 L110 82" stroke="#1a1218" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="89.5" cy="81" r="2"/><circle cx="110.5" cy="81" r="2"/>
+  </g>
+  <!-- ptaki -->
+  <path d="M60 40 q3 -3 6 0 q3 -3 6 0 M150 30 q2 -2 4 0 q2 -2 4 0" stroke="#3a2a3a" stroke-width=".8" fill="none"/>
+</svg>

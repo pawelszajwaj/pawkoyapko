@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Normal: zaśnieżone miasteczko w Minnesocie nocą, mały bank z kolumnami, w oknach błyski strzałów, przed nim radiowóz szeryfa z niebiesko-czerwonym kogutem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05080f"/><stop offset=".7" stop-color="#1a2234"/><stop offset="1" stop-color="#3a4050"/></linearGradient>
+    <radialGradient id="r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3a3a" stop-opacity=".8"/><stop offset="1" stop-color="#ff3a3a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3a8aff" stop-opacity=".8"/><stop offset="1" stop-color="#3a8aff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="f" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8d0"/><stop offset=".4" stop-color="#ffb030" stop-opacity=".8"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- śnieg -->
+  <g fill="#fff" opacity=".8"><circle cx="40" cy="40" r="1"/><circle cx="62" cy="60" r=".8"/><circle cx="90" cy="34" r="1"/><circle cx="140" cy="48" r="1.1"/><circle cx="160" cy="34" r=".8"/><circle cx="120" cy="30" r=".7"/><circle cx="48" cy="80" r=".8"/><circle cx="166" cy="72" r="1"/></g>
+  <!-- bank -->
+  <path d="M50 110 V62 H150 V110Z" fill="#c8c0b0"/>
+  <path d="M44 62 L100 40 L156 62Z" fill="#a8a090"/><path d="M44 62 L100 40 L156 62" stroke="#f4f6f8" stroke-width="2" fill="none"/>
+  <g fill="#8a8478"><rect x="58" y="66" width="6" height="44"/><rect x="76" y="66" width="6" height="44"/><rect x="118" y="66" width="6" height="44"/><rect x="136" y="66" width="6" height="44"/></g>
+  <rect x="92" y="80" width="16" height="30" fill="#1a1a24"/>
+  <rect x="66" y="74" width="8" height="12" fill="#1a1a24"/><rect x="126" y="74" width="8" height="12" fill="#1a1a24"/>
+  <!-- błyski strzałów -->
+  <circle cx="70" cy="80" r="8" fill="url(#f)"/><circle cx="130" cy="80" r="7" fill="url(#f)"/><circle cx="100" cy="92" r="9" fill="url(#f)"/>
+  <!-- inne budynki -->
+  <path d="M0 110 V78 H40 V110Z M160 110 V82 H200 V110Z" fill="#141a26"/>
+  <path d="M0 78 H40 M160 82 H200" stroke="#f4f6f8" stroke-width="2.5"/>
+  <!-- ulica w śniegu -->
+  <path d="M0 110 H200 V200 H0Z" fill="#c8ccd4"/>
+  <path d="M0 140 H200 V200 H0Z" fill="#2a3040"/>
+  <!-- radiowóz -->
+  <g>
+    <path d="M60 128 V120 L70 118 L78 110 H118 L126 118 L140 120 V128Z" fill="#141820"/>
+    <path d="M78 118 L82 112 H96 V118Z M100 112 H114 L120 118 H100Z" fill="#5a6a80"/>
+    <rect x="94" y="106" width="6" height="4" fill="#ff3a3a"/><rect x="100" y="106" width="6" height="4" fill="#3a8aff"/>
+    <circle cx="74" cy="128" r="5" fill="#05080f"/><circle cx="126" cy="128" r="5" fill="#05080f"/>
+  </g>
+  <circle cx="94" cy="108" r="18" fill="url(#r)"/><circle cx="106" cy="108" r="18" fill="url(#b)"/>
+  <path d="M60 120 L54 124 V128" stroke="#fff6c0" stroke-width="1.5" opacity=".6"/>
+</svg>

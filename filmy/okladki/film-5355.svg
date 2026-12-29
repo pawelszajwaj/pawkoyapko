@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Edward Nożycoręki: na wzgórzu ponury gotycki zamek pod granatowym niebem, w dole pastelowe domki przedmieścia i żywopłoty strzyżone w zwierzęta, sypie śnieg -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0c20"/><stop offset=".6" stop-color="#2a2e5a"/><stop offset="1" stop-color="#5a5a8a"/></linearGradient>
+    <radialGradient id="m" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4f2ff"/><stop offset="1" stop-color="#c8c8f0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="58" cy="44" r="18" fill="url(#m)"/><circle cx="58" cy="44" r="8" fill="#f4f2ff"/>
+  <!-- wzgórze z zamkiem -->
+  <path d="M60 100 Q100 50 150 70 Q170 78 200 96 V200 H60Z" fill="#14142a"/>
+  <g fill="#0a0a1a">
+    <path d="M104 70 V44 L110 32 L116 44 V70Z"/><path d="M118 70 V52 H134 V70Z"/><path d="M134 72 V40 L139 28 L144 40 V72Z"/>
+    <path d="M112 70 H150 V80 H112Z"/>
+    <path d="M118 52 L122 46 L126 52 L130 46 L134 52"/>
+  </g>
+  <rect x="137" y="48" width="3" height="5" fill="#ffd890" opacity=".8"/>
+  <!-- przedmieście w pastelach -->
+  <g>
+    <path d="M30 128 V112 L42 104 L54 112 V128Z" fill="#a8d8c8"/><path d="M54 128 V110 L68 100 L82 110 V128Z" fill="#f0c8d8"/>
+    <path d="M82 128 V114 L94 106 L106 114 V128Z" fill="#d8e0a0"/><path d="M106 128 V112 L120 102 L134 112 V128Z" fill="#c8c8f0"/>
+    <path d="M134 128 V114 L146 106 L158 114 V128Z" fill="#f0d8b0"/>
+  </g>
+  <g fill="#3a3a5a" opacity=".6"><rect x="38" y="116" width="4" height="4"/><rect x="64" y="114" width="4" height="4"/><rect x="90" y="118" width="4" height="4"/><rect x="116" y="116" width="4" height="4"/><rect x="142" y="118" width="4" height="4"/></g>
+  <!-- trawniki i żywopłoty-zwierzęta -->
+  <path d="M0 128 H200 V200 H0Z" fill="#1a3a2a"/>
+  <g fill="#2a6a3a">
+    <!-- dinozaur -->
+    <path d="M44 140 Q44 128 56 128 Q60 118 66 116 Q70 114 70 120 Q66 122 66 128 Q74 130 76 140Z"/>
+    <!-- jeleń -->
+    <ellipse cx="148" cy="134" rx="10" ry="6"/><path d="M140 132 Q136 122 140 116 L144 118 Q142 124 146 130Z"/><path d="M140 116 L136 110 M140 116 L144 110" stroke="#2a6a3a" stroke-width="1.6"/>
+    <path d="M142 138 V146 M154 138 V146" stroke="#2a6a3a" stroke-width="2.4"/>
+  </g>
+  <!-- śnieg -->
+  <g fill="#fff" opacity=".85"><circle cx="40" cy="70" r="1"/><circle cx="80" cy="60" r="1.2"/><circle cx="96" cy="90" r=".9"/><circle cx="160" cy="40" r="1"/><circle cx="170" cy="100" r="1.1"/><circle cx="124" cy="96" r=".8"/><circle cx="50" cy="96" r="1"/><circle cx="150" cy="60" r=".8"/><circle cx="70" cy="108" r="1"/><circle cx="100" cy="36" r=".9"/></g>
+</svg>

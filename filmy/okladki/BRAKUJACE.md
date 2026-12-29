@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 51 · brakuje: 164**
+**Gotowe: 61 · brakuje: 154**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-825.svg` | Szósty zmysł (The Sixth Sense) | 1999 | Thriller | obejrzane · ★7 |
-| `film-10090550.svg` | Normal | 2025 | Akcja, Kryminał, Czarna komedia | obejrzane · ★5 |
-| `film-4185.svg` | Wielka draka w chińskiej dzielnicy (Big Trouble in Little China) | 1986 | Fantasy, Komedia, Akcja | obejrzane · ★9 |
-| `film-7851.svg` | Mortal Kombat | 1995 | Akcja, Fantasy | obejrzane · ★7 |
-| `film-10016660.svg` | Avengers: Doomsday | 2026 | Sci-Fi, Akcja | obejrzane · ★4 |
-| `film-10133825.svg` | Zobaczysz wszystko (You Can See Everything) | 2026 | Dokumentalny | obejrzane · ★10 |
-| `film-10115409.svg` | Primetime | 2026 | Dramat, Kryminał | obejrzane · ★7 |
-| `film-10057628.svg` | Lalka | 2026 | Kostiumowy, Dramat obyczajowy | obejrzane · ★6 |
-| `film-9190.svg` | Rocky | 1976 | Sportowy, Dramat | obejrzane · ★7 |
-| `film-5355.svg` | Edward Nożycoręki (Edward Scissorhands) | 1990 | Fantasy, Dramat | obejrzane · ★7 |
 | `film-1262.svg` | Stowarzyszenie Umarłych Poetów (Dead Poets Society) | 1989 | Dramat | obejrzane · ★8 |
 | `film-10104607.svg` | Digger | 2026 | Czarna komedia | obejrzane · ★7 |
 | `film-10075167.svg` | Resident Evil | 2026 | Horror | obejrzane · ★7 |
@@ -177,15 +167,20 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 ## Gotowe
 
 - `film-10011435.svg` — Morska bestia
+- `film-10016660.svg` — Avengers: Doomsday
 - `film-10019588.svg` — Hipnoza
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
 - `film-10048611.svg` — Baw się dobrze i przeżyj
+- `film-10057628.svg` — Lalka
 - `film-10075493.svg` — Dziki Koń Dziewięć
+- `film-10090550.svg` — Normal
 - `film-10105493.svg` — Sunlight
 - `film-10107735.svg` — Koniec
+- `film-10115409.svg` — Primetime
 - `film-10115422.svg` — Misja: Pizza
 - `film-10117343.svg` — Ostrze przeznaczenia
+- `film-10133825.svg` — Zobaczysz wszystko
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
 - `film-114802.svg` — Playtime
@@ -212,9 +207,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-390538.svg` — Fehérlófia
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
+- `film-4185.svg` — Wielka draka w chińskiej dzielnicy
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-506934.svg` — Wielki Gatsby
+- `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
 - `film-596885.svg` — John ginie na końcu
 - `film-614165.svg` — Operacja Argo
@@ -222,8 +219,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-736182.svg` — Manchester by the Sea
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
+- `film-7851.svg` — Mortal Kombat
 - `film-795349.svg` — Shrek 5
 - `film-816343.svg` — Mutafukaz
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
+- `film-825.svg` — Szósty zmysł
+- `film-9190.svg` — Rocky
 - `film-94702.svg` — Puls
