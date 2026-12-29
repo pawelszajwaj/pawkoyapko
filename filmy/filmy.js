@@ -445,6 +445,32 @@ const MOTYWY = {
       ${[0, 1, 2, 3, 4, 5].map(i => `<rect x="${9 + i * 3.8}" y="-4.2" width="1.6" height="1.4" fill="#e0e0e4"/>`).join('')}</g>
     ${[...Array(14)].map((_, i) => `<path d="M${8 + i * 14} 140 l${(i % 3) - 1} -${6 + (i % 4) * 3}" stroke="#5a2a10" stroke-width="1.2"/>`).join('')}
     <rect y="140" width="200" height="60" fill="#2a0e06"/>`,
+  // Na wschód od Edenu: złota godzina nad doliną Salinas, rzędy pola fasoli, pociąg towarowy z chłopakiem na dachu wagonu, diabelski młyn w oddali
+  eden: p => `
+    <defs>
+      <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a6a9a"/><stop offset=".55" stop-color="#f2a65a"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+      <radialGradient id="${p}S" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8"/><stop offset=".4" stop-color="#ffe0a0" stop-opacity=".8"/><stop offset="1" stop-color="#ffcf5a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="200" height="200" fill="url(#${p}N)"/>
+    <circle cx="62" cy="78" r="34" fill="url(#${p}S)"/>
+    <path d="M0 84 C30 74 60 80 90 72 C120 66 160 74 200 66 V200 H0Z" fill="#7a8a5a" opacity=".7"/>
+    <g fill="none" stroke="#4a3a2a" stroke-width="1.2" opacity=".85">
+      <circle cx="164" cy="60" r="14"/>${[0, 30, 60, 90, 120, 150].map(a => `<path d="M${164 - 14 * Math.cos(a * Math.PI / 180)} ${60 - 14 * Math.sin(a * Math.PI / 180)} L${164 + 14 * Math.cos(a * Math.PI / 180)} ${60 + 14 * Math.sin(a * Math.PI / 180)}"/>`).join('')}
+      <path d="M156 84 L164 60 L172 84"/>
+    </g>
+    <path d="M0 92 H200" stroke="#3a2a1a" stroke-width="1.4"/>
+    <g fill="#2a1a10">
+      <path d="M8 90 V80 H18 V74 H24 V80 H30 V90Z"/><circle cx="14" cy="91" r="2.4"/><circle cx="26" cy="91" r="2.4"/>
+      ${[36, 66, 96, 126].map(x => `<rect x="${x}" y="76" width="27" height="14"/><circle cx="${x + 6}" cy="91" r="2.4"/><circle cx="${x + 21}" cy="91" r="2.4"/>`).join('')}
+    </g>
+    <path d="M22 72 C16 64 10 60 4 54" stroke="#e8dcc8" stroke-width="4" fill="none" opacity=".45" stroke-linecap="round"/>
+    <g fill="#140a06" transform="translate(104 76)">
+      <circle cx="0" cy="-14" r="3"/><path d="M-3 -11 C-4 -6 -4 -3 -2 0 H6 L10 4 L12 3 L8 -2 H2 L1 -10Z"/>
+    </g>
+    <path d="M0 96 H200 V200 H0Z" fill="#6a8a3a"/>
+    ${[...Array(15)].map((_, i) => { const x = -140 + i * 34; return `<path d="M100 96 L${x} 200" stroke="#3e5a22" stroke-width="${2 + i % 2}"/>`; }).join('')}
+    <path d="M0 96 H200 V104 H0Z" fill="#c8a85a" opacity=".35"/>
+    <rect y="140" width="200" height="60" fill="#2a3a16" opacity=".65"/>`,
   inny: (p, k) => `
     <defs>
       <linearGradient id="${p}N" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0418"/><stop offset=".6" stop-color="#3a0b4a"/><stop offset="1" stop-color="${k}"/></linearGradient>

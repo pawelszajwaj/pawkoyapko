@@ -1,5 +1,5 @@
 {
- "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
+ "_jak_dodac": "Dopisz obiekt do listy. status: \"do-obejrzenia\" albo \"obejrzane\" (wtedy można dodać obejrzano, ocena 1–10, notatka). motyw okładki: mars, wyspa, las, dzungla, chinatown, turniej, ogien, chata, sklep, golebie, szkielety, pustynia, antarktyda, ksiazka, farma, eden albo nic (zachód słońca w kolorze z pola kolor). Nowe filmy dopisuj na końcu. Jeśli ten sam tytuł był dodany na stronie (puste pudełko), prawdziwa okładka zajmie jego miejsce. Pole komentarz (opcjonalne) pokazuje się jako karteczka „od właściciela wypożyczalni”; bez niego bierze się mój komentarz z Filmwebu, jeśli jest.",
  "filmy": [
   {
    "id": "total-recall",
@@ -272,6 +272,26 @@
    "opis": "Upalne lato w Teksasie. Piątka przyjaciół jedzie furgonetką na stare rodzinne gospodarstwo, zabiera po drodze dziwnego autostopowicza i zagląda do sąsiedniego domu. To był bardzo zły pomysł.",
    "motyw": "farma",
    "kolor": "#ff5a2a",
+   "status": "do-obejrzenia",
+   "dodano": "2026-12-29"
+  },
+  {
+   "id": "east-of-eden",
+   "tytul": "East of Eden",
+   "pl": "Na wschód od Edenu",
+   "rok": 1955,
+   "rezyser": "Elia Kazan",
+   "obsada": [
+    "James Dean",
+    "Julie Harris",
+    "Raymond Massey"
+   ],
+   "minuty": 115,
+   "gatunek": "dramat obyczajowy",
+   "kategoria": 12,
+   "opis": "Kalifornia, dolina Salinas, tuż przed wejściem Ameryki do pierwszej wojny. Cal, młodszy z dwóch braci, robi wszystko, żeby surowy ojciec spojrzał na niego tak jak na starszego Arona, ale każda próba kończy się źle. Do tego obaj zaczynają kręcić się wokół tej samej dziewczyny.",
+   "motyw": "eden",
+   "kolor": "#ffcf5a",
    "status": "do-obejrzenia",
    "dodano": "2026-12-29"
   }
