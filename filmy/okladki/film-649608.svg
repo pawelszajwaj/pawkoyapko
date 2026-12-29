@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Snowpiercer: Arka przyszłości: zamarznięta Ziemia w błękitnej poświacie, długi pancerny pociąg z ostrym klinem pługu na przodzie mknie po estakadzie przez zasypane śniegiem góry, z okien bije ciepłe światło, a obok torów sterczą z lodu zamarznięte maszty i dachy dawnego miasta -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2a4a"/><stop offset="1" stop-color="#8ab0d0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 60 L30 36 L60 54 L100 26 L140 50 L170 34 L200 48 V80 H0Z" fill="#c8d8e8"/>
+  <!-- zamarznięte miasto -->
+  <g fill="#6a7a8a"><rect x="20" y="80" width="10" height="20"/><path d="M50 100 V76 L56 70 L62 76 V100Z"/><rect x="150" y="78" width="8" height="22"/><path d="M180 100 V82 H190 V100Z"/></g>
+  <path d="M0 96 Q100 86 200 96 V200 H0Z" fill="#e8f0f8"/>
+  <!-- estakada -->
+  <path d="M0 78 H200" stroke="#3a4a5a" stroke-width="3"/>
+  <g stroke="#3a4a5a" stroke-width="2"><path d="M30 78 V98 M80 78 V96 M130 78 V96 M180 78 V98"/></g>
+  <!-- pociąg -->
+  <g>
+    <path d="M60 64 H184 V76 H60Z" fill="#4a5058"/>
+    <path d="M60 64 L40 76 H60Z" fill="#8a9098"/>
+    <path d="M40 76 L60 60 V64Z" fill="#6a7078"/>
+    <g fill="#ffd890"><rect x="70" y="67" width="5" height="4"/><rect x="80" y="67" width="5" height="4"/><rect x="96" y="67" width="5" height="4"/><rect x="106" y="67" width="5" height="4"/><rect x="122" y="67" width="5" height="4"/><rect x="132" y="67" width="5" height="4"/><rect x="148" y="67" width="5" height="4"/><rect x="158" y="67" width="5" height="4"/><rect x="174" y="67" width="5" height="4"/></g>
+    <g stroke="#2a3038" stroke-width="1"><path d="M90 64 V76 M116 64 V76 M142 64 V76 M168 64 V76"/></g>
+  </g>
+  <path d="M40 76 Q30 70 20 74 Q10 68 0 72" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1622"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gra: wnętrze eleganckiej rezydencji w San Francisco nocą, na wykładzinie leży otwarta koperta z kluczem i karteczką bez napisów, obok drewniany pajac-błazen w kolorowym kostiumie z rozpostartymi rękami, a za oknem w deszczu świeci most Golden Gate -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1414"/><stop offset="1" stop-color="#3a2a24"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z mostem -->
+  <rect x="110" y="30" width="76" height="56" fill="#1a2a3a"/>
+  <g stroke="#c84a2a" stroke-width="1.6" fill="none"><path d="M120 70 H186 M136 40 V70 M170 40 V70 M136 40 Q153 64 170 40 M120 56 Q128 60 136 40 M170 40 Q178 60 186 56"/></g>
+  <g fill="#ffd890"><circle cx="124" cy="70" r=".8"/><circle cx="144" cy="70" r=".8"/><circle cx="162" cy="70" r=".8"/><circle cx="180" cy="70" r=".8"/></g>
+  <g stroke="#a8b8c8" stroke-width=".5" opacity=".5"><path d="M116 34 L114 46 M140 36 L138 48 M160 32 L158 44 M180 38 L178 50"/></g>
+  <path d="M148 30 V86 M110 58 H186" stroke="#3a2a1e" stroke-width="2"/>
+  <!-- pajac -->
+  <g transform="translate(80 74)">
+    <path d="M-4 -12 L0 -22 L4 -12Z" fill="#e82a3a"/><circle cx="0" cy="-22" r="1.6" fill="#ffd23a"/>
+    <circle cx="0" cy="-8" r="5" fill="#f0e8d8"/>
+    <path d="M-6 -3 H6 L5 10 H-5Z" fill="#3a5ab0"/><path d="M0 -3 V10" stroke="#ffd23a" stroke-width="1.4"/>
+    <path d="M-6 -2 L-14 -8 M6 -2 L14 -8" stroke="#e82a3a" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-3 10 L-5 22 M3 10 L5 22" stroke="#e82a3a" stroke-width="2.4"/>
+    <path d="M-5 -4 Q0 -1 5 -4" stroke="#fff" stroke-width="1.6" fill="none"/>
+  </g>
+  <!-- podłoga -->
+  <path d="M0 100 H200 V200 H0Z" fill="#5a2a24"/>
+  <g transform="translate(128 112) rotate(-10)"><rect x="-14" y="-8" width="28" height="16" fill="#f0e8d0"/><path d="M-14 -8 L0 2 L14 -8" stroke="#c8b8a0" stroke-width=".8" fill="none"/><g transform="translate(6 4)"><circle r="2" fill="none" stroke="#c8a050" stroke-width="1"/><path d="M2 0 H10 M7 0 V2 M9 0 V2" stroke="#c8a050" stroke-width="1"/></g><rect x="-10" y="-2" width="10" height="6" fill="#fff"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0808"/>
+</svg>

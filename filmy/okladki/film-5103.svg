@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dobry, zły i brzydki: ogromny okrągły cmentarz pośród suchej prerii w ostrym południowym słońcu, kręgi drewnianych krzyży wokół wybrukowanego placu na środku, na pierwszym planie leży kapelusz, przy jednym z krzyży stoi wbita w ziemię łopata, a na pustym niebie krąży sęp -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a050"/><stop offset="1" stop-color="#ffe0a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="160" cy="40" r="12" fill="#fff8d8"/>
+  <!-- sęp -->
+  <path d="M100 44 Q106 40 110 44 Q114 40 120 44" stroke="#2a1a0a" stroke-width="1.6" fill="none"/>
+  <!-- góry -->
+  <path d="M0 70 Q40 56 80 66 Q130 52 200 68 V80 H0Z" fill="#c8804a"/>
+  <!-- preria -->
+  <path d="M0 78 H200 V200 H0Z" fill="#d8a868"/>
+  <!-- cmentarz kręgi -->
+  <ellipse cx="120" cy="96" rx="76" ry="16" fill="none" stroke="#b8884a" stroke-width="1"/>
+  <ellipse cx="120" cy="96" rx="52" ry="11" fill="none" stroke="#b8884a" stroke-width="1"/>
+  <ellipse cx="120" cy="96" rx="16" ry="4" fill="#c8b8a0"/>
+  <g stroke="#5a3a1a" stroke-width="1.2"><path d="M60 84 V92 M57 86 H63 M84 82 V90 M81 84 H87 M108 81 V89 M105 83 H111 M132 81 V89 M129 83 H135 M156 82 V90 M153 84 H159 M180 84 V92 M177 86 H183 M72 100 V108 M69 102 H75 M96 104 V112 M93 106 H99 M144 104 V112 M141 106 H147 M168 100 V108 M165 102 H171"/></g>
+  <!-- łopata i kapelusz -->
+  <g transform="translate(176 110) rotate(16)"><rect x="-.8" y="-14" width="1.6" height="16" fill="#6a4a2a"/><path d="M-3 2 H3 L2 8 H-2Z" fill="#6a6a6a"/></g>
+  <g transform="translate(86 118)"><ellipse cx="0" cy="0" rx="14" ry="3" fill="#5a3a24"/><path d="M-7 0 Q-7 -8 0 -8 Q7 -8 7 0Z" fill="#5a3a24"/><rect x="-7" y="-3" width="14" height="1.4" fill="#2a1a0a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#241608"/>
+</svg>

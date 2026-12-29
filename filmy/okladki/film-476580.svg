@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gran Torino: spokojne przedmieście Detroit w letnim popołudniu, przed garażem skromnego domu z amerykańską flagą na werandzie stoi lśniący zielony samochód z lat 70. z chromowanymi felgami, na schodach stoi puszka piwa, a na trawniku leży kosiarka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ab0e0"/><stop offset="1" stop-color="#d8ecf8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dom -->
+  <rect x="64" y="46" width="70" height="44" fill="#e8dcc0"/>
+  <path d="M60 48 L99 26 L138 48Z" fill="#5a4a3a"/>
+  <g fill="#5a7a9a"><rect x="72" y="56" width="14" height="12"/><rect x="112" y="56" width="14" height="12"/></g>
+  <rect x="92" y="62" width="14" height="28" fill="#6a4a2a"/>
+  <rect x="62" y="70" width="74" height="3" fill="#c8b8a0"/>
+  <path d="M128 70 V52" stroke="#8a8a8a" stroke-width=".8"/><g transform="translate(128 52)"><rect width="10" height="7" fill="#f0f0f0"/><g fill="#b81a2a"><rect y="0" width="10" height="1"/><rect y="2" width="10" height="1"/><rect y="4" width="10" height="1"/><rect y="6" width="10" height="1"/></g><rect width="4" height="4" fill="#1a2a6a"/></g>
+  <!-- garaż -->
+  <rect x="140" y="56" width="50" height="34" fill="#d8ccb0"/><path d="M136 58 L165 44 L194 58Z" fill="#5a4a3a"/><rect x="146" y="64" width="38" height="26" fill="#a89a80"/><g stroke="#8a7a60" stroke-width=".6"><path d="M146 70 H184 M146 76 H184 M146 82 H184"/></g>
+  <!-- trawnik i podjazd -->
+  <path d="M0 90 H200 V200 H0Z" fill="#5a9a3a"/>
+  <path d="M140 90 H190 L200 124 H120Z" fill="#a8a8a0"/>
+  <!-- samochód -->
+  <g transform="translate(112 94)"><path d="M0 14 V8 L6 6 L20 4 L28 -2 H50 L60 4 H74 L78 8 V14Z" fill="#1a5a2a"/><path d="M30 0 H48 L56 4 H24Z" fill="#2a3a4a"/><path d="M0 10 H78" stroke="#c8ccd4" stroke-width="1"/><circle cx="16" cy="15" r="4.6" fill="#1a1a1a"/><circle cx="16" cy="15" r="2.4" fill="#d8dce4"/><circle cx="62" cy="15" r="4.6" fill="#1a1a1a"/><circle cx="62" cy="15" r="2.4" fill="#d8dce4"/></g>
+  <!-- puszka i kosiarka -->
+  <g transform="translate(92 94)"><rect x="-2" y="-5" width="4" height="7" fill="#c8a03a"/><rect x="-2" y="-2" width="4" height="2" fill="#b81a2a"/></g>
+  <g transform="translate(76 110)"><rect x="-8" y="-3" width="16" height="6" rx="2" fill="#c82a1a"/><path d="M6 -3 L14 -14" stroke="#3a3a3a" stroke-width="1.2"/><circle cx="-5" cy="4" r="2" fill="#1a1a1a"/><circle cx="5" cy="4" r="2" fill="#1a1a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14200c"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Melancholia: rozległy trawnik przed zamkowym hotelem nad morzem o zmierzchu, na niebie wisi ogromna błękitna planeta zbliżająca się do Ziemi, obok niej maleńki księżyc, na trawie stoi drewniany szkielet z patyków przypominający namiot, a obok porzucony welon ślubny -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e2a"/><stop offset="1" stop-color="#3a4a7a"/></linearGradient>
+    <radialGradient id="p" cx=".4" cy=".4" r=".6"><stop offset="0" stop-color="#c8e8ff"/><stop offset=".6" stop-color="#4a8ae8"/><stop offset="1" stop-color="#1a3a8a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- planeta -->
+  <circle cx="130" cy="56" r="38" fill="url(#p)"/>
+  <circle cx="130" cy="56" r="46" fill="#8ac8ff" opacity=".12"/>
+  <path d="M100 48 Q130 40 160 52 M98 64 Q130 58 162 68" stroke="#e8f4ff" stroke-width="1.4" fill="none" opacity=".4"/>
+  <circle cx="78" cy="40" r="5" fill="#e8e8f0"/>
+  <!-- hotel w oddali -->
+  <g fill="#1a1a2a"><rect x="160" y="84" width="40" height="16"/><rect x="170" y="76" width="8" height="8"/><rect x="186" y="78" width="6" height="6"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="164" y="88" width="2" height="3"/><rect x="172" y="88" width="2" height="3"/><rect x="186" y="88" width="2" height="3"/></g>
+  <!-- trawnik -->
+  <path d="M0 96 Q100 90 200 98 V200 H0Z" fill="#2a4a3a"/>
+  <!-- szałas z patyków -->
+  <g stroke="#c8b08a" stroke-width="1.2"><path d="M96 112 L110 82 L124 112 M100 112 L110 82 M120 112 L110 82 M104 112 L110 82 M116 112 L110 82"/></g>
+  <!-- welon -->
+  <path d="M136 108 Q146 100 156 108 Q160 116 150 118 Q140 118 136 108Z" fill="#f8f8ff" opacity=".8"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#06080e"/>
+</svg>

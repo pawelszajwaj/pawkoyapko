@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ojciec: przestronny londyński salon w chłodnym, porannym świetle, przy oknie stoi pusty fotel z kocem, na stoliku leży zegarek na rękę, a przez otwarte drzwi widać ten sam korytarz zmieniający kolor ścian, jakby mieszkanie nie mogło się zdecydować, czyje jest -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa0b0"/><stop offset="1" stop-color="#c8d0d4"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno -->
+  <rect x="130" y="30" width="50" height="64" fill="#e8f0f4"/>
+  <path d="M155 30 V94 M130 62 H180" stroke="#f8f8f8" stroke-width="2"/>
+  <path d="M130 30 Q124 60 128 94 L124 94 Q118 60 126 30Z" fill="#c8b8a8"/>
+  <!-- drzwi z korytarzem -->
+  <rect x="70" y="40" width="36" height="60" fill="#5a6a7a"/>
+  <path d="M74 44 H102 V100 H74Z" fill="#c89a7a"/>
+  <path d="M80 50 H96 V100 H80Z" fill="#7a9ab0"/>
+  <path d="M85 56 H91 V100 H85Z" fill="#a8b88a"/>
+  <!-- fotel -->
+  <g transform="translate(148 96)"><path d="M-16 8 V-14 Q-16 -20 -8 -20 H8 Q16 -20 16 -14 V8Z" fill="#6a5a4a"/><rect x="-20" y="-4" width="40" height="10" rx="3" fill="#5a4a3a"/><path d="M-10 -16 Q0 -10 6 0 L-6 4Z" fill="#c84a3a" opacity=".85"/></g>
+  <!-- podłoga -->
+  <path d="M0 100 H200 V200 H0Z" fill="#8a7a6a"/>
+  <!-- stolik i zegarek -->
+  <rect x="60" y="104" width="50" height="4" fill="#4a3a2a"/><path d="M66 108 V120 M104 108 V120" stroke="#4a3a2a" stroke-width="2"/>
+  <g transform="translate(86 102)"><circle r="3.4" fill="#e8e0d0" stroke="#c8a050" stroke-width="1"/><path d="M0 0 V-2.4 M0 0 L1.6 0" stroke="#1a1a1a" stroke-width=".6"/><path d="M-3.4 0 H-10 M3.4 0 H10" stroke="#5a3a1a" stroke-width="1.6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1814"/>
+</svg>

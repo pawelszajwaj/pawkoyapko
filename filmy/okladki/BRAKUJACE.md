@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 350 · brakuje: 287**
+**Gotowe: 360 · brakuje: 277**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-5103.svg` | Dobry, zły i brzydki (Il buono, il brutto, il cattivo.) | 1966 | Western | obejrzane · ★6 |
-| `film-476580.svg` | Gran Torino | 2008 | Dramat | obejrzane · ★7 |
-| `film-547745.svg` | Melancholia | 2011 | Sci-Fi, Dramat | obejrzane · ★2 |
-| `film-62.svg` | Gra (The Game) | 1997 | Thriller | obejrzane · ★8 |
-| `film-835469.svg` | Ojciec (The Father) | 2020 | Psychologiczny, Dramat | obejrzane · ★9 |
-| `film-808437.svg` | Przemytnik (The Mule) | 2018 | Kryminał, Dramat | obejrzane · ★6 |
-| `film-649608.svg` | Snowpiercer: Arka przyszłości (Snowpiercer) | 2013 | Thriller, Akcja, Sci-Fi | obejrzane · ★5 |
-| `film-560109.svg` | Pasażer (The Commuter) | 2018 | Thriller, Akcja | obejrzane · ★6 |
-| `film-859126.svg` | Liga Sprawiedliwości Zacka Snydera (Zack Snyder's Justice League) | 2021 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-426598.svg` | Liga Sprawiedliwości (Justice League) | 2017 | Akcja, Sci-Fi | obejrzane · ★4 |
 | `film-220748.svg` | Scott Pilgrim kontra świat (Scott Pilgrim vs. the World) | 2010 | Fantasy, Przygodowy, Komedia | obejrzane · ★7 |
 | `film-31413.svg` | Dzień świra | 2002 | Dramat, Komedia, Psychologiczny | obejrzane · ★8 |
 | `film-32358.svg` | 8 Mila (8 Mile) | 2002 | Biograficzny, Dramat obyczajowy, Muzyczny | obejrzane · ★7 |
@@ -471,6 +461,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
 - `film-418967.svg` — Kod nieśmiertelności
 - `film-425641.svg` — Supersamiec
+- `film-426598.svg` — Liga Sprawiedliwości
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-441997.svg` — Rock'N'Rolla
 - `film-451244.svg` — Skyfall
@@ -479,6 +470,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-469476.svg` — Diuna
 - `film-471852.svg` — W pogoni
 - `film-473111.svg` — Moon
+- `film-476580.svg` — Gran Torino
 - `film-479133.svg` — To już jest koniec
 - `film-480582.svg` — Bronson
 - `film-481898.svg` — Ip Man
@@ -489,6 +481,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-504.svg` — Osiem milimetrów
 - `film-506934.svg` — Wielki Gatsby
 - `film-507169.svg` — Labirynt
+- `film-5103.svg` — Dobry, zły i brzydki
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
 - `film-529.svg` — Kiler
@@ -497,7 +490,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
 - `film-545895.svg` — Uncharted
+- `film-547745.svg` — Melancholia
 - `film-558178.svg` — Avatar: Istota wody
+- `film-560109.svg` — Pasażer
 - `film-564527.svg` — Zoolander No. 2
 - `film-569908.svg` — Looper - Pętla czasu
 - `film-5848.svg` — Gliniarz w przedszkolu
@@ -510,6 +505,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-612189.svg` — Chappie
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
+- `film-62.svg` — Gra
 - `film-6223.svg` — Hot Shots!
 - `film-623761.svg` — Iluzja
 - `film-624.svg` — Zagubiona autostrada
@@ -517,6 +513,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-634314.svg` — The Kick
+- `film-649608.svg` — Snowpiercer: Arka przyszłości
 - `film-653.svg` — Festen
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
@@ -571,6 +568,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-801191.svg` — SNAFU
 - `film-805204.svg` — Czas krwawego księżyca
 - `film-806077.svg` — Strażnicy Galaktyki: Volume 3
+- `film-808437.svg` — Przemytnik
 - `film-8106.svg` — Nienawiść
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
@@ -589,6 +587,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-831520.svg` — John Wick 4
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
+- `film-835469.svg` — Ojciec
 - `film-836440.svg` — Doktor Strange w multiwersum obłędu
 - `film-836441.svg` — Thor: Miłość i grom
 - `film-836649.svg` — Najmro. Kocha, kradnie, szanuje
@@ -616,6 +615,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-856901.svg` — Duchy Inisherin
 - `film-857170.svg` — Sonic 2: Szybki jak błyskawica
 - `film-857724.svg` — Luca
+- `film-859126.svg` — Liga Sprawiedliwości Zacka Snydera
 - `film-859721.svg` — Nasze magiczne Encanto
 - `film-862.svg` — Zielona mila
 - `film-862100.svg` — Uśmiechnięci przyjaciele
