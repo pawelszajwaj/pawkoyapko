@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Iluzja: ogromna scena w Las Vegas w promieniach reflektorów, nad publicznością spada deszcz banknotów, na środku sceny stoi pusty cylinder magika z którego wychodzi strumień światła, a na pierwszym planie leży talia kart rozłożona w wachlarz z jednym asem kier -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset="1" stop-color="#3a1a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- reflektory -->
+  <path d="M30 20 L90 90 H70Z M170 20 L110 90 H130Z" fill="#c8d8ff" opacity=".12"/>
+  <!-- banknoty -->
+  <g fill="#8ac88a"><rect x="30" y="40" width="10" height="5" transform="rotate(-20 35 42)"/><rect x="60" y="30" width="10" height="5" transform="rotate(30 65 32)"/><rect x="140" y="36" width="10" height="5" transform="rotate(10 145 38)"/><rect x="164" y="50" width="10" height="5" transform="rotate(-30 169 52)"/><rect x="120" y="24" width="10" height="5" transform="rotate(-10 125 26)"/><rect x="44" y="60" width="10" height="5" transform="rotate(40 49 62)"/></g>
+  <!-- cylinder i światło -->
+  <path d="M100 80 L80 20 H120Z" fill="#fff8d0" opacity=".25"/>
+  <g transform="translate(100 88)"><ellipse cx="0" cy="8" rx="16" ry="3" fill="#1a1a1a"/><rect x="-10" y="-10" width="20" height="18" fill="#1a1a1a"/><rect x="-10" y="2" width="20" height="3" fill="#a81a2a"/><ellipse cx="0" cy="-10" rx="10" ry="2.4" fill="#fff8d0"/></g>
+  <!-- scena -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a1a3a"/>
+  <path d="M0 98 H200" stroke="#d8b050" stroke-width="1.4"/>
+  <!-- wachlarz kart -->
+  <g transform="translate(140 118)">
+    <g fill="#f8f8f4" stroke="#8a8a8a" stroke-width=".5"><rect x="-4" y="-16" width="10" height="14" transform="rotate(-40)"/><rect x="-4" y="-16" width="10" height="14" transform="rotate(-20)"/><rect x="-4" y="-16" width="10" height="14"/><rect x="-4" y="-16" width="10" height="14" transform="rotate(20)"/></g>
+    <g transform="rotate(20)"><path d="M1 -11 Q-1 -13 -1 -11 Q-1 -9 1 -7 Q3 -9 3 -11 Q3 -13 1 -11Z" fill="#c81a1a"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0614"/>
+</svg>

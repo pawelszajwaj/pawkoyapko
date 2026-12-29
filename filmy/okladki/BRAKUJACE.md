@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 320 · brakuje: 317**
+**Gotowe: 330 · brakuje: 307**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-1029.svg` | Kasyno (Casino) | 1995 | Dramat, Gangsterski | obejrzane · ★5 |
-| `film-4833.svg` | Człowiek z blizną (Scarface) | 1983 | Gangsterski, Dramat | obejrzane · ★8 |
-| `film-507169.svg` | Labirynt (Prisoners) | 2013 | Thriller | obejrzane · ★8 |
-| `film-115059.svg` | Oldboy (Oldeuboi) | 2003 | Thriller | obejrzane · ★7 |
-| `film-529.svg` | Kiler | 1997 | Komedia, Sensacyjny | obejrzane · ★8 |
-| `film-481898.svg` | Ip Man (Yip Man) | 2008 | Biograficzny, Sztuki walki | obejrzane · ★7 |
-| `film-623761.svg` | Iluzja (Now You See Me) | 2013 | Kryminał, Thriller | obejrzane · ★7 |
-| `film-868.svg` | Być jak John Malkovich (Being John Malkovich) | 1999 | Surrealistyczny, Komedia | obejrzane · ★7 |
-| `film-827794.svg` | Nieplanowane (Unplanned) | 2019 | Dramat | obejrzane · ★1 |
-| `film-828206.svg` | Free Guy | 2021 | Sci-Fi, Komedia | obejrzane · ★7 |
 | `film-867501.svg` | Wiedźmin: Zmora Wilka (The Witcher: Nightmare of the Wolf) | 2021 | Fantasy, Przygodowy, Animacja dla dorosłych | obejrzane · ★6 |
 | `film-818017.svg` | Sala samobójców. Hejter | 2020 | Thriller | obejrzane · ★5 |
 | `film-736723.svg` | Kraina lodu II (Frozen II) | 2019 | Animacja, Familijny, Przygodowy, Musical | obejrzane · ★5 |
@@ -398,6 +388,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-101563.svg` — Goniec
 - `film-10213.svg` — Święci z Bostonu
 - `film-1027.svg` — Chinatown
+- `film-1029.svg` — Kasyno
 - `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
@@ -413,6 +404,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
 - `film-1142.svg` — Psy
 - `film-114802.svg` — Playtime
+- `film-115059.svg` — Oldboy
 - `film-1163.svg` — Seksmisja
 - `film-11668.svg` — Wspaniała przygoda Billa i Teda
 - `film-11815.svg` — Wykidajło
@@ -498,13 +490,17 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-473111.svg` — Moon
 - `film-479133.svg` — To już jest koniec
 - `film-480582.svg` — Bronson
+- `film-481898.svg` — Ip Man
+- `film-4833.svg` — Człowiek z blizną
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
 - `film-506934.svg` — Wielki Gatsby
+- `film-507169.svg` — Labirynt
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
+- `film-529.svg` — Kiler
 - `film-5293.svg` — Dzień świstaka
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
@@ -524,6 +520,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
 - `film-6223.svg` — Hot Shots!
+- `film-623761.svg` — Iluzja
 - `film-624.svg` — Zagubiona autostrada
 - `film-626318.svg` — Batman
 - `film-629688.svg` — Raid
@@ -589,6 +586,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-824945.svg` — Black Adam
 - `film-825.svg` — Szósty zmysł
 - `film-825197.svg` — RRR
+- `film-827794.svg` — Nieplanowane
+- `film-828206.svg` — Free Guy
 - `film-831520.svg` — John Wick 4
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
@@ -623,6 +622,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
 - `film-866841.svg` — To nie wypanda
+- `film-868.svg` — Być jak John Malkovich
 - `film-868022.svg` — Pan Wilk i spółka. Bad Guys
 - `film-868478.svg` — Wieloryb
 - `film-868513.svg` — Deadpool & Wolverine

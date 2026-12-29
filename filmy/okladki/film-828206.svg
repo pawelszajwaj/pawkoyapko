@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Free Guy: jaskrawe miasto z gry wideo w słońcu, w powietrzu wiszą nad budynkami kolorowe ikony do zebrania, płonące samochody i niebieskie znaczniki misji, na środku ulicy stoi pusty niebieski kubek kawy obok wielkich przeciwsłonecznych okularów, a nad jednym budynkiem pęka niebo w pikselach -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0ff"/><stop offset="1" stop-color="#c8f0ff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pęknięte niebo -->
+  <g fill="#1a1a2a"><rect x="140" y="24" width="8" height="8"/><rect x="148" y="32" width="8" height="8"/><rect x="156" y="24" width="8" height="8"/><rect x="164" y="40" width="8" height="8"/><rect x="140" y="40" width="8" height="8"/></g>
+  <g fill="#ff3ab0"><rect x="148" y="24" width="8" height="8"/><rect x="156" y="40" width="8" height="8"/></g>
+  <!-- budynki -->
+  <g><rect x="10" y="50" width="30" height="50" fill="#ff8a3a"/><rect x="44" y="40" width="26" height="60" fill="#5ad87a"/><rect x="130" y="54" width="28" height="46" fill="#ff5ab0"/><rect x="162" y="46" width="30" height="54" fill="#ffd23a"/></g>
+  <g fill="#fff" opacity=".6"><rect x="16" y="58" width="6" height="6"/><rect x="28" y="58" width="6" height="6"/><rect x="50" y="48" width="6" height="6"/><rect x="58" y="62" width="6" height="6"/><rect x="136" y="62" width="6" height="6"/><rect x="168" y="54" width="6" height="6"/></g>
+  <!-- ikony w powietrzu -->
+  <g><path d="M90 36 L94 30 L98 36 L94 42Z" fill="#3a6aff"/><circle cx="110" cy="50" r="4" fill="#ffd23a" stroke="#c89a1a" stroke-width="1"/><path d="M80 56 h8 v8 h-8z" fill="#ff3a3a"/><path d="M82 60 h4 M84 58 v4" stroke="#fff" stroke-width="1.2"/></g>
+  <path d="M94 42 V52" stroke="#3a6aff" stroke-width="1" stroke-dasharray="1.4 1.4"/>
+  <!-- ulica -->
+  <path d="M0 100 H200 V200 H0Z" fill="#5a5a6a"/>
+  <path d="M0 110 H40 M70 110 H110 M140 110 H180" stroke="#fff" stroke-width="1.4"/>
+  <!-- płonące auto -->
+  <g transform="translate(140 92)"><path d="M0 10 V4 L8 2 L12 -2 H28 L32 2 L40 4 V10Z" fill="#3a3a4a"/><path d="M8 2 Q10 -10 16 -6 Q20 -14 26 -2Z" fill="#ff7a1a"/><circle cx="10" cy="11" r="3" fill="#1a1a1a"/><circle cx="32" cy="11" r="3" fill="#1a1a1a"/></g>
+  <!-- kubek i okulary -->
+  <g transform="translate(70 104)"><path d="M-5 -10 L-4 6 H4 L5 -10Z" fill="#3a8ae8"/><rect x="-6" y="-12" width="12" height="3" fill="#2a6ac8"/><rect x="-5" y="-4" width="10" height="4" fill="#f0e8d8"/></g>
+  <g transform="translate(100 114)"><path d="M-16 -2 Q-16 4 -8 4 Q-2 4 -2 -2Z M16 -2 Q16 4 8 4 Q2 4 2 -2Z" fill="#1a1a1a"/><path d="M-2 -2 H2 M-16 -2 L-20 -4 M16 -2 L20 -4" stroke="#1a1a1a" stroke-width="1.4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1a24"/>
+</svg>

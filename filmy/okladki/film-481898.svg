@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ip Man: tradycyjny dziedziniec w Foshan lat 30. w ciepłym świetle, pod dachem z zielonej dachówki stoi drewniany manekin treningowy do wing chun z trzema ramionami, obok wisi czerwony lampion, a na kamiennej posadzce leżą rozsypane liście miłorzębu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8905a"/><stop offset="1" stop-color="#f0d0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dach -->
+  <path d="M0 36 Q100 22 200 36 V44 Q100 32 0 44Z" fill="#3a6a4a"/>
+  <path d="M0 36 Q100 22 200 36" stroke="#2a4a3a" stroke-width="2" fill="none"/>
+  <g stroke="#2a4a3a" stroke-width=".6"><path d="M20 34 V42 M40 32 V40 M60 30 V38 M80 29 V37 M100 28 V36 M120 29 V37 M140 30 V38 M160 32 V40 M180 34 V42"/></g>
+  <!-- filary -->
+  <g fill="#8a2a1a"><rect x="20" y="44" width="8" height="60"/><rect x="172" y="44" width="8" height="60"/></g>
+  <!-- ściana z oknem -->
+  <rect x="28" y="44" width="144" height="60" fill="#e8d8b8"/>
+  <g transform="translate(130 60)"><circle r="14" fill="#5a3a2a"/><g stroke="#5a3a2a" stroke-width="1.4" fill="#ffd890" opacity=".85"><circle r="12"/></g><path d="M-12 0 H12 M0 -12 V12 M-8 -8 L8 8 M8 -8 L-8 8" stroke="#5a3a2a" stroke-width="1.2"/></g>
+  <!-- lampion -->
+  <g transform="translate(94 0)"><path d="M60 44 V52" stroke="#3a2a1a" stroke-width=".8"/><ellipse cx="60" cy="60" rx="7" ry="8" fill="#e82a1a"/><rect x="57" y="51" width="6" height="2" fill="#d8b050"/><rect x="57" y="67" width="6" height="2" fill="#d8b050"/><path d="M60 69 V74" stroke="#d8b050" stroke-width="1"/>
+</g>
+    <!-- manekin -->
+  <g transform="translate(96 72)">
+    <rect x="-6" y="-20" width="12" height="50" rx="5" fill="#8a5a2a"/>
+    <path d="M-4 -8 L-18 -12 M4 -8 L18 -12 M0 4 L-16 6" stroke="#6a4a1a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 20 Q-10 26 -14 32" stroke="#6a4a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="-10" y="30" width="20" height="4" fill="#5a3a1a"/>
+  </g>
+  <!-- posadzka -->
+  <path d="M0 104 H200 V200 H0Z" fill="#8a8480"/>
+  <g stroke="#6a6460" stroke-width=".6"><path d="M0 112 H200 M0 120 H200 M30 104 V112 M70 112 V120 M110 104 V112 M150 112 V120"/></g>
+  <g fill="#ffd23a"><path d="M40 114 l3 -3 l3 3 l-3 1Z"/><path d="M140 110 l3 -3 l3 3 l-3 1Z"/><path d="M160 118 l3 -3 l3 3 l-3 1Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e1a16"/>
+</svg>

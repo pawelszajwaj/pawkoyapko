@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kasyno: Las Vegas lat 70. w nocnym blasku tysięcy żarówek, na zielonym suknie stołu do gry leżą rozsypane żetony i dwie kostki, nad nimi wisi kryształowy żyrandol, a w tle za oknem płonie wysadzony w powietrze kremowy cadillac -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0a1a"/><stop offset="1" stop-color="#5a1a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z płonącym autem -->
+  <rect x="120" y="30" width="60" height="44" fill="#0a0a14"/>
+  <g transform="translate(150 64)"><path d="M-16 6 V0 L-8 -2 L-4 -6 H8 L12 -2 L16 0 V6Z" fill="#e8dcc0"/><path d="M-10 -2 Q-8 -20 0 -14 Q4 -26 10 -8 Q14 -14 14 -2Z" fill="#ff7a1a" opacity=".9"/><path d="M-4 -4 Q-2 -12 2 -8 Q4 -14 6 -4Z" fill="#ffe08a"/></g>
+  <path d="M150 30 V74 M120 52 H180" stroke="#3a1a2a" stroke-width="2"/>
+  <!-- żarówki -->
+  <g fill="#ffd890"><circle cx="20" cy="30" r="1.6"/><circle cx="32" cy="30" r="1.6"/><circle cx="44" cy="30" r="1.6"/><circle cx="56" cy="30" r="1.6"/><circle cx="68" cy="30" r="1.6"/><circle cx="80" cy="30" r="1.6"/><circle cx="92" cy="30" r="1.6"/><circle cx="104" cy="30" r="1.6"/></g>
+  <!-- żyrandol -->
+  <g transform="translate(62 50)"><path d="M0 -20 V-8" stroke="#c8a050" stroke-width="1"/><path d="M-16 0 Q0 -12 16 0" stroke="#c8a050" stroke-width="1.6" fill="none"/><g fill="#e8f0ff"><path d="M-14 0 L-12 8 L-10 0Z"/><path d="M-6 -4 L-4 6 L-2 -4Z"/><path d="M2 -4 L4 6 L6 -4Z"/><path d="M10 0 L12 8 L14 0Z"/></g><g fill="#ffe8a0"><circle cx="-12" cy="-2" r="1.4"/><circle cx="0" cy="-6" r="1.4"/><circle cx="12" cy="-2" r="1.4"/></g></g>
+  <!-- stół -->
+  <path d="M0 90 Q100 80 200 90 V200 H0Z" fill="#1a6a3a"/>
+  <path d="M0 90 Q100 80 200 90" stroke="#5a3a1a" stroke-width="4" fill="none"/>
+  <!-- żetony -->
+  <g stroke="#fff" stroke-width=".8" stroke-dasharray="1.4 1.4"><ellipse cx="50" cy="110" rx="6" ry="2.4" fill="#c82a2a"/><ellipse cx="50" cy="107" rx="6" ry="2.4" fill="#c82a2a"/><ellipse cx="62" cy="112" rx="6" ry="2.4" fill="#1a1a1a"/><ellipse cx="140" cy="108" rx="6" ry="2.4" fill="#3a5ab0"/><ellipse cx="152" cy="112" rx="6" ry="2.4" fill="#e8e8e8"/></g>
+  <!-- kostki -->
+  <g transform="translate(96 104) rotate(14)"><rect x="-5" y="-5" width="10" height="10" rx="1.4" fill="#f8f8f4"/><g fill="#c82a2a"><circle cx="-2.4" cy="-2.4" r="1"/><circle cx="2.4" cy="2.4" r="1"/></g></g>
+  <g transform="translate(112 110) rotate(-20)"><rect x="-5" y="-5" width="10" height="10" rx="1.4" fill="#f8f8f4"/><g fill="#c82a2a"><circle cx="-2.4" cy="-2.4" r="1"/><circle cx="0" cy="0" r="1"/><circle cx="2.4" cy="2.4" r="1"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a1a0e"/>
+</svg>
