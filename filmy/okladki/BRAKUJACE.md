@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 380 · brakuje: 257**
+**Gotowe: 390 · brakuje: 247**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-803179.svg` | Lighthouse (The Lighthouse) | 2019 | Dramat, Horror | obejrzane · ★6 |
-| `film-606582.svg` | Jak wytresować smoka 3 (How to Train Your Dragon: The Hidden World) | 2019 | Animacja, Fantasy, Familijny, Przygodowy | obejrzane · ★4 |
-| `film-714149.svg` | Han Solo: Gwiezdne wojny - historie (Solo: A Star Wars Story) | 2018 | Przygodowy, Sci-Fi | obejrzane · ★7 |
-| `film-5507.svg` | Faceci w czerni (Men in Black) | 1997 | Komedia, Sci-Fi | obejrzane · ★7 |
-| `film-6721.svg` | Kevin sam w domu (Home Alone) | 1990 | Świąteczny, Familijny, Komedia | obejrzane · ★8 |
-| `film-453210.svg` | Percy Jackson i Bogowie Olimpijscy: Złodziej Pioruna (Percy Jackson & the Olympians: The Lightning Thief) | 2010 | Fantasy, Przygodowy, Komedia | obejrzane · ★5 |
-| `film-483796.svg` | Merida Waleczna (Brave) | 2012 | Animacja, Fantasy, Familijny, Przygodowy | obejrzane · ★6 |
-| `film-491118.svg` | Piraci z Karaibów: Na nieznanych wodach (Pirates of the Caribbean: On Stranger Tides) | 2011 | Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-608184.svg` | Wałęsa. Człowiek z nadziei | 2013 | Biograficzny, Dramat | obejrzane · ★6 |
-| `film-627599.svg` | Igrzyska śmierci: W pierścieniu ognia (The Hunger Games: Catching Fire) | 2013 | Akcja, Sci-Fi | obejrzane · ★5 |
 | `film-629224.svg` | Igrzyska śmierci: Kosogłos. Część 2 (The Hunger Games: Mockingjay - Part 2) | 2015 | Akcja, Sci-Fi | obejrzane · ★5 |
 | `film-626983.svg` | Igrzyska śmierci: Kosogłos. Część 1 (The Hunger Games: Mockingjay - Part 1) | 2014 | Akcja, Sci-Fi | obejrzane · ★6 |
 | `film-659803.svg` | Assassin's Creed | 2016 | Przygodowy | obejrzane · ★5 |
@@ -453,6 +443,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-441997.svg` — Rock'N'Rolla
 - `film-451244.svg` — Skyfall
+- `film-453210.svg` — Percy Jackson i Bogowie Olimpijscy: Złodziej Pioruna
 - `film-461946.svg` — Zapaśnik
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-469476.svg` — Diuna
@@ -463,8 +454,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-480582.svg` — Bronson
 - `film-481898.svg` — Ip Man
 - `film-4833.svg` — Człowiek z blizną
+- `film-483796.svg` — Merida Waleczna
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
+- `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
 - `film-506934.svg` — Wielki Gatsby
@@ -480,6 +473,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5450.svg` — Ucieczka z Nowego Jorku
 - `film-545895.svg` — Uncharted
 - `film-547745.svg` — Melancholia
+- `film-5507.svg` — Faceci w czerni
 - `film-558178.svg` — Avatar: Istota wody
 - `film-560109.svg` — Pasażer
 - `film-564527.svg` — Zoolander No. 2
@@ -491,6 +485,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-602101.svg` — Top Gun: Maverick
 - `film-603930.svg` — Pod skórą
 - `film-604523.svg` — Kochankowie z Księżyca. Moonrise Kingdom
+- `film-606582.svg` — Jak wytresować smoka 3
+- `film-608184.svg` — Wałęsa. Człowiek z nadziei
 - `film-612189.svg` — Chappie
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
@@ -499,6 +495,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-623761.svg` — Iluzja
 - `film-624.svg` — Zagubiona autostrada
 - `film-626318.svg` — Batman
+- `film-627599.svg` — Igrzyska śmierci: W pierścieniu ognia
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-632733.svg` — Toy Story 4
@@ -514,6 +511,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-665.svg` — Jumanji
 - `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
 - `film-671050.svg` — Gwiezdne wojny: Skywalker. Odrodzenie
+- `film-6721.svg` — Kevin sam w domu
 - `film-678.svg` — Mumia
 - `film-681.svg` — Nic śmiesznego
 - `film-687674.svg` — Wolny strzelec
@@ -524,6 +522,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-712896.svg` — Nowy początek
+- `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-717736.svg` — Dureń
 - `film-719690.svg` — Hardcore Henry
@@ -562,6 +561,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-7947.svg` — Super-bohaterowie
 - `film-795349.svg` — Shrek 5
 - `film-801191.svg` — SNAFU
+- `film-803179.svg` — Lighthouse
 - `film-805204.svg` — Czas krwawego księżyca
 - `film-805637.svg` — Roma
 - `film-806077.svg` — Strażnicy Galaktyki: Volume 3

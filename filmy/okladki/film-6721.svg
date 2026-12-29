@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kevin sam w domu: ceglany dom z kolumnami na przedmieściu Chicago w wigilijną noc, oświetlony kolorowymi lampkami i wieńcem na drzwiach, w jednym oknie świeci tekturowa sylwetka tańczącej postaci, na zaśnieżonych schodach stoi rząd puszek z farbą na sznurku, a przed domem odjechała pusta furgonetka hydraulików -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e2a"/><stop offset="1" stop-color="#2a2a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="20" cy="30" r="1"/><circle cx="50" cy="40" r="1"/><circle cx="170" cy="34" r="1"/><circle cx="140" cy="44" r="1"/></g>
+  <!-- dom -->
+  <rect x="60" y="44" width="110" height="56" fill="#8a3a2a"/>
+  <path d="M54 46 L115 24 L176 46Z" fill="#2a2a3a"/>
+  <g fill="#f0ece0"><rect x="98" y="62" width="4" height="38"/><rect x="128" y="62" width="4" height="38"/><rect x="94" y="58" width="42" height="5"/></g>
+  <g fill="#ffd890"><rect x="68" y="54" width="14" height="14"/><rect x="146" y="54" width="14" height="14"/><rect x="68" y="76" width="14" height="14"/></g>
+  <rect x="146" y="76" width="14" height="14" fill="#ffb84a"/>
+  <g transform="translate(153 83)" fill="#2a1a1a"><circle cx="0" cy="-4" r="2"/><path d="M-2 -2 H2 L3 4 H-3Z"/><path d="M-2 -1 L-5 -5 M2 -1 L5 -4" stroke="#2a1a1a" stroke-width="1"/></g>
+  <rect x="108" y="72" width="14" height="28" fill="#2a4a2a"/>
+  <circle cx="115" cy="80" r="4" fill="none" stroke="#3a8a3a" stroke-width="2"/><circle cx="115" cy="84" r="1" fill="#e82a2a"/>
+  <!-- lampki -->
+  <path d="M56 46 L115 25 L174 46" stroke="#1a1a1a" stroke-width=".4" fill="none"/>
+  <g><circle cx="66" cy="42" r="1.4" fill="#e82a2a"/><circle cx="78" cy="38" r="1.4" fill="#3ae84a"/><circle cx="90" cy="33" r="1.4" fill="#ffd23a"/><circle cx="102" cy="29" r="1.4" fill="#3a8aff"/><circle cx="128" cy="29" r="1.4" fill="#e82a2a"/><circle cx="140" cy="33" r="1.4" fill="#3ae84a"/><circle cx="152" cy="38" r="1.4" fill="#ffd23a"/><circle cx="164" cy="42" r="1.4" fill="#3a8aff"/></g>
+  <!-- śnieg -->
+  <path d="M0 98 Q100 94 200 100 V200 H0Z" fill="#e8eef8"/>
+  <!-- schody i puszki -->
+  <g fill="#c8ccd8"><rect x="100" y="100" width="30" height="4"/><rect x="96" y="104" width="38" height="4"/></g>
+  <g fill="#8a8e94"><rect x="102" y="94" width="6" height="7"/><rect x="112" y="94" width="6" height="7"/><rect x="122" y="94" width="6" height="7"/></g>
+  <path d="M105 94 Q115 86 125 94" stroke="#5a4a3a" stroke-width=".6" fill="none"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0c1a"/>
+</svg>

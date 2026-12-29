@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Percy Jackson: Złodziej Pioruna: nocny Manhattan widziany znad rzeki, nad najwyższym art-decowym wieżowcem rozstępują się chmury, a nad nimi unosi się pałac z białych kolumn, z chmur strzela złoty piorun, a na kamiennym nabrzeżu leży długopis, który połyskuje jak brąz miecza -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e2a"/><stop offset="1" stop-color="#2a3a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmury i pałac -->
+  <g fill="#3a4a7a"><ellipse cx="110" cy="40" rx="50" ry="10"/><ellipse cx="80" cy="46" rx="30" ry="6"/><ellipse cx="140" cy="46" rx="30" ry="6"/></g>
+  <g fill="#f0ece4"><path d="M90 36 L110 28 L130 36Z"/><rect x="92" y="36" width="36" height="3"/><rect x="94" y="39" width="2.4" height="8"/><rect x="101" y="39" width="2.4" height="8"/><rect x="108" y="39" width="2.4" height="8"/><rect x="115" y="39" width="2.4" height="8"/><rect x="122" y="39" width="2.4" height="8"/><rect x="92" y="47" width="36" height="2"/></g>
+  <!-- piorun -->
+  <path d="M110 52 L104 62 L110 62 L102 76" stroke="#ffd23a" stroke-width="2" fill="none"/>
+  <circle cx="102" cy="76" r="6" fill="#ffd23a" opacity=".3"/>
+  <!-- wieżowce -->
+  <g fill="#1a1e30">
+    <path d="M96 100 V82 L98 80 V74 L100 70 V62 L102 58 L104 62 V70 L106 74 V80 L108 82 V100Z"/>
+    <rect x="62" y="80" width="14" height="20"/><rect x="78" y="74" width="12" height="26"/><rect x="114" y="78" width="12" height="22"/><rect x="130" y="84" width="16" height="16"/><rect x="150" y="76" width="12" height="24"/>
+  </g>
+  <g fill="#ffd890" opacity=".6"><rect x="66" y="84" width="2" height="2"/><rect x="82" y="80" width="2" height="2"/><rect x="118" y="84" width="2" height="2"/><rect x="134" y="88" width="2" height="2"/><rect x="154" y="82" width="2" height="2"/><rect x="100" y="84" width="2" height="2"/></g>
+  <!-- rzeka -->
+  <path d="M0 98 H200 V108 H0Z" fill="#14204a"/>
+  <path d="M60 102 H160" stroke="#ffd890" stroke-width=".6" opacity=".4"/>
+  <!-- nabrzeże z długopisem -->
+  <path d="M0 106 H200 V200 H0Z" fill="#3a3a44"/>
+  <g transform="translate(110 114) rotate(-10)"><rect x="-12" y="-1.4" width="22" height="2.8" rx="1.4" fill="#c88a3a"/><path d="M10 -1.4 L14 0 L10 1.4Z" fill="#e8c870"/><rect x="-8" y="-2.2" width="2" height="4.4" fill="#e8c870"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06081a"/>
+</svg>

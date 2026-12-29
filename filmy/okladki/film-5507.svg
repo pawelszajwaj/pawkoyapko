@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Faceci w czerni: Queens nocą, w parku po starej wystawie światowej stoi ogromny stalowy globus, a za nim dwie wieże obserwacyjne zwieńczone latającymi spodkami, przy krawężniku czeka czarny sedan, a na trawie leży pęknięta skorupa obcego jajka z zielonym śluzem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#2a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieże ze spodkami -->
+  <g fill="#5a6a74"><rect x="136" y="44" width="3" height="56"/><rect x="152" y="54" width="3" height="46"/><ellipse cx="137.5" cy="44" rx="10" ry="3.4"/><ellipse cx="153.5" cy="54" rx="8" ry="2.8"/></g>
+  <path d="M130 100 L137 60 L144 100 M146 100 L153 68 L160 100" stroke="#5a6a74" stroke-width="1" fill="none"/>
+  <!-- globus -->
+  <g transform="translate(96 66)" fill="none" stroke="#a8b8c8" stroke-width="1.2">
+    <circle r="24"/>
+    <ellipse rx="10" ry="24"/><ellipse rx="20" ry="24"/>
+    <path d="M-24 0 H24 M-22 -10 H22 M-22 10 H22 M-16 -18 H16 M-16 18 H16"/>
+    <path d="M-30 -6 Q0 -22 30 -6" stroke="#c8d8e8" stroke-width="1.6"/>
+  </g>
+  <path d="M96 90 V100 M88 100 H104" stroke="#8a9aa8" stroke-width="3"/>
+  <!-- trawa i ulica -->
+  <path d="M0 98 H200 V200 H0Z" fill="#1a2a1a"/>
+  <path d="M0 108 H200 V124 H0Z" fill="#2a2a30"/>
+  <!-- sedan -->
+  <g transform="translate(120 98)"><path d="M0 14 V6 L8 4 L14 -2 H44 L50 4 L60 6 V14Z" fill="#0a0a0a"/><path d="M16 0 H42 L46 4 H12Z" fill="#2a3a4a"/><circle cx="12" cy="15" r="4" fill="#1a1a1a"/><circle cx="48" cy="15" r="4" fill="#1a1a1a"/><rect x="0" y="8" width="60" height="1" fill="#5a6a74"/></g>
+  <!-- jajko -->
+  <g transform="translate(78 104)"><path d="M-8 2 Q-8 -10 0 -12 Q8 -10 8 2 L4 -2 L1 2 L-3 -3 L-6 1Z" fill="#c8d0b0"/><ellipse cx="0" cy="4" rx="12" ry="2.4" fill="#5aff4a" opacity=".7"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060a10"/>
+</svg>

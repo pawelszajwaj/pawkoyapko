@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Han Solo: Gwiezdne wojny – historie: ośnieżone szczyty obcej planety pod zimnym niebem, po wiszącym torze wzdłuż przepaści pędzi ciężki pociąg towarowy z kontenerami, nad nim przelatuje mały, kanciasty statek transportowy, a na pierwszym planie na skale leżą rzucone złote kości do gry na łańcuszku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a6a"/><stop offset="1" stop-color="#b8c8d8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- góry -->
+  <path d="M0 70 L30 36 L60 58 L100 24 L140 56 L170 30 L200 50 V100 H0Z" fill="#8a9ab0"/>
+  <path d="M30 36 L40 46 L20 46Z M100 24 L112 36 L88 38Z M170 30 L180 42 L160 42Z" fill="#fff"/>
+  <!-- tor wiszący -->
+  <path d="M0 76 Q100 60 200 72" stroke="#3a3a44" stroke-width="2" fill="none"/>
+  <g stroke="#3a3a44" stroke-width="1"><path d="M20 73 V100 M60 68 V100 M100 66 V100 M140 66 V100 M180 70 V100"/></g>
+  <!-- pociąg -->
+  <g transform="translate(60 58) rotate(-4)"><rect x="0" y="0" width="20" height="9" fill="#5a5a64"/><rect x="22" y="0" width="22" height="9" fill="#7a5a3a"/><rect x="46" y="0" width="22" height="9" fill="#6a6a74"/><rect x="70" y="0" width="22" height="9" fill="#7a5a3a"/><path d="M0 0 L-8 9 H0Z" fill="#4a4a54"/><rect x="2" y="2" width="5" height="3" fill="#ffd890"/></g>
+  <!-- statek -->
+  <g transform="translate(130 36)"><path d="M-14 0 L-8 -6 H10 L16 0 L10 4 H-8Z" fill="#c8ccd4"/><rect x="-4" y="-4" width="8" height="3" fill="#3a4a5a"/><path d="M-14 0 H-20" stroke="#3ae8ff" stroke-width="2"/><path d="M16 0 L20 -4 V4Z" fill="#a8acb4"/></g>
+  <!-- śnieg i skała -->
+  <path d="M0 98 Q100 92 200 100 V200 H0Z" fill="#e8eef4"/>
+  <path d="M70 124 L80 104 H130 L140 124Z" fill="#5a5a64"/>
+  <g transform="translate(106 104)"><path d="M-8 0 Q0 -8 8 0" stroke="#c8a050" stroke-width=".8" fill="none"/><g transform="rotate(-10)"><rect x="-12" y="-2" width="6" height="6" rx="1" fill="#e8c850"/><circle cx="-9" cy="1" r=".8" fill="#3a2a1a"/></g><g transform="rotate(14)"><rect x="6" y="-4" width="6" height="6" rx="1" fill="#e8c850"/><circle cx="8" cy="-2" r=".6" fill="#3a2a1a"/><circle cx="10" cy="0" r=".6" fill="#3a2a1a"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1218"/>
+</svg>
