@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Witajcie w Hope: rybacki port przy granicy nocą, w górach za wioską pada w niebo dziwne cyjanowe światło, mgła nad wodą, łodzie i latarnie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#020712"/><stop offset=".6" stop-color="#0d2236"/><stop offset="1" stop-color="#1c3a4a"/></linearGradient>
+    <radialGradient id="b" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e0ffff"/><stop offset=".35" stop-color="#3ff0ff" stop-opacity=".7"/><stop offset="1" stop-color="#3ff0ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9ff8ff" stop-opacity=".8"/><stop offset="1" stop-color="#3ff0ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8c8d0" stop-opacity="0"/><stop offset=".5" stop-color="#a8c8d0" stop-opacity=".35"/><stop offset="1" stop-color="#a8c8d0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".6"><circle cx="40" cy="36" r=".8"/><circle cx="70" cy="52" r=".6"/><circle cx="158" cy="40" r=".9"/><circle cx="170" cy="70" r=".6"/><circle cx="44" cy="70" r=".6"/></g>
+  <!-- słup światła z gór -->
+  <path d="M112 84 L98 0 H140 L122 84Z" fill="url(#sl)"/>
+  <circle cx="117" cy="84" r="30" fill="url(#b)"/>
+  <!-- góry -->
+  <path d="M0 98 L26 78 L48 90 L74 66 L100 86 L118 80 L140 92 L164 70 L200 90 V200 H0Z" fill="#0a1824"/>
+  <path d="M74 66 L86 76 L80 78Z M164 70 L176 78 L170 80Z" fill="#2a4a5a"/>
+  <!-- wioska -->
+  <path d="M30 114 V106 L38 100 L46 106 V114Z M52 114 V104 H66 V114Z M74 114 V108 L82 102 L90 108 V114Z M120 114 V102 H134 V114Z M140 114 V108 L148 101 L156 108 V114Z M160 114 V106 H172 V114Z" fill="#06101a"/>
+  <rect x="58" y="108" width="3" height="3" fill="#ffd27a"/><rect x="126" y="106" width="3" height="3" fill="#ffd27a"/><rect x="146" y="110" width="2.5" height="2.5" fill="#ffd27a" opacity=".8"/>
+  <path d="M0 114 H200" stroke="#06101a" stroke-width="3"/>
+  <!-- latarnie na nabrzeżu -->
+  <path d="M100 116 V96 M104 96 H96" stroke="#06101a" stroke-width="1.5"/><circle cx="100" cy="97" r="4" fill="#ffd27a" opacity=".35"/><circle cx="100" cy="97" r="1.4" fill="#ffe8a8"/>
+  <!-- woda i łodzie -->
+  <rect y="116" width="200" height="84" fill="#040a12"/>
+  <path d="M117 120 V160" stroke="#3ff0ff" stroke-width="5" opacity=".18"/><path d="M114 122 H120 M112 130 H122 M115 140 H119" stroke="#9ff8ff" stroke-width="1" opacity=".6"/>
+  <path d="M40 128 H74 L70 134 H44Z M58 128 V116 M58 118 L70 126" fill="#06101a" stroke="#06101a" stroke-width="1.2"/>
+  <path d="M136 132 H170 L166 138 H140Z M150 132 V120 M146 124 H154" fill="#06101a" stroke="#06101a" stroke-width="1.2"/>
+  <rect y="108" width="200" height="30" fill="url(#m)"/>
+  <path d="M0 150 H80 M100 158 H200 M20 170 H140" stroke="#1c3a4a" stroke-width="1" opacity=".7"/>
+</svg>

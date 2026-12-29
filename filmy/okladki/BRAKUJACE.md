@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 1 · brakuje: 214**
+**Gotowe: 11 · brakuje: 204**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-596885.svg` | John ginie na końcu (John Dies at the End) | 2012 | Fantasy, Horror, Komedia | do obejrzenia |
-| `film-10075493.svg` | Dziki Koń Dziewięć (Wild Horse Nine) | 2026 | Czarna komedia, Szpiegowski | do obejrzenia |
-| `film-658802.svg` | Przełęcz ocalonych (Hacksaw Ridge) | 2016 | Dramat, Biograficzny, Wojenny | do obejrzenia |
-| `film-31686.svg` | Dzień próby (Training Day) | 2001 | Dramat, Kryminał | do obejrzenia |
-| `film-10033704.svg` | Witajcie w Hope (Hopeu) | 2026 | Thriller, Sci-Fi | do obejrzenia |
-| `film-10117343.svg` | Ostrze przeznaczenia (Biao Ren) | 2026 | Kostiumowy, Przygodowy, Sztuki walki | do obejrzenia |
-| `film-10107735.svg` | Koniec (It Ends) | 2025 | Fantasy, Thriller, Psychologiczny | do obejrzenia |
-| `film-10105493.svg` | Sunlight | 2024 | — | do obejrzenia |
-| `film-12136.svg` | Żyć i umrzeć w Los Angeles (To Live and Die in L.A.) | 1985 | Kryminał, Sensacyjny | do obejrzenia |
-| `film-1041.svg` | Ben Hur (Ben-Hur) | 1959 | Dramat, Kostiumowy | do obejrzenia |
 | `film-10115422.svg` | Misja: Pizza (Pizza Movie) | 2026 | Komedia | do obejrzenia |
 | `film-390538.svg` | Fehérlófia | 1981 | Przygodowy, Animacja, Fantasy | do obejrzenia |
 | `film-10048611.svg` | Baw się dobrze i przeżyj (Good Luck, Have Fun, Don't Die) | 2025 | Sci-Fi, Przygodowy, Akcja | do obejrzenia |
@@ -226,4 +216,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 
 ## Gotowe
 
+- `film-10033704.svg` — Witajcie w Hope
+- `film-10075493.svg` — Dziki Koń Dziewięć
+- `film-10105493.svg` — Sunlight
+- `film-10107735.svg` — Koniec
+- `film-10117343.svg` — Ostrze przeznaczenia
+- `film-1041.svg` — Ben Hur
+- `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-31419.svg` — Helikopter w ogniu
+- `film-31686.svg` — Dzień próby
+- `film-596885.svg` — John ginie na końcu
+- `film-658802.svg` — Przełęcz ocalonych

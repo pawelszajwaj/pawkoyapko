@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dziki Koń Dziewięć: lata 70., odludna wyspa o zachodzie, dwa leżaki na tarasie nad morzem, drinki i pistolet na stoliku; dziki koń biegnie plażą -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241238"/><stop offset=".45" stop-color="#a23a5e"/><stop offset=".78" stop-color="#f08a4a"/><stop offset="1" stop-color="#ffc56a"/></linearGradient>
+    <radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c8"/><stop offset=".55" stop-color="#ffc060"/><stop offset="1" stop-color="#ff8a3a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a3a6a"/><stop offset="1" stop-color="#1c0e26"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="58" cy="100" r="30" fill="url(#s)"/>
+  <circle cx="58" cy="100" r="13" fill="#fff0c0"/>
+  <path d="M30 52 Q50 48 70 53 M120 40 Q140 36 170 42" stroke="#ffb0a0" stroke-width="2" opacity=".4" fill="none"/>
+  <!-- morze z odbiciem słońca -->
+  <rect y="100" width="200" height="100" fill="url(#w)"/>
+  <path d="M44 104 H72 M48 109 H68 M52 114 H64 M40 120 H76" stroke="#ffd890" stroke-width="1.5" opacity=".7"/>
+  <!-- wysepka z palmą -->
+  <path d="M120 101 Q140 92 168 101Z" fill="#2a1430"/>
+  <path d="M150 99 Q151 88 148 80" stroke="#2a1430" stroke-width="1.6" fill="none"/>
+  <path d="M148 80 q-8 -2 -12 4 M148 80 q8 -3 12 3 M148 80 q-4 -6 -10 -6 M148 80 q4 -6 10 -5" stroke="#2a1430" stroke-width="1.4" fill="none"/>
+  <!-- koń na plaży -->
+  <g fill="#2a1430" stroke="#2a1430" transform="translate(116 112) scale(.6)">
+    <ellipse cx="0" cy="0" rx="12" ry="5"/><path d="M-8 -3 L-15 -13 L-21 -12 L-22 -9 L-17 -8 L-12 1Z" stroke="none"/>
+    <path d="M-8 3 L-16 9 M-5 3 L-6 12 M7 3 L14 11 M9 2 L4 12" stroke-width="2" fill="none"/><path d="M11 -2 Q18 -3 21 3" stroke-width="2.5" fill="none"/>
+  </g>
+  <path d="M0 118 Q100 112 200 120" stroke="#ffcf8a" stroke-width="1" opacity=".5" fill="none"/>
+  <!-- taras: balustrada, leżaki, stolik -->
+  <path d="M0 132 H200 V200 H0Z" fill="#120816"/>
+  <path d="M0 124 H200" stroke="#120816" stroke-width="3"/>
+  <path d="M10 124 V132 M30 124 V132 M50 124 V132 M150 124 V132 M170 124 V132 M190 124 V132" stroke="#120816" stroke-width="2"/>
+  <g fill="#120816">
+    <!-- leżak lewy z postacią -->
+    <path d="M66 136 L72 104 H86 L84 136 H80 L81 110 H75 L70 136Z"/>
+    <circle cx="79" cy="98" r="6"/><path d="M71 106 Q79 100 87 106 L86 118 H72Z"/>
+    <!-- leżak prawy z postacią -->
+    <path d="M118 136 L120 104 H134 L140 136 H136 L131 110 H125 L122 136Z"/>
+    <circle cx="127" cy="97" r="6.4"/><path d="M118 106 Q127 99 136 106 L135 118 H119Z"/>
+    <!-- stolik -->
+    <rect x="96" y="114" width="12" height="3"/><rect x="100.5" y="117" width="3" height="19"/>
+  </g>
+  <path d="M97 114 V108 H100 V114 M104 114 V109 H107 V114" fill="#ffcf8a" opacity=".85"/>
+  <path d="M98 113 H107 V111 H102 L101 109 H98Z" fill="#120816"/>
+</svg>

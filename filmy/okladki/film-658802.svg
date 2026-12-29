@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Przełęcz ocalonych: pionowa skalna ściana z siatką, w dymie i łunie; na krawędzi sanitariusz opuszcza rannego na linie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2622"/><stop offset=".5" stop-color="#7a5a3e"/><stop offset="1" stop-color="#d48a46"/></linearGradient>
+    <radialGradient id="o" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd890"/><stop offset=".5" stop-color="#ff8a2a" stop-opacity=".7"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a221c"/><stop offset=".6" stop-color="#4a3a2c"/><stop offset="1" stop-color="#1c1612"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8a890" stop-opacity="0"/><stop offset=".5" stop-color="#b8a890" stop-opacity=".4"/><stop offset="1" stop-color="#b8a890" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="140" cy="40" r="34" fill="url(#o)"/>
+  <circle cx="64" cy="30" r="20" fill="url(#o)" opacity=".6"/>
+  <!-- dym -->
+  <path d="M120 54 C110 40 128 30 124 16 C138 22 140 8 152 6 C150 20 166 24 156 40 C168 38 170 50 162 56Z" fill="#3a302a" opacity=".6"/>
+  <path d="M40 56 C34 44 48 38 46 26 C56 32 60 22 70 24 C66 36 78 40 70 56Z" fill="#3a302a" opacity=".5"/>
+  <!-- skalna ściana -->
+  <path d="M16 62 L36 56 L52 60 L70 54 L96 58 L118 52 L140 58 L160 54 L184 60 V200 H16Z" fill="url(#sk)"/>
+  <path d="M40 80 L46 120 M130 70 L124 110 M156 90 L162 140 M60 130 L56 170" stroke="#140f0c" stroke-width="1.5" opacity=".7"/>
+  <!-- siatka -->
+  <g stroke="#c8b894" stroke-width=".8" opacity=".75" fill="none">
+    <path d="M78 58 L74 150 M86 58 L84 150 M94 58 L94 150 M102 58 L104 150 M110 57 L114 150"/>
+    <path d="M78 66 H110 M77 76 H111 M77 86 H112 M76 96 H112 M76 106 H113 M75 116 H113 M75 126 H114 M74 136 H114"/>
+  </g>
+  <!-- sanitariusz na krawędzi i lina -->
+  <g fill="#0c0806">
+    <circle cx="128" cy="44" r="3.6"/><path d="M124 42 Q128 38 132 42Z"/>
+    <path d="M124 48 L132 48 L134 56 L138 58 L120 58 L124 54Z"/>
+  </g>
+  <path d="M126 52 L122 54 Q124 70 124 96" stroke="#e8d8b0" stroke-width="1" fill="none"/>
+  <!-- ranny opuszczany na linie -->
+  <path d="M124 96 L114 101 M124 96 L134 101" stroke="#e8d8b0" stroke-width=".9"/>
+  <g fill="#0c0806"><path d="M112 100 H133 L134 105 H111Z"/><circle cx="137" cy="101" r="3.2"/><path d="M111 101 L104 99 L104 102 L111 104Z"/><path d="M120 105 L118 110 M126 105 L128 109" stroke="#0c0806" stroke-width="1.6"/></g>
+  <rect y="60" width="200" height="40" fill="url(#d)"/>
+  <rect y="120" width="200" height="40" fill="url(#d)"/>
+  <path d="M0 150 L30 140 L60 148 L100 138 L140 148 L170 140 L200 146 V200 H0Z" fill="#0e0a08"/>
+  <path d="M30 160 L60 154 M120 158 L150 150" stroke="#2a221c" stroke-width="2"/>
+</svg>

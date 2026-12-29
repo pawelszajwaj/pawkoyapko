@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Sunlight: słoneczna droga przez pustkowie, stary kamper, na dachu siedzi ktoś w wielkim kostiumie małpy; promienie z rogu nieba -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6d8"/><stop offset=".6" stop-color="#9fd8e8"/><stop offset="1" stop-color="#ffe6a0"/></linearGradient>
+    <radialGradient id="s" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fffbe0"/><stop offset=".25" stop-color="#ffe680" stop-opacity=".9"/><stop offset=".6" stop-color="#ffe680" stop-opacity="0"/></radialGradient>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b05a"/><stop offset="1" stop-color="#8a4a22"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <rect width="200" height="200" fill="url(#s)"/>
+  <path d="M200 0 L60 60 L70 70Z M200 0 L110 100 L122 104Z M200 0 L20 30 L24 42Z" fill="#fff8c0" opacity=".3"/>
+  <!-- chmurki -->
+  <path d="M30 56 q4 -8 12 -4 q6 -8 14 0 q8 0 6 6 H30Z" fill="#fff" opacity=".85"/>
+  <!-- dalekie płaskowyże -->
+  <path d="M0 104 H24 L30 94 H52 L56 104 H128 L134 90 H160 L166 104 H200 V200 H0Z" fill="#d89a5a"/>
+  <path d="M0 112 Q100 104 200 112 V200 H0Z" fill="url(#z)"/>
+  <!-- droga -->
+  <path d="M90 112 H110 L170 200 H30Z" fill="#5a3a2a"/>
+  <path d="M100 116 V122 M100 130 V140 M100 150 V166" stroke="#ffe680" stroke-width="2"/>
+  <!-- kamper -->
+  <g>
+    <path d="M44 120 V90 Q44 84 50 84 H120 Q130 84 134 92 L142 104 Q146 106 146 112 V120Z" fill="#f4ead6"/>
+    <rect x="44" y="102" width="102" height="5" fill="#e86a3a"/>
+    <rect x="44" y="108" width="102" height="3" fill="#f0a030"/>
+    <path d="M126 90 L138 104 H126Z" fill="#6ab0d0"/>
+    <rect x="56" y="90" width="16" height="9" rx="1.5" fill="#6ab0d0"/><rect x="80" y="90" width="16" height="9" rx="1.5" fill="#6ab0d0"/><rect x="104" y="90" width="12" height="9" rx="1.5" fill="#6ab0d0"/>
+    <circle cx="62" cy="121" r="7" fill="#2a1a12"/><circle cx="62" cy="121" r="3" fill="#c8c0b0"/>
+    <circle cx="128" cy="121" r="7" fill="#2a1a12"/><circle cx="128" cy="121" r="3" fill="#c8c0b0"/>
+  </g>
+  <!-- kostium małpy na dachu -->
+  <g fill="#6a3a1e">
+    <ellipse cx="86" cy="76" rx="9" ry="8"/>
+    <circle cx="86" cy="62" r="7.5"/><circle cx="78" cy="61" r="3"/><circle cx="94" cy="61" r="3"/>
+    <path d="M78 80 Q72 84 70 84 L72 88 Q80 86 82 82Z M94 80 Q100 82 104 84 L102 88 Q96 86 92 82Z"/>
+    <path d="M94 80 Q108 76 108 66" stroke="#6a3a1e" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="86" cy="64" rx="5" ry="4" fill="#d8a878"/><circle cx="84" cy="62" r=".9" fill="#2a1a12"/><circle cx="88" cy="62" r=".9" fill="#2a1a12"/>
+  <ellipse cx="96" cy="130" rx="56" ry="3" fill="#3a2214" opacity=".5"/>
+</svg>

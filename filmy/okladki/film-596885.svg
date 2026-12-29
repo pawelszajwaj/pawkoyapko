@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- John ginie na końcu: senne miasteczko nocą, nad dachami zielony wir do innego wymiaru, z niego kapie czarna maź; pies na pagórku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07030f"/><stop offset=".55" stop-color="#2b0f3d"/><stop offset="1" stop-color="#5a2040"/></linearGradient>
+    <radialGradient id="w" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0ffc0"/><stop offset=".25" stop-color="#8dff4a" stop-opacity=".85"/><stop offset=".65" stop-color="#2f9a3a" stop-opacity=".35"/><stop offset="1" stop-color="#2f9a3a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a9a" stop-opacity="0"/><stop offset=".5" stop-color="#8a5a9a" stop-opacity=".35"/><stop offset="1" stop-color="#8a5a9a" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".7"><circle cx="40" cy="40" r=".8"/><circle cx="160" cy="36" r="1"/><circle cx="58" cy="88" r=".7"/><circle cx="150" cy="80" r=".8"/><circle cx="36" cy="64" r=".6"/><circle cx="166" cy="104" r=".7"/></g>
+  <!-- wir -->
+  <circle cx="108" cy="60" r="52" fill="url(#w)"/>
+  <path d="M102 60 a6 6 0 1 1 12 0 a12 12 0 1 1 -24 0 a20 20 0 1 1 40 0 a29 29 0 1 1 -58 0" fill="none" stroke="#d8ff8a" stroke-width="1.6" opacity=".7"/>
+  <path d="M96 60 a9 9 0 1 0 18 0 a16 16 0 1 0 -32 0" fill="none" stroke="#3a1a4a" stroke-width="1.2" opacity=".6"/>
+  <circle cx="108" cy="60" r="5" fill="#0a0410"/>
+  <!-- czarna maź kapiąca z wiru -->
+  <path d="M104 62 Q103 76 98 84 Q96 92 100 94 Q104 92 102 84 Q106 74 110 64Z" fill="#0a0410"/>
+  <path d="M112 63 Q116 72 115 80 Q114 86 117 87 Q120 85 118 78 Q118 70 114 62Z" fill="#0a0410"/>
+  <ellipse cx="100" cy="100" rx="2.2" ry="3" fill="#0a0410"/>
+  <!-- miasteczko -->
+  <path d="M0 128 V114 H14 L24 104 L34 114 V118 H46 V108 L58 98 L70 108 V120 H82 V112 H96 L104 104 L112 112 V122 H128 V110 L138 102 L148 110 V116 H160 V106 H172 V118 H200 V200 H0Z" fill="#1a0a20"/>
+  <rect x="152" y="86" width="22" height="12" rx="3" fill="#1a0a20"/><path d="M155 98 L152 116 M171 98 L174 116 M163 98 V116" stroke="#1a0a20" stroke-width="2"/>
+  <rect x="62" y="110" width="4" height="5" fill="#ffd27a"/><rect x="134" y="112" width="4" height="4" fill="#8dff4a" opacity=".8"/><rect x="20" y="116" width="3" height="4" fill="#ffd27a" opacity=".8"/>
+  <rect y="106" width="200" height="36" fill="url(#m)"/>
+  <!-- pagórek z psem -->
+  <path d="M0 150 Q60 132 120 140 Q160 146 200 138 V200 H0Z" fill="#0c0510"/>
+  <g fill="#0c0510"><ellipse cx="66" cy="132" rx="9" ry="4"/><path d="M58 130 L54 122 L50 121 L49 125 L53 127 L57 134Z M72 130 Q78 124 80 120"/><path d="M60 134 V142 M64 134 V142 M70 134 V142 M73 133 V141" stroke="#0c0510" stroke-width="2"/><path d="M74 130 Q80 126 81 121" stroke="#0c0510" stroke-width="1.6" fill="none"/></g>
+</svg>
