@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wilk wojny: gęsty las w górach na granicy w zielono-szarym świetle, nad wierzchołkami drzew nisko przelatuje śmigłowiec bojowy, na skale wyje samotny szary wilk, a przy ziemi snuje się dym z rakiety -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a5a"/><stop offset="1" stop-color="#b8c0a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- śmigłowiec -->
+  <g transform="translate(120 40)" fill="#2a3a2a"><path d="M-14 0 Q-14 -6 -4 -6 H10 Q16 -4 16 2 L10 4 H-10Z"/><path d="M16 0 H36 L40 -4 V2Z"/><path d="M-30 -9 H30" stroke="#2a3a2a" stroke-width="1.2"/><path d="M0 -6 V-9" stroke="#2a3a2a" stroke-width="1.4"/><path d="M-6 4 V8 M6 4 V8 M-10 8 H10" stroke="#2a3a2a" stroke-width="1"/></g>
+  <path d="M90 60 Q70 70 60 90" stroke="#e8e0d0" stroke-width="3" opacity=".5" fill="none"/>
+  <!-- las -->
+  <g fill="#2a4a2a"><path d="M0 100 L10 60 L20 100Z"/><path d="M16 100 L28 54 L40 100Z"/><path d="M140 100 L152 58 L164 100Z"/><path d="M160 100 L172 50 L184 100Z"/><path d="M180 100 L192 62 L200 100Z"/></g>
+  <g fill="#1a3a1a"><path d="M44 100 L52 72 L60 100Z"/><path d="M124 100 L132 70 L140 100Z"/></g>
+  <!-- skała z wilkiem -->
+  <path d="M60 110 L76 80 H120 L132 110Z" fill="#6a6a64"/>
+  <g transform="translate(98 80)" fill="#8a8a8a">
+    <path d="M-12 0 Q-12 -8 -4 -8 H6 L10 -16 L14 -20 L16 -14 L12 -8 Q14 -2 10 0Z"/>
+    <path d="M14 -20 L13 -24 L16 -21Z"/>
+    <path d="M-10 0 V6 M-6 0 V6 M4 0 V6 M8 0 V6" stroke="#8a8a8a" stroke-width="2"/>
+    <path d="M-12 -4 Q-18 -2 -20 4" stroke="#8a8a8a" stroke-width="3" fill="none"/>
+  </g>
+  <!-- dym -->
+  <path d="M0 112 Q40 104 80 112 T160 110 T200 112" stroke="#d8d8d0" stroke-width="6" fill="none" opacity=".35"/>
+  <path d="M0 118 H200 V200 H0Z" fill="#2a3424"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e140c"/>
+</svg>

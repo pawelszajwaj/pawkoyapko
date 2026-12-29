@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 240 · brakuje: 397**
+**Gotowe: 250 · brakuje: 387**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-660.svg` | Gorączka (Heat) | 1995 | Sensacyjny | obejrzane · ★8 |
-| `film-1038.svg` | Dawno temu w Ameryce (Once Upon a Time in America) | 1984 | Dramat, Gangsterski | obejrzane · ★8 |
-| `film-687674.svg` | Wolny strzelec (Nightcrawler) | 2014 | Dramat, Kryminał | obejrzane · ★7 |
-| `film-1063.svg` | Nagi instynkt (Basic Instinct) | 1992 | Thriller | obejrzane · ★7 |
-| `film-59.svg` | Godziny szczytu (Rush Hour) | 1998 | Akcja, Komedia kryminalna | obejrzane · ★5 |
-| `film-602101.svg` | Top Gun: Maverick | 2022 | Akcja | obejrzane · ★9 |
-| `film-731322.svg` | Rekiny wojny (War Dogs) | 2016 | Komedia | obejrzane · ★7 |
-| `film-702998.svg` | Wilk wojny (Zhan Lang) | 2015 | Akcja | obejrzane · ★4 |
-| `film-1010.svg` | Top Gun | 1986 | Sensacyjny, Romans | obejrzane · ★7 |
-| `film-37511.svg` | Tożsamość (Identity) | 2003 | Thriller | obejrzane · ★7 |
 | `film-748302.svg` | Człowiek-scyzoryk (Swiss Army Man) | 2016 | Dramat, Komedia, Przygodowy | obejrzane · ★7 |
 | `film-836440.svg` | Doktor Strange w multiwersum obłędu (Doctor Strange in the Multiverse of Madness) | 2022 | Fantasy, Przygodowy | obejrzane · ★6 |
 | `film-8716.svg` | Pocałunek wampira (Vampire's Kiss) | 1988 | Horror, Komedia, Dramat | obejrzane · ★6 |
@@ -467,6 +457,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10090550.svg` — Normal
 - `film-10093937.svg` — Super Mario Galaxy Film
 - `film-10099388.svg` — Backrooms. Bez wyjścia
+- `film-1010.svg` — Top Gun
 - `film-10104607.svg` — Digger
 - `film-10105493.svg` — Sunlight
 - `film-10107735.svg` — Koniec
@@ -475,8 +466,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-10133825.svg` — Zobaczysz wszystko
 - `film-10213.svg` — Święci z Bostonu
+- `film-1038.svg` — Dawno temu w Ameryce
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
+- `film-1063.svg` — Nagi instynkt
 - `film-106414.svg` — Zakładnik
 - `film-107101.svg` — Constantine
 - `film-107587.svg` — Sekretne życie Waltera Mitty
@@ -536,6 +529,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34658.svg` — Szkarłatny pilot
 - `film-346814.svg` — Paprika
 - `film-34825.svg` — Dzieci Triady
+- `film-37511.svg` — Tożsamość
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
 - `film-3980.svg` — Avalon
@@ -561,7 +555,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-564527.svg` — Zoolander No. 2
 - `film-569908.svg` — Looper - Pętla czasu
 - `film-5848.svg` — Gliniarz w przedszkolu
+- `film-59.svg` — Godziny szczytu
 - `film-596885.svg` — John ginie na końcu
+- `film-602101.svg` — Top Gun: Maverick
 - `film-603930.svg` — Pod skórą
 - `film-604523.svg` — Kochankowie z Księżyca. Moonrise Kingdom
 - `film-614165.svg` — Operacja Argo
@@ -571,9 +567,12 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-629795.svg` — Boże, błogosław Amerykę
 - `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
+- `film-660.svg` — Gorączka
 - `film-681.svg` — Nic śmiesznego
+- `film-687674.svg` — Wolny strzelec
 - `film-6938.svg` — Kłamca, kłamca
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
+- `film-702998.svg` — Wilk wojny
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
@@ -581,6 +580,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
+- `film-731322.svg` — Rekiny wojny
 - `film-736182.svg` — Manchester by the Sea
 - `film-739524.svg` — Pięć koszmarnych nocy
 - `film-748224.svg` — Okja

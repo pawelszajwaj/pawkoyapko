@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Top Gun: Maverick: górski kanion w ostrym słońcu, nisko nad dnem doliny w ciasnym przechyle przelatuje szary myśliwiec zostawiając białe smugi kondensacji na końcach skrzydeł, w tle ośnieżone szczyty, a na pierwszym planie na skale leży pilotowski kask z ciemnym wizjerem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a7ac8"/><stop offset="1" stop-color="#e8e0c8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- szczyty -->
+  <path d="M0 70 L30 36 L50 54 L80 26 L110 60 L140 30 L170 56 L200 40 V80 H0Z" fill="#8a8a94"/>
+  <path d="M24 44 L30 36 L36 42 Z M74 34 L80 26 L86 32Z M134 38 L140 30 L146 36Z" fill="#fff"/>
+  <!-- kanion -->
+  <path d="M0 80 L40 70 L60 100 L0 110Z" fill="#8a5a3a"/><path d="M200 76 L160 70 L140 100 L200 110Z" fill="#8a5a3a"/>
+  <path d="M60 100 L40 70 H160 L140 100Z" fill="#c8905a"/>
+  <!-- myśliwiec -->
+  <g transform="translate(104 66) rotate(-30)">
+    <path d="M-20 0 L20 -1 L24 0 L20 1Z" fill="#8a8e98"/>
+    <path d="M-4 0 L-14 -14 L-8 -14 L6 0 L-8 14 L-14 14Z" fill="#7a7e88"/>
+    <path d="M-18 0 L-22 -6 H-18 L-14 0 L-18 6 H-22Z" fill="#6a6e78"/>
+    <ellipse cx="10" cy="0" rx="4" ry="1.4" fill="#3a4a5a"/>
+    <path d="M-14 -14 L-50 -16 M-14 14 L-50 16" stroke="#fff" stroke-width="1.4" opacity=".7"/>
+  </g>
+  <!-- skała z kaskiem -->
+  <path d="M120 124 L130 104 H180 L190 124Z" fill="#5a3a2a"/>
+  <g transform="translate(154 98)"><path d="M-12 6 Q-14 -12 0 -12 Q14 -12 12 6Z" fill="#e8e8e8"/><path d="M-10 -2 Q0 -6 10 -2 V4 Q0 6 -10 4Z" fill="#1a1a2a"/><path d="M-4 -10 H4" stroke="#c81a1a" stroke-width="2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e140c"/>
+</svg>

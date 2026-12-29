@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nagi instynkt: chłodna, nowoczesna willa na klifie nad oceanem o zmierzchu, za wielką szybą widać białe pomieszczenie i pustą metalową ramę łóżka, a na krześle na pierwszym planie leży szpikulec do lodu obok szklanki z kostkami lodu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a5a"/><stop offset=".6" stop-color="#8a9ab8"/><stop offset="1" stop-color="#e8c8b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ocean -->
+  <path d="M0 70 H200 V84 H0Z" fill="#3a5a7a"/>
+  <!-- klif -->
+  <path d="M0 84 L40 74 H200 V200 H0Z" fill="#3a3a44"/>
+  <!-- willa -->
+  <g transform="translate(70 40)">
+    <rect x="0" y="10" width="110" height="46" fill="#e8ecf0"/>
+    <rect x="-6" y="6" width="122" height="5" fill="#c8ccd0"/>
+    <rect x="8" y="18" width="70" height="32" fill="#f8f8f4" stroke="#8a8e94" stroke-width="1"/>
+    <path d="M30 50 V38 H64 V50 M30 42 H64" stroke="#8a8e94" stroke-width="1.4" fill="none"/>
+    <rect x="86" y="18" width="16" height="32" fill="#5a6a7a"/>
+  </g>
+  <!-- krzesło -->
+  <g transform="translate(40 96)"><path d="M0 0 H28 V4 H0Z" fill="#f0f0f0"/><path d="M2 4 V24 M26 4 V24 M2 0 V-20" stroke="#c8c8c8" stroke-width="2"/></g>
+  <path d="M44 94 L64 90" stroke="#c8ccd4" stroke-width="1.2"/><rect x="40" y="93" width="5" height="3" fill="#5a3a2a" transform="rotate(-12 42 94)"/>
+  <g transform="translate(60 86)"><path d="M0 0 L1 10 H7 L8 0Z" fill="#e8f0f8" opacity=".7"/><rect x="2" y="4" width="2.4" height="2.4" fill="#fff"/><rect x="4" y="6" width="2.4" height="2.4" fill="#fff"/></g>
+  <path d="M0 122 H200 V200 H0Z" fill="#14141a"/>
+</svg>

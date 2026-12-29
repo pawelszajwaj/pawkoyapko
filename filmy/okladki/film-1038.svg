@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dawno temu w Ameryce: brukowana uliczka na Brooklynie w sepii, na końcu ulicy ogromny stalowy most wyłania się zza ceglanych kamienic, a na krawężniku stoi stara walizka na pieniądze i kieszonkowy zegarek na łańcuszku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8a878"/><stop offset="1" stop-color="#e8d0a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- most -->
+  <g fill="#6a5a4a"><rect x="86" y="30" width="10" height="64"/><path d="M84 30 H98 L96 26 H86Z"/></g>
+  <g stroke="#6a5a4a" stroke-width="1" fill="none"><path d="M0 46 Q50 70 91 32 Q140 70 200 46"/><path d="M20 56 V80 M40 62 V80 M60 60 V80 M120 58 V80 M140 62 V80 M160 60 V80"/></g>
+  <rect x="0" y="78" width="200" height="4" fill="#5a4a3a"/>
+  <!-- kamienice -->
+  <g fill="#8a4a2a"><rect x="0" y="40" width="44" height="64"/><rect x="156" y="36" width="44" height="68"/></g>
+  <g fill="#3a2a1a"><rect x="8" y="48" width="8" height="10"/><rect x="24" y="48" width="8" height="10"/><rect x="8" y="66" width="8" height="10"/><rect x="24" y="66" width="8" height="10"/><rect x="164" y="44" width="8" height="10"/><rect x="180" y="44" width="8" height="10"/><rect x="164" y="62" width="8" height="10"/><rect x="180" y="62" width="8" height="10"/></g>
+  <path d="M44 60 H50 V104 M156 56 H150 V104" stroke="#3a2a1a" stroke-width="1.4" fill="none"/>
+  <!-- bruk -->
+  <path d="M0 100 H200 V200 H0Z" fill="#8a7a64"/>
+  <g stroke="#6a5a48" stroke-width=".6"><path d="M0 106 H200 M0 112 H200 M0 118 H200 M30 100 V106 M70 106 V112 M110 100 V106 M150 112 V118 M60 112 V118"/></g>
+  <!-- walizka i zegarek -->
+  <g transform="translate(110 98)"><rect x="0" y="0" width="26" height="16" fill="#4a2e1a"/><path d="M9 0 V-3 H17 V0" stroke="#2a1a0a" stroke-width="1.2" fill="none"/><rect x="2" y="6" width="22" height="1.4" fill="#c8a050"/></g>
+  <g transform="translate(150 112)"><circle r="4" fill="#d8b050"/><circle r="3" fill="#f0e8d0"/><path d="M0 0 V-2 M0 0 H1.6" stroke="#3a2a1a" stroke-width=".6"/><path d="M-4 0 Q-10 4 -16 2" stroke="#d8b050" stroke-width=".8" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a2018"/>
+</svg>

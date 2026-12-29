@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Godziny szczytu: Hongkong i Los Angeles połączone w jednym kadrze – po lewej neony i wieżowce zatoki Wiktorii nocą, po prawej palmy i Hollywood w słońcu – a pośrodku na granicy obu światów stoi stary czerwony kabriolet -->
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a3a"/><stop offset="1" stop-color="#5a2a6a"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa8e8"/><stop offset="1" stop-color="#ffd8a0"/></linearGradient>
+  </defs>
+  <rect width="100" height="200" fill="url(#l)"/><rect x="100" width="100" height="200" fill="url(#r)"/>
+  <!-- Hongkong -->
+  <g fill="#14143a"><rect x="10" y="40" width="14" height="60"/><path d="M28 100 V30 L34 22 L40 30 V100Z"/><rect x="46" y="50" width="16" height="50"/><rect x="66" y="36" width="12" height="64"/><rect x="82" y="56" width="14" height="44"/></g>
+  <g fill="#ff3ab0"><rect x="12" y="50" width="10" height="2"/><rect x="48" y="60" width="12" height="2"/></g>
+  <g fill="#3ae8ff"><rect x="30" y="44" width="8" height="2"/><rect x="68" y="50" width="8" height="2"/><rect x="84" y="66" width="10" height="2"/></g>
+  <path d="M0 100 H100 V108 H0Z" fill="#1a1a4a"/>
+  <!-- LA -->
+  <g stroke="#5a3a2a" stroke-width="2"><path d="M130 100 Q128 78 134 62 M170 100 Q172 76 166 58"/></g>
+  <g fill="#3a8a3a"><path d="M134 62 Q122 58 116 66 Q126 60 134 62 Q142 54 150 58 Q142 58 134 62Z"/><path d="M166 58 Q154 54 148 62 Q158 56 166 58 Q174 50 182 54 Q174 54 166 58Z"/></g>
+  <path d="M100 70 Q140 56 200 66 V100 H100Z" fill="#c8a870" opacity=".6"/>
+  <!-- ulica -->
+  <path d="M0 104 H200 V200 H0Z" fill="#3a3a40"/>
+  <!-- kabriolet -->
+  <g transform="translate(66 96)"><path d="M0 12 V6 L10 4 L18 -1 H46 L54 4 L68 6 V12Z" fill="#c81a1a"/><path d="M20 0 L24 -6 H34" stroke="#e8e8e8" stroke-width="1" fill="none"/><circle cx="14" cy="13" r="4.4" fill="#0a0a0a"/><circle cx="54" cy="13" r="4.4" fill="#0a0a0a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#101014"/>
+</svg>
