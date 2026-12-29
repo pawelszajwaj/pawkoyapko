@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Książę Persji: Piaski czasu: święte miasto na pustyni o zachodzie słońca, nad murami lśnią złote kopuły i smukłe wieże, od horyzontu nadciąga ogromna burza piaskowa, a na pierwszym planie wbity w wydmę stoi zdobiony sztylet z przezroczystą rękojeścią, w której żarzy się złoty piasek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a3a3a"/><stop offset=".55" stop-color="#e88a4a"/><stop offset="1" stop-color="#ffd890"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- burza piaskowa -->
+  <path d="M120 28 Q170 20 200 30 V84 H110 Q100 60 120 28Z" fill="#a86a3a" opacity=".55"/>
+  <path d="M140 40 Q180 36 200 44" stroke="#c88a5a" stroke-width="3" fill="none" opacity=".5"/>
+  <!-- miasto -->
+  <g fill="#5a3a2a"><rect x="50" y="64" width="110" height="22"/><rect x="66" y="50" width="12" height="36"/><rect x="132" y="46" width="10" height="40"/><rect x="88" y="58" width="34" height="28"/></g>
+  <g fill="#e8b040"><path d="M88 58 Q105 34 122 58Z"/><path d="M66 50 Q72 40 78 50Z"/><path d="M132 46 Q137 36 142 46Z"/></g>
+  <g fill="#ffd060"><path d="M104 38 L105 30 L106 38Z"/></g>
+  <g stroke="#5a3a2a" stroke-width="2"><path d="M58 64 V40 M152 64 V36"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="96" y="68" width="4" height="6"/><rect x="110" y="68" width="4" height="6"/></g>
+  <!-- wydmy -->
+  <path d="M0 84 Q50 78 100 88 T200 84 V200 H0Z" fill="#e8b878"/>
+  <path d="M0 100 Q60 92 120 102 T200 98 V200 H0Z" fill="#d8a868"/>
+  <!-- sztylet -->
+  <g transform="translate(104 98) rotate(10)">
+    <path d="M0 14 L-2 0 H2Z" fill="#c8ccd4"/>
+    <rect x="-7" y="-2" width="14" height="3" rx="1" fill="#c8a040"/>
+    <rect x="-2.4" y="-14" width="4.8" height="12" rx="1.6" fill="#e8f8ff" opacity=".6"/>
+    <rect x="-1.6" y="-9" width="3.2" height="6" fill="#ffd040"/>
+    <circle cy="-16" r="2.4" fill="#c8a040"/>
+    <circle cy="-6" r="10" fill="#ffd040" opacity=".2"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a0e06"/>
+</svg>

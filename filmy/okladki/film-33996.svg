@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Matrix Rewolucje: miasto maszyn pod wiecznie burzowym, czarnym niebem przeszywanym błyskawicami, ogromne iglice z ciemnego metalu jarzą się bursztynowymi światłami, a na wrakowisku na pierwszym planie leży rozbity statek i pęknięte czarne okulary przeciwsłoneczne -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070a"/><stop offset="1" stop-color="#2a2a1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- błyskawice -->
+  <g fill="none" stroke="#e8ffe8" stroke-width="1.2"><path d="M60 28 L54 44 L62 46 L54 62"/><path d="M170 28 L176 40 L170 42 L178 56"/></g>
+  <!-- iglice -->
+  <g fill="#14140e">
+    <path d="M70 96 L80 40 L90 96Z"/><path d="M92 96 L106 28 L120 96Z"/><path d="M122 96 L132 46 L142 96Z"/><path d="M146 96 L152 60 L158 96Z"/><path d="M52 96 L58 64 L64 96Z"/>
+  </g>
+  <g fill="#ffb020"><rect x="104" y="40" width="4" height="2"/><rect x="104" y="54" width="4" height="2"/><rect x="104" y="68" width="4" height="2"/><rect x="79" y="56" width="3" height="2"/><rect x="79" y="72" width="3" height="2"/><rect x="131" y="62" width="3" height="2"/><rect x="131" y="78" width="3" height="2"/><rect x="151" y="72" width="2" height="2"/></g>
+  <ellipse cx="106" cy="90" rx="60" ry="12" fill="#ffb020" opacity=".12"/>
+  <!-- wrakowisko -->
+  <path d="M0 94 H200 V200 H0Z" fill="#1e1e16"/>
+  <g transform="translate(150 100) rotate(-10)" fill="#3a3a34"><path d="M-30 6 L-24 -6 H20 L30 2 V8 H-30Z"/><path d="M-10 -6 L-6 -12 H8 L12 -6Z"/><g fill="#ff8a1a" opacity=".7"><circle cx="-26" cy="0" r="2"/></g></g>
+  <!-- okulary -->
+  <g transform="translate(96 110)"><path d="M-12 -2 Q-12 4 -6 4 Q-2 4 -2 -2Z M12 -2 Q12 4 6 4 Q2 4 2 -2Z" fill="#0a0a0a" stroke="#3a3a3a" stroke-width=".6"/><path d="M-2 -2 H2 M-12 -2 L-16 -4 M12 -2 L16 -4" stroke="#3a3a3a" stroke-width=".8"/><path d="M-10 -1 L-6 2 L-8 3" stroke="#8a8a8a" stroke-width=".4" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#050505"/>
+</svg>

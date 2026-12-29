@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Ciekawy przypadek Benjamina Buttona: dworzec kolejowy w Nowym Orleanie w złotym świetle, nad halą wisi wielki zegar ze wskazówkami biegnącymi do tyłu, przez łukowe okno wlatuje koliber, a na drewnianej ławce na pierwszym planie leży para zniszczonych baletek z różowymi wstążkami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a1e"/><stop offset="1" stop-color="#c8985a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okna łukowe -->
+  <g fill="#ffe0a0" opacity=".7"><path d="M52 96 V54 Q62 40 72 54 V96Z"/><path d="M142 96 V54 Q152 40 162 54 V96Z"/></g>
+  <g stroke="#5a3a1e" stroke-width="1"><path d="M62 44 V96 M52 70 H72 M152 44 V96 M142 70 H162"/></g>
+  <!-- zegar -->
+  <g transform="translate(106 58)">
+    <circle r="20" fill="#3a2a14"/><circle r="17" fill="#f8f0d8"/>
+    <g stroke="#3a2a14" stroke-width="1.2"><path d="M0 -15 V-12 M15 0 H12 M0 15 V12 M-15 0 H-12"/></g>
+    <g stroke="#5a4a2a" stroke-width=".6"><path d="M7.5 -13 L6 -10.4 M13 -7.5 L10.4 -6 M13 7.5 L10.4 6 M7.5 13 L6 10.4 M-7.5 13 L-6 10.4 M-13 7.5 L-10.4 6 M-13 -7.5 L-10.4 -6 M-7.5 -13 L-6 -10.4"/></g>
+    <path d="M0 0 L-6 -8" stroke="#1a1a1a" stroke-width="1.6"/><path d="M0 0 L-10 4" stroke="#1a1a1a" stroke-width="1"/>
+    <path d="M-12 -14 A18 18 0 0 0 -17 -2" stroke="#c83a3a" stroke-width="1" fill="none"/><path d="M-17 -2 L-18 -5 M-17 -2 L-14 -3" stroke="#c83a3a" stroke-width="1"/>
+    <circle r="1.4" fill="#c8a040"/>
+    <path d="M0 -20 V-30" stroke="#3a2a14" stroke-width="2"/>
+  </g>
+  <!-- koliber -->
+  <g transform="translate(140 76)"><ellipse rx="3" ry="1.6" fill="#3aa86a"/><path d="M3 0 L8 -1" stroke="#1a1a1a" stroke-width=".6"/><path d="M-1 -1 L-4 -6 L1 -2Z" fill="#8ac8a8" opacity=".8"/><circle cx="2" cy=".6" r=".8" fill="#c81a3a"/></g>
+  <!-- posadzka -->
+  <path d="M0 96 H200 V200 H0Z" fill="#6a4a2a"/>
+<g transform="translate(0 -8)">
+  <!-- ławka i baletki -->
+  <rect x="60" y="104" width="90" height="4" fill="#4a2e14"/><path d="M66 108 V120 M144 108 V120" stroke="#3a2410" stroke-width="2"/>
+  <g transform="translate(96 101)"><path d="M-10 2 Q-10 -2 -4 -2 H2 Q4 2 2 2Z" fill="#f0c8c8"/><path d="M4 2 Q4 -2 10 -2 H16 Q18 2 16 2Z" fill="#f0c8c8"/><path d="M-6 -2 Q-12 -8 -16 -4 M8 -2 Q4 -10 0 -8" stroke="#e88aa8" stroke-width=".8" fill="none"/></g>
+</g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c06"/>
+</svg>

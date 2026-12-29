@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 560 · brakuje: 77**
+**Gotowe: 570 · brakuje: 67**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-504776.svg` | Igrzyska śmierci (The Hunger Games) | 2012 | Sci-Fi, Akcja | obejrzane · ★7 |
-| `film-396969.svg` | Harry Potter i Insygnia Śmierci: Część I (Harry Potter and the Deathly Hallows: Part 1) | 2010 | Familijny, Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-282892.svg` | Życie Pi (Life of Pi) | 2012 | Dramat, Przygodowy | obejrzane · ★7 |
-| `film-260505.svg` | Książę Persji: Piaski czasu (Prince of Persia: The Sands of Time) | 2010 | Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-219796.svg` | Captain America: Pierwsze starcie (Captain America: The First Avenger) | 2011 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-123383.svg` | Ciekawy przypadek Benjamina Buttona (The Curious Case of Benjamin Button) | 2008 | Fantasy, Melodramat | obejrzane · ★7 |
-| `film-34773.svg` | Katedra | 2002 | Animacja, Krótkometrażowy | obejrzane · ★8 |
-| `film-33996.svg` | Matrix Rewolucje (The Matrix Revolutions) | 2003 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-30571.svg` | Harry Potter i Kamień Filozoficzny (Harry Potter and the Sorcerer's Stone) | 2001 | Przygodowy, Familijny, Fantasy | obejrzane · ★6 |
-| `film-750258.svg` | Split | 2016 | Thriller | obejrzane · ★8 |
 | `film-736411.svg` | Baby Driver | 2017 | Komedia, Akcja | obejrzane · ★9 |
 | `film-725816.svg` | Legion samobójców (Suicide Squad) | 2016 | Akcja, Sci-Fi | obejrzane · ★6 |
 | `film-724694.svg` | Wołyń | 2016 | Dramat, Wojenny | obejrzane · ★7 |
@@ -213,6 +203,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-121881.svg` — Wysyp żywych trupów
 - `film-1225.svg` — Blues Brothers
 - `film-122832.svg` — Zaplątani
+- `film-123383.svg` — Ciekawy przypadek Benjamina Buttona
 - `film-124382.svg` — John Carter
 - `film-124613.svg` — Kod da Vinci
 - `film-124942.svg` — Miejski łowca
@@ -252,6 +243,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-207.svg` — Żołnierze kosmosu
 - `film-21.svg` — Buntownik z wyboru
 - `film-219794.svg` — Flash
+- `film-219796.svg` — Captain America: Pierwsze starcie
 - `film-219972.svg` — Kot w butach
 - `film-220748.svg` — Scott Pilgrim kontra świat
 - `film-227672.svg` — Hot Fuzz - Ostre psy
@@ -259,10 +251,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-247603.svg` — Nacho Libre
 - `film-255725.svg` — Madagaskar 2
 - `film-259289.svg` — To nie jest kraj dla starych ludzi
+- `film-260505.svg` — Książę Persji: Piaski czasu
 - `film-269102.svg` — Mr. Nobody
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
+- `film-282892.svg` — Życie Pi
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-298736.svg` — Rings
+- `film-30571.svg` — Harry Potter i Kamień Filozoficzny
 - `film-30588.svg` — Szybcy i wściekli
 - `film-30630.svg` — Mulholland Drive
 - `film-30701.svg` — Dwunastu gniewnych ludzi
@@ -300,6 +295,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
 - `film-33404.svg` — Shrek 2
 - `film-335872.svg` — Wielkie kino
+- `film-33996.svg` — Matrix Rewolucje
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
 - `film-34281.svg` — Spider-Man 2
@@ -311,6 +307,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34656.svg` — Mój sąsiad Totoro
 - `film-34658.svg` — Szkarłatny pilot
 - `film-346814.svg` — Paprika
+- `film-34773.svg` — Katedra
 - `film-34825.svg` — Dzieci Triady
 - `film-35914.svg` — 28 dni później
 - `film-36447.svg` — Ostatni samuraj
@@ -320,6 +317,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
 - `film-394398.svg` — Wielki Mike. The Blind Side
+- `film-396969.svg` — Harry Potter i Insygnia Śmierci: Część I
 - `film-397071.svg` — Najpierw strzelaj, potem zwiedzaj
 - `film-3980.svg` — Avalon
 - `film-399746.svg` — Drive
@@ -358,6 +356,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-494685.svg` — Madagaskar 3
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
+- `film-504776.svg` — Igrzyska śmierci
 - `film-506756.svg` — Mroczny Rycerz powstaje
 - `film-506934.svg` — Wielki Gatsby
 - `film-507169.svg` — Labirynt
@@ -502,6 +501,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-748302.svg` — Człowiek-scyzoryk
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
+- `film-750258.svg` — Split
 - `film-750704.svg` — Uciekaj!
 - `film-751.svg` — Rejs
 - `film-751495.svg` — Dungeons & Dragons: Złodziejski honor

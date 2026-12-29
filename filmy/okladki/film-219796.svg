@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Captain America: Pierwsze starcie: zamarznięte pustkowie Arktyki pod zielonkawą zorzą polarną, z lodu sterczy ogromny, oszroniony ster dziwnego bombowca z czasów wojny, a na śniegu na pierwszym planie leży stary wojskowy hełm z białą gwiazdą i blaszany kubek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a2a"/><stop offset="1" stop-color="#4a6a8a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zorza -->
+  <path d="M0 40 Q50 28 100 44 T200 36 V50 Q150 46 100 56 T0 52Z" fill="#3ae8a8" opacity=".3"/>
+  <path d="M20 60 Q80 50 140 62 T200 58" stroke="#5affc8" stroke-width="2" fill="none" opacity=".3"/>
+  <!-- ster bombowca -->
+  <g transform="translate(116 88)"><path d="M-20 0 L-10 -40 H6 L14 0Z" fill="#5a6470"/><path d="M-10 -40 H6 L4 -34 H-8Z" fill="#e8f0f8"/><path d="M-14 -12 H8" stroke="#3a4450" stroke-width="1"/><path d="M-40 0 L-20 -8 L20 -8 L44 0Z" fill="#4a5460"/><path d="M-38 -1 L-20 -7 H20" stroke="#e8f0f8" stroke-width="1"/></g>
+  <!-- lód -->
+  <path d="M0 86 H200 V200 H0Z" fill="#c8dce8"/>
+  <g fill="#e8f4fc"><path d="M10 92 L24 86 L40 92Z"/><path d="M150 96 L170 88 L188 96Z"/></g>
+  <!-- hełm i kubek -->
+  <g transform="translate(92 110)"><path d="M-12 4 Q-12 -10 0 -10 Q12 -10 12 4Z" fill="#4a5a3a"/><path d="M-14 4 H14" stroke="#3a4a2a" stroke-width="2"/><path d="M0 -6 L1.2 -2.6 L4.8 -2.6 L1.8 -.4 L3 3 L0 1 L-3 3 L-1.8 -.4 L-4.8 -2.6 L-1.2 -2.6Z" fill="#f8f8f8"/></g>
+  <g transform="translate(124 112)"><path d="M-4 -6 H4 V4 H-4Z" fill="#a8acb4"/><path d="M4 -4 Q8 -4 8 -1 Q8 2 4 2" stroke="#a8acb4" stroke-width="1" fill="none"/><ellipse cy="-6" rx="4" ry="1" fill="#e8f0f8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060a10"/>
+</svg>

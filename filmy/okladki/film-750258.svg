@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Split: wąski korytarz w podziemiach pod starym zoo, wyłożony białymi kafelkami w chorobliwym zielonkawym świetle jarzeniówek, wzdłuż ścian ciągną się rury, na końcu stoją trzy ciężkie metalowe drzwi, a na podłodze na pierwszym planie leżą starannie złożony sweter i okulary w drucianej oprawce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a30"/><stop offset="1" stop-color="#5a6a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany -->
+  <path d="M0 28 L80 52 V86 L0 108Z" fill="#a8b8a0"/>
+  <path d="M200 28 L132 52 V86 L200 108Z" fill="#a8b8a0"/>
+  <g stroke="#8a9a88" stroke-width=".6"><path d="M0 48 L80 60 M0 68 L80 68 M0 88 L80 78 M200 48 L132 60 M200 68 L132 68 M200 88 L132 78 M20 34 V102 M40 40 V98 M60 46 V92 M180 34 V102 M160 40 V98 M146 46 V92"/></g>
+  <!-- rury -->
+  <path d="M0 40 L80 56" stroke="#5a6a5a" stroke-width="3"/><path d="M200 40 L132 56" stroke="#5a6a5a" stroke-width="3"/>
+  <!-- ściana końcowa z drzwiami -->
+  <rect x="80" y="52" width="52" height="34" fill="#c8d0c0"/>
+  <g fill="#5a5e5a"><rect x="84" y="58" width="12" height="28"/><rect x="100" y="58" width="12" height="28"/><rect x="116" y="58" width="12" height="28"/></g>
+  <g fill="#3a3e3a"><rect x="87" y="62" width="6" height="3"/><rect x="103" y="62" width="6" height="3"/><rect x="119" y="62" width="6" height="3"/></g>
+  <!-- jarzeniówki -->
+  <g fill="#e8ffe0"><rect x="96" y="36" width="20" height="2"/><rect x="88" y="44" width="36" height="1.4" opacity=".6"/></g>
+  <path d="M96 38 L80 86 H132 L116 38Z" fill="#e8ffe0" opacity=".08"/>
+  <!-- podłoga -->
+  <path d="M80 86 H132 L200 124 H0Z" fill="#6a7a6a"/>
+  <g stroke="#5a6a5a" stroke-width=".6"><path d="M106 86 V124 M40 106 H170"/></g>
+  <!-- sweter i okulary -->
+  <g transform="translate(92 110)"><rect x="-12" y="-5" width="24" height="9" rx="1.4" fill="#8a3a3a"/><path d="M-12 -1 H12" stroke="#6a2a2a" stroke-width=".8"/><g stroke="#a85a5a" stroke-width=".4"><path d="M-10 -4 V3 M-6 -4 V3 M-2 -4 V3 M2 -4 V3 M6 -4 V3 M10 -4 V3"/></g></g>
+  <g transform="translate(122 112)" fill="none" stroke="#c8a050" stroke-width=".8"><circle cx="-4" r="3"/><circle cx="4" r="3"/><path d="M-1 0 H1 M-7 0 L-10 -2 M7 0 L10 -2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060a06"/>
+</svg>

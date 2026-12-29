@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Życie Pi: bezkresny, gładki jak lustro Ocean Spokojny nocą, w wodzie świecą turkusowe meduzy i odbija się rozgwieżdżone niebo, z toni wyskakuje ogromny świecący wieloryb, a na pierwszym planie dryfuje szalupa z pomarańczową plandeką i małą tratwą z wioseł uwiązaną na linie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset="1" stop-color="#1a2a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff"><circle cx="20" cy="36" r=".8"/><circle cx="50" cy="44" r=".8"/><circle cx="90" cy="34" r=".8"/><circle cx="130" cy="40" r=".8"/><circle cx="170" cy="32" r=".8"/><circle cx="186" cy="50" r=".8"/><circle cx="70" cy="56" r=".8"/></g>
+  <!-- wieloryb -->
+  <g transform="translate(140 60) rotate(-24)"><path d="M-24 6 Q-20 -8 4 -8 Q22 -6 26 4 Q10 10 -24 6Z" fill="#3ac8c8" opacity=".75"/><path d="M-24 6 L-34 -2 L-30 8 L-34 14Z" fill="#3ac8c8" opacity=".75"/><g fill="#aaffff"><circle cx="-6" cy="0" r=".8"/><circle cx="4" cy="-2" r=".8"/><circle cx="12" cy="0" r=".8"/></g></g>
+  <!-- ocean -->
+  <path d="M0 74 H200 V200 H0Z" fill="#0e1a3a"/>
+  <g fill="#fff" opacity=".5"><circle cx="20" cy="86" r=".6"/><circle cx="50" cy="80" r=".6"/><circle cx="170" cy="88" r=".6"/></g>
+  <g fill="#3affe8" opacity=".6"><ellipse cx="30" cy="96" rx="3" ry="1.4"/><ellipse cx="60" cy="104" rx="3" ry="1.4"/><ellipse cx="150" cy="100" rx="3" ry="1.4"/><ellipse cx="180" cy="108" rx="3" ry="1.4"/><ellipse cx="128" cy="82" rx="2" ry="1"/><ellipse cx="78" cy="88" rx="2" ry="1"/></g>
+  <path d="M110 78 Q140 70 170 80" stroke="#aaffff" stroke-width="1" fill="none" opacity=".5"/>
+  <!-- szalupa -->
+  <g transform="translate(92 100)">
+    <path d="M-26 0 H26 L20 10 H-20Z" fill="#e8e0d0"/>
+    <path d="M-26 0 H26" stroke="#c8c0b0" stroke-width="1"/>
+    <path d="M-6 0 Q4 -12 20 -2 V0Z" fill="#e8701a"/>
+    <path d="M26 4 Q40 2 48 6" stroke="#c8a870" stroke-width=".6" fill="none"/>
+    <g transform="translate(54 8)"><path d="M-8 -2 H8 L6 2 H-6Z" fill="#8a6a4a"/><path d="M-6 -3 L6 3 M-6 3 L6 -3" stroke="#6a4a2a" stroke-width="1"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#04060e"/>
+</svg>

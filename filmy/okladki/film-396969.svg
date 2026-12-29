@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Harry Potter i Insygnia Śmierci: Część I: zimowy las we mgle o zmierzchu, wśród nagich drzew stoi samotny płócienny namiot z ciepłym światłem w środku, w powietrzu wiruje śnieg, a na kamieniu na pierwszym planie leży ciężki złoty medalion na łańcuszku, wokół którego ciemnieje szron -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3442"/><stop offset="1" stop-color="#8a98a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- drzewa -->
+  <g stroke="#1a2028" stroke-width="3" fill="none"><path d="M20 96 V30 M20 50 L8 40 M20 60 L32 46"/><path d="M50 96 V36 M50 56 L60 44"/><path d="M168 96 V30 M168 46 L156 36 M168 60 L180 50"/><path d="M190 96 V40"/></g>
+  <g stroke="#3a4450" stroke-width="2" fill="none" opacity=".6"><path d="M80 90 V50 M140 90 V46"/></g>
+  <!-- namiot -->
+  <g transform="translate(110 76)"><path d="M-24 16 L0 -14 L24 16Z" fill="#a89878"/><path d="M0 -14 L-6 16 H6Z" fill="#ffd890"/><path d="M0 -14 V-18" stroke="#5a4a3a" stroke-width="1"/><path d="M-24 16 L-30 18 M24 16 L30 18" stroke="#5a4a3a" stroke-width=".6"/></g>
+  <ellipse cx="110" cy="92" rx="30" ry="6" fill="#ffd890" opacity=".15"/>
+  <!-- śnieg na ziemi -->
+  <path d="M0 92 H200 V200 H0Z" fill="#c8d0d8"/>
+  <g fill="#fff"><circle cx="30" cy="40" r="1"/><circle cx="70" cy="60" r="1"/><circle cx="90" cy="36" r="1"/><circle cx="150" cy="56" r="1"/><circle cx="180" cy="70" r="1"/><circle cx="60" cy="80" r="1"/><circle cx="140" cy="32" r="1"/></g>
+<g transform="translate(-32 -12)">
+  <!-- kamień z medalionem -->
+  <ellipse cx="102" cy="112" rx="18" ry="5" fill="#6a7078"/>
+  <g transform="translate(102 106)"><path d="M-8 -8 Q0 -16 8 -8" stroke="#c8a040" stroke-width=".8" fill="none"/><ellipse rx="6" ry="7" fill="#c8a040"/><ellipse rx="4" ry="5" fill="none" stroke="#8a6a1a" stroke-width=".8"/><circle r="1.4" fill="#2a6a3a"/><circle r="12" fill="#1a2a1a" opacity=".2"/></g>
+</g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0e12"/>
+</svg>

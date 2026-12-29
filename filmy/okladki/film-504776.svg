@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Igrzyska śmierci: leśna arena o świcie, na środku polany stoi ogromny złoty róg obfitości wypełniony zapasami, wokół w kręgu metalowe postumenty startowe, nad koronami drzew wisi poduszkowiec, a na mchu na pierwszym planie leży drewniany łuk i kołczan ze strzałami, nad którymi unoszą się iskry -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a5a6a"/><stop offset="1" stop-color="#c8d8a8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- poduszkowiec -->
+  <g transform="translate(150 40)" fill="#2a3a40"><path d="M-14 0 H14 L10 4 H-10Z"/><rect x="-4" y="-4" width="8" height="4"/></g>
+  <!-- las -->
+  <g fill="#1a3a2a"><path d="M0 84 L10 40 L20 84Z"/><path d="M14 84 L26 34 L38 84Z"/><path d="M34 84 L44 48 L54 84Z"/><path d="M160 84 L170 44 L180 84Z"/><path d="M176 84 L188 36 L200 84Z"/></g>
+  <!-- polana -->
+  <path d="M0 80 H200 V200 H0Z" fill="#6a8a4a"/>
+  <!-- róg obfitości -->
+  <g transform="translate(108 70)"><path d="M-20 14 Q-24 -4 -6 -10 Q14 -16 24 0 L14 14Z" fill="#c8a040"/><path d="M14 14 L24 0" stroke="#a8802a" stroke-width="1"/><ellipse cx="19" cy="7" rx="4" ry="8" fill="#3a2a1a" transform="rotate(-30 19 7)"/><g fill="#8a6a4a"><rect x="22" y="10" width="6" height="4"/><rect x="26" y="12" width="4" height="4"/></g></g>
+  <!-- postumenty -->
+  <g fill="#8a8e96"><ellipse cx="66" cy="92" rx="4" ry="1.4"/><ellipse cx="82" cy="96" rx="4" ry="1.4"/><ellipse cx="140" cy="92" rx="4" ry="1.4"/><ellipse cx="156" cy="88" rx="4" ry="1.4"/><ellipse cx="60" cy="86" rx="3" ry="1"/></g>
+  <!-- mech -->
+  <path d="M0 100 Q100 96 200 102 V200 H0Z" fill="#3a5a2a"/>
+  <!-- łuk i kołczan -->
+  <g transform="translate(96 110)"><path d="M-18 4 Q0 -14 18 4" stroke="#6a4a2a" stroke-width="1.8" fill="none"/><path d="M-18 4 H18" stroke="#e8e4d8" stroke-width=".4"/></g>
+  <g transform="translate(130 108) rotate(30)"><rect x="-3" y="-8" width="6" height="14" rx="1" fill="#5a3a1a"/><path d="M-1 -8 V-14 M1 -8 V-14" stroke="#c8c0b0" stroke-width=".6"/><path d="M-2 -14 L-1 -16 L0 -14 M0 -14 L1 -16 L2 -14" fill="#e8e4d8"/></g>
+  <g fill="#ff8a1a"><circle cx="90" cy="96" r="1"/><circle cx="100" cy="92" r=".8"/><circle cx="108" cy="98" r=".8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a100a"/>
+</svg>
