@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jaja w tropikach: wietnamska dżungla jako plan filmowy – nad rzeką wybucha w ogromnym pomarańczowym grzybie zaplanowana eksplozja, w kadrze stoi kamera filmowa na wysięgniku i krzesło reżyserskie, a na pierwszym planie leży klaps filmowy bez napisów i hełm z wetkniętym kwiatem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8a8a"/><stop offset="1" stop-color="#c8d0a0"/></linearGradient>
+    <radialGradient id="e" cx=".5" cy=".6" r=".5"><stop offset="0" stop-color="#fff4a0"/><stop offset=".5" stop-color="#ff8a1a"/><stop offset="1" stop-color="#c83a0a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wybuch -->
+  <circle cx="120" cy="54" r="36" fill="url(#e)"/>
+  <path d="M110 80 Q108 60 120 54 Q132 60 130 80Z" fill="#3a2a1a" opacity=".6"/>
+  <!-- dżungla -->
+  <g fill="#2a5a2a"><path d="M0 90 Q10 50 30 60 Q40 40 50 70 Q60 50 70 90Z"/><path d="M150 90 Q160 56 176 64 Q186 46 196 66 L200 90Z"/></g>
+  <g stroke="#3a3a2a" stroke-width="1.6"><path d="M20 90 Q22 70 18 56 M180 90 Q178 72 184 58"/></g>
+  <!-- rzeka -->
+  <path d="M0 86 H200 V98 H0Z" fill="#6a8a6a"/>
+  <!-- brzeg -->
+  <path d="M0 96 H200 V200 H0Z" fill="#6a5a3a"/>
+  <!-- kamera na wysięgniku -->
+  <path d="M40 110 L60 70" stroke="#2a2a2a" stroke-width="2.4"/><g transform="translate(60 66)"><rect x="-6" y="-5" width="12" height="9" fill="#1a1a1a"/><circle cx="-4" cy="-8" r="3" fill="none" stroke="#1a1a1a" stroke-width="1.4"/><circle cx="3" cy="-8" r="3" fill="none" stroke="#1a1a1a" stroke-width="1.4"/><rect x="6" y="-3" width="5" height="4" fill="#3a3a3a"/></g>
+  <!-- krzesło reżyserskie -->
+  <g transform="translate(160 104)" stroke="#6a4a2a" stroke-width="1.6" fill="none"><path d="M-8 0 L8 14 M8 0 L-8 14 M-8 0 H8"/><path d="M-8 -10 V0 M8 -10 V0"/></g><rect x="152" y="94" width="16" height="5" fill="#1a1a1a"/>
+  <!-- klaps i hełm -->
+  <g transform="translate(96 114)"><rect x="-10" y="-3" width="20" height="10" fill="#1a1a1a"/><path d="M-10 -3 L-8 -9 L12 -7 L10 -3Z" fill="#f0f0f0"/><path d="M-6 -8 L-5 -3 M0 -8 L1 -3 M6 -7.6 L7 -3" stroke="#1a1a1a" stroke-width="1.4"/></g>
+  <g transform="translate(128 114)"><path d="M-10 4 Q-12 -8 0 -9 Q12 -8 10 4Z" fill="#4a5a3a"/><path d="M4 -8 L8 -16" stroke="#3a6a2a" stroke-width=".8"/><circle cx="8" cy="-17" r="2" fill="#ff5ab0"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a160c"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Psy: Polska początku lat 90. w deszczową noc, na parkingu przed szarym budynkiem dawnej bezpieki płonie w beczce ognisko z teczkami akt, wokół w deszczu stoją ciemne poloneza i mercedes bez znaków, a na ziemi leży mokra odznaka i papieros -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1218"/><stop offset="1" stop-color="#2a3038"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- budynek -->
+  <rect x="20" y="30" width="160" height="66" fill="#4a4e54"/>
+  <g fill="#2a2e34"><rect x="30" y="40" width="14" height="10"/><rect x="52" y="40" width="14" height="10"/><rect x="74" y="40" width="14" height="10"/><rect x="112" y="40" width="14" height="10"/><rect x="134" y="40" width="14" height="10"/><rect x="156" y="40" width="14" height="10"/><rect x="30" y="60" width="14" height="10"/><rect x="74" y="60" width="14" height="10"/><rect x="134" y="60" width="14" height="10"/><rect x="156" y="60" width="14" height="10"/></g>
+  <rect x="52" y="60" width="14" height="10" fill="#ffd890" opacity=".6"/>
+  <rect x="90" y="70" width="20" height="26" fill="#1a1a1e"/>
+  <!-- deszcz -->
+  <g stroke="#a8b0b8" stroke-width=".5" opacity=".5"><path d="M20 10 L16 30 M60 14 L56 34 M100 8 L96 28 M140 12 L136 32 M180 16 L176 36"/></g>
+  <!-- parking -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a2a2e"/>
+  <!-- beczka z ogniem -->
+  <g transform="translate(100 100)"><rect x="-8" y="-2" width="16" height="18" fill="#4a3a2a"/><path d="M-8 4 H8 M-8 10 H8" stroke="#3a2a1a" stroke-width="1"/><path d="M-6 -2 Q-6 -14 0 -18 Q2 -10 6 -14 Q8 -6 6 -2Z" fill="#ff7a1a"/><path d="M-2 -2 Q-2 -8 1 -10 Q3 -6 3 -2Z" fill="#ffe08a"/><g fill="#f0e8d0"><rect x="-4" y="-12" width="4" height="3" transform="rotate(30 -2 -10)"/></g></g>
+  <circle cx="100" cy="92" r="20" fill="#ff7a1a" opacity=".15"/>
+  <!-- auta -->
+  <g transform="translate(20 96)"><path d="M0 12 V6 L8 4 L14 -2 H40 L46 4 L56 6 V12Z" fill="#3a3a44"/><path d="M16 0 H38 L42 4 H12Z" fill="#1a2028"/><circle cx="12" cy="13" r="3.6" fill="#0a0a0a"/><circle cx="46" cy="13" r="3.6" fill="#0a0a0a"/></g>
+  <g transform="translate(126 96)"><path d="M0 12 V6 L8 4 L14 -2 H40 L46 4 L56 6 V12Z" fill="#1a1a1e"/><path d="M16 0 H38 L42 4 H12Z" fill="#2a3038"/><circle cx="12" cy="13" r="3.6" fill="#0a0a0a"/><circle cx="46" cy="13" r="3.6" fill="#0a0a0a"/></g>
+  <g transform="translate(80 118)"><path d="M-5 -4 L0 -6 L5 -4 V1 L0 4 L-5 1Z" fill="#c8a050"/><circle cx="0" cy="-1" r="1.4" fill="#c82a2a"/></g>
+  <path d="M120 118 H130" stroke="#f0f0f0" stroke-width="1.2"/><circle cx="130" cy="118" r=".8" fill="#ff7a1a"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#08090c"/>
+</svg>

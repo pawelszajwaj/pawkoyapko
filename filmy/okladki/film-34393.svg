@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Battle Royale: opustoszała wyspa u wybrzeży Japonii o zachodzie, na wzgórzu stoi pusta szkoła z zegarem, w zatoce kołyszą się kutry wojskowe, a na pierwszym planie leżą rozsypane plecaki szkolne, z jednego wystaje mapa z kratownicą i pokrywka garnka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a5a"/><stop offset=".6" stop-color="#e86a4a"/><stop offset="1" stop-color="#ffc88a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wyspa ze szkołą -->
+  <path d="M30 80 Q60 40 120 44 Q160 48 180 80Z" fill="#3a4a3a"/>
+  <g transform="translate(86 44)"><rect x="0" y="6" width="44" height="18" fill="#e8e0d0"/><rect x="18" y="-4" width="8" height="10" fill="#e8e0d0"/><circle cx="22" cy="1" r="2.4" fill="#fff" stroke="#3a3a3a" stroke-width=".6"/><g fill="#3a4a5a"><rect x="4" y="10" width="6" height="5"/><rect x="14" y="10" width="6" height="5"/><rect x="24" y="10" width="6" height="5"/><rect x="34" y="10" width="6" height="5"/></g></g>
+  <!-- morze -->
+  <path d="M0 78 H200 V100 H0Z" fill="#3a3a6a"/>
+  <g fill="#2a2a3a"><path d="M20 88 H44 L40 92 H24Z"/><rect x="30" y="82" width="6" height="6"/><path d="M150 86 H176 L172 90 H154Z"/><rect x="160" y="80" width="6" height="6"/></g>
+  <path d="M60 90 H120" stroke="#ff9a6a" stroke-width="1" opacity=".6"/>
+  <!-- plaża -->
+  <path d="M0 98 H200 V200 H0Z" fill="#c8a880"/>
+  <!-- plecaki -->
+  <g transform="translate(60 108)"><path d="M-10 8 V-6 Q-10 -10 0 -10 Q10 -10 10 -6 V8Z" fill="#3a3a5a"/><path d="M-6 -2 H6" stroke="#2a2a4a" stroke-width="1"/><rect x="4" y="-14" width="12" height="8" fill="#e8e0c8" transform="rotate(20 10 -10)"/><g stroke="#8a7a5a" stroke-width=".4"><path d="M8 -12 L14 -8 M6 -9 L12 -5"/></g></g>
+  <g transform="translate(140 110) rotate(-30)"><path d="M-9 7 V-5 Q-9 -9 0 -9 Q9 -9 9 -5 V7Z" fill="#8a3a2a"/></g>
+  <ellipse cx="104" cy="116" rx="7" ry="2" fill="#8a8e94"/><circle cx="104" cy="115" r="1.2" fill="#3a3a3a"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#241a10"/>
+</svg>

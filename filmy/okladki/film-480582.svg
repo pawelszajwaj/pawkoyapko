@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bronson: teatralna scena w więziennej celi – czerwona kurtyna rozsunięta na boki odsłania pustą celę z białymi kafelkami, z sufitu zwisa jedna goła żarówka, na podłodze leżą bokserskie owijki i kawałek kredy, a na ścianie wisi narysowany kredą cyrkowy namiot -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a0a"/><stop offset="1" stop-color="#3a1a1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- cela -->
+  <rect x="40" y="30" width="120" height="80" fill="#e8e8e0"/>
+  <g stroke="#c8c8c0" stroke-width=".6"><path d="M40 42 H160 M40 54 H160 M40 66 H160 M40 78 H160 M40 90 H160 M40 102 H160 M52 30 V110 M64 30 V110 M76 30 V110 M88 30 V110 M100 30 V110 M112 30 V110 M124 30 V110 M136 30 V110 M148 30 V110"/></g>
+  <!-- namiot kredą -->
+  <g fill="none" stroke="#3a3a3a" stroke-width="1"><path d="M110 70 L126 50 L142 70 Z M126 50 V44 M118 70 V62 Q126 58 134 62 V70"/><path d="M126 44 L132 46 L126 48"/></g>
+  <!-- żarówka -->
+  <path d="M90 30 V48" stroke="#1a1a1a" stroke-width=".8"/><circle cx="90" cy="52" r="4" fill="#fff8c0"/><circle cx="90" cy="52" r="14" fill="#fff8c0" opacity=".25"/>
+  <!-- kurtyna -->
+  <path d="M0 24 H50 Q40 60 46 110 L0 110Z" fill="#a81a1a"/>
+  <path d="M200 24 H150 Q160 60 154 110 L200 110Z" fill="#a81a1a"/>
+  <g stroke="#7a0a0a" stroke-width="1"><path d="M10 24 Q14 70 10 110 M24 24 Q30 70 24 110 M190 24 Q186 70 190 110 M176 24 Q170 70 176 110"/></g>
+  <path d="M0 22 H200 V30 H0Z" fill="#c8a050"/>
+  <!-- podłoga -->
+  <path d="M0 108 H200 V200 H0Z" fill="#5a5048"/>
+  <path d="M70 114 Q78 108 86 114 Q94 120 100 114" stroke="#f0f0f0" stroke-width="2.4" fill="none"/>
+  <rect x="120" y="114" width="8" height="2.4" fill="#f8f8f8" transform="rotate(-20 124 115)"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#100606"/>
+</svg>

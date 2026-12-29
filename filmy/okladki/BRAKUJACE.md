@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 310 · brakuje: 327**
+**Gotowe: 320 · brakuje: 317**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-480582.svg` | Bronson | 2008 | Dramat, Biograficzny | obejrzane · ★7 |
-| `film-471852.svg` | W pogoni (Chugyeokja) | 2008 | Thriller | obejrzane · ★8 |
-| `film-206047.svg` | Jaja w tropikach (Tropic Thunder) | 2008 | Wojenny, Komedia | obejrzane · ★9 |
-| `film-612189.svg` | Chappie | 2015 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-757778.svg` | Nie czas umierać (No Time to Die) | 2021 | Sensacyjny | obejrzane · ★6 |
-| `film-34393.svg` | Battle Royale (Batoru rowaiaru) | 2000 | Thriller, Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-1142.svg` | Psy | 1992 | Sensacyjny | obejrzane · ★7 |
-| `film-32375.svg` | Equilibrium | 2002 | Thriller, Sci-Fi | obejrzane · ★8 |
-| `film-479133.svg` | To już jest koniec (The World's End) | 2013 | Akcja, Sci-Fi, Komedia | obejrzane · ★7 |
-| `film-397071.svg` | Najpierw strzelaj, potem zwiedzaj (In Bruges) | 2008 | Kryminał, Dramat, Komedia | obejrzane · ★6 |
 | `film-1029.svg` | Kasyno (Casino) | 1995 | Dramat, Gangsterski | obejrzane · ★5 |
 | `film-4833.svg` | Człowiek z blizną (Scarface) | 1983 | Gangsterski, Dramat | obejrzane · ★8 |
 | `film-507169.svg` | Labirynt (Prisoners) | 2013 | Thriller | obejrzane · ★8 |
@@ -421,6 +411,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-109978.svg` — O dwóch takich, co poszli w miasto
 - `film-112584.svg` — Sin City - Miasto grzechu
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
+- `film-1142.svg` — Psy
 - `film-114802.svg` — Playtime
 - `film-1163.svg` — Seksmisja
 - `film-11668.svg` — Wspaniała przygoda Billa i Teda
@@ -449,6 +440,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-192246.svg` — Pingwiny: przygoda na wyspie
 - `film-196558.svg` — Na fali
 - `film-2.svg` — Adwokat diabła
+- `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
 - `film-219794.svg` — Flash
 - `film-247603.svg` — Nacho Libre
@@ -470,6 +462,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
+- `film-32375.svg` — Equilibrium
 - `film-32599.svg` — Telefon
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
@@ -480,6 +473,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-34184.svg` — Statek miłości
 - `film-34317.svg` — Jesus Christ Superstar
 - `film-34359.svg` — Memories
+- `film-34393.svg` — Battle Royale
 - `film-34655.svg` — Grobowiec świetlików
 - `film-34658.svg` — Szkarłatny pilot
 - `film-346814.svg` — Paprika
@@ -487,6 +481,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-37511.svg` — Tożsamość
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
+- `film-397071.svg` — Najpierw strzelaj, potem zwiedzaj
 - `film-3980.svg` — Avalon
 - `film-399746.svg` — Drive
 - `film-40252.svg` — Efekt motyla
@@ -499,7 +494,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-461946.svg` — Zapaśnik
 - `film-468296.svg` — Slumdog. Milioner z ulicy
 - `film-469476.svg` — Diuna
+- `film-471852.svg` — W pogoni
 - `film-473111.svg` — Moon
+- `film-479133.svg` — To już jest koniec
+- `film-480582.svg` — Bronson
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
@@ -522,6 +520,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-602101.svg` — Top Gun: Maverick
 - `film-603930.svg` — Pod skórą
 - `film-604523.svg` — Kochankowie z Księżyca. Moonrise Kingdom
+- `film-612189.svg` — Chappie
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
 - `film-6223.svg` — Hot Shots!
@@ -562,6 +561,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-751495.svg` — Dungeons & Dragons: Złodziejski honor
 - `film-751753.svg` — Legion samobójców: The Suicide Squad
 - `film-754800.svg` — Barbie
+- `film-757778.svg` — Nie czas umierać
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata

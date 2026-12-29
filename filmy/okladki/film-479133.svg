@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- To już jest koniec: angielskie miasteczko nocą, kręta ulica z dwunastoma pubami z kolorowymi drewnianymi szyldami bez napisów, nad ostatnim pubem w niebo bije niebieski promień, na bruku leży rozbity kufel z niebieską cieczą zamiast piwa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e2a"/><stop offset="1" stop-color="#2a2a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- promień -->
+  <path d="M142 70 L130 0 H154Z" fill="#3ab0ff" opacity=".35"/>
+  <path d="M142 70 V0" stroke="#c8f0ff" stroke-width="1.4"/>
+  <!-- domki z szyldami -->
+  <g>
+    <rect x="0" y="60" width="30" height="40" fill="#5a4a3a"/><rect x="30" y="54" width="28" height="46" fill="#6a5a4a"/><rect x="58" y="62" width="30" height="38" fill="#4a3a30"/><rect x="88" y="56" width="26" height="44" fill="#5a4a3e"/><rect x="114" y="60" width="28" height="40" fill="#6a5040"/><rect x="142" y="52" width="30" height="48" fill="#4a3a2e"/><rect x="172" y="58" width="28" height="42" fill="#5a4436"/>
+  </g>
+  <g fill="#2a1e14"><path d="M0 60 L15 50 L30 60Z M30 54 L44 44 L58 54Z M58 62 L73 52 L88 62Z M88 56 L101 46 L114 56Z M114 60 L128 50 L142 60Z M142 52 L157 40 L172 52Z M172 58 L186 48 L200 58Z"/></g>
+  <g><rect x="8" y="72" width="12" height="7" fill="#c82a2a"/><rect x="38" y="66" width="12" height="7" fill="#2a8a3a"/><rect x="66" y="74" width="12" height="7" fill="#ffd23a"/><rect x="94" y="68" width="12" height="7" fill="#3a5ab0"/><rect x="122" y="72" width="12" height="7" fill="#c86a1a"/><rect x="150" y="64" width="12" height="7" fill="#8a3ab0"/><rect x="180" y="70" width="12" height="7" fill="#2ab0a8"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="10" y="86" width="8" height="6"/><rect x="40" y="82" width="8" height="6"/><rect x="96" y="84" width="8" height="6"/><rect x="150" y="80" width="8" height="6"/><rect x="180" y="86" width="8" height="6"/></g>
+  <!-- bruk -->
+  <path d="M0 100 H200 V200 H0Z" fill="#3a3a40"/>
+  <g stroke="#2a2a30" stroke-width=".6"><path d="M0 106 H200 M0 112 H200 M0 118 H200"/></g>
+  <g transform="translate(90 112)"><path d="M-6 -10 V4 H6 V-10Z" fill="#e8f0f8" opacity=".5"/><path d="M-6 -2 L-2 -4 L2 0 L6 -3" stroke="#e8f0f8" stroke-width=".6" fill="none"/><path d="M6 -6 Q10 -3 6 0" stroke="#e8f0f8" stroke-width="1.2" fill="none" opacity=".6"/></g>
+  <ellipse cx="104" cy="118" rx="10" ry="2" fill="#3ab0ff" opacity=".8"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0a10"/>
+</svg>
