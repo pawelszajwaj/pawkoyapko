@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 1409. Afera na zamku Bartenstein: ceglany zamek krzyżacki z wysoką wieżą nad fosą w świetle pochodni, przy moście zwodzonym zwisa uwięziona w łańcuchu krata, a na blankach powiewa biała chorągiew z czarnym krzyżem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a3a"/><stop offset="1" stop-color="#5a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="160" cy="40" r="9" fill="#e8e0c0" opacity=".8"/>
+  <!-- zamek -->
+  <path d="M40 106 V60 H160 V106Z" fill="#8a3a24"/>
+  <path d="M40 60 V54 H48 V60 H56 V54 H64 V60 H72 V54 H80 V60 H120 V54 H128 V60 H136 V54 H144 V60 H152 V54 H160 V60" fill="#8a3a24"/>
+  <path d="M84 60 V30 H116 V60Z" fill="#7a3220"/><path d="M82 30 L100 14 L118 30Z" fill="#3a1a14"/>
+  <g stroke="#5a2014" stroke-width=".6"><path d="M40 70 H160 M40 80 H160 M40 90 H160 M84 40 H116 M84 50 H116"/></g>
+  <g fill="#ffb03a"><rect x="96" y="38" width="8" height="10" rx="4"/><rect x="56" y="74" width="6" height="8" rx="3"/><rect x="138" y="74" width="6" height="8" rx="3"/></g>
+  <!-- chorągiew -->
+  <path d="M116 30 V8" stroke="#3a2a1a" stroke-width="1.2"/><path d="M116 8 H134 L130 13 L134 18 H116Z" fill="#f4f0e8"/><path d="M123 9 V17 M119 13 H127" stroke="#1a1a1a" stroke-width="2"/>
+  <!-- brama i most -->
+  <path d="M90 106 V86 Q100 76 110 86 V106Z" fill="#1a0a06"/>
+  <g stroke="#5a5a5a" stroke-width="1"><path d="M93 86 V98 M97 82 V98 M101 81 V98 M105 82 V98 M109 86 V98 M91 90 H110 M91 95 H110"/></g>
+  <path d="M90 106 L80 118 H120 L110 106Z" fill="#5a3a1a"/>
+  <path d="M90 86 L80 116 M110 86 L120 116" stroke="#3a3a3a" stroke-width=".8"/>
+  <!-- pochodnie -->
+  <g><path d="M78 88 V96" stroke="#3a2a1a" stroke-width="1.6"/><path d="M78 88 Q75 82 78 78 Q81 82 78 88Z" fill="#ffb03a"/><path d="M122 88 V96" stroke="#3a2a1a" stroke-width="1.6"/><path d="M122 88 Q119 82 122 78 Q125 82 122 88Z" fill="#ffb03a"/></g>
+  <!-- fosa -->
+  <path d="M0 106 H200 V200 H0Z" fill="#141a2a"/>
+  <path d="M20 112 H60 M140 114 H180" stroke="#ffb03a" stroke-width="1" opacity=".5"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#0a0a14"/>
+</svg>

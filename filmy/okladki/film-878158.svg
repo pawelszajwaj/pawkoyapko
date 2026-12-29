@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Asteroid City: idealnie symetryczne pustynne miasteczko z 1955 w pastelach, miętowy bar przy drodze, pośrodku krater z meteorytem otoczony barierką, z tyłu stoi rakieta, a nad dalekimi skałami wisi mały grzyb próbnego wybuchu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ac8e8"/><stop offset="1" stop-color="#f0e0c0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- skały i grzyb -->
+  <path d="M0 80 L20 66 H40 L48 80Z M152 80 L160 64 H180 L200 76 V80Z" fill="#e8986a"/>
+  <path d="M138 76 V64" stroke="#f0e8e0" stroke-width="3"/><ellipse cx="138" cy="60" rx="7" ry="4" fill="#f0e8e0"/>
+  <!-- rakieta -->
+  <path d="M100 30 Q106 40 106 56 V80 H94 V56 Q94 40 100 30Z" fill="#f0f0f0"/><path d="M94 70 L88 80 H94Z M106 70 L112 80 H106Z" fill="#e85a5a"/><circle cx="100" cy="50" r="2.4" fill="#7ac8e8"/>
+  <!-- pustynia -->
+  <path d="M0 80 H200 V200 H0Z" fill="#f0c890"/>
+  <!-- bary po bokach -->
+  <g><rect x="32" y="70" width="34" height="18" fill="#a8e0c8"/><rect x="30" y="66" width="38" height="5" fill="#ff8a8a"/><rect x="36" y="74" width="10" height="7" fill="#fff8e0"/><rect x="52" y="74" width="10" height="7" fill="#fff8e0"/></g>
+  <g><rect x="134" y="70" width="34" height="18" fill="#ffd8a0"/><rect x="132" y="66" width="38" height="5" fill="#7ab8e8"/><rect x="138" y="74" width="10" height="7" fill="#fff8e0"/><rect x="154" y="74" width="10" height="7" fill="#fff8e0"/></g>
+  <!-- droga -->
+  <path d="M0 92 H200 V98 H0Z" fill="#a8a0a0"/><path d="M10 95 H24 M40 95 H54 M146 95 H160 M176 95 H190" stroke="#fff" stroke-width="1"/>
+  <!-- krater z meteorytem -->
+  <ellipse cx="100" cy="112" rx="38" ry="9" fill="#d8a870"/>
+  <ellipse cx="100" cy="112" rx="28" ry="6" fill="#b8885a"/>
+  <circle cx="100" cy="110" r="5" fill="#5a4a5a"/><circle cx="98" cy="109" r="1.4" fill="#8aff8a" opacity=".7"/>
+  <path d="M60 112 H140" stroke="#e85a5a" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <g stroke="#e85a5a" stroke-width="1.2"><path d="M62 108 V116 M138 108 V116"/></g>
+  <path d="M0 128 H200 V200 H0Z" fill="#3a2a2a"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zapach kobiety: elegancka sala balowa nowojorskiego hotelu w złotym świetle kryształowych żyrandoli, pusty parkiet w szachownicę, o krzesło oparta biała laska, na stoliku czerwona róża -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a10"/><stop offset="1" stop-color="#6a4a2a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe8a0" stop-opacity=".7"/><stop offset="1" stop-color="#ffe8a0" stop-opacity="0"/></radialGradient>
+    <g id="z"><circle r="14" fill="url(#g)"/><path d="M0 -14 V-6" stroke="#c8a050" stroke-width="1"/><path d="M-8 0 Q0 -8 8 0 Q0 6 -8 0Z" fill="#ffe8b0"/><g fill="#fff8e0"><circle cx="-6" cy="3" r="1"/><circle cx="0" cy="5" r="1"/><circle cx="6" cy="3" r="1"/></g></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kolumny -->
+  <g fill="#3a2414"><rect x="34" y="28" width="10" height="80"/><rect x="156" y="28" width="10" height="80"/></g>
+  <use href="#z" x="74" y="44"/><use href="#z" x="126" y="44"/>
+  <!-- parkiet -->
+  <path d="M0 96 H200 V200 H0Z" fill="#1a100a"/>
+  <g fill="#e8dcc0" opacity=".85">
+    <path d="M60 96 L76 96 L72 104 L54 104Z M92 96 L108 96 L108 104 L90 104Z M124 96 L140 96 L146 104 L126 104Z M54 104 L72 104 L68 114 L46 114Z M108 104 L126 104 L130 114 L108 114Z M90 114 L110 114 L110 126 L88 126Z M46 114 L68 114 L64 126 L38 126Z M130 114 L152 114 L160 126 L134 126Z"/>
+  </g>
+  <!-- krzesło z laską -->
+  <g fill="#5a2a1a"><rect x="58" y="72" width="3" height="28"/><rect x="58" y="84" width="16" height="3"/><rect x="72" y="84" width="3" height="16"/><rect x="58" y="72" width="3" height="14"/></g>
+  <path d="M82 102 L70 64 Q68 60 72 60" stroke="#f4f4f4" stroke-width="2" fill="none"/>
+  <path d="M80 98 L81 101" stroke="#c81a1a" stroke-width="2"/>
+  <!-- stolik z różą -->
+  <rect x="122" y="80" width="26" height="3" fill="#5a2a1a"/><path d="M135 83 V100" stroke="#5a2a1a" stroke-width="2"/>
+  <path d="M135 80 V68" stroke="#2a6a2a" stroke-width="1"/><path d="M135 68 Q131 64 134 61 Q136 60 138 62 Q140 66 135 68Z" fill="#d81a2a"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#0e0806"/>
+</svg>

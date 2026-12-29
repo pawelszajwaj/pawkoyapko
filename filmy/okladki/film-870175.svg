@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kos: Polska 1794, mglisty świt nad szlacheckim dworkiem z białymi kolumnami, przed gankiem stoi osiodłany koń, a przy płocie oparta kosa postawiona na sztorc -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a9a8a"/><stop offset=".7" stop-color="#d8d0b0"/><stop offset="1" stop-color="#e8c890"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0ece0" stop-opacity="0"/><stop offset=".5" stop-color="#f0ece0" stop-opacity=".6"/><stop offset="1" stop-color="#f0ece0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- drzewa -->
+  <g fill="#4a5a44"><circle cx="34" cy="70" r="16"/><circle cx="48" cy="62" r="12"/><circle cx="170" cy="66" r="18"/></g>
+  <!-- dworek -->
+  <path d="M60 104 V76 H150 V104Z" fill="#f0e8d8"/>
+  <path d="M52 78 L105 56 L158 78Z" fill="#6a4a3a"/>
+  <path d="M90 76 L105 64 L120 76Z" fill="#f0e8d8"/>
+  <g fill="#fff"><rect x="92" y="76" width="4" height="28"/><rect x="100" y="76" width="4" height="28"/><rect x="108" y="76" width="4" height="28"/><rect x="116" y="76" width="4" height="28"/></g>
+  <g fill="#3a3a3a"><rect x="66" y="84" width="8" height="10"/><rect x="78" y="84" width="8" height="10"/><rect x="128" y="84" width="8" height="10"/><rect x="140" y="84" width="8" height="10"/></g>
+  <rect x="102" y="92" width="10" height="12" fill="#4a2a1a"/>
+  <rect y="72" width="200" height="34" fill="url(#m)"/>
+  <!-- trawa -->
+  <path d="M0 102 Q100 96 200 104 V200 H0Z" fill="#6a7a4a"/>
+  <!-- koń -->
+  <g fill="#2a1a10" stroke="#2a1a10" stroke-linecap="round" transform="translate(150 104) scale(.9)">
+    <path d="M14 -4 Q16 -8 10 -8 L-6 -8 Q-12 -9 -15 -14 L-20 -22 Q-23 -24 -26 -22 L-30 -16 Q-31 -14 -28 -14 L-23 -16 L-19 -8 Q-17 -2 -12 2 L-8 4 Q0 6 8 4 Q14 2 14 -4Z" stroke="none"/>
+    <path d="M-10 2 L-11 14 M-6 3 L-5 14 M8 3 L9 14 M11 2 L13 14 M14 -4 Q20 -2 20 6" stroke-width="2" fill="none"/>
+    <path d="M-4 -8 Q2 -12 8 -8" fill="#8a2a1a" stroke="none"/>
+  </g>
+  <!-- płot z kosą -->
+  <path d="M30 102 H74 M34 96 V110 M48 96 V110 M62 96 V110" stroke="#5a3a1a" stroke-width="2"/>
+  <path d="M54 118 V60" stroke="#7a5a3a" stroke-width="2"/>
+  <path d="M54 60 Q50 54 54 48 Q56 56 55 62Z" fill="#c8ccd0"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#1e2014"/>
+</svg>

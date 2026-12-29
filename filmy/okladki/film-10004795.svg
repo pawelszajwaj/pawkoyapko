@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Trolle 3: tęczowa leśna scena koncertowa, domki-grzybki w kropki, nad sceną mieni się brokat, ze świetlnych reflektorów strzelają kolorowe snopy, a nad wszystkim wznoszą się puszyste kolorowe kosmyki jak fajerwerki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2a9a"/><stop offset=".6" stop-color="#e85ab0"/><stop offset="1" stop-color="#ffb06a"/></linearGradient>
+    <g id="g"><path d="M0 0 L1 -3 L2 0 L5 1 L2 2 L1 5 L0 2 L-3 1Z" fill="#fff8a0"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kosmyki-fajerwerki -->
+  <g fill="none" stroke-width="6" stroke-linecap="round">
+    <path d="M64 96 Q56 60 70 36" stroke="#3ae8ff"/><path d="M84 96 Q84 54 96 30" stroke="#ffd23a"/><path d="M104 96 Q112 56 124 34" stroke="#3aff8a"/><path d="M124 96 Q140 64 152 46" stroke="#ff5a8a"/>
+  </g>
+  <g><circle cx="70" cy="36" r="9" fill="#3ae8ff"/><circle cx="96" cy="30" r="10" fill="#ffd23a"/><circle cx="124" cy="34" r="9" fill="#3aff8a"/><circle cx="152" cy="46" r="8" fill="#ff5a8a"/></g>
+  <use href="#g" x="40" y="50"/><use href="#g" x="164" y="30"/><use href="#g" x="110" y="60"/><use href="#g" x="56" y="70"/><use href="#g" x="140" y="74"/>
+  <!-- scena -->
+  <path d="M40 104 H160 V112 H40Z" fill="#3a1a5a"/>
+  <path d="M40 104 Q100 92 160 104" fill="#ff8ad8"/>
+  <!-- grzybki -->
+  <g transform="translate(34 100)"><rect x="-3" y="0" width="6" height="10" fill="#f8f0e0"/><path d="M-12 1 Q0 -14 12 1Z" fill="#ff3a5a"/><g fill="#fff"><circle cx="-5" cy="-3" r="1.6"/><circle cx="4" cy="-5" r="1.4"/></g></g>
+  <g transform="translate(170 102)"><rect x="-3" y="0" width="6" height="10" fill="#f8f0e0"/><path d="M-11 1 Q0 -12 11 1Z" fill="#3ab0ff"/><g fill="#fff"><circle cx="-4" cy="-3" r="1.4"/><circle cx="4" cy="-4" r="1.4"/></g></g>
+  <path d="M0 110 Q100 104 200 112 V200 H0Z" fill="#3a8a4a"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#1a0a2a"/>
+</svg>

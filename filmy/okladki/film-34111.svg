@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The Wash: myjnia samochodowa w Los Angeles w gorącym popołudniu, wysoki palmowy szpaler, przez wielkie wirujące szczotki przejeżdża fioletowy lowrider tonący w różowo-białej pianie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0e8"/><stop offset="1" stop-color="#ffd8a0"/></linearGradient>
+    <g id="p"><circle r="5" fill="#fff"/><circle cx="4" cy="-2" r="3.6" fill="#ffd0f0"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- palmy -->
+  <g stroke="#3a2a1a" stroke-width="1.6" fill="none"><path d="M24 110 Q26 70 22 36 M178 110 Q176 74 180 40"/></g>
+  <g fill="#2a6a3a"><path d="M22 36 Q12 32 8 40 Q14 34 22 36 Q30 28 36 34 Q28 32 22 36Z"/><path d="M180 40 Q170 36 166 44 Q172 38 180 40 Q188 32 194 38 Q186 36 180 40Z"/></g>
+  <!-- konstrukcja myjni -->
+  <path d="M44 110 V46 H156 V110 H146 V56 H54 V110Z" fill="#e8e8f0"/>
+  <rect x="44" y="40" width="112" height="8" fill="#3a8ad8"/>
+  <g fill="#ffd23a"><rect x="60" y="42" width="10" height="4"/><rect x="80" y="42" width="10" height="4"/><rect x="100" y="42" width="10" height="4"/><rect x="120" y="42" width="10" height="4"/><rect x="140" y="42" width="10" height="4"/></g>
+  <!-- szczotki -->
+  <g><rect x="58" y="58" width="12" height="44" rx="6" fill="#3ac8ff"/><rect x="130" y="58" width="12" height="44" rx="6" fill="#ff5ab0"/></g>
+  <g stroke="#fff" stroke-width=".8" opacity=".6"><path d="M60 62 H68 M60 70 H68 M60 78 H68 M60 86 H68 M60 94 H68 M132 62 H140 M132 70 H140 M132 78 H140 M132 86 H140 M132 94 H140"/></g>
+  <!-- lowrider -->
+  <g transform="translate(72 90)"><path d="M0 14 V8 L10 6 L16 0 H40 L46 6 L56 8 V14Z" fill="#7a2ac8"/><path d="M18 2 H38 L42 6 H16Z" fill="#3a1a6a"/><circle cx="10" cy="15" r="4" fill="#1a1a1a"/><circle cx="10" cy="15" r="2" fill="#e8e8e8"/><circle cx="46" cy="15" r="4" fill="#1a1a1a"/><circle cx="46" cy="15" r="2" fill="#e8e8e8"/></g>
+  <!-- piana -->
+  <use href="#p" x="80" y="88"/><use href="#p" x="94" y="84"/><use href="#p" x="110" y="86"/><use href="#p" x="124" y="90"/><use href="#p" x="100" y="94"/><use href="#p" x="88" y="96"/>
+  <path d="M0 110 H200 V200 H0Z" fill="#5a5a62"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#1a1a22"/>
+</svg>

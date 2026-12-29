@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 150 · brakuje: 487**
+**Gotowe: 160 · brakuje: 477**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-10032689.svg` | Przesilenie zimowe (The Holdovers) | 2023 | Komedia, Dramat, Świąteczny | obejrzane · ★8 |
-| `film-1093.svg` | Zapach kobiety (Scent of a Woman) | 1992 | Dramat | obejrzane · ★6 |
-| `film-34111.svg` | The Wash. Hiphopowa myjnia (The Wash) | 2001 | Komedia | obejrzane · ★5 |
-| `film-874687.svg` | Biedne istoty (Poor Things) | 2023 | Sci-Fi, Czarna komedia | obejrzane · ★6 |
-| `film-870175.svg` | Kos | 2023 | Akcja, Dramat historyczny | obejrzane · ★7 |
-| `film-878158.svg` | Asteroid City | 2023 | Komedia, Romans, Dramat | obejrzane · ★6 |
-| `film-10004795.svg` | Trolle 3 (Trolls Band Together) | 2023 | Animacja, Familijny, Komedia | obejrzane · ★8 |
-| `film-32234.svg` | 1409. Afera na zamku Bartenstein | 2005 | Komedia | obejrzane · ★2 |
-| `film-196558.svg` | Na fali (Surf's Up) | 2007 | Familijny, Animacja, Komedia | obejrzane · ★9 |
-| `film-805204.svg` | Czas krwawego księżyca (Killers of the Flower Moon) | 2023 | Dramat, Kryminał | obejrzane · ★6 |
 | `film-739524.svg` | Pięć koszmarnych nocy (Five Nights at Freddy's) | 2023 | Horror | obejrzane · ★4 |
 | `film-219794.svg` | Flash (The Flash) | 2023 | Akcja, Sci-Fi | obejrzane · ★5 |
 | `film-3980.svg` | Avalon | 2001 | Sci-Fi | obejrzane · ★5 |
@@ -500,6 +490,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 ## Gotowe
 
 - `film-10003481.svg` — Diuna: Część druga
+- `film-10004795.svg` — Trolle 3
 - `film-10007248.svg` — Civil War
 - `film-10008381.svg` — Challengers
 - `film-10009778.svg` — The Brutalist
@@ -520,6 +511,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10026782.svg` — Późna noc z diabłem
 - `film-10029625.svg` — Tron: Ares
 - `film-10030488.svg` — Superman
+- `film-10032689.svg` — Przesilenie zimowe
 - `film-10032826.svg` — Sonic 3: Szybki jak błyskawica
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
@@ -562,6 +554,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-107101.svg` — Constantine
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
+- `film-1093.svg` — Zapach kobiety
 - `film-114802.svg` — Playtime
 - `film-1163.svg` — Seksmisja
 - `film-11815.svg` — Wykidajło
@@ -579,6 +572,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-177777.svg` — Swing Girls
 - `film-179.svg` — Szeregowiec Ryan
 - `film-187.svg` — Titanic
+- `film-196558.svg` — Na fali
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30840.svg` — Trzynaste piętro
@@ -592,8 +586,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-31864.svg` — Piękny umysł
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
+- `film-32234.svg` — 1409. Afera na zamku Bartenstein
 - `film-32956.svg` — Tajniak
 - `film-335872.svg` — Wielkie kino
+- `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
 - `film-34655.svg` — Grobowiec świetlików
 - `film-34658.svg` — Szkarłatny pilot
@@ -633,6 +629,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-792556.svg` — John Wick 3
 - `film-7947.svg` — Super-bohaterowie
 - `film-795349.svg` — Shrek 5
+- `film-805204.svg` — Czas krwawego księżyca
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
@@ -645,7 +642,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-857724.svg` — Luca
 - `film-862867.svg` — Podejrzana
 - `film-868513.svg` — Deadpool & Wolverine
+- `film-870175.svg` — Kos
+- `film-874687.svg` — Biedne istoty
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
+- `film-878158.svg` — Asteroid City
 - `film-9190.svg` — Rocky
 - `film-94702.svg` — Puls
 - `film-95747.svg` — Mad Max: Na drodze gniewu

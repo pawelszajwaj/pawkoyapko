@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Na fali: ogromna turkusowa fala zawija się w tubę na tle zachodu nad tropikalną wyspą, wewnątrz tuby sunie mała deska surfingowa w paski, z grzbietu fali leci biała piana -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a5a"/><stop offset=".6" stop-color="#ffc85a"/><stop offset="1" stop-color="#fff0b0"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ae8d8"/><stop offset="1" stop-color="#0a5a8a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="60" cy="70" r="16" fill="#fff4c0"/>
+  <!-- wyspa -->
+  <path d="M20 90 Q40 76 60 90Z" fill="#3a5a3a"/><path d="M40 84 Q42 70 38 62" stroke="#3a2a1a" stroke-width="1.4" fill="none"/><path d="M38 62 Q30 58 26 64 Q32 60 38 62 Q46 56 50 62 Q44 60 38 62Z" fill="#2a4a2a"/>
+  <!-- fala -->
+  <path d="M60 110 Q70 50 130 36 Q176 28 190 60 Q196 80 180 86 Q170 70 156 66 Q136 62 128 80 Q124 96 134 110Z" fill="url(#w)"/>
+  <path d="M136 108 Q126 92 132 80 Q140 70 156 72 Q170 76 176 88" fill="#0a3a5a" opacity=".6"/>
+  <path d="M130 36 Q176 28 190 60 Q196 80 180 86" stroke="#fff" stroke-width="3" fill="none"/>
+  <g fill="#fff"><circle cx="184" cy="88" r="3"/><circle cx="178" cy="92" r="2"/><circle cx="188" cy="94" r="1.6"/><circle cx="150" cy="34" r="2"/><circle cx="168" cy="36" r="1.6"/></g>
+  <path d="M80 70 Q100 56 120 50" stroke="#c8fff8" stroke-width="1" fill="none" opacity=".7"/>
+  <!-- deska -->
+  <g transform="rotate(-24 150 94)"><ellipse cx="150" cy="94" rx="14" ry="3" fill="#fff4e0"/><path d="M140 94 H160" stroke="#e83a3a" stroke-width="1.6"/></g>
+  <path d="M138 100 Q150 104 162 96" stroke="#fff" stroke-width="1" fill="none"/>
+  <!-- morze -->
+  <path d="M0 106 H200 V200 H0Z" fill="#0a5a8a"/>
+  <path d="M10 112 H50 M70 116 H110" stroke="#c8fff8" stroke-width="1" opacity=".6"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#06283a"/>
+</svg>

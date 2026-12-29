@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Biedne istoty: baśniowo przesadzone miasto w pastelach pod cukierkowym niebem, nad wieżami unoszą się sterowce i kolejki linowe, na kutym balkonie stoi dziwaczne stworzenie – kaczka z ciałem psa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9ac8"/><stop offset=".5" stop-color="#ffd0a0"/><stop offset="1" stop-color="#a8e0d0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#fff" opacity=".7"><ellipse cx="50" cy="44" rx="18" ry="8"/><ellipse cx="150" cy="36" rx="14" ry="6"/></g>
+  <!-- sterowiec i kolejka -->
+  <ellipse cx="140" cy="50" rx="16" ry="6" fill="#e8a83a"/><rect x="136" y="56" width="8" height="4" fill="#6a3a2a"/>
+  <path d="M30 34 L180 70" stroke="#3a2a3a" stroke-width=".8"/><rect x="88" y="44" width="8" height="8" fill="#3a8a8a"/><path d="M92 44 V48" stroke="#3a2a3a" stroke-width=".8"/>
+  <!-- miasto -->
+  <g>
+    <path d="M30 104 V70 Q36 56 42 70 V104Z" fill="#8ac8b8"/>
+    <path d="M46 104 V62 L54 48 L62 62 V104Z" fill="#e88a8a"/>
+    <path d="M66 104 V78 Q74 66 82 78 V104Z" fill="#f0e0a0"/>
+    <path d="M118 104 V68 L126 54 L134 68 V104Z" fill="#a88ad8"/>
+    <path d="M138 104 V74 Q146 62 154 74 V104Z" fill="#7ab0e0"/>
+    <path d="M158 104 V64 L164 52 L170 64 V104Z" fill="#e8a8c8"/>
+  </g>
+  <g fill="#3a2a3a" opacity=".5"><rect x="34" y="78" width="4" height="6"/><rect x="52" y="70" width="4" height="6"/><rect x="72" y="86" width="4" height="6"/><rect x="124" y="76" width="4" height="6"/><rect x="144" y="84" width="4" height="6"/></g>
+  <!-- balkon -->
+  <rect x="84" y="96" width="34" height="4" fill="#2a1a2a"/>
+  <path d="M86 100 V112 M92 100 V112 M98 100 V112 M104 100 V112 M110 100 V112 M116 100 V112 M84 112 H118" stroke="#2a1a2a" stroke-width="1.2"/>
+  <!-- kaczopies -->
+  <g transform="translate(100 88)">
+    <ellipse cx="0" cy="0" rx="9" ry="5" fill="#c8a07a"/>
+    <path d="M-6 4 V9 M-2 4 V9 M3 4 V9 M7 4 V9" stroke="#8a6a4a" stroke-width="1.6"/>
+    <path d="M8 -2 Q10 -10 8 -14" stroke="#f4f4f4" stroke-width="3" fill="none"/>
+    <circle cx="8" cy="-15" r="3.4" fill="#f4f4f4"/><path d="M11 -15 L15 -14 L11 -13Z" fill="#ffa02a"/><circle cx="8.6" cy="-16" r=".7" fill="#1a1a1a"/>
+    <path d="M-9 -1 Q-13 -4 -12 -8" stroke="#c8a07a" stroke-width="1.6" fill="none"/>
+  </g>
+  <path d="M0 112 H200 V200 H0Z" fill="#3a2a3a"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#1a1020"/>
+</svg>
