@@ -268,14 +268,14 @@
        "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
       },
       {
-       "name": "Masayoshi Takanaka",
-       "image": "https://i.scdn.co/image/ab6761610000f178d675cbb190672fb7c8c7a9dd",
-       "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
-      },
-      {
        "name": "Linkin Park",
        "image": "https://i.scdn.co/image/ab6761610000f178527d95dabbe8b8b527e8136f",
        "url": "https://open.spotify.com/artist/6XyY86QOPPrYVGvF9ch6wz"
+      },
+      {
+       "name": "Masayoshi Takanaka",
+       "image": "https://i.scdn.co/image/ab6761610000f178d675cbb190672fb7c8c7a9dd",
+       "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
       },
       {
        "name": "Cage The Elephant",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T19:15:50+00:00"
+   "updated_at": "2026-12-29T19:31:05+00:00"
   }
  ]
 }
