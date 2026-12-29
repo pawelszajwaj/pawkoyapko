@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kick-Ass: nocny Nowy Jork z perspektywy dachu, nad zaułkiem skacze między budynkami chudy nastolatek w domowej roboty zielonym kostiumie z dwiema pałkami, za nim komiksowy żółty wybuch -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a2a"/><stop offset="1" stop-color="#3a2a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- komiksowy wybuch -->
+  <path d="M110 30 L118 46 L136 38 L130 56 L150 60 L132 70 L144 86 L124 82 L120 100 L108 86 L94 98 L94 78 L76 78 L88 64 L74 52 L94 50 L94 34 L104 46Z" fill="#ffd23a"/>
+  <path d="M110 44 L114 52 L124 48 L120 58 L132 62 L120 66 L126 76 L116 74 L112 84 L106 74 L98 80 L98 70 L88 68 L96 62 L88 56 L98 54 L100 46 L106 52Z" fill="#ff7a1a"/>
+  <!-- budynki -->
+  <path d="M0 80 H54 V200 H0Z M150 90 H200 V200 H150Z" fill="#0a0818"/>
+  <g fill="#ffd890" opacity=".6"><rect x="10" y="90" width="5" height="6"/><rect x="26" y="100" width="5" height="6"/><rect x="40" y="90" width="5" height="6"/><rect x="164" y="100" width="5" height="6"/><rect x="180" y="110" width="5" height="6"/></g>
+  <rect x="0" y="78" width="54" height="3" fill="#2a2a3a"/><rect x="150" y="88" width="50" height="3" fill="#2a2a3a"/>
+  <!-- skaczący bohater -->
+  <g transform="translate(100 74) rotate(-12)">
+    <circle cx="0" cy="-12" r="4.6" fill="#2a9a3a"/>
+    <path d="M-5 -7 H5 L6 6 H-6Z" fill="#2a9a3a"/><path d="M-5 -7 H5 V-3 H-5Z" fill="#ffd23a"/>
+    <path d="M-5 6 L-14 12 L-18 10 M5 6 L10 16 L16 16" stroke="#2a9a3a" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+    <path d="M-5 -6 L-16 -14 M5 -6 L16 -16" stroke="#2a9a3a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-16 -14 L-26 -16 M16 -16 L26 -22" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M0 128 H200 V200 H0Z" fill="#05040e"/>
+</svg>

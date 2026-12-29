@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 121 · brakuje: 29**
+**Gotowe: 131 · brakuje: 19**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-10051614.svg` | Nie mów zła (Speak No Evil) | 2024 | Thriller | obejrzane · ★6 |
-| `film-10014539.svg` | Joker: Folie à Deux | 2024 | Kryminał, Dramat, Musical | obejrzane · ★2 |
-| `film-857724.svg` | Luca | 2021 | Animacja, Komedia, Przygodowy | obejrzane · ★5 |
-| `film-528258.svg` | The Social Network | 2010 | Biograficzny, Obyczajowy | obejrzane · ★6 |
-| `film-656595.svg` | Przeznaczenie (Predestination) | 2014 | Sci-Fi, Thriller | obejrzane · ★8 |
-| `film-418967.svg` | Kod nieśmiertelności (Source Code) | 2011 | Thriller, Sci-Fi | obejrzane · ★7 |
-| `film-32956.svg` | Tajniak (Undercover Brother) | 2002 | Akcja, Komedia | obejrzane · ★5 |
-| `film-10010007.svg` | Obcy: Romulus (Alien: Romulus) | 2024 | Horror, Sci-Fi | obejrzane · ★7 |
-| `film-489066.svg` | Kick-Ass | 2010 | Komedia, Akcja | obejrzane · ★5 |
-| `film-10213.svg` | Święci z Bostonu (The Boondock Saints) | 1999 | Sensacyjny | obejrzane · ★7 |
 | `film-681.svg` | Nic śmiesznego | 1995 | Dramat, Komedia | obejrzane · ★8 |
 | `film-749216.svg` | Borderlands | 2024 | Akcja, Sci-Fi, Komedia | obejrzane · ★3 |
 | `film-868513.svg` | Deadpool & Wolverine | 2024 | Komedia, Akcja, Sci-Fi | obejrzane · ★5 |
@@ -42,8 +32,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 ## Gotowe
 
 - `film-10009778.svg` — The Brutalist
+- `film-10010007.svg` — Obcy: Romulus
 - `film-10011311.svg` — Nosferatu
 - `film-10011435.svg` — Morska bestia
+- `film-10014539.svg` — Joker: Folie à Deux
 - `film-10014621.svg` — Thunderbolts*
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10019588.svg` — Hipnoza
@@ -64,6 +56,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10048611.svg` — Baw się dobrze i przeżyj
 - `film-10049429.svg` — Dziki robot
 - `film-10049439.svg` — Listy do M. Pożegnania i powroty
+- `film-10051614.svg` — Nie mów zła
 - `film-10052360.svg` — Flow
 - `film-10056092.svg` — Konklawe
 - `film-10056999.svg` — Wielki Marty
@@ -86,6 +79,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10115422.svg` — Misja: Pizza
 - `film-10117343.svg` — Ostrze przeznaczenia
 - `film-10133825.svg` — Zobaczysz wszystko
+- `film-10213.svg` — Święci z Bostonu
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
 - `film-107101.svg` — Constantine
@@ -120,6 +114,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-31864.svg` — Piękny umysł
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
+- `film-32956.svg` — Tajniak
 - `film-335872.svg` — Wielkie kino
 - `film-34184.svg` — Statek miłości
 - `film-34655.svg` — Grobowiec świetlików
@@ -128,11 +123,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
+- `film-418967.svg` — Kod nieśmiertelności
 - `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-468296.svg` — Slumdog. Milioner z ulicy
+- `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
 - `film-506934.svg` — Wielki Gatsby
+- `film-528258.svg` — The Social Network
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
 - `film-596885.svg` — John ginie na końcu
@@ -140,6 +138,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-614165.svg` — Operacja Argo
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
+- `film-656595.svg` — Przeznaczenie
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
@@ -158,6 +157,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-825.svg` — Szósty zmysł
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
+- `film-857724.svg` — Luca
 - `film-862867.svg` — Podejrzana
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-9190.svg` — Rocky

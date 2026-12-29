@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Tajniak: funkowy zachód słońca w fioletach i pomarańczach, przed wysokim biurowcem korporacji zaparkował złoty kabriolet z lat 70., z radia lecą nuty, nad nim lustrzana kula disco -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a5a"/><stop offset=".5" stop-color="#c83a8a"/><stop offset="1" stop-color="#ffb03a"/></linearGradient>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe88a"/><stop offset="1" stop-color="#c8901a"/></linearGradient>
+    <radialGradient id="d" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#8a8aa8"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pasy słońca -->
+  <g fill="#ffd23a" opacity=".85"><path d="M60 96 A40 40 0 0 1 140 96Z"/></g>
+  <g fill="#c83a8a"><rect x="60" y="74" width="80" height="3"/><rect x="60" y="82" width="80" height="4"/><rect x="60" y="90" width="80" height="5"/></g>
+  <!-- biurowiec -->
+  <rect x="148" y="30" width="28" height="80" fill="#2a1a3a"/>
+  <g fill="#ffd8a0" opacity=".6"><rect x="152" y="36" width="20" height="2"/><rect x="152" y="44" width="20" height="2"/><rect x="152" y="52" width="20" height="2"/><rect x="152" y="60" width="20" height="2"/><rect x="152" y="68" width="20" height="2"/><rect x="152" y="76" width="20" height="2"/></g>
+  <!-- kula disco -->
+  <path d="M70 26 V34" stroke="#2a1a3a" stroke-width="1"/><circle cx="70" cy="42" r="8" fill="url(#d)"/>
+  <path d="M62 42 H78 M70 34 V50 M64 37 H76 M64 47 H76" stroke="#5a5a7a" stroke-width=".5"/>
+  <path d="M70 42 L50 60 M70 42 L88 62 M70 42 L44 44" stroke="#fff" stroke-width=".6" opacity=".6"/>
+  <!-- kabriolet -->
+  <path d="M0 110 H200 V200 H0Z" fill="#1a0a1e"/>
+  <g transform="translate(0 -4)">
+    <path d="M44 114 V106 L56 104 L66 98 H96 L104 104 L132 106 L136 114Z" fill="url(#z)"/>
+    <path d="M66 98 L70 92 H78" stroke="#e8e8e8" stroke-width="1" fill="none"/>
+    <circle cx="60" cy="115" r="6" fill="#0a0a0a"/><circle cx="60" cy="115" r="2.6" fill="#e8e8e8"/>
+    <circle cx="120" cy="115" r="6" fill="#0a0a0a"/><circle cx="120" cy="115" r="2.6" fill="#e8e8e8"/>
+    <path d="M44 110 H136" stroke="#8a5a0a" stroke-width="1"/>
+  </g>
+  <!-- nuty -->
+  <g fill="#fff"><circle cx="100" cy="84" r="2"/><path d="M101.6 84 V74 L106 72" stroke="#fff" stroke-width="1" fill="none"/><circle cx="114" cy="76" r="2"/><path d="M115.6 76 V66" stroke="#fff" stroke-width="1"/></g>
+</svg>

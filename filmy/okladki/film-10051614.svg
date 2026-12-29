@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nie mów zła: odludna kamienna farma na angielskim pustkowiu o zmierzchu, jedno okno świeci zbyt ciepło, na podjeździe stoi samochód gości z zapalonymi światłami, za domem zwarta ściana ciemnego lasu -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a4a"/><stop offset=".7" stop-color="#8a8a8a"/><stop offset="1" stop-color="#c8a888"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- las -->
+  <path d="M0 90 L8 70 L14 84 L22 60 L30 80 L38 62 L46 82 L54 66 L62 84 L70 90 H130 L136 70 L144 84 L152 58 L160 78 L168 62 L176 80 L184 64 L192 80 L200 70 V100 H0Z" fill="#141c1a"/>
+  <!-- dom -->
+  <path d="M70 108 V72 L100 56 L130 72 V108Z" fill="#5a5450"/>
+  <path d="M64 74 L100 52 L136 74" stroke="#2a2420" stroke-width="4" fill="none"/>
+  <rect x="122" y="54" width="6" height="12" fill="#3a3430"/>
+  <rect x="80" y="80" width="10" height="10" fill="#2a2a2a"/><rect x="110" y="80" width="10" height="10" fill="#ffb050"/>
+  <path d="M115 80 V90 M110 85 H120" stroke="#5a3a1a" stroke-width=".8"/>
+  <rect x="96" y="92" width="8" height="16" fill="#1a1614"/>
+  <!-- pole i podjazd -->
+  <path d="M0 100 H200 V200 H0Z" fill="#3a3a2a"/>
+  <path d="M96 108 L60 140 H80 L104 108Z" fill="#6a6250"/>
+  <!-- samochód -->
+  <g transform="translate(70 114)"><path d="M0 8 V2 L6 0 L10 -4 H22 L26 0 L32 2 V8Z" fill="#1a1a1e"/><circle cx="6" cy="9" r="3" fill="#0a0a0a"/><circle cx="26" cy="9" r="3" fill="#0a0a0a"/><path d="M32 3 L46 -2 L46 10Z" fill="#fff0c0" opacity=".35"/></g>
+  <circle cx="40" cy="40" r="1" fill="#fff" opacity=".7"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#141410"/>
+</svg>

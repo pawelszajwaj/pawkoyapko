@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The Social Network: zimowa noc w kampusie, ceglany akademik z jednym oknem świecącym niebieskim blaskiem laptopa, z okna wylewa się na niebo sieć połączonych świecących punktów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1a"/><stop offset="1" stop-color="#1a2a4a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5ab0ff" stop-opacity=".6"/><stop offset="1" stop-color="#5ab0ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- sieć -->
+  <g stroke="#5ab0ff" stroke-width=".6" opacity=".7">
+    <path d="M118 88 L96 64 L70 52 L50 36 M96 64 L120 44 L150 34 M120 44 L104 32 M70 52 L44 58 M96 64 L140 60 L166 48 M140 60 L160 76 M120 44 L140 60 M70 52 L84 36 L104 32"/>
+  </g>
+  <g fill="#c8e8ff"><circle cx="96" cy="64" r="2"/><circle cx="70" cy="52" r="1.6"/><circle cx="50" cy="36" r="1.4"/><circle cx="120" cy="44" r="1.8"/><circle cx="150" cy="34" r="1.4"/><circle cx="104" cy="32" r="1.4"/><circle cx="44" cy="58" r="1.2"/><circle cx="140" cy="60" r="1.6"/><circle cx="166" cy="48" r="1.2"/><circle cx="160" cy="76" r="1.2"/><circle cx="84" cy="36" r="1.2"/></g>
+  <!-- akademik -->
+  <path d="M30 130 V84 H170 V130Z" fill="#5a2a1e"/>
+  <path d="M26 84 H174 L170 78 H30Z" fill="#e8e8f0"/>
+  <g stroke="#3a1a10" stroke-width=".5"><path d="M30 92 H170 M30 100 H170 M30 108 H170 M30 116 H170 M30 124 H170"/></g>
+  <g fill="#1a1a2a"><rect x="42" y="94" width="12" height="16"/><rect x="66" y="94" width="12" height="16"/><rect x="90" y="94" width="12" height="16"/><rect x="138" y="94" width="12" height="16"/></g>
+  <circle cx="120" cy="102" r="18" fill="url(#g)"/>
+  <rect x="114" y="94" width="12" height="16" fill="#8ad0ff"/>
+  <path d="M120 94 V110 M114 102 H126" stroke="#3a1a10" stroke-width="1"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#e8eef8"/>
+  <path d="M0 134 H200 V200 H0Z" fill="#0a1020"/>
+</svg>

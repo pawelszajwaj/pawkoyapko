@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Obcy: Romulus: opuszczona stacja kosmiczna dryfuje nad pierścieniami gazowego olbrzyma, mały przemysłowy prom podchodzi do śluzy, z kadłuba stacji kapie żrąca zielonkawa ciecz -->
+  <defs>
+    <radialGradient id="p" cx=".3" cy=".3" r=".8"><stop offset="0" stop-color="#c8a87a"/><stop offset=".7" stop-color="#5a3a2a"/><stop offset="1" stop-color="#1a0e0a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#020306"/>
+  <g fill="#fff" opacity=".6"><circle cx="30" cy="40" r=".6"/><circle cx="170" cy="36" r=".6"/><circle cx="60" cy="100" r=".5"/><circle cx="140" cy="110" r=".5"/><circle cx="110" cy="30" r=".5"/></g>
+  <!-- planeta z pierścieniami -->
+  <circle cx="150" cy="120" r="46" fill="url(#p)"/>
+  <ellipse cx="150" cy="120" rx="80" ry="12" fill="none" stroke="#a88a6a" stroke-width="2" opacity=".7" transform="rotate(-14 150 120)"/>
+  <!-- stacja -->
+  <g fill="#3a3e44">
+    <rect x="44" y="56" width="70" height="14"/>
+    <rect x="58" y="40" width="10" height="46"/><rect x="92" y="44" width="10" height="40"/>
+    <rect x="36" y="58" width="8" height="10"/><path d="M114 60 L124 56 V70 L114 66Z"/>
+  </g>
+  <g fill="#5a5e66"><rect x="46" y="58" width="66" height="2"/><rect x="60" y="42" width="2" height="42"/></g>
+  <g fill="#ffb03a"><rect x="74" y="61" width="2" height="2"/><rect x="84" y="61" width="2" height="2"/><rect x="104" y="61" width="2" height="2"/></g>
+  <!-- prom -->
+  <g transform="translate(124 86) rotate(-14)"><path d="M0 0 L16 -4 L22 0 L16 4Z" fill="#8a8a7a"/><rect x="-4" y="-2" width="4" height="4" fill="#5a5a50"/><path d="M-4 0 H-10" stroke="#5ab0ff" stroke-width="1.6"/></g>
+  <!-- kapiąca ciecz -->
+  <path d="M80 70 Q81 76 80 80 Q79 84 80 86" stroke="#b8ff3a" stroke-width="1.2" fill="none"/>
+  <circle cx="80" cy="90" r="1.4" fill="#b8ff3a"/><circle cx="80" cy="96" r="1" fill="#b8ff3a" opacity=".7"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#020306"/>
+</svg>

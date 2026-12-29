@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Przeznaczenie: w ciemności otwarty futerał na skrzypce, w środku zamiast instrumentu tarcze i pokrętła maszyny czasu świecące na bursztynowo; wokół futerału zamyka się świetlisty pierścień jak wąż połykający własny ogon -->
+  <defs>
+    <radialGradient id="n" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#2a1e14"/><stop offset="1" stop-color="#050302"/></radialGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#c85a1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- pierścień -->
+  <ellipse cx="100" cy="74" rx="62" ry="40" fill="none" stroke="url(#r)" stroke-width="3" opacity=".9"/>
+  <ellipse cx="100" cy="74" rx="62" ry="40" fill="none" stroke="#ffd27a" stroke-width="8" opacity=".15"/>
+  <path d="M158 62 L166 56 L164 66Z" fill="#ffd27a"/>
+  <!-- futerał -->
+  <path d="M60 80 Q56 64 70 58 Q80 54 86 60 Q96 52 106 60 Q120 50 136 58 Q146 66 140 80 Q146 94 134 98 Q120 104 106 96 Q96 104 86 96 Q74 104 64 96 Q54 92 60 80Z" fill="#3a1a0e"/>
+  <path d="M66 80 Q64 68 74 64 Q82 62 88 66 Q96 60 106 66 Q118 58 130 64 Q138 70 134 80 Q138 90 128 92 Q118 96 106 90 Q96 96 88 90 Q78 96 70 92 Q62 88 66 80Z" fill="#7a1a2a"/>
+  <!-- tarcze -->
+  <circle cx="82" cy="78" r="8" fill="#1a0a06" stroke="#c8a050" stroke-width="1"/><path d="M82 78 L86 73" stroke="#ffd27a" stroke-width="1.2"/>
+  <circle cx="106" cy="76" r="6" fill="#1a0a06" stroke="#c8a050" stroke-width="1"/><path d="M106 76 L103 72" stroke="#ffd27a" stroke-width="1.2"/>
+  <g fill="#ffb03a"><rect x="118" y="70" width="12" height="3" rx="1"/><rect x="118" y="76" width="8" height="3" rx="1"/><rect x="118" y="82" width="10" height="3" rx="1"/></g>
+  <circle cx="96" cy="88" r="2" fill="#ff3a1a"/><circle cx="102" cy="88" r="2" fill="#3aff7a"/>
+  <path d="M0 128 H200 V200 H0Z" fill="#050302"/>
+</svg>

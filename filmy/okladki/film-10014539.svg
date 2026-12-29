@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Joker: Folie à Deux: zza grubych krat więziennej celi widać scenę z czerwoną kurtyną, snop reflektora pada na staroświecki mikrofon, a na deskach leżą rozsypane płatki róż -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14100e"/><stop offset="1" stop-color="#2a1a14"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5a0a14"/><stop offset=".5" stop-color="#a81a2a"/><stop offset="1" stop-color="#5a0a14"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4d8" stop-opacity=".1"/><stop offset="1" stop-color="#fff4d8" stop-opacity=".6"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kurtyny -->
+  <path d="M30 28 Q40 70 36 120 H62 Q56 80 70 28Z" fill="url(#c)"/>
+  <path d="M170 28 Q160 70 164 120 H138 Q144 80 130 28Z" fill="url(#c)"/>
+  <path d="M30 28 H170 Q150 40 100 38 Q50 40 30 28Z" fill="#7a0a1a"/>
+  <!-- reflektor -->
+  <path d="M90 28 L110 28 L130 118 L70 118Z" fill="url(#s)"/>
+  <ellipse cx="100" cy="116" rx="30" ry="5" fill="#fff4d8" opacity=".5"/>
+  <!-- mikrofon -->
+  <path d="M100 116 V78" stroke="#1a1a1a" stroke-width="1.6"/><path d="M94 116 H106" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="97" y="68" width="6" height="11" rx="3" fill="#c8c8c8"/><path d="M97 72 H103 M97 75 H103" stroke="#7a7a7a" stroke-width=".6"/>
+  <!-- płatki róż -->
+  <g fill="#d81a2a"><ellipse cx="84" cy="114" rx="2" ry="1"/><ellipse cx="116" cy="116" rx="2" ry="1"/><ellipse cx="108" cy="112" rx="1.6" ry=".8"/><ellipse cx="90" cy="118" rx="1.6" ry=".8"/></g>
+  <!-- deski -->
+  <path d="M0 118 H200 V200 H0Z" fill="#1a0e0a"/>
+  <!-- kraty -->
+  <g fill="#3a3a40"><rect x="44" y="0" width="5" height="200"/><rect x="72" y="0" width="5" height="200"/><rect x="123" y="0" width="5" height="200"/><rect x="151" y="0" width="5" height="200"/><rect x="0" y="40" width="200" height="4"/></g>
+  <g fill="#5a5a62"><rect x="44" y="0" width="1.4" height="200"/><rect x="72" y="0" width="1.4" height="200"/><rect x="123" y="0" width="1.4" height="200"/><rect x="151" y="0" width="1.4" height="200"/></g>
+</svg>
