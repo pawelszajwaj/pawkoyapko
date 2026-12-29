@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zoolander No. 2: wybieg rzymskiego pokazu mody w oślepiającym blasku reflektorów i fleszy, po bokach rzędy migających aparatów, na końcu wybiegu stoi samotny pomarańczowy mrożony napój kawowy z bitą śmietaną -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2a"/><stop offset="1" stop-color="#3a1a4a"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e8f8"/><stop offset="1" stop-color="#8a7a9a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- reflektory -->
+  <path d="M60 24 L74 24 L110 100 L90 100Z M140 24 L126 24 L90 100 L110 100Z" fill="#fff" opacity=".12"/>
+  <g fill="#f0f0f0"><rect x="58" y="20" width="18" height="6"/><rect x="124" y="20" width="18" height="6"/></g>
+  <!-- wybieg -->
+  <path d="M88 60 H112 L160 126 H40Z" fill="url(#w)"/>
+  <path d="M100 60 V126" stroke="#c8b8d8" stroke-width=".6"/>
+  <!-- flesze -->
+  <g fill="#1a0a2a"><rect x="30" y="80" width="8" height="6"/><rect x="42" y="90" width="8" height="6"/><rect x="24" y="100" width="8" height="6"/><rect x="150" y="80" width="8" height="6"/><rect x="162" y="90" width="8" height="6"/><rect x="170" y="100" width="8" height="6"/></g>
+  <g fill="#fff"><circle cx="34" cy="80" r="3"/><circle cx="166" cy="90" r="3"/><circle cx="28" cy="100" r="2"/><circle cx="154" cy="80" r="2"/></g>
+  <g stroke="#fff" stroke-width=".8"><path d="M34 74 V70 M28 80 H24 M40 80 H44 M166 84 V80 M160 90 H156 M172 90 H176"/></g>
+  <!-- napój -->
+  <g transform="translate(100 74)">
+    <path d="M-6 -6 L-5 10 H5 L6 -6Z" fill="#ff9a3a" opacity=".9"/>
+    <path d="M-7 -6 Q-7 -12 0 -12 Q7 -12 7 -6Z" fill="#fff8f0"/>
+    <path d="M2 -12 L5 -22" stroke="#ff3a8a" stroke-width="1.6"/>
+    <path d="M-5 0 H5" stroke="#fff" stroke-width=".6" opacity=".7"/>
+  </g>
+  <path d="M0 126 H200 V200 H0Z" fill="#0e0614"/>
+</svg>

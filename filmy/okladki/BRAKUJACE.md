@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 190 · brakuje: 447**
+**Gotowe: 200 · brakuje: 437**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-8866.svg` | Predator | 1987 | Sci-Fi, Akcja | obejrzane · ★8 |
-| `film-868478.svg` | Wieloryb (The Whale) | 2022 | Dramat | obejrzane · ★7 |
-| `film-10010778.svg` | Krzyk VI (Scream VI) | 2023 | Horror | obejrzane · ★5 |
-| `film-112761.svg` | Opowieści z Narnii: Lew, czarownica i stara szafa (The Chronicles of Narnia: The Lion, the Witch and the Wardrobe) | 2005 | Familijny, Przygodowy, Fantasy | obejrzane · ★7 |
-| `film-30896.svg` | Asterix i Obelix: Misja Kleopatra (Astérix & Obélix: Mission Cléopâtre) | 2002 | Familijny, Przygodowy, Komedia | obejrzane · ★8 |
-| `film-33006.svg` | Shaolin Soccer (Siu Lam Juk Kau) | 2001 | Komedia, Akcja | obejrzane · ★8 |
-| `film-564527.svg` | Zoolander No. 2 (Zoolander 2 ) | 2016 | Komedia | obejrzane · ★7 |
-| `film-866841.svg` | To nie wypanda (Turning Red) | 2022 | Komedia, Animacja, Familijny | obejrzane · ★6 |
-| `film-842792.svg` | Babilon (Babylon) | 2022 | Dramat | obejrzane · ★5 |
-| `film-856901.svg` | Duchy Inisherin (The Banshees of Inisherin) | 2022 | Komedia, Dramat | obejrzane · ★7 |
 | `film-569908.svg` | Looper - Pętla czasu (Looper) | 2012 | Akcja, Sci-Fi | obejrzane · ★7 |
 | `film-714479.svg` | Kot w butach: Ostatnie życzenie (Puss in Boots: The Last Wish) | 2022 | Animacja, Przygodowy, Komedia | obejrzane · ★8 |
 | `film-12032.svg` | Zoolander | 2001 | Komedia | obejrzane · ★8 |
@@ -466,6 +456,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10008381.svg` — Challengers
 - `film-10009778.svg` — The Brutalist
 - `film-10010007.svg` — Obcy: Romulus
+- `film-10010778.svg` — Krzyk VI
 - `film-10011311.svg` — Nosferatu
 - `film-10011435.svg` — Morska bestia
 - `film-10011868.svg` — Suzume
@@ -530,6 +521,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1084.svg` — Dzikość serca
 - `film-1093.svg` — Zapach kobiety
 - `film-112584.svg` — Sin City - Miasto grzechu
+- `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
 - `film-114802.svg` — Playtime
 - `film-1163.svg` — Seksmisja
 - `film-11815.svg` — Wykidajło
@@ -554,6 +546,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-30840.svg` — Trzynaste piętro
+- `film-30896.svg` — Asterix i Obelix: Misja Kleopatra
 - `film-309678.svg` — Turecki Spiderman
 - `film-31041.svg` — Obłędny rycerz
 - `film-31407.svg` — Pieśni z drugiego piętra
@@ -566,6 +559,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32090.svg` — Byle do jutra
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
 - `film-32956.svg` — Tajniak
+- `film-33006.svg` — Shaolin Soccer
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
@@ -590,6 +584,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-528258.svg` — The Social Network
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
+- `film-564527.svg` — Zoolander No. 2
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-596885.svg` — John ginie na końcu
 - `film-603930.svg` — Pod skórą
@@ -632,18 +627,23 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
+- `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-850581.svg` — Super Mario Bros. Film
+- `film-856901.svg` — Duchy Inisherin
 - `film-857724.svg` — Luca
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
+- `film-866841.svg` — To nie wypanda
+- `film-868478.svg` — Wieloryb
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-870175.svg` — Kos
 - `film-874687.svg` — Biedne istoty
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-877674.svg` — Renfield
 - `film-878158.svg` — Asteroid City
+- `film-8866.svg` — Predator
 - `film-9190.svg` — Rocky
 - `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls

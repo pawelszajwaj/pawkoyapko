@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Asterix i Obelix: Misja Kleopatra: złote egipskie popołudnie, nad Nilem rośnie niedokończony pałac w drewnianych rusztowaniach, w tle piramida i sfinks z odłamanym nosem, a na pierwszym planie kipi kociołek z zielonkawym napojem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8ad8"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- piramida i sfinks -->
+  <path d="M130 90 L160 44 L190 90Z" fill="#e8c070"/><path d="M160 44 L190 90 H172Z" fill="#c8a050"/>
+  <g fill="#d8b060"><path d="M30 90 V78 Q30 70 38 70 H44 L48 66 Q54 64 56 70 V90Z"/><rect x="56" y="82" width="24" height="8"/></g>
+  <path d="M54 70 L56 74 L52 74Z" fill="#a8884a"/>
+  <!-- pałac w rusztowaniach -->
+  <g transform="translate(86 50)">
+    <rect x="0" y="10" width="40" height="30" fill="#f0e0c0"/>
+    <g fill="#e8d8b0"><rect x="4" y="10" width="5" height="30"/><rect x="16" y="10" width="5" height="30"/><rect x="28" y="10" width="5" height="30"/></g>
+    <rect x="-2" y="6" width="44" height="5" fill="#e8c070"/>
+    <g stroke="#8a5a2a" stroke-width="1.2"><path d="M-4 0 V40 M46 -4 V40 M-4 0 H46 M-4 20 H46 M-4 0 L46 20 M46 0 L-4 20"/></g>
+    <rect x="12" y="-4" width="14" height="4" fill="#d8b070"/>
+  </g>
+  <!-- Nil -->
+  <path d="M0 90 H200 V104 H0Z" fill="#2a8ab0"/>
+  <g fill="#3a8a3a"><path d="M10 92 L12 84 L14 92Z M20 92 L23 82 L26 92Z M184 92 L186 84 L188 92Z"/></g>
+  <!-- piasek -->
+  <path d="M0 104 H200 V200 H0Z" fill="#e8c890"/>
+  <!-- kociołek -->
+  <g transform="translate(60 112)"><path d="M-16 -6 Q-16 8 0 8 Q16 8 16 -6Z" fill="#3a3a3a"/><ellipse cx="0" cy="-6" rx="16" ry="4" fill="#8ad86a"/><g fill="#c8ff8a"><circle cx="-4" cy="-10" r="2"/><circle cx="5" cy="-12" r="1.6"/><circle cx="0" cy="-15" r="1.2"/></g><path d="M-10 8 L-12 12 M10 8 L12 12" stroke="#3a3a3a" stroke-width="2"/></g>
+  <g fill="#ff7a1a"><path d="M50 124 Q54 116 58 124Z M62 124 Q66 116 70 124Z"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#3a2a14"/>
+</svg>
