@@ -3,19 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 630 · brakuje: 7**
+**Gotowe: 637 · brakuje: 0**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-1065.svg` | Władca Pierścieni: Drużyna Pierścienia (The Lord of the Rings: The Fellowship of the Ring) | 2001 | Przygodowy, Fantasy | obejrzane · ★9 |
-| `film-1048.svg` | Skazani na Shawshank (The Shawshank Redemption) | 1994 | Dramat | obejrzane · ★9 |
-| `film-1039.svg` | Pulp Fiction | 1994 | Gangsterski | obejrzane · ★10 |
-| `film-998.svg` | Forrest Gump | 1994 | Dramat, Komedia | obejrzane · ★8 |
-| `film-936.svg` | Gladiator | 2000 | Dramat historyczny | obejrzane · ★8 |
-| `film-702.svg` | Siedem (Se7en) | 1995 | Kryminał, Thriller | obejrzane · ★8 |
-| `film-628.svg` | Matrix (The Matrix) | 1999 | Sci-Fi, Akcja | obejrzane · ★9 |
 
 ## Gotowe
 
@@ -96,15 +89,18 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1029.svg` — Kasyno
 - `film-1033.svg` — Chłopcy z ferajny
 - `film-1038.svg` — Dawno temu w Ameryce
+- `film-1039.svg` — Pulp Fiction
 - `film-1041.svg` — Ben Hur
 - `film-1046.svg` — Taksówkarz
 - `film-1047.svg` — Milczenie owiec
+- `film-1048.svg` — Skazani na Shawshank
 - `film-105575.svg` — Kill Bill 2
 - `film-106112.svg` — Epoka lodowcowa 2: Odwilż
 - `film-106269.svg` — Interstella 5555
 - `film-1063.svg` — Nagi instynkt
 - `film-106376.svg` — Batman - Początek
 - `film-106414.svg` — Zakładnik
+- `film-1065.svg` — Władca Pierścieni: Drużyna Pierścienia
 - `film-10701.svg` — Inni
 - `film-107101.svg` — Constantine
 - `film-107377.svg` — Mechanik
@@ -389,6 +385,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-626983.svg` — Igrzyska śmierci: Kosogłos. Część 1
 - `film-627100.svg` — Obecność
 - `film-627599.svg` — Igrzyska śmierci: W pierścieniu ognia
+- `film-628.svg` — Matrix
 - `film-629224.svg` — Igrzyska śmierci: Kosogłos. Część 2
 - `film-629688.svg` — Raid
 - `film-629795.svg` — Boże, błogosław Amerykę
@@ -443,6 +440,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-698847.svg` — Whiplash
 - `film-700243.svg` — Sing
 - `film-700711.svg` — Annabelle
+- `film-702.svg` — Siedem
 - `film-702937.svg` — Carte Blanche
 - `film-702998.svg` — Wilk wojny
 - `film-703836.svg` — Zwierzogród
@@ -636,6 +634,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-896.svg` — Miś
 - `film-9190.svg` — Rocky
 - `film-93473.svg` — Śledząc
+- `film-936.svg` — Gladiator
 - `film-94702.svg` — Puls
 - `film-94738.svg` — W 80 dni dookoła świata
 - `film-9509.svg` — Shrek
@@ -649,3 +648,4 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-99027.svg` — Skazany na bluesa
 - `film-992.svg` — Terminator 2: Dzień sądu
 - `film-99403.svg` — Mój brat niedźwiedź
+- `film-998.svg` — Forrest Gump

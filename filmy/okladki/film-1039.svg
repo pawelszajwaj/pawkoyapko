@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pulp Fiction: przydrożny bar w Los Angeles rankiem w stylu lat 50., z wielkimi szybami, czerwonymi kanapami i neonowym daszkiem, na parkingu stoi stary sportowy kabriolet, a na stoliku na pierwszym planie leży otwarta czarna aktówka, z której wnętrza bije tajemnicze złote światło -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8ac8"/><stop offset="1" stop-color="#f8e0b8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- palmy -->
+  <g fill="#2a3a3a"><path d="M30 92 L32 40 L34 92Z"/><path d="M32 40 Q22 34 16 38 Q24 36 32 40 Q40 32 48 36 Q40 36 32 40Z"/></g>
+  <!-- bar -->
+  <path d="M50 92 V54 H190 V92Z" fill="#e8e0d0"/>
+  <path d="M46 54 L200 48 V56 L46 60Z" fill="#c83a3a"/>
+  <rect x="56" y="62" width="128" height="20" fill="#8ac8d8"/>
+  <g fill="#c81a2a"><rect x="60" y="74" width="12" height="8"/><rect x="80" y="74" width="12" height="8"/><rect x="100" y="74" width="12" height="8"/><rect x="120" y="74" width="12" height="8"/><rect x="140" y="74" width="12" height="8"/></g>
+  <g stroke="#e8e0d0" stroke-width="1"><path d="M88 62 V82 M120 62 V82 M152 62 V82"/></g>
+  <path d="M60 46 H120" stroke="#ff5ab0" stroke-width="1.6"/>
+  <!-- parking z kabrioletem -->
+  <path d="M0 90 H200 V200 H0Z" fill="#8a8480"/>
+  <g transform="translate(160 88)"><path d="M-20 6 V0 L-14 -2 H10 L16 0 L20 2 V6Z" fill="#c83a2a"/><circle cx="-12" cy="7" r="3" fill="#1a1a1a"/><circle cx="12" cy="7" r="3" fill="#1a1a1a"/><path d="M-4 -2 L-2 -6" stroke="#8ac8d8" stroke-width="1"/></g>
+  <!-- stolik -->
+  <path d="M40 104 H170 V124 H40Z" fill="#e8e4dc"/>
+  <path d="M40 104 H170" stroke="#c8c8c8" stroke-width="2"/>
+  <!-- aktówka -->
+  <g transform="translate(100 108)">
+    <path d="M-16 0 H16 V8 H-16Z" fill="#1a1a1a"/>
+    <path d="M-16 0 L-14 -12 H14 L16 0Z" fill="#2a2a2a"/>
+    <path d="M-14 0 H14 V6 H-14Z" fill="#ffd040"/>
+    <path d="M-12 0 L-24 -20 H24 L12 0Z" fill="#ffd040" opacity=".25"/>
+    <circle cy="-2" r="18" fill="#ffd040" opacity=".15"/>
+    <g fill="#c8a040"><rect x="-10" y="7" width="3" height="2"/><rect x="7" y="7" width="3" height="2"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#120e0a"/>
+</svg>

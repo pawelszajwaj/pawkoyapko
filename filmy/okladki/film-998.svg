@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Forrest Gump: słoneczny skwer w Savannah, pod rozłożystymi dębami obrośniętymi zwisającym mchem stoi pusta ławka na przystanku autobusowym, nad nią na wietrze szybuje białe piórko, a na ławce na pierwszym planie leżą pudełko czekoladek i para zdartych białych tenisówek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ab0e8"/><stop offset="1" stop-color="#e0f0e8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dęby z mchem -->
+  <g fill="#3a6a3a"><ellipse cx="30" cy="40" rx="40" ry="18"/><ellipse cx="180" cy="38" rx="36" ry="16"/></g>
+  <g stroke="#8a9a7a" stroke-width="1.4" opacity=".8"><path d="M10 50 V62 M20 52 V66 M34 54 V64 M166 50 V62 M180 52 V68 M194 50 V60"/></g>
+  <g fill="#4a3a2a"><rect x="26" y="50" width="6" height="44"/><rect x="176" y="48" width="6" height="46"/></g>
+  <!-- piórko -->
+  <g transform="translate(110 50) rotate(-30)"><path d="M0 -10 Q5 -2 0 10 Q-5 -2 0 -10Z" fill="#f8f8f8"/><path d="M0 -10 V12" stroke="#d8d8d8" stroke-width=".5"/></g>
+  <path d="M60 60 Q80 40 100 56" stroke="#f8f8f8" stroke-width=".6" fill="none" opacity=".5" stroke-dasharray="2 3"/>
+  <!-- trawa i chodnik -->
+  <path d="M0 86 H200 V200 H0Z" fill="#6a9a4a"/>
+  <path d="M0 92 H200 V200 H0Z" fill="#c8c0b0"/>
+  <!-- ławka -->
+  <g fill="#e8e4dc"><rect x="56" y="80" width="100" height="4"/><rect x="56" y="86" width="100" height="3"/><rect x="56" y="98" width="100" height="4"/></g>
+  <path d="M62 84 V112 M150 84 V112" stroke="#2a2a2a" stroke-width="2"/>
+  <!-- czekoladki -->
+  <g transform="translate(90 96)"><rect x="-12" y="-4" width="24" height="5" fill="#f0e0c8"/><rect x="-12" y="-6" width="24" height="2" fill="#c84a6a"/><g fill="#5a3a1e"><circle cx="-8" cy="-1" r="1.4"/><circle cx="-3" cy="-1" r="1.4"/><circle cx="2" cy="-1" r="1.4"/><circle cx="7" cy="-1" r="1.4"/></g></g>
+  <!-- tenisówki -->
+  <g transform="translate(126 96)"><path d="M-8 0 Q-8 -4 -4 -4 H0 Q4 -2 6 0Z" fill="#f8f8f8"/><path d="M-8 0 H6" stroke="#3a6ac8" stroke-width="1"/><path d="M-4 -4 L-2 -2" stroke="#c81a1a" stroke-width=".8"/></g>
+  <g transform="translate(138 97)"><path d="M-8 0 Q-8 -4 -4 -4 H0 Q4 -2 6 0Z" fill="#f0f0f0"/><path d="M-8 0 H6" stroke="#3a6ac8" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#10120c"/>
+</svg>

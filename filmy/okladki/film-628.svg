@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Matrix: obskurny pokój w starym hotelu w czasie burzy, przy oknie stoją naprzeciw siebie dwa skórzane fotele, za szybą zamiast deszczu spływają zielone świetliste strugi, a na stoliku na pierwszym planie leżą na otwartej dłoni dwie kapsułki, czerwona i niebieska -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05100a"/><stop offset="1" stop-color="#1a241a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z zielonymi strugami -->
+  <rect x="70" y="32" width="70" height="56" fill="#041008"/>
+  <g stroke="#3aff6a" stroke-width="1" stroke-dasharray="3 2"><path d="M76 32 V70 M84 36 V88 M92 32 V60 M100 40 V84 M108 32 V74 M116 38 V88 M124 32 V64 M132 36 V82"/></g>
+  <g stroke="#aaffc0" stroke-width="1"><path d="M84 84 V88 M100 80 V84 M116 84 V88"/></g>
+  <path d="M105 32 V88 M70 60 H140" stroke="#14180e" stroke-width="2"/>
+  <rect x="70" y="32" width="70" height="56" fill="none" stroke="#2a2a20" stroke-width="3"/>
+  <!-- fotele -->
+  <g fill="#3a1a14"><path d="M44 96 V68 Q44 62 52 62 H60 Q66 62 66 68 V96Z"/><path d="M144 96 V68 Q144 62 152 62 H160 Q166 62 166 68 V96Z"/></g>
+  <g fill="#2a120e"><rect x="40" y="78" width="6" height="16" rx="2"/><rect x="64" y="78" width="6" height="16" rx="2"/><rect x="140" y="78" width="6" height="16" rx="2"/><rect x="164" y="78" width="6" height="16" rx="2"/></g>
+  <!-- podłoga -->
+  <path d="M0 94 H200 V200 H0Z" fill="#1a1a14"/>
+  <!-- stolik -->
+  <ellipse cx="104" cy="112" rx="30" ry="6" fill="#2a2418"/>
+  <!-- dłoń z kapsułkami -->
+  <g transform="translate(104 104)">
+    <path d="M-14 4 Q-14 -2 -8 -2 H8 Q14 -2 14 4 Q10 8 0 8 Q-10 8 -14 4Z" fill="#c8a080"/>
+    <path d="M-8 -2 Q-10 -6 -6 -6 M-3 -2 Q-4 -7 0 -7 M2 -2 Q2 -7 6 -6" stroke="#a88060" stroke-width=".6" fill="none"/>
+    <rect x="-8" y="0" width="7" height="3" rx="1.5" fill="#e81a1a"/>
+    <rect x="2" y="0" width="7" height="3" rx="1.5" fill="#1a5ae8"/>
+    <g fill="#ffffff" opacity=".6"><rect x="-7" y=".4" width="3" height=".8" rx=".4"/><rect x="3" y=".4" width="3" height=".8" rx=".4"/></g>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#030503"/>
+</svg>
