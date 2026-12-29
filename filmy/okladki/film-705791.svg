@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Le Mans '66: noc na torze w deszczu, dwa samochody wyścigowe z lat 60. – granatowo-biały i czerwony – wchodzą łeb w łeb w zakręt, smugi świateł i odblaski na mokrym asfalcie, w tle oświetlona wieża boksów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#2a3044"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieża boksów -->
+  <g fill="#1a2030"><rect x="130" y="40" width="40" height="50"/><rect x="140" y="30" width="20" height="10"/></g>
+  <g fill="#ffd890"><rect x="134" y="46" width="32" height="4"/><rect x="134" y="58" width="32" height="4"/><rect x="134" y="70" width="32" height="4"/></g>
+  <!-- deszcz -->
+  <path d="M30 20 l-4 14 M70 30 l-4 14 M110 16 l-4 14 M180 24 l-4 14 M50 60 l-4 14 M100 50 l-4 14" stroke="#c8d0e8" stroke-width=".6" opacity=".6"/>
+  <!-- tor -->
+  <path d="M0 90 Q100 80 200 96 V200 H0Z" fill="#2a2a30"/>
+  <path d="M0 96 Q100 86 200 102" stroke="#e8e8e8" stroke-width="1" stroke-dasharray="6 6" fill="none"/>
+  <!-- smugi świateł -->
+  <path d="M0 100 Q40 96 70 98 M0 112 Q40 106 80 108" stroke="#ff5a3a" stroke-width="2" opacity=".5" fill="none"/>
+  <!-- auta -->
+  <g transform="translate(80 92)"><path d="M0 10 Q2 2 12 0 H30 Q40 2 44 8 V10Z" fill="#1a3a8a"/><path d="M0 6 H44" stroke="#f0f0f0" stroke-width="2"/><path d="M14 0 Q20 -5 28 0Z" fill="#8ab0d0"/><circle cx="8" cy="11" r="3.4" fill="#0a0a0a"/><circle cx="36" cy="11" r="3.4" fill="#0a0a0a"/><path d="M44 6 L64 2 V12 L44 9Z" fill="#fff8c0" opacity=".3"/></g>
+  <g transform="translate(66 104)"><path d="M0 10 Q2 2 12 0 H30 Q40 2 44 8 V10Z" fill="#c81a1a"/><path d="M14 0 Q20 -5 28 0Z" fill="#8ab0d0"/><circle cx="8" cy="11" r="3.4" fill="#0a0a0a"/><circle cx="36" cy="11" r="3.4" fill="#0a0a0a"/><circle cx="22" cy="5" r="2.6" fill="#f0f0f0"/></g>
+  <path d="M80 118 Q100 122 130 116" stroke="#c81a1a" stroke-width="1" opacity=".4" fill="none"/>
+  <path d="M0 126 H200 V200 H0Z" fill="#0e0e14"/>
+</svg>

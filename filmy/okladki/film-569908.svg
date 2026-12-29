@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Looper: pole kukurydzy w Kansas o zachodzie, w środku rozpostarta na ziemi płachta, obok wbity w ziemię szeroki garłacz i pas ze sztabkami srebra, w oddali na horyzoncie wieżowce przyszłości -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a7a"/><stop offset=".6" stop-color="#e8905a"/><stop offset="1" stop-color="#ffd08a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#5a4a6a"><rect x="130" y="60" width="6" height="24"/><rect x="138" y="52" width="5" height="32"/><rect x="146" y="64" width="8" height="20"/><rect x="156" y="56" width="4" height="28"/></g>
+  <!-- kukurydza -->
+  <path d="M0 82 H200 V200 H0Z" fill="#a8883a"/>
+  <g stroke="#6a5a1a" stroke-width="1.4"><path d="M10 82 V70 M22 84 V68 M34 82 V72 M168 82 V68 M180 84 V70 M192 82 V72"/></g>
+  <g fill="#c8a84a"><path d="M10 70 L6 74 M10 74 L14 70" stroke="#6a5a1a"/></g>
+  <path d="M0 96 Q100 90 200 98" stroke="#8a6a2a" stroke-width="1" fill="none"/>
+  <!-- płachta -->
+  <path d="M60 106 L130 100 L144 114 L70 120Z" fill="#5a6a5a"/>
+  <path d="M70 112 L136 106" stroke="#3a4a3a" stroke-width=".8"/>
+  <!-- garłacz -->
+  <g transform="rotate(-70 52 100)"><rect x="34" y="98" width="34" height="4" fill="#3a3a3a"/><path d="M68 96 L74 94 V106 L68 104Z" fill="#3a3a3a"/><path d="M34 98 L24 96 L22 104 L34 102Z" fill="#6a3a1a"/></g>
+  <!-- srebro -->
+  <g fill="#d8dce0" stroke="#8a8e94" stroke-width=".6"><rect x="150" y="104" width="10" height="5"/><rect x="161" y="104" width="10" height="5"/><rect x="155" y="99" width="10" height="5"/></g>
+  <path d="M146 110 H176" stroke="#3a2a1a" stroke-width="2"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1e0e"/>
+</svg>

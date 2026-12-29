@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zoolander: biuro architekta w chłodnym świetle, na stole stoi absurdalnie maleńka makieta białego gmachu ośrodka edukacji, obok wielkie lustro w ramie z żarówkami odbija tylko błysk światła, a na podłodze rozsypane kolorowe ulotki mody -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a5a"/><stop offset="1" stop-color="#6a7a8a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- lustro z żarówkami -->
+  <rect x="120" y="30" width="48" height="60" fill="#a8c0d0" stroke="#e8c870" stroke-width="3"/>
+  <g fill="#fff8d0"><circle cx="120" cy="40" r="2.4"/><circle cx="120" cy="56" r="2.4"/><circle cx="120" cy="72" r="2.4"/><circle cx="168" cy="40" r="2.4"/><circle cx="168" cy="56" r="2.4"/><circle cx="168" cy="72" r="2.4"/><circle cx="144" cy="30" r="2.4"/></g>
+  <path d="M130 40 L156 70 M140 38 L160 58" stroke="#fff" stroke-width="2" opacity=".5"/>
+  <!-- stół z makietą -->
+  <path d="M20 96 H120 V100 H20Z" fill="#e8e8e8"/>
+  <path d="M28 100 V122 M112 100 V122" stroke="#c8c8c8" stroke-width="3"/>
+  <g transform="translate(64 86)"><rect x="0" y="0" width="12" height="10" fill="#fff"/><path d="M-2 0 L6 -5 L14 0Z" fill="#f0f0f0"/><g fill="#8ab0d0"><rect x="2" y="3" width="2" height="2"/><rect x="6" y="3" width="2" height="2"/></g><rect x="5" y="6" width="2" height="4" fill="#5a5a5a"/></g>
+  <ellipse cx="70" cy="97" rx="12" ry="1.6" fill="#3a8a3a"/>
+  <!-- linijka obok -->
+  <rect x="86" y="94" width="28" height="3" fill="#ffd23a"/><path d="M88 94 V96 M92 94 V95 M96 94 V96 M100 94 V95 M104 94 V96 M108 94 V95" stroke="#5a4a1a" stroke-width=".5"/>
+  <!-- ulotki -->
+  <path d="M0 114 H200 V200 H0Z" fill="#4a4a54"/>
+  <g transform="rotate(-12 140 116)"><rect x="132" y="110" width="16" height="10" fill="#ff5ab0"/></g>
+  <g transform="rotate(20 164 118)"><rect x="156" y="112" width="14" height="9" fill="#3ae8ff"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#1e1e24"/>
+</svg>

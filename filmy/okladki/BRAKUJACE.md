@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 200 · brakuje: 437**
+**Gotowe: 210 · brakuje: 427**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-569908.svg` | Looper - Pętla czasu (Looper) | 2012 | Akcja, Sci-Fi | obejrzane · ★7 |
-| `film-714479.svg` | Kot w butach: Ostatnie życzenie (Puss in Boots: The Last Wish) | 2022 | Animacja, Przygodowy, Komedia | obejrzane · ★8 |
-| `film-12032.svg` | Zoolander | 2001 | Komedia | obejrzane · ★8 |
-| `film-876242.svg` | Glass Onion: Film z serii "Na noże" (Glass Onion: A Knives Out Mystery) | 2022 | Kryminał, Komedia, Dramat | obejrzane · ★6 |
-| `film-106414.svg` | Zakładnik (Collateral) | 2004 | Dramat, Sensacyjny | obejrzane · ★7 |
-| `film-33392.svg` | Indiana Jones i Królestwo Kryształowej Czaszki (Indiana Jones and the Kingdom of the Crystal Skull) | 2008 | Przygodowy | obejrzane · ★7 |
-| `film-558178.svg` | Avatar: Istota wody (Avatar: The Way of Water) | 2022 | Sci-Fi | obejrzane · ★7 |
-| `film-854369.svg` | Demon Slayer: Mugen Train (Kimetsu no Yaiba: Mugen Ressha-Hen) | 2020 | Fantasy, Anime, Akcja | obejrzane · ★5 |
-| `film-473111.svg` | Moon | 2009 | Dramat, Sci-Fi | obejrzane · ★8 |
-| `film-705791.svg` | Le Mans '66 (Ford v Ferrari) | 2019 | Dramat, Sportowy, Biograficzny | obejrzane · ★7 |
 | `film-869679.svg` | Nie! (Nope) | 2022 | Horror, Sci-Fi | obejrzane · ★6 |
 | `film-875647.svg` | Menu (The Menu) | 2022 | Thriller | obejrzane · ★7 |
 | `film-824945.svg` | Black Adam | 2022 | Akcja, Sci-Fi | obejrzane · ★4 |
@@ -516,6 +506,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10213.svg` — Święci z Bostonu
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
+- `film-106414.svg` — Zakładnik
 - `film-107101.svg` — Constantine
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
@@ -526,6 +517,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1163.svg` — Seksmisja
 - `film-11815.svg` — Wykidajło
 - `film-119215.svg` — Szybcy i wściekli: Tokio Drift
+- `film-12032.svg` — Zoolander
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-121881.svg` — Wysyp żywych trupów
@@ -560,6 +552,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
+- `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
 - `film-335872.svg` — Wielkie kino
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości
@@ -576,6 +569,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-468296.svg` — Slumdog. Milioner z ulicy
+- `film-473111.svg` — Moon
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
 - `film-502713.svg` — Cztery lwy
@@ -584,7 +578,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-528258.svg` — The Social Network
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
+- `film-558178.svg` — Avatar: Istota wody
 - `film-564527.svg` — Zoolander No. 2
+- `film-569908.svg` — Looper - Pętla czasu
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-596885.svg` — John ginie na końcu
 - `film-603930.svg` — Pod skórą
@@ -596,6 +592,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-681.svg` — Nic śmiesznego
 - `film-6938.svg` — Kłamca, kłamca
+- `film-705791.svg` — Le Mans '66
+- `film-714479.svg` — Kot w butach: Ostatnie życzenie
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
@@ -631,6 +629,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-850581.svg` — Super Mario Bros. Film
+- `film-854369.svg` — Demon Slayer: Mugen Train
 - `film-856901.svg` — Duchy Inisherin
 - `film-857724.svg` — Luca
 - `film-862100.svg` — Uśmiechnięci przyjaciele
@@ -640,6 +639,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-868513.svg` — Deadpool & Wolverine
 - `film-870175.svg` — Kos
 - `film-874687.svg` — Biedne istoty
+- `film-876242.svg` — Glass Onion: Film z serii "Na noże"
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-877674.svg` — Renfield
 - `film-878158.svg` — Asteroid City

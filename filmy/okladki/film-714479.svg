@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kot w butach: Ostatnie życzenie: zaczarowany las nocą, pośrodku polany świeci krater po spadłej gwieździe w kształcie gwiazdy, na pniu obok leży kapelusz z wielkim piórem, a nad drzewami wiszą kolorowe gwiazdy jak z ilustracji -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a5a"/><stop offset="1" stop-color="#5a3a8a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff8c0"/><stop offset=".5" stop-color="#ffc83a"/><stop offset="1" stop-color="#ffc83a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#ffd23a"><path d="M40 36 l2 5 5 0 -4 3 2 5 -5 -3 -5 3 2 -5 -4 -3 5 0Z"/><path d="M160 30 l1.6 4 4 0 -3 2.4 1.6 4 -4 -2.4 -4 2.4 1.6 -4 -3 -2.4 4 0Z" fill="#ff8ad8"/><path d="M120 46 l1.2 3 3 0 -2.4 2 1.2 3 -3 -2 -3 2 1.2 -3 -2.4 -2 3 0Z" fill="#8ad8ff"/></g>
+  <!-- drzewa -->
+  <g fill="#1a2a3a"><path d="M10 110 Q14 60 30 50 Q40 70 36 110Z"/><path d="M164 110 Q166 54 184 46 Q196 70 190 110Z"/></g>
+  <g fill="#2a4a5a"><circle cx="26" cy="54" r="16"/><circle cx="184" cy="50" r="18"/></g>
+  <!-- polana -->
+  <path d="M0 96 Q100 88 200 98 V200 H0Z" fill="#2a4a3a"/>
+  <!-- krater-gwiazda -->
+  <circle cx="100" cy="96" r="30" fill="url(#g)"/>
+  <path d="M100 82 L104 92 L114 92 L106 98 L110 108 L100 102 L90 108 L94 98 L86 92 L96 92Z" fill="#fff4b0"/>
+  <!-- kapelusz na pniu -->
+  <rect x="142" y="100" width="16" height="12" fill="#5a3a2a"/><ellipse cx="150" cy="100" rx="8" ry="2" fill="#8a6a4a"/>
+  <g transform="translate(150 96)"><ellipse cx="0" cy="0" rx="12" ry="3" fill="#3a2a1a"/><path d="M-6 0 Q-6 -8 0 -8 Q6 -8 6 0Z" fill="#3a2a1a"/><path d="M2 -6 Q14 -18 20 -10 Q12 -10 4 -4Z" fill="#e83a3a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#101a1a"/>
+</svg>

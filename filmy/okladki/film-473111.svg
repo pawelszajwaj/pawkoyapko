@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Moon: szara powierzchnia księżyca pod czarnym niebem, nad horyzontem wisi błękitna Ziemia, w oddali pracuje ogromna maszyna żniwna, a obok małej białej bazy stoi samotna postać w skafandrze -->
+  <defs>
+    <radialGradient id="z" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#8ad8ff"/><stop offset=".7" stop-color="#2a6ac8"/><stop offset="1" stop-color="#0a2a6a"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#020204"/>
+  <g fill="#fff" opacity=".6"><circle cx="30" cy="40" r=".7"/><circle cx="60" cy="70" r=".6"/><circle cx="170" cy="80" r=".6"/></g>
+  <circle cx="140" cy="48" r="16" fill="url(#z)"/>
+  <path d="M132 42 Q138 40 140 46 Q136 50 132 48Z M144 52 Q150 50 152 56 Q146 58 144 52Z" fill="#5aa85a" opacity=".7"/>
+  <!-- powierzchnia -->
+  <path d="M0 92 Q60 84 120 90 T200 88 V200 H0Z" fill="#7a7a7a"/>
+  <g fill="#5a5a5a"><ellipse cx="40" cy="110" rx="10" ry="2.4"/><ellipse cx="160" cy="104" rx="8" ry="2"/><ellipse cx="110" cy="118" rx="12" ry="2.4"/></g>
+  <!-- maszyna żniwna -->
+  <g transform="translate(150 80)"><rect x="0" y="0" width="34" height="10" fill="#3a3a3a"/><rect x="4" y="-8" width="10" height="8" fill="#3a3a3a"/><path d="M34 4 L44 10 H30Z" fill="#3a3a3a"/><g fill="#1a1a1a"><circle cx="6" cy="11" r="3"/><circle cx="16" cy="11" r="3"/><circle cx="26" cy="11" r="3"/></g><path d="M0 4 Q-10 2 -16 6" stroke="#8a8a8a" stroke-width="3" fill="none" opacity=".5"/></g>
+  <!-- baza -->
+  <g transform="translate(40 80)"><rect x="0" y="4" width="40" height="12" fill="#e8e8e8"/><path d="M0 4 Q20 -6 40 4Z" fill="#f4f4f4"/><rect x="40" y="8" width="10" height="6" fill="#c8c8c8"/><rect x="8" y="8" width="4" height="3" fill="#ffd890"/></g>
+  <!-- postać -->
+  <g transform="translate(100 92)"><circle cx="0" cy="-6" r="3.4" fill="#f0f0f0"/><rect x="-2" y="-7" width="4" height="2" fill="#c8a03a"/><path d="M-4 -3 H4 L5 8 H-5Z" fill="#f0f0f0"/><path d="M-3 8 V13 M3 8 V13" stroke="#f0f0f0" stroke-width="2.4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1a1a"/>
+</svg>

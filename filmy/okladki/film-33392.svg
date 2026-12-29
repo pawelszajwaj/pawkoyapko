@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Indiana Jones i Królestwo Kryształowej Czaszki: amazońska dżungla w zielonej mgle, w tle zarośnięta schodkowa piramida, na kamiennym postumencie na pierwszym planie świeci błękitem kryształowa czaszka o wydłużonym kształcie, a z boku leży w trawie ołowiana lodówka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a3a"/><stop offset="1" stop-color="#8ab08a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c8f8ff" stop-opacity=".8"/><stop offset="1" stop-color="#3ab0ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- piramida -->
+  <path d="M110 92 H186 L178 82 H118Z M118 82 H178 L170 70 H126Z M126 70 H170 L162 58 H134Z M134 58 H162 L156 48 H140Z" fill="#5a6a5a"/>
+  <path d="M146 92 V48 M150 92 V48" stroke="#4a5a4a" stroke-width="1"/>
+  <g fill="#2a5a2a" opacity=".8"><circle cx="124" cy="76" r="4"/><circle cx="170" cy="64" r="5"/></g>
+  <!-- liście -->
+  <g fill="#1a3a2a"><path d="M0 30 Q30 40 40 70 Q20 60 0 60Z"/><path d="M200 24 Q180 30 176 46 Q190 40 200 42Z"/><path d="M10 100 Q30 80 50 84 Q30 92 20 104Z"/></g>
+  <!-- postument z czaszką -->
+  <circle cx="74" cy="68" r="26" fill="url(#g)"/>
+  <path d="M62 102 V82 H86 V102Z" fill="#6a6a5a"/><rect x="58" y="80" width="32" height="4" fill="#7a7a6a"/>
+  <path d="M66 80 Q62 60 72 52 Q82 48 86 58 Q88 70 82 80Z" fill="#c8f0ff" opacity=".85" stroke="#e8fbff" stroke-width=".8"/>
+  <ellipse cx="72" cy="66" rx="3" ry="4" fill="#3a8ab0" opacity=".6"/><ellipse cx="80" cy="66" rx="2.6" ry="3.6" fill="#3a8ab0" opacity=".6"/>
+  <!-- ziemia i lodówka -->
+  <path d="M0 100 Q100 94 200 102 V200 H0Z" fill="#2a3a24"/>
+  <g transform="translate(130 112) rotate(-80)"><rect x="-8" y="-6" width="16" height="22" rx="3" fill="#c8c8c0"/><path d="M-8 2 H8" stroke="#8a8a84" stroke-width=".8"/><rect x="5" y="-3" width="1.6" height="4" fill="#5a5a5a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e140c"/>
+</svg>

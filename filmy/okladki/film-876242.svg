@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Glass Onion: prywatna grecka wyspa w turkusowym morzu w słońcu, na jej szczycie wznosi się olbrzymia szklana kopuła w kształcie cebuli z warstwami szkła, w dole przy pomoście czeka biały jacht -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9ae8"/><stop offset="1" stop-color="#c8ecff"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8f0ff" stop-opacity=".5"/><stop offset=".4" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#8ad0f0" stop-opacity=".5"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wyspa -->
+  <path d="M30 98 Q50 70 100 66 Q150 70 170 98Z" fill="#c8b080"/>
+  <g fill="#5a8a4a"><circle cx="58" cy="82" r="5"/><circle cx="148" cy="84" r="5"/><circle cx="66" cy="78" r="4"/></g>
+  <!-- szklana cebula -->
+  <path d="M100 22 Q104 34 118 44 Q132 54 128 68 H72 Q68 54 82 44 Q96 34 100 22Z" fill="url(#g)" stroke="#e8f8ff" stroke-width="1"/>
+  <path d="M100 26 Q94 40 86 50 Q80 58 82 68 M100 26 Q106 40 114 50 Q120 58 118 68 M100 26 V68" stroke="#a8d8f0" stroke-width=".8" fill="none"/>
+  <path d="M78 54 H122 M74 62 H126" stroke="#a8d8f0" stroke-width=".8"/>
+  <!-- morze -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2ab8c8"/>
+  <path d="M10 104 H40 M140 106 H180" stroke="#e8ffff" stroke-width="1" opacity=".7"/>
+  <!-- pomost i jacht -->
+  <path d="M100 96 V106 H104 V96" fill="#8a6a4a"/>
+  <g transform="translate(110 104)"><path d="M0 4 H34 L30 10 H4Z" fill="#fff"/><path d="M6 4 V-2 H24 L28 4Z" fill="#f0f0f0"/><rect x="8" y="-1" width="14" height="3" fill="#3a5a7a"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#0a4a5a"/>
+</svg>

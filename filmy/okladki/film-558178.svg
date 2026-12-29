@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Avatar: Istota wody: turkusowa laguna obcej planety przecięta linią wody, nad powierzchnią wioska na palach i dryfujące w niebie góry, pod wodą przepływa ogromne wielorybie stworzenie nad świecącą rafą -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ac8e8"/><stop offset="1" stop-color="#e8f8f0"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ac8c8"/><stop offset="1" stop-color="#0a2a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- latające góry -->
+  <g fill="#5a8a7a"><path d="M30 34 Q40 26 52 30 Q54 40 44 46 Q36 46 30 34Z"/><path d="M150 26 Q164 20 176 28 Q174 40 162 42 Q152 40 150 26Z"/></g>
+  <g fill="#3a7a4a"><ellipse cx="41" cy="30" rx="10" ry="3"/><ellipse cx="163" cy="24" rx="12" ry="3"/></g>
+  <!-- wioska na palach -->
+  <g transform="translate(110 56)"><path d="M0 0 Q10 -10 20 0Z M24 2 Q32 -6 40 2Z" fill="#c8a870"/><path d="M4 0 V8 M16 0 V8 M28 2 V8 M36 2 V8" stroke="#8a6a4a" stroke-width="1.2"/></g>
+  <!-- linia wody -->
+  <rect y="64" width="200" height="136" fill="url(#w)"/>
+  <path d="M0 64 Q25 61 50 64 T100 64 T150 64 T200 64" stroke="#e8ffff" stroke-width="1.4" fill="none"/>
+  <!-- stworzenie -->
+  <g transform="translate(96 92)">
+    <path d="M-44 0 Q-40 -12 -10 -14 Q24 -14 36 -6 L52 -16 L48 0 L54 12 L36 4 Q20 12 -10 12 Q-40 12 -44 0Z" fill="#3a5a7a"/>
+    <path d="M-36 2 Q0 10 30 2" stroke="#8ab0d0" stroke-width="1.4" fill="none"/>
+    <path d="M-30 -10 Q-20 -18 -6 -14" stroke="#5a8ab0" stroke-width="1" fill="none"/>
+    <circle cx="-34" cy="-2" r="1.4" fill="#e8fbff"/>
+    <path d="M-10 10 L-4 20 L2 10" fill="#2a4a6a"/>
+  </g>
+  <!-- rafa -->
+  <g fill="#ff5ab0" opacity=".85"><circle cx="34" cy="116" r="4"/><circle cx="160" cy="114" r="5"/></g>
+  <g fill="#3affd8" opacity=".85"><circle cx="44" cy="112" r="3"/><circle cx="150" cy="118" r="3"/><circle cx="172" cy="110" r="2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06142a"/>
+</svg>
