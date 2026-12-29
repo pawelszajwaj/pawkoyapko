@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Labirynt fauna: mglisty las w Hiszpanii w 1944 roku nocą, w środku stoi wejście do starego kamiennego labiryntu z łukiem porośniętym mchem, obok uschnięte drzewo figowe o poskręcanych korzeniach, a na kamieniu na pierwszym planie leżą mały złoty klucz i kreda, którą narysowano na murze zarys drzwi -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1a24"/><stop offset="1" stop-color="#2a3a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="150" cy="44" r="10" fill="#d8e8e0" opacity=".8"/>
+  <!-- drzewa w mgle -->
+  <g fill="#1a2a2a"><rect x="14" y="30" width="6" height="66"/><rect x="186" y="30" width="6" height="66"/><rect x="40" y="36" width="5" height="60"/></g>
+  <!-- figowiec -->
+  <g fill="#3a2a1e"><path d="M168 96 Q164 70 170 56 Q160 48 152 50 Q164 44 174 50 Q180 40 190 42 Q180 48 178 58 Q182 74 178 96Z"/><path d="M168 96 Q160 92 156 98 M178 96 Q186 92 190 98" stroke="#3a2a1e" stroke-width="2" fill="none"/></g>
+  <!-- labirynt -->
+  <path d="M54 96 V52 H86 V96Z" fill="#5a5a4e"/>
+  <path d="M118 96 V52 H150 V96Z" fill="#5a5a4e"/>
+  <path d="M80 96 V58 Q102 34 124 58 V96Z" fill="#5a5a4e"/>
+  <path d="M90 96 V62 Q102 48 114 62 V96Z" fill="#0a1010"/>
+  <g fill="#3a6a3a" opacity=".8"><ellipse cx="70" cy="52" rx="16" ry="3"/><ellipse cx="134" cy="52" rx="16" ry="3"/><ellipse cx="102" cy="44" rx="10" ry="3"/></g>
+  <!-- drzwi kredą -->
+  <path d="M62 92 V72 Q70 64 78 72 V92" stroke="#f8f8f0" stroke-width="1" fill="none" opacity=".85"/>
+  <!-- mgła -->
+  <path d="M0 86 Q50 80 100 88 T200 86 V98 H0Z" fill="#8aa0a0" opacity=".25"/>
+  <!-- grunt -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a2e24"/>
+  <!-- kamień z kluczem i kredą -->
+  <ellipse cx="104" cy="112" rx="22" ry="6" fill="#4a4a40"/>
+  <g transform="translate(98 108)"><circle r="2.4" fill="none" stroke="#e8c040" stroke-width="1.2"/><path d="M2.4 0 H12 M10 0 V3 M7 0 V2" stroke="#e8c040" stroke-width="1.2"/></g>
+  <rect x="112" y="106" width="8" height="2.4" rx="1" fill="#f8f8f0" transform="rotate(20 116 107)"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#060a0a"/>
+</svg>

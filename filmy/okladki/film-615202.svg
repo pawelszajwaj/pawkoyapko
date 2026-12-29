@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kapitan Ameryka: Zimowy Żołnierz: Waszyngton nad rzeką Potomak o świcie, z wody za mostem wynurzają się trzy ogromne latające lotniskowce z wirnikami, a na kamiennej balustradzie na pierwszym planie leży otwarty notesik z listą rzeczy do nadrobienia i para nieśmiertelników na łańcuszku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a6a9a"/><stop offset=".6" stop-color="#e8b898"/><stop offset="1" stop-color="#f8e0c0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- lotniskowce -->
+  <g fill="#3a4250">
+    <g transform="translate(80 44)"><path d="M-24 0 H24 L20 6 H-20Z"/><rect x="-4" y="-6" width="6" height="6"/><g fill="#5a6270"><ellipse cx="-16" cy="7" rx="6" ry="2"/><ellipse cx="16" cy="7" rx="6" ry="2"/></g></g>
+    <g transform="translate(150 56) scale(.8)"><path d="M-24 0 H24 L20 6 H-20Z"/><rect x="-4" y="-6" width="6" height="6"/><g fill="#5a6270"><ellipse cx="-16" cy="7" rx="6" ry="2"/><ellipse cx="16" cy="7" rx="6" ry="2"/></g></g>
+    <g transform="translate(116 68) scale(.6)"><path d="M-24 0 H24 L20 6 H-20Z"/><rect x="-4" y="-6" width="6" height="6"/></g>
+  </g>
+  <!-- brzeg i pomnik -->
+  <path d="M0 80 H200 V86 H0Z" fill="#5a5a6a"/>
+  <path d="M30 80 L32 50 L34 80Z" fill="#e8e4dc"/>
+  <!-- most -->
+  <path d="M100 86 Q110 80 120 86 Q130 80 140 86 Q150 80 160 86 Q170 80 180 86" stroke="#c8c0b0" stroke-width="2" fill="none"/>
+  <!-- rzeka -->
+  <path d="M0 86 H200 V98 H0Z" fill="#5a7a9a"/>
+  <!-- balustrada -->
+  <path d="M0 96 H200 V200 H0Z" fill="#a8a094"/>
+  <path d="M0 96 H200 V100 H0Z" fill="#c8c0b4"/>
+  <!-- notes -->
+  <g transform="translate(96 108) rotate(-6)"><rect x="-12" y="-7" width="24" height="14" fill="#f8f4e8"/><path d="M0 -7 V7" stroke="#8a8478" stroke-width=".6"/><g stroke="#3a4a6a" stroke-width=".5"><path d="M-10 -4 H-2 M-10 -1 H-3 M-10 2 H-2 M2 -4 H10 M2 -1 H8"/></g></g>
+  <!-- nieśmiertelniki -->
+  <g transform="translate(130 110)"><rect x="-4" y="-3" width="8" height="5" rx="1.6" fill="#c8ccd4"/><rect x="0" y="-1" width="8" height="5" rx="1.6" fill="#a8acb4"/><path d="M-4 -2 Q-12 -10 -4 -12 Q4 -12 6 -4" stroke="#a8acb4" stroke-width=".6" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14141a"/>
+</svg>

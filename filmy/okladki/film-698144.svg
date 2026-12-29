@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- John Wick: nowoczesny, przeszklony dom na przedmieściach w deszczową noc, przed garażem w świetle lampy stoi czarny muskularny samochód z lat 60., a na mokrym podjeździe na pierwszym planie leżą złota moneta z wybitym wzorem i miska dla psa -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e18"/><stop offset="1" stop-color="#1e2a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- deszcz -->
+  <g stroke="#8aa8c8" stroke-width=".6" opacity=".4"><path d="M20 30 L16 44 M50 34 L46 48 M80 30 L76 44 M140 32 L136 46 M170 30 L166 44 M190 50 L186 64 M30 60 L26 74"/></g>
+  <!-- dom -->
+  <path d="M56 92 V48 H190 V92Z" fill="#1a1e24"/>
+  <path d="M52 48 H194 V44 H52Z" fill="#2a2e34"/>
+  <g fill="#e8c880" opacity=".8"><rect x="64" y="54" width="40" height="30"/></g>
+  <g stroke="#1a1e24" stroke-width="1"><path d="M77 54 V84 M90 54 V84"/></g>
+  <rect x="120" y="58" width="56" height="34" fill="#2a2e34"/>
+  <g stroke="#1e2228" stroke-width=".6"><path d="M120 66 H176 M120 74 H176 M120 82 H176"/></g>
+  <circle cx="114" cy="54" r="2" fill="#fff0c0"/><path d="M114 56 L96 96 H140Z" fill="#fff0c0" opacity=".08"/>
+  <!-- samochód -->
+  <g transform="translate(114 86)">
+    <path d="M-26 8 V2 L-20 0 L-12 -6 H8 L14 0 L26 2 V8Z" fill="#0a0a0c"/>
+    <path d="M-10 -4 H6 L10 0 H-14Z" fill="#3a4a5a"/>
+    <path d="M-26 4 H26" stroke="#5a5e66" stroke-width=".6"/>
+    <circle cx="-16" cy="9" r="4" fill="#1a1a1a"/><circle cx="16" cy="9" r="4" fill="#1a1a1a"/>
+    <circle cx="-16" cy="9" r="1.6" fill="#8a8e96"/><circle cx="16" cy="9" r="1.6" fill="#8a8e96"/>
+  </g>
+  <!-- podjazd -->
+  <path d="M0 96 H200 V200 H0Z" fill="#1a1e24"/>
+  <g fill="#5a6a7a" opacity=".3"><rect x="90" y="100" width="40" height="2"/><rect x="70" y="108" width="20" height="1"/></g>
+  <!-- moneta i miska -->
+  <g transform="translate(92 112)"><ellipse rx="6" ry="3" fill="#c8982a"/><ellipse rx="4" ry="2" fill="none" stroke="#a8781a" stroke-width=".6"/><ellipse rx="1.6" ry=".8" fill="#a8781a"/></g>
+  <g transform="translate(122 112)"><path d="M-8 -3 H8 L6 3 H-6Z" fill="#8a8e96"/><ellipse cy="-3" rx="8" ry="2" fill="#5a5e66"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06080c"/>
+</svg>

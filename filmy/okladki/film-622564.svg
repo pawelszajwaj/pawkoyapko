@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Thor: Mroczny świat: Greenwich w Londynie pod mrocznym, wirującym niebem, nad białą kolumnadą starej uczelni morskiej zawisł pionowo czarny statek w kształcie ostrza, przez powietrze płyną czerwone smugi dymu, a na trawie na pierwszym planie unoszą się w powietrzu pęk kluczy i jeden but -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0e1a"/><stop offset="1" stop-color="#5a3a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wir -->
+  <g fill="none" stroke="#8a5aa8" stroke-width="1.4" opacity=".5"><ellipse cx="106" cy="40" rx="60" ry="10"/><ellipse cx="106" cy="40" rx="36" ry="6"/></g>
+  <!-- statek -->
+  <path d="M106 30 L116 62 L106 78 L96 62Z" fill="#0a0a0e"/>
+  <path d="M106 30 L106 78" stroke="#2a2a34" stroke-width=".8"/>
+  <!-- czerwone smugi -->
+  <g fill="none" stroke="#e81a3a" stroke-width="2" opacity=".7"><path d="M60 50 Q80 40 90 56 Q96 66 86 70"/><path d="M150 46 Q136 60 146 68"/></g>
+  <!-- kolumnada -->
+  <g fill="#e8e4d8">
+    <rect x="56" y="74" width="40" height="4"/><rect x="118" y="74" width="40" height="4"/>
+    <rect x="58" y="78" width="3" height="16"/><rect x="66" y="78" width="3" height="16"/><rect x="74" y="78" width="3" height="16"/><rect x="82" y="78" width="3" height="16"/><rect x="90" y="78" width="3" height="16"/>
+    <rect x="120" y="78" width="3" height="16"/><rect x="128" y="78" width="3" height="16"/><rect x="136" y="78" width="3" height="16"/><rect x="144" y="78" width="3" height="16"/><rect x="152" y="78" width="3" height="16"/>
+    <path d="M70 74 V64 Q76 58 82 64 V74Z"/><path d="M132 74 V64 Q138 58 144 64 V74Z"/>
+  </g>
+  <!-- trawa -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a3a2a"/>
+  <!-- unoszące się przedmioty -->
+  <g transform="translate(90 102)"><circle r="2.4" fill="none" stroke="#c8ccd4" stroke-width="1"/><path d="M2 1 L8 4 M6 3 V6" stroke="#c8ccd4" stroke-width="1"/><path d="M-1 2 L-4 8" stroke="#e8c040" stroke-width="1"/></g>
+  <g transform="translate(122 98) rotate(-24)"><path d="M-8 2 Q-8 -3 -3 -3 H2 L8 0 V3 H-8Z" fill="#c83a3a"/><path d="M-8 3 H8" stroke="#f8f8f8" stroke-width="1"/></g>
+  <g fill="#0a0a0e" opacity=".4"><ellipse cx="92" cy="114" rx="5" ry="1"/><ellipse cx="122" cy="114" rx="6" ry="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0608"/>
+</svg>

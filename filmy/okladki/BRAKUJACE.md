@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 550 · brakuje: 87**
+**Gotowe: 560 · brakuje: 77**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-325418.svg` | Thor | 2011 | Fantasy, Przygodowy | obejrzane · ★6 |
-| `film-298736.svg` | Rings | 2017 | Horror | obejrzane · ★6 |
-| `film-202908.svg` | Labirynt fauna (El laberinto del fauno) | 2006 | Dramat, Fantasy | obejrzane · ★6 |
-| `film-1020.svg` | Lśnienie (The Shining) | 1980 | Horror | obejrzane · ★6 |
-| `film-698144.svg` | John Wick | 2014 | Thriller, Akcja | obejrzane · ★8 |
-| `film-671049.svg` | Gwiezdne wojny: Ostatni Jedi (Star Wars: The Last Jedi) | 2017 | Przygodowy, Sci-Fi | obejrzane · ★6 |
-| `film-622564.svg` | Thor: Mroczny świat (Thor: The Dark World) | 2013 | Fantasy, Przygodowy | obejrzane · ★7 |
-| `film-615202.svg` | Kapitan Ameryka: Zimowy Żołnierz (Captain America: The Winter Soldier) | 2014 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-594358.svg` | Czarna Pantera (Black Panther) | 2018 | Sci-Fi, Akcja | obejrzane · ★6 |
-| `film-594357.svg` | Strażnicy Galaktyki (Guardians of the Galaxy) | 2014 | Komedia, Sci-Fi, Akcja | obejrzane · ★8 |
 | `film-504776.svg` | Igrzyska śmierci (The Hunger Games) | 2012 | Sci-Fi, Akcja | obejrzane · ★7 |
 | `film-396969.svg` | Harry Potter i Insygnia Śmierci: Część I (Harry Potter and the Deathly Hallows: Part 1) | 2010 | Familijny, Fantasy, Przygodowy | obejrzane · ★6 |
 | `film-282892.svg` | Życie Pi (Life of Pi) | 2012 | Dramat, Przygodowy | obejrzane · ★7 |
@@ -169,6 +159,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10133825.svg` — Zobaczysz wszystko
 - `film-101563.svg` — Goniec
 - `film-1019.svg` — Lot nad kukułczym gniazdem
+- `film-1020.svg` — Lśnienie
 - `film-10213.svg` — Święci z Bostonu
 - `film-1027.svg` — Chinatown
 - `film-1028.svg` — Bez twarzy
@@ -256,6 +247,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-196558.svg` — Na fali
 - `film-2.svg` — Adwokat diabła
 - `film-201190.svg` — Wonder Woman
+- `film-202908.svg` — Labirynt fauna
 - `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
 - `film-21.svg` — Buntownik z wyboru
@@ -270,6 +262,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-269102.svg` — Mr. Nobody
 - `film-269738.svg` — Młodzi gniewni - historia Rona Clarka
 - `film-283651.svg` — Opowieści z Ziemiomorza
+- `film-298736.svg` — Rings
 - `film-30588.svg` — Szybcy i wściekli
 - `film-30630.svg` — Mulholland Drive
 - `film-30701.svg` — Dwunastu gniewnych ludzi
@@ -294,6 +287,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32358.svg` — 8 Mila
 - `film-32375.svg` — Equilibrium
 - `film-32495.svg` — 12 prac Asteriksa
+- `film-325418.svg` — Thor
 - `film-32599.svg` — Telefon
 - `film-32698.svg` — Jackie Chan: Pierwsze uderzenie
 - `film-32956.svg` — Tajniak
@@ -397,6 +391,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-586583.svg` — Zjawa
 - `film-59.svg` — Godziny szczytu
+- `film-594357.svg` — Strażnicy Galaktyki
+- `film-594358.svg` — Czarna Pantera
 - `film-596885.svg` — John ginie na końcu
 - `film-5982.svg` — Gwiezdne wojny: Część III - Zemsta Sithów
 - `film-600964.svg` — Szef
@@ -409,9 +405,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-612189.svg` — Chappie
 - `film-614165.svg` — Operacja Argo
 - `film-615.svg` — Upadłe anioły
+- `film-615202.svg` — Kapitan Ameryka: Zimowy Żołnierz
 - `film-619201.svg` — Bohemian Rhapsody
 - `film-62.svg` — Gra
 - `film-6223.svg` — Hot Shots!
+- `film-622564.svg` — Thor: Mroczny świat
 - `film-623761.svg` — Iluzja
 - `film-624.svg` — Zagubiona autostrada
 - `film-626318.svg` — Batman
@@ -441,6 +439,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-665.svg` — Jumanji
 - `film-666735.svg` — Stulatek, który wyskoczył przez okno i zniknął
 - `film-671.svg` — Leon zawodowiec
+- `film-671049.svg` — Gwiezdne wojny: Ostatni Jedi
 - `film-671050.svg` — Gwiezdne wojny: Skywalker. Odrodzenie
 - `film-671051.svg` — Gwiezdne wojny: Przebudzenie Mocy
 - `film-6721.svg` — Kevin sam w domu
@@ -456,6 +455,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-6938.svg` — Kłamca, kłamca
 - `film-694378.svg` — Bogowie
 - `film-697720.svg` — Fantastyczne zwierzęta i jak je znaleźć
+- `film-698144.svg` — John Wick
 - `film-698207.svg` — Twój Vincent
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-698847.svg` — Whiplash

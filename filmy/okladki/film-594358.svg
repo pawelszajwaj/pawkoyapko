@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Czarna Pantera: potężny wodospad w ukrytym afrykańskim królestwie o zachodzie słońca, na skalnych półkach po obu stronach zebrały się tłumy w barwnych strojach, w dole wisi nad wodą wąska skalna półka, a na kamieniu na pierwszym planie rośnie fioletowo świecący kwiat w kształcie serca -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a5a"/><stop offset=".6" stop-color="#e88a5a"/><stop offset="1" stop-color="#ffd0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- klify -->
+  <path d="M50 28 H88 V96 H50Z" fill="#4a3a3a"/>
+  <path d="M124 28 H180 V96 H124Z" fill="#4a3a3a"/>
+  <!-- wodospad -->
+  <rect x="88" y="28" width="36" height="70" fill="#a8d8e8"/>
+  <g stroke="#e8f8ff" stroke-width="1" opacity=".8"><path d="M94 28 V98 M102 28 V98 M110 28 V98 M118 28 V98"/></g>
+  <!-- tłumy na półkach -->
+  <g><rect x="50" y="46" width="38" height="2" fill="#3a2a2a"/><rect x="124" y="46" width="56" height="2" fill="#3a2a2a"/><rect x="50" y="66" width="38" height="2" fill="#3a2a2a"/><rect x="124" y="66" width="56" height="2" fill="#3a2a2a"/></g>
+  <g><circle cx="54" cy="44" r="1.2" fill="#e83a3a"/><circle cx="60" cy="44" r="1.2" fill="#3ac8e8"/><circle cx="66" cy="44" r="1.2" fill="#e8c040"/><circle cx="72" cy="44" r="1.2" fill="#3ae86a"/><circle cx="80" cy="44" r="1.2" fill="#e83a3a"/><circle cx="130" cy="44" r="1.2" fill="#e8c040"/><circle cx="138" cy="44" r="1.2" fill="#e83a3a"/><circle cx="146" cy="44" r="1.2" fill="#3ac8e8"/><circle cx="156" cy="44" r="1.2" fill="#3ae86a"/><circle cx="166" cy="44" r="1.2" fill="#e8c040"/><circle cx="56" cy="64" r="1.2" fill="#3ae86a"/><circle cx="64" cy="64" r="1.2" fill="#e8c040"/><circle cx="76" cy="64" r="1.2" fill="#3ac8e8"/><circle cx="132" cy="64" r="1.2" fill="#e83a3a"/><circle cx="144" cy="64" r="1.2" fill="#3ac8e8"/><circle cx="160" cy="64" r="1.2" fill="#e83a3a"/><circle cx="172" cy="64" r="1.2" fill="#3ae86a"/></g>
+  <!-- półka nad wodą -->
+  <path d="M80 86 H132 V90 H80Z" fill="#5a4a4a"/>
+  <!-- woda -->
+  <path d="M0 94 H200 V104 H0Z" fill="#3a7a9a"/>
+  <path d="M84 96 Q106 92 128 96" stroke="#f8f8f8" stroke-width="2" fill="none" opacity=".8"/>
+  <!-- kamień -->
+  <path d="M0 102 H200 V200 H0Z" fill="#3a2e2a"/>
+  <!-- kwiat -->
+  <g transform="translate(104 108)"><path d="M0 8 V0" stroke="#3a6a3a" stroke-width="1"/><path d="M0 2 Q-8 -4 -4 -8 Q0 -10 0 -5 Q0 -10 4 -8 Q8 -4 0 2Z" fill="#a83aff"/><circle cy="-3" r="10" fill="#c85aff" opacity=".25"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0808"/>
+</svg>

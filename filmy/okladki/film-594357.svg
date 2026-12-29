@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Strażnicy Galaktyki: zalana, opuszczona planeta pełna ruin starej świątyni pod rdzawym niebem, w środku zrujnowanej sali na kamiennym postumencie w smudze światła leży srebrna kula, w której pulsuje fioletowy blask, a nad ruinami przelatuje pomarańczowo-niebieski statek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a2a"/><stop offset="1" stop-color="#c8885a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- statek -->
+  <g transform="translate(150 40)"><path d="M-12 0 L10 -3 L14 0 L10 3Z" fill="#e8883a"/><path d="M-6 -2 L-10 -8 M-6 2 L-10 8" stroke="#3a6ab0" stroke-width="2"/><path d="M-12 0 H-22" stroke="#ffd890" stroke-width="1" opacity=".7"/></g>
+  <!-- ruiny -->
+  <g fill="#3a2a22"><path d="M54 96 V40 H64 V96Z"/><path d="M148 96 V44 H158 V96Z"/><path d="M50 40 H160 V34 H50Z"/><path d="M90 34 V30 H120 V34Z"/></g>
+  <path d="M160 34 L170 40 V96" stroke="#3a2a22" stroke-width="4" fill="none"/>
+  <!-- smuga światła -->
+  <path d="M96 34 H116 L124 96 H88Z" fill="#fff0c0" opacity=".12"/>
+  <!-- postument -->
+  <path d="M94 96 V78 H116 V96Z" fill="#5a4a3a"/>
+  <rect x="90" y="76" width="30" height="3" fill="#6a5a4a"/>
+  <!-- kula -->
+  <g transform="translate(105 68)"><circle r="7" fill="#a8acb4"/><path d="M-7 0 H7 M0 -7 V7" stroke="#6a6e76" stroke-width=".6"/><circle r="3" fill="#c85aff"/><circle r="14" fill="#a83aff" opacity=".2"/></g>
+  <!-- woda -->
+  <path d="M0 94 H200 V200 H0Z" fill="#3a4a4a"/>
+  <g stroke="#6a7a7a" stroke-width=".6" opacity=".6"><path d="M20 102 H60 M120 106 H170 M70 112 H110"/></g>
+  <g fill="#c85aff" opacity=".15"><rect x="98" y="96" width="14" height="10"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0808"/>
+</svg>
