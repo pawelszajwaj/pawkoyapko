@@ -374,7 +374,7 @@ function policzUklad(){
   const rama = reg.offsetWidth - reg.clientWidth;                      // obie ramy
   const gora = document.querySelector('.regal-gora').offsetHeight + document.querySelector('.regal-dol').offsetHeight;
   const waski = innerWidth < 560;
-  const W = Math.min(m.clientWidth - rama - 16 - (waski ? 0 : 48), 1180);
+  const W = m.clientWidth - rama - 16 - (waski ? 0 : 48);   // bez górnej granicy: szerszy ekran = więcej pudełek w rzędzie
   const H = m.clientHeight - rama - gora - 8 - (waski ? 0 : 16);
   const gap = waski ? 10 : 22, minW = waski ? 96 : 132, maxW = waski ? 150 : 172;
   const cols = Math.max(2, Math.floor((W + gap) / (minW + gap)));
