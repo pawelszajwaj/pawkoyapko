@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Poziom mistrza: pikselowe niebo jak z automatu do gier, w mieszkaniu stoi stary automat arcade z rozświetlonym ekranem, przez okno wpada tasak lecący prosto w ścianę, na ścianie wisi zegar ze wskazówkami zatrzymanymi na tej samej godzinie, a na podłodze stos zużytych żetonów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a4a"/><stop offset="1" stop-color="#5a3a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno z pikselowym niebem -->
+  <rect x="120" y="30" width="60" height="50" fill="#3a8ae8"/>
+  <g fill="#fff"><rect x="128" y="40" width="12" height="4"/><rect x="132" y="36" width="6" height="4"/><rect x="156" y="50" width="16" height="4"/><rect x="160" y="46" width="8" height="4"/></g>
+  <path d="M150 30 V80 M120 55 H180" stroke="#2a1a3a" stroke-width="2"/>
+  <!-- tasak -->
+  <g transform="translate(108 50) rotate(-30)"><path d="M-10 -4 H6 V6 H-10Z" fill="#c8ccd4"/><rect x="6" y="-1" width="10" height="3" fill="#3a2a1a"/></g>
+  <path d="M120 44 L138 34 M118 54 L134 50" stroke="#fff" stroke-width=".8" opacity=".6"/>
+  <!-- zegar -->
+  <g transform="translate(76 40)"><circle r="9" fill="#f0e8d8" stroke="#3a2a1a" stroke-width="1.4"/><path d="M0 0 V-6 M0 0 L4 2" stroke="#1a1a1a" stroke-width="1"/></g>
+  <!-- automat -->
+  <g transform="translate(30 50)"><path d="M0 60 V10 L6 0 H40 L46 10 V60Z" fill="#1a1a2a"/><rect x="6" y="12" width="34" height="24" fill="#3aff6a"/><g fill="#1a1a2a"><rect x="10" y="16" width="4" height="4"/><rect x="18" y="24" width="4" height="4"/><rect x="28" y="18" width="4" height="4"/><rect x="14" y="28" width="12" height="2"/></g><rect x="4" y="40" width="38" height="6" fill="#ff3ab0"/><circle cx="14" cy="43" r="2" fill="#ffd23a"/><circle cx="30" cy="43" r="2" fill="#3ae8ff"/></g>
+  <!-- podłoga -->
+  <path d="M0 108 H200 V200 H0Z" fill="#3a2a3a"/>
+  <g fill="#d8b050" stroke="#8a6a2a" stroke-width=".5"><ellipse cx="110" cy="116" rx="4" ry="1.4"/><ellipse cx="110" cy="114" rx="4" ry="1.4"/><ellipse cx="110" cy="112" rx="4" ry="1.4"/><ellipse cx="120" cy="117" rx="4" ry="1.4"/><ellipse cx="102" cy="118" rx="4" ry="1.4"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0a14"/>
+</svg>

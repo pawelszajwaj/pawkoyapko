@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 300 · brakuje: 337**
+**Gotowe: 310 · brakuje: 327**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-850377.svg` | Jeden gniewny człowiek (Wrath of Man) | 2021 | Akcja, Thriller | obejrzane · ★6 |
-| `film-824938.svg` | Poziom mistrza (Boss Level) | 2020 | Sci-Fi, Akcja | obejrzane · ★7 |
-| `film-109978.svg` | O dwóch takich, co poszli w miasto (Harold & Kumar Go to White Castle) | 2004 | Komedia, Przygodowy, Dla młodzieży | obejrzane · ★8 |
-| `film-8825.svg` | Powrót do przyszłości III (Back to the Future Part III) | 1990 | Komedia, Sci-Fi, Przygodowy | obejrzane · ★7 |
-| `film-774267.svg` | The Eleven O'Clock | 2016 | Komedia, Krótkometrażowy | obejrzane · ★8 |
-| `film-461946.svg` | Zapaśnik (The Wrestler) | 2008 | Dramat obyczajowy, Sportowy | obejrzane · ★7 |
-| `film-717736.svg` | Dureń (Durak) | 2014 | Dramat | obejrzane · ★8 |
-| `film-732548.svg` | Big Short (The Big Short) | 2015 | Dramat | obejrzane · ★6 |
-| `film-469476.svg` | Diuna (Dune) | 2021 | Sci-Fi | obejrzane · ★8 |
-| `film-600964.svg` | Szef (Chef) | 2014 | Komedia | obejrzane · ★6 |
 | `film-480582.svg` | Bronson | 2008 | Dramat, Biograficzny | obejrzane · ★7 |
 | `film-471852.svg` | W pogoni (Chugyeokja) | 2008 | Thriller | obejrzane · ★8 |
 | `film-206047.svg` | Jaja w tropikach (Tropic Thunder) | 2008 | Wojenny, Komedia | obejrzane · ★9 |
@@ -428,6 +418,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-1084.svg` — Dzikość serca
 - `film-1093.svg` — Zapach kobiety
+- `film-109978.svg` — O dwóch takich, co poszli w miasto
 - `film-112584.svg` — Sin City - Miasto grzechu
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
 - `film-114802.svg` — Playtime
@@ -505,7 +496,9 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-425641.svg` — Supersamiec
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-441997.svg` — Rock'N'Rolla
+- `film-461946.svg` — Zapaśnik
 - `film-468296.svg` — Slumdog. Milioner z ulicy
+- `film-469476.svg` — Diuna
 - `film-473111.svg` — Moon
 - `film-486991.svg` — Zombie SS
 - `film-489066.svg` — Kick-Ass
@@ -525,6 +518,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5848.svg` — Gliniarz w przedszkolu
 - `film-59.svg` — Godziny szczytu
 - `film-596885.svg` — John ginie na końcu
+- `film-600964.svg` — Szef
 - `film-602101.svg` — Top Gun: Maverick
 - `film-603930.svg` — Pod skórą
 - `film-604523.svg` — Kochankowie z Księżyca. Moonrise Kingdom
@@ -550,12 +544,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-705791.svg` — Le Mans '66
 - `film-712896.svg` — Nowy początek
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
+- `film-717736.svg` — Dureń
 - `film-719690.svg` — Hardcore Henry
 - `film-719889.svg` — Player One
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-731322.svg` — Rekiny wojny
 - `film-731997.svg` — Fantastyczne zwierzęta: Tajemnice Dumbledore'a
+- `film-732548.svg` — Big Short
 - `film-736182.svg` — Manchester by the Sea
 - `film-739524.svg` — Pięć koszmarnych nocy
 - `film-748224.svg` — Okja
@@ -569,6 +565,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
+- `film-774267.svg` — The Eleven O'Clock
 - `film-777.svg` — Cube
 - `film-778537.svg` — Minionki: Wejście Gru
 - `film-781226.svg` — Coma
@@ -588,6 +585,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-817420.svg` — Dżentelmeni
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
+- `film-824938.svg` — Poziom mistrza
 - `film-824945.svg` — Black Adam
 - `film-825.svg` — Szósty zmysł
 - `film-825197.svg` — RRR
@@ -611,6 +609,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-849788.svg` — Furiosa: Saga Mad Max
 - `film-849941.svg` — Hamilton
 - `film-850261.svg` — Spider-Man: Bez drogi do domu
+- `film-850377.svg` — Jeden gniewny człowiek
 - `film-850581.svg` — Super Mario Bros. Film
 - `film-853675.svg` — Wszystko wszędzie naraz
 - `film-854369.svg` — Demon Slayer: Mugen Train
@@ -641,6 +640,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-877674.svg` — Renfield
 - `film-878158.svg` — Asteroid City
+- `film-8825.svg` — Powrót do przyszłości III
 - `film-8866.svg` — Predator
 - `film-896.svg` — Miś
 - `film-9190.svg` — Rocky

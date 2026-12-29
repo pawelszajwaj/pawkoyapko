@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Dureń: zimowa noc w rosyjskim prowincjonalnym mieście, ogromny, stary dziewięciopiętrowy blok z betonu, przez którego środek biegnie od dachu do fundamentów szeroka pęknięta szczelina, w oknach pali się światło, a na zaśnieżonym podwórku leży porzucona skrzynka z narzędziami hydraulika -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#2a3044"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- blok -->
+  <rect x="30" y="28" width="140" height="76" fill="#5a5a60"/>
+  <g fill="#3a3a40">
+    <rect x="36" y="34" width="8" height="6"/><rect x="50" y="34" width="8" height="6"/><rect x="64" y="34" width="8" height="6"/><rect x="78" y="34" width="8" height="6"/><rect x="114" y="34" width="8" height="6"/><rect x="128" y="34" width="8" height="6"/><rect x="142" y="34" width="8" height="6"/><rect x="156" y="34" width="8" height="6"/>
+    <rect x="36" y="48" width="8" height="6"/><rect x="64" y="48" width="8" height="6"/><rect x="114" y="48" width="8" height="6"/><rect x="142" y="48" width="8" height="6"/>
+    <rect x="50" y="62" width="8" height="6"/><rect x="78" y="62" width="8" height="6"/><rect x="128" y="62" width="8" height="6"/><rect x="156" y="62" width="8" height="6"/>
+    <rect x="36" y="76" width="8" height="6"/><rect x="64" y="76" width="8" height="6"/><rect x="114" y="76" width="8" height="6"/><rect x="142" y="76" width="8" height="6"/>
+  </g>
+  <g fill="#ffd890"><rect x="50" y="48" width="8" height="6"/><rect x="78" y="48" width="8" height="6"/><rect x="128" y="48" width="8" height="6"/><rect x="156" y="48" width="8" height="6"/><rect x="36" y="62" width="8" height="6"/><rect x="114" y="62" width="8" height="6"/><rect x="50" y="76" width="8" height="6"/><rect x="156" y="76" width="8" height="6"/><rect x="142" y="62" width="8" height="6"/></g>
+  <!-- szczelina -->
+  <path d="M100 28 L96 42 L104 54 L94 68 L102 82 L96 104" stroke="#0a0a10" stroke-width="4" fill="none"/>
+  <path d="M100 28 L96 42 L104 54 L94 68 L102 82 L96 104" stroke="#1a1a24" stroke-width="1" fill="none"/>
+  <!-- śnieg -->
+  <path d="M0 102 Q100 98 200 104 V200 H0Z" fill="#c8ccd8"/>
+  <g transform="translate(60 112)"><rect x="-12" y="-5" width="24" height="10" fill="#c82a2a"/><path d="M-4 -5 V-8 H4 V-5" stroke="#5a5a5a" stroke-width="1.2" fill="none"/><path d="M14 2 L28 -2" stroke="#6a6a6a" stroke-width="2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e1018"/>
+</svg>

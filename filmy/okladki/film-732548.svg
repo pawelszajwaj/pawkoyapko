@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Big Short: opuszczone osiedle na Florydzie pod pochmurnym niebem, rząd identycznych pustych domków z tabliczkami na trawnikach bez napisów, przy basenie zarośniętym zielenią leży aligator, a nad domami wisi pękający wykres słupkowy złożony z klocków -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a7a8a"/><stop offset="1" stop-color="#c8ccd0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wykres z klocków -->
+  <g fill="#3a8a4a" stroke="#2a5a3a" stroke-width=".6"><rect x="40" y="50" width="14" height="10"/><rect x="40" y="40" width="14" height="10"/><rect x="60" y="40" width="14" height="10"/><rect x="60" y="30" width="14" height="10"/><rect x="60" y="50" width="14" height="10"/><rect x="80" y="30" width="14" height="10"/><rect x="80" y="40" width="14" height="10"/><rect x="80" y="50" width="14" height="10"/></g>
+  <g fill="#c82a2a" stroke="#8a1a1a" stroke-width=".6"><rect x="104" y="44" width="14" height="10" transform="rotate(20 111 49)"/><rect x="124" y="54" width="14" height="10" transform="rotate(-30 131 59)"/><rect x="100" y="56" width="14" height="10"/></g>
+  <!-- domki -->
+  <g fill="#e8dcc8"><path d="M10 96 V80 L26 70 L42 80 V96Z"/><path d="M56 96 V80 L72 70 L88 80 V96Z"/><path d="M112 96 V80 L128 70 L144 80 V96Z"/><path d="M158 96 V80 L174 70 L190 80 V96Z"/></g>
+  <g fill="#3a3a3a"><rect x="22" y="86" width="6" height="10"/><rect x="68" y="86" width="6" height="10"/><rect x="124" y="86" width="6" height="10"/><rect x="170" y="86" width="6" height="10"/></g>
+  <!-- trawnik -->
+  <path d="M0 96 H200 V200 H0Z" fill="#7a9a5a"/>
+  <g><path d="M40 108 V100" stroke="#5a3a2a" stroke-width="1"/><rect x="34" y="94" width="12" height="7" fill="#f0f0f0"/><path d="M150 108 V100" stroke="#5a3a2a" stroke-width="1"/><rect x="144" y="94" width="12" height="7" fill="#f0f0f0"/></g>
+  <!-- basen z aligatorem -->
+  <path d="M70 104 H130 V120 H70Z" fill="#4a7a3a"/>
+  <g transform="translate(100 112)" fill="#3a4a2a"><path d="M-20 0 Q-10 -4 10 -3 L22 -1 L10 2 Q-10 4 -20 0Z"/><path d="M-20 0 Q-26 -2 -30 2" stroke="#3a4a2a" stroke-width="2" fill="none"/><circle cx="12" cy="-3" r="1" fill="#ffd23a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a2014"/>
+</svg>

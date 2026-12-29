@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- The Eleven O'Clock: ciasny gabinet psychiatry w ciepłym świetle lampy, dwa identyczne fotele zwrócone do siebie, na każdym leży taki sam notes z długopisem, a na ścianie wiszą dwa zegary pokazujące jedenastą -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a3a"/><stop offset="1" stop-color="#8a7058"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- półki z książkami -->
+  <rect x="80" y="28" width="40" height="60" fill="#3a2a1e"/>
+  <g fill="#8a3a2a"><rect x="84" y="32" width="4" height="12"/><rect x="96" y="32" width="5" height="12"/></g><g fill="#3a5a6a"><rect x="89" y="32" width="5" height="12"/><rect x="104" y="34" width="4" height="10"/></g><g fill="#c8a050"><rect x="110" y="32" width="5" height="12"/><rect x="86" y="50" width="6" height="12"/></g><g fill="#5a6a3a"><rect x="94" y="50" width="5" height="12"/><rect x="104" y="50" width="6" height="12"/></g>
+  <path d="M80 46 H120 M80 64 H120" stroke="#2a1a0e" stroke-width="2"/>
+  <!-- zegary -->
+  <g transform="translate(46 44)"><circle r="9" fill="#f8f0e0" stroke="#3a2a1a" stroke-width="1.4"/><path d="M0 0 V-7 M0 0 L-3.4 -2" stroke="#1a1a1a" stroke-width="1"/></g>
+  <g transform="translate(154 44)"><circle r="9" fill="#f8f0e0" stroke="#3a2a1a" stroke-width="1.4"/><path d="M0 0 V-7 M0 0 L-3.4 -2" stroke="#1a1a1a" stroke-width="1"/></g>
+  <!-- lampa -->
+  <path d="M100 88 V100" stroke="#3a2a1a" stroke-width="1"/><path d="M92 88 H108 L104 80 H96Z" fill="#e8c870"/><circle cx="100" cy="90" r="18" fill="#ffd890" opacity=".2"/>
+  <!-- podłoga -->
+  <path d="M0 100 H200 V200 H0Z" fill="#4a3424"/>
+  <!-- fotele -->
+  <g fill="#7a2a2a"><path d="M30 118 V92 Q30 84 40 84 H60 V118Z"/><path d="M170 118 V92 Q170 84 160 84 H140 V118Z"/></g>
+  <g fill="#5a1a1a"><rect x="36" y="100" width="28" height="10"/><rect x="136" y="100" width="28" height="10"/></g>
+  <g fill="#f0ece0"><rect x="42" y="96" width="12" height="8" transform="rotate(-6 48 100)"/><rect x="146" y="96" width="12" height="8" transform="rotate(6 152 100)"/></g>
+  <path d="M46 98 L54 94 M154 94 L146 98" stroke="#1a3a8a" stroke-width="1"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#140c08"/>
+</svg>
