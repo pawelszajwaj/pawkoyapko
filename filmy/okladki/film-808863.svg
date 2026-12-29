@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Boże Ciało: mała wieś na Podkarpaciu o zmierzchu, drewniany kościółek z wieżą na wzgórzu wśród pól, w oknie plebanii pali się światło, na drewnianym krześle pod ścianą wisi czarna sutanna, a na parapecie leży biała koloratka i stary telefon -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a5a"/><stop offset=".6" stop-color="#c8806a"/><stop offset="1" stop-color="#e8c0a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wzgórze z kościołem -->
+  <path d="M60 80 Q110 56 180 78 V90 H60Z" fill="#4a5a3a"/>
+  <g transform="translate(130 50)"><rect x="-12" y="10" width="24" height="18" fill="#6a4a2a"/><path d="M-14 12 L0 2 L14 12Z" fill="#3a2a1a"/><rect x="-4" y="-8" width="8" height="12" fill="#6a4a2a"/><path d="M-6 -8 L0 -16 L6 -8Z" fill="#3a2a1a"/><path d="M0 -16 V-22 M-2 -20 H2" stroke="#c8a050" stroke-width=".8"/></g>
+  <!-- pola -->
+  <path d="M0 88 H200 V200 H0Z" fill="#6a7a4a"/>
+  <g stroke="#5a6a3a" stroke-width=".6"><path d="M0 92 L60 88 M0 96 L80 90"/></g>
+  <!-- ściana plebanii -->
+  <rect x="60" y="66" width="50" height="34" fill="#e8dcc0"/>
+  <rect x="70" y="72" width="16" height="14" fill="#ffd890"/>
+  <path d="M78 72 V86 M70 79 H86" stroke="#8a6a4a" stroke-width="1"/>
+  <rect x="68" y="86" width="20" height="2" fill="#c8b898"/>
+  <g transform="translate(76 85)"><path d="M-4 0 Q0 -3 4 0" stroke="#f8f8f8" stroke-width="1.4" fill="none"/></g>
+  <g transform="translate(84 85)"><rect x="-2" y="-2" width="4" height="2" fill="#1a1a1a"/></g>
+  <!-- krzesło z sutanną -->
+  <g transform="translate(100 96)"><path d="M-6 -16 V8 M6 -10 V8 M-6 0 H6" stroke="#5a3a1a" stroke-width="1.4" fill="none"/><path d="M-7 -16 H2 L4 -10 L2 10 H-6Z" fill="#0a0a0a"/><rect x="-5" y="-15" width="4" height="1.4" fill="#f8f8f8"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14120a"/>
+</svg>

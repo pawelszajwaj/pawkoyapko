@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Wielki Mike: wieczorne boisko szkolnej drużyny futbolowej w Memphis pod mocnymi reflektorami stadionu, na murawie z białymi liniami leży brązowa piłka do futbolu amerykańskiego i czerwony kask, a za płotem na parkingu stoi biały rodzinny samochód z kluczykami w stacyjce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1a3a"/><stop offset="1" stop-color="#3a4a6a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- reflektory -->
+  <g><path d="M70 90 V36" stroke="#5a5a6a" stroke-width="2"/><rect x="62" y="28" width="16" height="10" fill="#e8f0ff"/><path d="M62 38 L40 100 H110 L78 38Z" fill="#e8f0ff" opacity=".12"/></g>
+  <g><path d="M170 90 V40" stroke="#5a5a6a" stroke-width="2"/><rect x="162" y="32" width="16" height="10" fill="#e8f0ff"/><path d="M162 42 L130 100 H200 L178 42Z" fill="#e8f0ff" opacity=".12"/></g>
+  <!-- trybuny -->
+  <path d="M0 70 H200 V86 H0Z" fill="#2a2a3a"/>
+  <g fill="#c82a2a" opacity=".6"><rect x="10" y="74" width="180" height="2"/><rect x="10" y="80" width="180" height="2"/></g>
+  <!-- samochód za płotem -->
+  <g transform="translate(116 76)"><path d="M0 10 V4 L6 2 L10 -2 H26 L30 2 L36 4 V10Z" fill="#f0f0f0"/><circle cx="8" cy="11" r="2.4" fill="#1a1a1a"/><circle cx="28" cy="11" r="2.4" fill="#1a1a1a"/></g>
+  <path d="M0 88 H200" stroke="#8a8a9a" stroke-width="1"/><g stroke="#8a8a9a" stroke-width=".4"><path d="M10 80 V88 M30 80 V88 M50 80 V88 M70 80 V88 M90 80 V88 M110 80 V88 M130 80 V88 M150 80 V88 M170 80 V88 M190 80 V88"/></g>
+  <!-- murawa -->
+  <path d="M0 88 H200 V200 H0Z" fill="#2a7a3a"/>
+  <g stroke="#f0f0f0" stroke-width="1.2"><path d="M0 98 H200 M0 112 H200"/></g>
+  <g stroke="#f0f0f0" stroke-width=".6"><path d="M50 94 V102 M100 94 V102 M150 94 V102"/></g>
+  <!-- piłka i kask -->
+  <g transform="translate(90 106) rotate(-20)"><ellipse rx="9" ry="5" fill="#8a4a1a"/><path d="M-4 0 H4 M-2 -1 V1 M0 -1 V1 M2 -1 V1" stroke="#f0f0f0" stroke-width=".6"/></g>
+  <g transform="translate(130 106)"><path d="M-8 4 Q-9 -8 2 -8 Q10 -6 10 2 L6 4Z" fill="#c81a1a"/><path d="M4 -2 H12 M4 2 H12 M10 -2 V4" stroke="#c8c8c8" stroke-width="1"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#06100a"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Poszukiwacze zaginionej Arki: podziemna sala map w zaginionym egipskim mieście, przez otwór w sklepieniu wpada promień słońca, który przechodzi przez kryształ na lasce i pada jasnym punktem na miniaturową makietę miasta na posadzce, a wokół ścian wiją się hieroglificzne pasy bez znaków -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2410"/><stop offset="1" stop-color="#6a4420"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany z pasami -->
+  <g fill="#8a6a3a" opacity=".6"><rect x="0" y="40" width="200" height="4"/><rect x="0" y="52" width="200" height="2"/></g>
+  <g fill="#5a3a1a"><rect x="64" y="44" width="4" height="8"/><rect x="80" y="44" width="4" height="8"/><rect x="96" y="44" width="4" height="8"/><rect x="112" y="44" width="4" height="8"/><rect x="128" y="44" width="4" height="8"/><rect x="144" y="44" width="4" height="8"/><rect x="160" y="44" width="4" height="8"/></g>
+  <!-- otwór i promień -->
+  <ellipse cx="80" cy="26" rx="8" ry="3" fill="#ffe8a0"/>
+  <path d="M78 28 L114 62" stroke="#ffe8a0" stroke-width="3" opacity=".8"/>
+  <path d="M114 62 L130 104" stroke="#ffe8a0" stroke-width="1.6"/>
+  <!-- laska z kryształem -->
+  <path d="M114 62 L118 104" stroke="#6a4a2a" stroke-width="2"/>
+  <g transform="translate(114 60)"><circle r="5" fill="none" stroke="#c8a050" stroke-width="1.2"/><circle r="3" fill="#ff8a3a" opacity=".85"/><circle r="10" fill="#ffd890" opacity=".25"/></g>
+  <!-- posadzka z makietą -->
+  <path d="M0 96 H200 V200 H0Z" fill="#a8804a"/>
+  <g fill="#c8a060"><rect x="70" y="100" width="6" height="5"/><rect x="80" y="102" width="5" height="4"/><rect x="88" y="99" width="7" height="6"/><rect x="98" y="104" width="6" height="5"/><rect x="108" y="100" width="5" height="4"/><rect x="140" y="102" width="6" height="5"/><rect x="150" y="100" width="5" height="4"/><path d="M118 108 L124 100 L130 108Z"/><rect x="74" y="110" width="6" height="5"/><rect x="146" y="112" width="6" height="5"/></g>
+  <g fill="#8a6030"><rect x="70" y="103" width="6" height="2"/><rect x="88" y="103" width="7" height="2"/><rect x="140" y="105" width="6" height="2"/></g>
+  <circle cx="130" cy="106" r="3" fill="#fff8d0"/><circle cx="130" cy="106" r="8" fill="#fff8d0" opacity=".3"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1006"/>
+</svg>

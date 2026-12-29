@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Egzorcysta: mglista noc w Georgetown, pod samotną latarnią stoi pusty chodnik przed ceglanym domem, z okna na piętrze bije zimne, białe światło przez mgłę, obok w dół biegną wąskie, strome kamienne schody, a na chodniku stoi czarna lekarska torba -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e14"/><stop offset="1" stop-color="#2a3038"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dom -->
+  <rect x="104" y="30" width="70" height="70" fill="#3a2420"/>
+  <path d="M100 32 L139 18 L178 32Z" fill="#1a1414"/>
+  <g fill="#1a1010"><rect x="114" y="40" width="12" height="14"/><rect x="114" y="66" width="12" height="14"/><rect x="152" y="66" width="12" height="14"/></g>
+  <rect x="152" y="40" width="12" height="14" fill="#e8f0ff"/>
+  <path d="M152 54 L110 124 H190Z" fill="#e8f0ff" opacity=".12"/>
+  <!-- latarnia -->
+  <path d="M80 100 V40" stroke="#1a1a1a" stroke-width="2"/><path d="M74 40 H86 L84 34 H76Z" fill="#1a1a1a"/><circle cx="80" cy="42" r="2" fill="#f0e8c8"/>
+  <path d="M80 44 L60 100 H100Z" fill="#f0e8c8" opacity=".12"/>
+  <!-- mgła -->
+  <rect x="0" y="80" width="200" height="22" fill="#a8b0b8" opacity=".2"/>
+  <!-- chodnik -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a2a30"/>
+  <!-- schody -->
+  <g fill="#3a3a40"><rect x="176" y="98" width="24" height="4"/><rect x="180" y="102" width="20" height="4"/><rect x="184" y="106" width="16" height="4"/><rect x="188" y="110" width="12" height="4"/></g>
+  <!-- torba -->
+  <g transform="translate(96 108)"><path d="M-10 6 V-2 Q-10 -6 -6 -6 H6 Q10 -6 10 -2 V6Z" fill="#0a0a0a"/><path d="M-4 -6 Q0 -12 4 -6" stroke="#0a0a0a" stroke-width="1.4" fill="none"/><rect x="-1" y="-6" width="2" height="2" fill="#c8a050"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#040608"/>
+</svg>

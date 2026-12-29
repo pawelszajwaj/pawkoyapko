@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 12 prac Asteriksa: rzymski urząd-labirynt jak z koszmaru urzędnika, kręte schody prowadzą do niezliczonych drzwi i okienek, wszędzie fruwają papierowe formularze bez napisów, a na posadzce leży porzucony rzymski hełm z pióropuszem obok magicznej flaszki z kociołka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8b890"/><stop offset="1" stop-color="#f8e8c8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- schody i drzwi -->
+  <g fill="#b8885a"><path d="M60 100 L70 90 H80 L90 80 H100 L110 70 H120 L130 60 H140 L150 50 H160 L170 40 H200 V100Z"/></g>
+  <g fill="#6a4a2a"><rect x="72" y="76" width="8" height="14"/><rect x="92" y="66" width="8" height="14"/><rect x="112" y="56" width="8" height="14"/><rect x="132" y="46" width="8" height="14"/><rect x="152" y="36" width="8" height="14"/><rect x="172" y="28" width="8" height="12"/></g>
+  <g fill="#e8c870"><rect x="64" y="40" width="10" height="8"/><rect x="84" y="36" width="10" height="8"/><rect x="104" y="30" width="10" height="8"/></g>
+  <g stroke="#8a6a3a" stroke-width="1" fill="none"><rect x="64" y="40" width="10" height="8"/><rect x="84" y="36" width="10" height="8"/><rect x="104" y="30" width="10" height="8"/></g>
+  <!-- formularze -->
+  <g fill="#f8f8f0" stroke="#c8c0a8" stroke-width=".4"><rect x="80" y="54" width="6" height="8" transform="rotate(-20 83 58)"/><rect x="120" y="84" width="6" height="8" transform="rotate(30 123 88)"/><rect x="150" y="70" width="6" height="8" transform="rotate(10 153 74)"/><rect x="100" y="46" width="6" height="8" transform="rotate(40 103 50)"/><rect x="176" y="62" width="6" height="8" transform="rotate(-30 179 66)"/></g>
+  <!-- posadzka -->
+  <path d="M0 98 H200 V200 H0Z" fill="#c8a878"/>
+  <g stroke="#a88858" stroke-width=".6"><path d="M0 106 H200 M0 114 H200 M40 98 V124 M80 98 V124 M120 98 V124 M160 98 V124"/></g>
+  <!-- hełm -->
+  <g transform="translate(96 112)"><path d="M-9 4 Q-9 -8 0 -8 Q9 -8 9 4Z" fill="#c8a050"/><rect x="-10" y="2" width="20" height="3" fill="#a8803a"/><path d="M-6 -8 Q0 -18 6 -8" fill="#c81a1a"/><path d="M-9 4 L-11 8 M9 4 L11 8" stroke="#a8803a" stroke-width="1.4"/></g>
+  <!-- flaszka -->
+  <g transform="translate(130 112)"><path d="M-4 -6 H4 V-3 Q8 0 6 6 H-6 Q-8 0 -4 -3Z" fill="#8ab8a8" opacity=".85"/><rect x="-2" y="-9" width="4" height="3" fill="#8a5a2a"/><circle cx="0" cy="2" r="2" fill="#c8ffe8" opacity=".6"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#2a1e10"/>
+</svg>

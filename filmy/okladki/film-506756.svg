@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mroczny Rycerz powstaje: dno ogromnej kamiennej studni-więzienia gdzieś na pustyni, wysoko w górze świeci okrągły otwór z błękitnym niebem, po ścianie zwisa luźna lina, na kamieniach leży porzucona uprząż, a wokół krążą nietoperze w kierunku światła -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1410"/><stop offset="1" stop-color="#3a2a1e"/></linearGradient>
+    <radialGradient id="o" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8f4ff"/><stop offset="1" stop-color="#8ab8e8"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- otwór -->
+  <ellipse cx="110" cy="36" rx="22" ry="8" fill="url(#o)"/>
+  <path d="M88 36 L70 100 H150 L132 36Z" fill="#c8e0ff" opacity=".08"/>
+  <!-- ściany studni -->
+  <g stroke="#2a1e16" stroke-width="1"><path d="M60 36 Q66 70 60 100 M160 36 Q154 70 160 100"/><path d="M60 50 H160 M60 66 H160 M60 82 H160" opacity=".5"/></g>
+  <g fill="#4a3628" opacity=".6"><rect x="64" y="40" width="10" height="6"/><rect x="84" y="56" width="12" height="6"/><rect x="130" y="44" width="12" height="6"/><rect x="146" y="70" width="10" height="6"/><rect x="70" y="74" width="12" height="6"/></g>
+  <!-- lina -->
+  <path d="M124 36 Q128 60 122 80 Q118 92 124 100" stroke="#a88a5a" stroke-width="1.4" fill="none"/>
+  <!-- nietoperze -->
+  <g fill="#0a0806"><path d="M100 54 Q96 50 90 52 Q95 54 98 57 L102 57 Q105 54 110 52 Q104 50 100 54Z"/><path d="M118 64 Q115 61 111 62 Q115 64 117 66 L119 66 Q121 64 125 62 Q121 61 118 64Z"/><path d="M92 72 Q90 70 86 71 Q89 72 91 74 L93 74 Q95 72 98 71 Q94 70 92 72Z"/></g>
+  <!-- dno -->
+  <path d="M0 98 H200 V200 H0Z" fill="#4a3a2a"/>
+  <g fill="#5a4a3a"><ellipse cx="70" cy="110" rx="10" ry="3"/><ellipse cx="150" cy="114" rx="12" ry="3"/></g>
+  <g transform="translate(110 112)" stroke="#2a1e14" stroke-width="1.2" fill="none"><path d="M-12 0 Q0 -8 12 0 M-8 -4 V4 M8 -4 V4 M-12 0 Q0 6 12 0"/><rect x="-2" y="-2" width="4" height="4" fill="#8a8e94" stroke="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a0806"/>
+</svg>

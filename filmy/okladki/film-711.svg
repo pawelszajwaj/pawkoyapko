@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Toy Story: dziecięcy pokój w dniu przeprowadzki, ściany w tapecie z białymi chmurkami na błękicie, na podłodze stoją kartonowe pudła, na łóżku leży zabawkowa rakieta z kartonu, przez okno widać ciężarówkę przeprowadzkową, a na dywanie leży krążek-latarka -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa8e8"/><stop offset="1" stop-color="#8ac8f0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmurki -->
+  <g fill="#fff"><ellipse cx="80" cy="40" rx="12" ry="5"/><ellipse cx="88" cy="36" rx="7" ry="5"/><ellipse cx="140" cy="60" rx="12" ry="5"/><ellipse cx="148" cy="56" rx="7" ry="5"/><ellipse cx="180" cy="34" rx="10" ry="4"/><ellipse cx="74" cy="76" rx="10" ry="4"/></g>
+  <!-- okno -->
+  <rect x="104" y="30" width="34" height="28" fill="#e8f4ff"/>
+  <g transform="translate(120 50)"><rect x="-10" y="-6" width="16" height="8" fill="#e8e8e0"/><rect x="6" y="-4" width="6" height="6" fill="#c84a3a"/><circle cx="-6" cy="3" r="1.6" fill="#1a1a1a"/><circle cx="8" cy="3" r="1.6" fill="#1a1a1a"/></g>
+  <path d="M121 30 V58 M104 44 H138" stroke="#f8f8f8" stroke-width="2"/>
+  <!-- łóżko -->
+  <rect x="140" y="76" width="60" height="22" fill="#3a6ab0"/><rect x="140" y="70" width="8" height="28" fill="#c8804a"/>
+  <g transform="translate(170 74) rotate(-20)"><path d="M-12 -3 H8 L12 0 L8 3 H-12Z" fill="#e8e0d0"/><path d="M-12 -3 L-16 -7 V7 L-12 3Z" fill="#e82a3a"/><circle cx="2" cy="0" r="1.4" fill="#3a8aff"/></g>
+  <!-- podłoga -->
+  <path d="M0 96 H200 V200 H0Z" fill="#c8a070"/>
+  <!-- pudła -->
+  <g><rect x="62" y="80" width="30" height="22" fill="#c8a060"/><path d="M62 80 L68 76 H98 L92 80Z" fill="#d8b070"/><path d="M92 80 L98 76 V98 L92 102Z" fill="#a88040"/><path d="M62 88 H92" stroke="#e8d8a0" stroke-width="2"/></g>
+  <g><rect x="96" y="88" width="22" height="16" fill="#b8905a"/><path d="M96 88 L100 84 H122 L118 88Z" fill="#c8a06a"/></g>
+  <!-- dywan i latarka -->
+  <ellipse cx="120" cy="114" rx="40" ry="7" fill="#e84a3a" opacity=".8"/>
+  <g transform="translate(130 112)"><rect x="-6" y="-2" width="10" height="4" rx="1" fill="#3a3a3a"/><ellipse cx="5" cy="0" rx="2" ry="3" fill="#ffd23a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#20160c"/>
+</svg>

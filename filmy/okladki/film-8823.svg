@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Powrót do przyszłości: burzowa noc w małym amerykańskim miasteczku w 1955 roku, w zegar na wieży ratusza uderza błyskawica, z zegara do latarni nad ulicą rozciągnięty jest długi kabel, a na pustej, mokrej ulicy zostały dwa płonące ślady opon -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a1a"/><stop offset="1" stop-color="#2a2a4a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- błyskawica -->
+  <path d="M130 0 L120 20 L128 22 L116 44" stroke="#e8f4ff" stroke-width="2" fill="none"/>
+  <circle cx="116" cy="44" r="14" fill="#c8e8ff" opacity=".3"/>
+  <!-- ratusz -->
+  <g transform="translate(110 56)"><rect x="-30" y="0" width="60" height="44" fill="#6a5a50"/><rect x="-10" y="-20" width="20" height="20" fill="#6a5a50"/><path d="M-12 -20 L0 -30 L12 -20Z" fill="#4a3a30"/><circle cx="0" cy="-10" r="6" fill="#f0e8d0" stroke="#3a2a1a" stroke-width=".8"/><path d="M0 -10 V-14 M0 -10 L3 -10" stroke="#1a1a1a" stroke-width=".8"/><g fill="#3a3040"><rect x="-24" y="10" width="8" height="12"/><rect x="-4" y="10" width="8" height="12"/><rect x="16" y="10" width="8" height="12"/></g></g>
+  <!-- kabel -->
+  <path d="M116 46 Q90 70 64 62" stroke="#1a1a1a" stroke-width="1.2" fill="none"/>
+  <path d="M64 100 V58" stroke="#3a3a3a" stroke-width="2"/><path d="M58 58 H70" stroke="#3a3a3a" stroke-width="2"/>
+  <!-- deszcz -->
+  <g stroke="#8a9ab8" stroke-width=".5" opacity=".5"><path d="M20 20 L18 40 M60 10 L58 30 M170 30 L168 50 M186 70 L184 90 M30 70 L28 90"/></g>
+  <!-- ulica -->
+  <path d="M0 98 H200 V200 H0Z" fill="#2a2a30"/>
+  <!-- ślady ognia -->
+  <path d="M100 100 L60 124 M116 100 L84 124" stroke="#ff7a1a" stroke-width="2.4"/>
+  <path d="M100 100 L60 124 M116 100 L84 124" stroke="#ffe08a" stroke-width=".8"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#06060c"/>
+</svg>

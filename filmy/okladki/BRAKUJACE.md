@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 420 · brakuje: 217**
+**Gotowe: 430 · brakuje: 207**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-8824.svg` | Powrót do przyszłości II (Back to the Future Part II) | 1989 | Komedia, Sci-Fi, Przygodowy | obejrzane · ★7 |
-| `film-32495.svg` | 12 prac Asteriksa (Les douze travaux d'Astérix) | 1976 | Animacja, Przygodowy, Familijny, Komedia | obejrzane · ★8 |
-| `film-1315.svg` | Egzorcysta (The Exorcist) | 1973 | Horror | obejrzane · ★5 |
-| `film-1147.svg` | Vabank II, czyli riposta | 1984 | Komedia kryminalna | obejrzane · ★6 |
-| `film-8823.svg` | Powrót do przyszłości (Back to the Future) | 1985 | Komedia, Przygodowy, Sci-Fi | obejrzane · ★8 |
-| `film-711.svg` | Toy Story | 1995 | Animacja, Familijny, Komedia | obejrzane · ★7 |
-| `film-394398.svg` | Wielki Mike. The Blind Side (The Blind Side) | 2009 | Biograficzny, Dramat, Sportowy | obejrzane · ★7 |
-| `film-1216.svg` | Poszukiwacze zaginionej Arki (Raiders of the Lost Ark) | 1981 | Przygodowy | obejrzane · ★9 |
-| `film-808863.svg` | Boże Ciało | 2019 | Obyczajowy | obejrzane · ★8 |
-| `film-506756.svg` | Mroczny Rycerz powstaje (The Dark Knight Rises) | 2012 | Sci-Fi, Akcja | obejrzane · ★8 |
 | `film-107404.svg` | Piraci z Karaibów: Skrzynia umarlaka (Pirates of the Caribbean: Dead Man's Chest) | 2006 | Przygodowy, Fantasy | obejrzane · ★8 |
 | `film-657859.svg` | Witaj w klubie (Dallas Buyers Club) | 2013 | Biograficzny, Dramat | obejrzane · ★9 |
 | `film-539270.svg` | Jak zostać królem (The King's Speech) | 2010 | Biograficzny, Dramat historyczny | obejrzane · ★8 |
@@ -322,6 +312,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
 - `film-11398.svg` — Upadek
 - `film-1142.svg` — Psy
+- `film-1147.svg` — Vabank II, czyli riposta
 - `film-114802.svg` — Playtime
 - `film-115059.svg` — Oldboy
 - `film-1163.svg` — Seksmisja
@@ -334,6 +325,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1213.svg` — Indiana Jones i ostatnia krucjata
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-1214.svg` — Indiana Jones i Świątynia Zagłady
+- `film-1216.svg` — Poszukiwacze zaginionej Arki
 - `film-121760.svg` — Piraci z Karaibów: Na krańcu świata
 - `film-121881.svg` — Wysyp żywych trupów
 - `film-1225.svg` — Blues Brothers
@@ -347,6 +339,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-127025.svg` — Wojna światów
 - `film-1289.svg` — Okręt
 - `film-130394.svg` — Dom
+- `film-1315.svg` — Egzorcysta
 - `film-1326.svg` — Przekręt
 - `film-1333.svg` — Cela
 - `film-133588.svg` — 13. dzielnica
@@ -390,6 +383,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32234.svg` — 1409. Afera na zamku Bartenstein
 - `film-32358.svg` — 8 Mila
 - `film-32375.svg` — Equilibrium
+- `film-32495.svg` — 12 prac Asteriksa
 - `film-32599.svg` — Telefon
 - `film-32698.svg` — Jackie Chan: Pierwsze uderzenie
 - `film-32956.svg` — Tajniak
@@ -411,6 +405,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-37511.svg` — Tożsamość
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
+- `film-394398.svg` — Wielki Mike. The Blind Side
 - `film-397071.svg` — Najpierw strzelaj, potem zwiedzaj
 - `film-3980.svg` — Avalon
 - `film-399746.svg` — Drive
@@ -442,6 +437,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
 - `film-502713.svg` — Cztery lwy
 - `film-504.svg` — Osiem milimetrów
+- `film-506756.svg` — Mroczny Rycerz powstaje
 - `film-506934.svg` — Wielki Gatsby
 - `film-507169.svg` — Labirynt
 - `film-5103.svg` — Dobry, zły i brzydki
@@ -513,6 +509,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-702998.svg` — Wilk wojny
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
+- `film-711.svg` — Toy Story
 - `film-712896.svg` — Nowy początek
 - `film-714149.svg` — Han Solo: Gwiezdne wojny - historie
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
@@ -562,6 +559,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-805637.svg` — Roma
 - `film-806077.svg` — Strażnicy Galaktyki: Volume 3
 - `film-808437.svg` — Przemytnik
+- `film-808863.svg` — Boże Ciało
 - `film-8106.svg` — Nienawiść
 - `film-811327.svg` — Nimona
 - `film-816343.svg` — Mutafukaz
@@ -638,6 +636,8 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-877674.svg` — Renfield
 - `film-878158.svg` — Asteroid City
+- `film-8823.svg` — Powrót do przyszłości
+- `film-8824.svg` — Powrót do przyszłości II
 - `film-8825.svg` — Powrót do przyszłości III
 - `film-8866.svg` — Predator
 - `film-896.svg` — Miś
