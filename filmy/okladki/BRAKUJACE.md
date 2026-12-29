@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 440 · brakuje: 197**
+**Gotowe: 450 · brakuje: 187**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-331014.svg` | Jak wytresować smoka (How to Train Your Dragon) | 2010 | Familijny, Fantasy, Przygodowy, Animacja | obejrzane · ★7 |
-| `film-1099.svg` | Żywot Briana (Life of Brian) | 1979 | Komedia | obejrzane · ★7 |
-| `film-703836.svg` | Zwierzogród (Zootopia) | 2016 | Animacja, Komedia, Przygodowy | obejrzane · ★8 |
-| `film-772700.svg` | Najlepszy | 2017 | Biograficzny, Obyczajowy, Sportowy | obejrzane · ★8 |
-| `film-759.svg` | Gwiezdne wojny: Część IV - Nowa nadzieja (Star Wars) | 1977 | Przygodowy, Sci-Fi | obejrzane · ★8 |
-| `film-1096.svg` | Monty Python i Święty Graal (Monty Python and the Holy Grail) | 1975 | Komedia, Kostiumowy, Przygodowy | obejrzane · ★8 |
-| `film-1286.svg` | Amadeusz (Amadeus) | 1984 | Biograficzny, Muzyczny | obejrzane · ★8 |
-| `film-547.svg` | Gwiezdne wojny: Część VI - Powrót Jedi (Star Wars: Episode VI - Return of the Jedi) | 1983 | Sci-Fi, Przygodowy | obejrzane · ★8 |
-| `film-525.svg` | Gwiezdne wojny: Część V - Imperium kontratakuje (Star Wars: Episode V - The Empire Strikes Back) | 1980 | Przygodowy, Sci-Fi | obejrzane · ★8 |
-| `film-1092.svg` | Czas Apokalipsy (Apocalypse Now) | 1979 | Wojenny, Dramat | obejrzane · ★8 |
 | `film-21.svg` | Buntownik z wyboru (Good Will Hunting) | 1997 | Dramat obyczajowy | obejrzane · ★9 |
 | `film-32225.svg` | Pianista (The Pianist) | 2002 | Biograficzny, Dramat, Wojenny | obejrzane · ★8 |
 | `film-565637.svg` | Dziewczyna z tatuażem (The Girl with the Dragon Tattoo) | 2011 | Thriller, Kryminał | obejrzane · ★7 |
@@ -298,7 +288,10 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-107642.svg` — Casino Royale
 - `film-1084.svg` — Dzikość serca
 - `film-1090.svg` — Ojciec chrzestny II
+- `film-1092.svg` — Czas Apokalipsy
 - `film-1093.svg` — Zapach kobiety
+- `film-1096.svg` — Monty Python i Święty Graal
+- `film-1099.svg` — Żywot Briana
 - `film-109978.svg` — O dwóch takich, co poszli w miasto
 - `film-112584.svg` — Sin City - Miasto grzechu
 - `film-112761.svg` — Opowieści z Narnii: Lew, czarownica i stara szafa
@@ -329,6 +322,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-1267.svg` — Missisipi w ogniu
 - `film-1270.svg` — Szklana pułapka
 - `film-127025.svg` — Wojna światów
+- `film-1286.svg` — Amadeusz
 - `film-128710.svg` — Ruchomy zamek Hauru
 - `film-1289.svg` — Okręt
 - `film-130394.svg` — Dom
@@ -381,6 +375,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-32698.svg` — Jackie Chan: Pierwsze uderzenie
 - `film-32956.svg` — Tajniak
 - `film-33006.svg` — Shaolin Soccer
+- `film-331014.svg` — Jak wytresować smoka
 - `film-33184.svg` — Nieodwracalne
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
 - `film-335872.svg` — Wielkie kino
@@ -436,6 +431,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5103.svg` — Dobry, zły i brzydki
 - `film-513794.svg` — Irlandczyk
 - `film-522.svg` — Herkules
+- `film-525.svg` — Gwiezdne wojny: Część V - Imperium kontratakuje
 - `film-527837.svg` — Indiana Jones i artefakt przeznaczenia
 - `film-528258.svg` — The Social Network
 - `film-529.svg` — Kiler
@@ -445,6 +441,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-544545.svg` — Jesteś Bogiem
 - `film-5450.svg` — Ucieczka z Nowego Jorku
 - `film-545895.svg` — Uncharted
+- `film-547.svg` — Gwiezdne wojny: Część VI - Powrót Jedi
 - `film-547745.svg` — Melancholia
 - `film-5507.svg` — Faceci w czerni
 - `film-556864.svg` — Sherlock Holmes: Gra cieni
@@ -504,6 +501,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-698547.svg` — Shang-Chi i legenda dziesięciu pierścieni
 - `film-698847.svg` — Whiplash
 - `film-702998.svg` — Wilk wojny
+- `film-703836.svg` — Zwierzogród
 - `film-705328.svg` — Chip i Dale: Brygada RR
 - `film-705791.svg` — Le Mans '66
 - `film-711.svg` — Toy Story
@@ -532,12 +530,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-751753.svg` — Legion samobójców: The Suicide Squad
 - `film-754800.svg` — Barbie
 - `film-757778.svg` — Nie czas umierać
+- `film-759.svg` — Gwiezdne wojny: Część IV - Nowa nadzieja
 - `film-760082.svg` — Twoje imię
 - `film-763722.svg` — Szybcy i wściekli 10
 - `film-764039.svg` — Zimna wojna
 - `film-764224.svg` — Sonic: Szybki jak błyskawica
 - `film-765124.svg` — Mama i tata
 - `film-772.svg` — Las Vegas Parano
+- `film-772700.svg` — Najlepszy
 - `film-774267.svg` — The Eleven O'Clock
 - `film-776316.svg` — Król Lew
 - `film-777.svg` — Cube

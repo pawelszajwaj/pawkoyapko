@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gwiezdne wojny: Część IV – Nowa nadzieja: pustynna planeta o zmierzchu, nad wydmami zachodzą dwa słońca, na piasku stoi samotna, smukła wieża do zbierania wilgoci, obok kopuła wejścia do podziemnej farmy, a na wydmie leży metalowa cylindryczna rękojeść -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a6a"/><stop offset=".55" stop-color="#e8906a"/><stop offset="1" stop-color="#ffd8a0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dwa słońca -->
+  <circle cx="96" cy="70" r="8" fill="#fff0c0"/><circle cx="120" cy="64" r="6" fill="#ffd890"/>
+  <circle cx="106" cy="68" r="22" fill="#ffe8a0" opacity=".2"/>
+  <!-- wydmy -->
+  <path d="M0 80 Q40 70 80 80 T160 78 T200 80 V200 H0Z" fill="#c89060"/>
+  <path d="M0 92 Q60 82 120 94 T200 90 V200 H0Z" fill="#d8a470"/>
+  <!-- wieża -->
+  <g transform="translate(146 56)"><path d="M0 0 V36" stroke="#8a8a8a" stroke-width="2.4"/><path d="M-6 6 H6 M-4 14 H4 M-6 22 H6" stroke="#a8a8a8" stroke-width="1.4"/><circle cy="0" r="2" fill="#a8a8a8"/></g>
+  <!-- kopuła -->
+  <g transform="translate(66 90)"><path d="M-14 4 Q-14 -10 0 -10 Q14 -10 14 4Z" fill="#e8dcc8"/><path d="M-6 4 Q-6 -2 0 -2 Q6 -2 6 4Z" fill="#3a2a1a"/></g>
+  <!-- rękojeść -->
+  <g transform="translate(110 110) rotate(-16)"><rect x="-12" y="-2" width="24" height="4" rx="1" fill="#c8ccd4"/><g fill="#3a3a3a"><rect x="-6" y="-2" width="1.4" height="4"/><rect x="-3" y="-2" width="1.4" height="4"/><rect x="0" y="-2" width="1.4" height="4"/></g><rect x="10" y="-2.6" width="3" height="5.2" fill="#8a8e94"/><rect x="2" y="-1" width="3" height="2" fill="#c81a1a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a1008"/>
+</svg>

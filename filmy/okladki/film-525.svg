@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Gwiezdne wojny: Część V – Imperium kontratakuje: zamglona bagienna planeta w wilgotnym półmroku, z wody wyrasta potężne, sękate drzewo z korzeniami jak łuki, obok stoi mała, okrągła gliniana chatka z ciepłym światłem w okienku, a z bagna wystaje ogon zatopionego statku -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a2a"/><stop offset="1" stop-color="#6a7a5a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- drzewo -->
+  <path d="M60 100 Q66 80 70 60 Q66 40 76 28 H96 Q100 50 94 66 Q100 84 110 100 Q98 94 90 84 Q84 94 78 100 Q76 90 72 86 Q68 94 60 100Z" fill="#3a2a1e"/>
+  <g fill="#4a5a3a"><ellipse cx="72" cy="30" rx="20" ry="7"/><ellipse cx="96" cy="28" rx="16" ry="6"/></g>
+  <g stroke="#5a6a4a" stroke-width="1" fill="none"><path d="M70 36 V50 M86 34 V48 M100 32 V42"/></g>
+  <!-- chatka -->
+  <g transform="translate(150 86)"><path d="M-14 8 Q-14 -10 0 -10 Q14 -10 14 8Z" fill="#8a7a5a"/><circle cx="-2" cy="-2" r="3.4" fill="#ffc860"/><circle cx="-2" cy="-2" r="10" fill="#ffc860" opacity=".2"/><path d="M6 -6 V-14" stroke="#5a4a3a" stroke-width="2"/></g>
+  <!-- statek w bagnie -->
+  <g transform="translate(118 94) rotate(-30)"><path d="M-10 0 H10 L12 -4 H-8Z" fill="#c8ccd4"/><path d="M-6 -4 L-12 -12 M4 -4 L10 -12" stroke="#c8ccd4" stroke-width="1.6"/><rect x="-2" y="-2" width="4" height="1.4" fill="#c81a1a"/></g>
+  <!-- mgła -->
+  <rect x="0" y="80" width="200" height="16" fill="#c8d8c0" opacity=".25"/>
+  <!-- bagno -->
+  <path d="M0 96 H200 V200 H0Z" fill="#2a3a2a"/>
+  <g stroke="#4a5a3a" stroke-width=".8"><path d="M30 104 H60 M130 108 H170 M80 114 H110"/></g>
+  <g fill="#3a4a2a"><ellipse cx="40" cy="110" rx="10" ry="3"/><ellipse cx="170" cy="114" rx="12" ry="3"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#080e08"/>
+</svg>

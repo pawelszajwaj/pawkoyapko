@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Czas Apokalipsy: wietnamska dżungla o świcie w pomarańczowej mgle, wzdłuż linii palm wybucha ściana ognia, na ogromnym tle słońca przelatują sylwetki helikopterów, a w dół brązowej rzeki płynie mały patrolowy kuter z karabinem na dziobie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a1a0a"/><stop offset=".6" stop-color="#e8701a"/><stop offset="1" stop-color="#ffc050"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="110" cy="56" r="26" fill="#ffd880" opacity=".9"/>
+  <!-- helikoptery -->
+  <g fill="#1a0a06">
+    <g transform="translate(96 50)"><ellipse rx="7" ry="3"/><path d="M6 -1 H16 L18 -4" stroke="#1a0a06" stroke-width="1.2" fill="none"/><path d="M-12 -5 H12" stroke="#1a0a06" stroke-width=".8"/><path d="M-4 3 H6" stroke="#1a0a06" stroke-width=".8"/></g>
+    <g transform="translate(130 40) scale(.7)"><ellipse rx="7" ry="3"/><path d="M6 -1 H16 L18 -4" stroke="#1a0a06" stroke-width="1.2" fill="none"/><path d="M-12 -5 H12" stroke="#1a0a06" stroke-width=".8"/></g>
+    <g transform="translate(72 40) scale(.6)"><ellipse rx="7" ry="3"/><path d="M6 -1 H16 L18 -4" stroke="#1a0a06" stroke-width="1.2" fill="none"/><path d="M-12 -5 H12" stroke="#1a0a06" stroke-width=".8"/></g>
+  </g>
+  <!-- ogień -->
+  <path d="M0 84 Q10 66 20 80 Q30 60 44 78 Q56 62 66 80 Q80 64 92 82 Q104 70 116 84 Q130 66 144 82 Q158 62 172 80 Q186 68 200 82 V90 H0Z" fill="#ff4a1a"/>
+  <path d="M0 86 Q20 76 40 86 Q60 74 80 86 Q100 78 120 86 Q140 74 160 86 Q180 78 200 86 V90 H0Z" fill="#ffd23a"/>
+  <!-- palmy -->
+  <g fill="#1a0a06"><path d="M30 92 L32 70 L34 92Z"/><path d="M32 70 Q22 64 16 68 Q24 66 32 70 Q40 62 48 66 Q40 66 32 70Z"/><path d="M168 92 L170 66 L172 92Z"/><path d="M170 66 Q160 60 154 64 Q162 62 170 66 Q178 58 186 62 Q178 62 170 66Z"/></g>
+  <!-- rzeka -->
+  <path d="M0 90 H200 V200 H0Z" fill="#6a4a2a"/>
+  <g stroke="#a8784a" stroke-width=".6"><path d="M20 100 H50 M140 104 H180 M60 116 H90"/></g>
+  <!-- kuter -->
+  <g transform="translate(110 104)"><path d="M-22 0 H18 L24 -4 L20 4 H-20Z" fill="#3a4a3a"/><rect x="-10" y="-8" width="14" height="8" fill="#4a5a4a"/><path d="M14 -4 L24 -8" stroke="#1a1a1a" stroke-width="1.2"/><path d="M-20 4 Q-30 6 -40 4" stroke="#c8a070" stroke-width=".8" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#140a04"/>
+</svg>

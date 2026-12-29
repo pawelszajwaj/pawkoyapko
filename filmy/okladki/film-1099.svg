@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Żywot Briana: wąska uliczka starożytnej Jerozolimy w ostrym słońcu, gliniane domy z płaskimi dachami, pod ścianą stoi stragan z tykwami, a w pyle drogi leży zgubiony skórzany sandał, nad dachami w błękitnym niebie świeci jasna gwiazda -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8ad8"/><stop offset="1" stop-color="#c8e0f0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- gwiazda -->
+  <g transform="translate(150 46)" fill="#fff8d0"><path d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2Z"/></g>
+  <!-- domy -->
+  <g fill="#e8c898"><rect x="56" y="40" width="34" height="60"/><rect x="88" y="56" width="30" height="44"/><rect x="160" y="54" width="40" height="46"/></g>
+  <g fill="#d8b480"><rect x="56" y="38" width="34" height="4"/><rect x="88" y="54" width="30" height="4"/><rect x="160" y="52" width="40" height="4"/></g>
+  <g fill="#5a3a20"><path d="M64 70 h8 v14 h-8 q0 -6 4 -6 q4 0 4 6Z"/><rect x="98" y="66" width="8" height="8"/><rect x="170" y="64" width="6" height="6"/><rect x="66" y="50" width="6" height="6"/></g>
+  <!-- stragan -->
+  <path d="M120 72 L160 70 V76 L120 78Z" fill="#c84a3a"/>
+  <path d="M122 78 V100 M158 76 V100" stroke="#6a4a2a" stroke-width="1.4"/>
+  <rect x="120" y="88" width="40" height="4" fill="#8a6a3a"/>
+  <g fill="#c8a040"><ellipse cx="128" cy="85" rx="4" ry="3"/><ellipse cx="138" cy="84" rx="3.4" ry="4"/><ellipse cx="148" cy="85" rx="4" ry="3"/></g>
+  <!-- droga -->
+  <path d="M0 98 H200 V200 H0Z" fill="#d8b888"/>
+  <g fill="#c8a878"><ellipse cx="60" cy="108" rx="6" ry="1"/><ellipse cx="150" cy="114" rx="8" ry="1.4"/></g>
+  <!-- sandał -->
+  <g transform="translate(100 110) rotate(-14)"><path d="M-10 0 Q-12 -4 -6 -5 H8 Q12 -4 10 0 Q8 3 -8 3Z" fill="#8a5a2a"/><path d="M-4 -5 Q0 -10 4 -5 M-2 -5 L-4 2 M2 -5 L4 2" stroke="#5a3a1a" stroke-width="1" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#241a0e"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zwierzogród: wielka metropolia zwierząt w słońcu, w jednym kadrze dzielnica wiecznego śniegu, pustynne wieże z wentylatorami i parujący las deszczowy, przez miasto przejeżdża kolej, a na chodniku leży policyjna odznaka obok długopisu w kształcie marchewki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9ae8"/><stop offset="1" stop-color="#c8ecff"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- tundra -->
+  <path d="M56 90 L72 56 L86 72 L96 50 L108 90Z" fill="#e8f4ff"/>
+  <!-- centrum -->
+  <g fill="#8ab8d8"><rect x="108" y="40" width="12" height="56"/><rect x="122" y="30" width="10" height="66"/><rect x="134" y="44" width="12" height="52"/></g>
+  <g fill="#e8f8ff" opacity=".6"><rect x="110" y="44" width="2" height="40"/><rect x="124" y="34" width="2" height="50"/></g>
+  <!-- pustynia -->
+  <g fill="#e8a050"><path d="M148 96 V60 Q154 54 160 60 V96Z"/><path d="M164 96 V70 H176 V96Z"/></g>
+  <g transform="translate(154 52)"><circle r="5" fill="none" stroke="#a86a2a" stroke-width="1"/><path d="M-5 0 H5 M0 -5 V5" stroke="#a86a2a" stroke-width="1"/></g>
+  <!-- las deszczowy -->
+  <g fill="#2a8a4a"><ellipse cx="186" cy="70" rx="12" ry="16"/><ellipse cx="196" cy="80" rx="8" ry="12"/></g>
+  <g fill="#e8f8f0" opacity=".5"><ellipse cx="184" cy="56" rx="10" ry="4"/></g>
+  <!-- kolej -->
+  <path d="M50 86 H200" stroke="#5a6a7a" stroke-width="2"/>
+  <g transform="translate(80 80)"><rect x="0" y="0" width="34" height="6" rx="3" fill="#f8f8f8"/><g fill="#3a6ab0"><rect x="4" y="1.4" width="5" height="3"/><rect x="12" y="1.4" width="5" height="3"/><rect x="20" y="1.4" width="5" height="3"/></g></g>
+  <!-- chodnik -->
+  <path d="M0 96 H200 V200 H0Z" fill="#c8c0b8"/>
+  <g stroke="#a8a098" stroke-width=".6"><path d="M0 104 H200 M40 96 V124 M100 96 V124 M160 96 V124"/></g>
+  <!-- odznaka i marchewka -->
+  <g transform="translate(96 112)"><path d="M0 -8 L2.4 -3 L8 -2.4 L4 1.6 L5 7 L0 4.4 L-5 7 L-4 1.6 L-8 -2.4 L-2.4 -3Z" fill="#e8c040" stroke="#a8802a" stroke-width=".6"/><circle r="2.4" fill="#3a5ab0"/></g>
+  <g transform="translate(130 112) rotate(-20)"><path d="M-10 -2 L8 0 L-10 2Z" fill="#ff8a1a"/><path d="M-10 0 L-14 -3 M-10 0 L-14 0 M-10 0 L-14 3" stroke="#3aa84a" stroke-width="1.2"/><g stroke="#c86a1a" stroke-width=".4"><path d="M-6 -1.4 V-.4 M-2 -1 V0 M2 -.6 V.4"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#14181e"/>
+</svg>
