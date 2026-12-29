@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- K-popowe łowczynie demonów: nocny Seul z wieżą na wzgórzu, scena koncertowa w różowych reflektorach, trzy sylwetki z bronią, złota tarcza światła nad miastem, w tłumie świecą oczy demonów -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0420"/><stop offset=".6" stop-color="#4a0a5a"/><stop offset="1" stop-color="#c83a8a"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb0e8" stop-opacity=".6"/><stop offset="1" stop-color="#ffb0e8" stop-opacity="0"/></linearGradient>
+    <radialGradient id="z" cx=".5" cy="1" r=".9"><stop offset=".7" stop-color="#ffd25a" stop-opacity="0"/><stop offset=".85" stop-color="#ffd25a" stop-opacity=".5"/><stop offset="1" stop-color="#ffd25a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- złota tarcza nad miastem -->
+  <ellipse cx="100" cy="120" rx="110" ry="96" fill="url(#z)"/>
+  <!-- wzgórze z wieżą -->
+  <path d="M120 96 Q144 78 172 96Z" fill="#1a0828"/>
+  <path d="M145 86 V60 M141 66 H149 M142 72 H148" stroke="#1a0828" stroke-width="2"/><rect x="141" y="62" width="8" height="4" fill="#ff5ab0"/>
+  <!-- miasto -->
+  <path d="M0 106 V86 H12 V78 H22 V92 H34 V72 H44 V96 H56 V84 H66 V100 H134 V90 H146 V96 H160 V82 H170 V94 H184 V80 H200 V106Z" fill="#14061e"/>
+  <g fill="#3ae8ff" opacity=".6"><rect x="16" y="84" width="2" height="2"/><rect x="38" y="80" width="2" height="2"/><rect x="60" y="90" width="2" height="2"/><rect x="164" y="88" width="2" height="2"/><rect x="188" y="86" width="2" height="2"/></g>
+  <!-- reflektory -->
+  <path d="M60 0 L80 104 H92Z M140 0 L108 104 H120Z" fill="url(#r)"/>
+  <!-- scena -->
+  <path d="M30 118 L44 104 H156 L170 118Z" fill="#2a0a3a"/>
+  <path d="M44 104 H156" stroke="#ff5ab0" stroke-width="1.6"/>
+  <!-- trzy sylwetki -->
+  <g fill="#0a0212">
+    <circle cx="78" cy="76" r="3.6"/><path d="M75 74 Q78 66 84 72 L86 86 L82 84Z"/><path d="M75 80 H81 L83 104 H79 L78 94 L77 104 H73Z"/>
+    <circle cx="100" cy="72" r="3.8"/><path d="M96 70 Q100 62 104 70 L105 92 H95Z" opacity=".9"/><path d="M96 76 H104 L106 104 H101 L100 94 L99 104 H94Z"/>
+    <circle cx="122" cy="76" r="3.6"/><path d="M119 80 H125 L127 104 H123 L122 94 L121 104 H117Z"/>
+  </g>
+  <path d="M81 82 L94 62" stroke="#ffd25a" stroke-width="1.6"/><path d="M104 80 L112 54" stroke="#3ae8ff" stroke-width="1.6"/><path d="M125 82 Q134 70 128 60" stroke="#ff5ab0" stroke-width="1.6" fill="none"/>
+  <!-- tłum z oczami demonów -->
+  <path d="M0 126 Q10 118 20 124 Q30 116 40 124 Q50 118 60 124 Q70 116 80 124 Q90 118 100 124 Q110 116 120 124 Q130 118 140 124 Q150 116 160 124 Q170 118 180 124 Q190 116 200 124 V200 H0Z" fill="#0a0212"/>
+  <g fill="#ff3a3a"><circle cx="38" cy="126" r=".9"/><circle cx="42" cy="126" r=".9"/><circle cx="148" cy="126" r=".9"/><circle cx="152" cy="126" r=".9"/></g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mama i tata: przedmieście o zmierzchu, z telewizora w salonie bije dziwny szum, w otwartych drzwiach stoi sylwetka ojca z piłą, na trawniku porzucony dziecięcy rowerek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1a3a"/><stop offset=".6" stop-color="#6a3a5a"/><stop offset="1" stop-color="#e88a5a"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a3a"/><stop offset="1" stop-color="#c81a1a"/></linearGradient>
+    <radialGradient id="tv" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c8f0ff" stop-opacity=".8"/><stop offset="1" stop-color="#5ac8ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- dom -->
+  <path d="M40 124 V76 L100 40 L160 76 V124Z" fill="#e8dcc8"/>
+  <path d="M32 78 L100 36 L168 78" stroke="#3a2a2a" stroke-width="4" fill="none"/>
+  <rect x="62" y="56" width="10" height="20" fill="#3a2a2a"/>
+  <!-- okno z telewizorem -->
+  <rect x="52" y="86" width="26" height="20" fill="#2a3a5a"/>
+  <circle cx="65" cy="96" r="14" fill="url(#tv)"/>
+  <g stroke="#fff" stroke-width=".6" opacity=".7"><path d="M56 92 H74 M54 96 H76 M56 100 H72"/></g>
+  <path d="M65 86 V106 M52 96 H78" stroke="#c8b8a0" stroke-width="1.2"/>
+  <!-- drzwi i ojciec z piłą -->
+  <rect x="96" y="80" width="22" height="44" fill="url(#d)"/>
+  <g fill="#120a0a"><circle cx="107" cy="90" r="4"/><path d="M101 95 H113 L115 124 H99Z"/></g>
+  <g transform="rotate(-18 118 108)"><path d="M114 104 H136 L134 112 H114Z" fill="#c8c8d0"/><path d="M116 112 L118 114 L120 112 L122 114 L124 112 L126 114 L128 112 L130 114 L132 112" stroke="#c8c8d0" stroke-width=".8" fill="none"/><rect x="108" y="103" width="7" height="9" rx="2" fill="#120a0a"/></g>
+  <!-- okno piętra -->
+  <rect x="126" y="86" width="22" height="18" fill="#2a3a5a"/><path d="M137 86 V104 M126 95 H148" stroke="#c8b8a0" stroke-width="1.2"/>
+  <!-- trawnik -->
+  <path d="M0 124 H200 V200 H0Z" fill="#1a2a1a"/>
+  <path d="M96 124 L86 200 H128 L118 124Z" fill="#8a8a84" opacity=".5"/>
+  <!-- rowerek -->
+  <g fill="none" stroke="#e8c83a" stroke-width="1.6"><circle cx="54" cy="136" r="6"/><circle cx="72" cy="136" r="6"/><path d="M54 136 L60 128 H68 L72 136 M60 128 L64 136 H72 M68 128 L66 124 M58 126 H62"/></g>
+</svg>

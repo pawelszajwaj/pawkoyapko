@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Naga broń: słoneczne Los Angeles, radiowóz wbity w hydrant, z którego bije fontanna wody, obok detektyw w prochowcu z pistoletem stoi z kamienną miną, nad nimi spada fortepian w siatce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9ae0"/><stop offset=".7" stop-color="#a8d8f0"/><stop offset="1" stop-color="#f0e8d0"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8f8ff"/><stop offset="1" stop-color="#8ad0ff" stop-opacity=".2"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- budynki -->
+  <path d="M0 116 V60 H36 V116Z M164 116 V70 H200 V116Z" fill="#e8d0b0"/>
+  <g fill="#6a9ac8"><rect x="6" y="68" width="8" height="8"/><rect x="20" y="68" width="8" height="8"/><rect x="6" y="84" width="8" height="8"/><rect x="20" y="84" width="8" height="8"/><rect x="170" y="78" width="8" height="8"/><rect x="184" y="78" width="8" height="8"/></g>
+  <!-- spadający fortepian -->
+  <g transform="rotate(14 130 44)">
+    <path d="M116 36 H146 Q152 36 152 44 Q144 46 142 52 H116Z" fill="#14141a"/>
+    <rect x="116" y="50" width="26" height="3" fill="#f4f4f4"/>
+    <path d="M118 53 V60 M140 53 V60" stroke="#14141a" stroke-width="1.6"/>
+    <path d="M114 34 L130 20 L154 34" stroke="#5a4a3a" stroke-width=".8" fill="none"/>
+  </g>
+  <path d="M124 20 V8 M136 20 V8" stroke="#5a4a3a" stroke-width=".6" stroke-dasharray="2 2"/>
+  <!-- fontanna z hydrantu -->
+  <path d="M74 116 Q70 80 60 60 Q76 76 78 54 Q84 76 98 62 Q86 84 84 116Z" fill="url(#w)"/>
+  <g fill="#e8f8ff"><circle cx="58" cy="70" r="1.6"/><circle cx="96" cy="70" r="1.4"/><circle cx="66" cy="54" r="1.2"/><circle cx="90" cy="56" r="1.2"/></g>
+  <rect x="76" y="110" width="8" height="12" rx="2" fill="#e8302a"/>
+  <!-- chodnik i ulica -->
+  <path d="M0 116 H200 V200 H0Z" fill="#5a5a60"/>
+  <path d="M0 124 H200" stroke="#c8c8c8" stroke-width="2"/>
+  <!-- radiowóz wbity w hydrant -->
+  <g transform="rotate(-8 60 128)">
+    <path d="M34 134 V124 L42 122 L50 114 H72 L80 122 L90 124 V134Z" fill="#14141a"/>
+    <path d="M44 122 V128 H86 V122" fill="#f4f4f4"/>
+    <rect x="58" y="110" width="4" height="4" fill="#e8302a"/><rect x="62" y="110" width="4" height="4" fill="#2a6ae8"/>
+    <circle cx="44" cy="134" r="5" fill="#0a0a0a"/><circle cx="80" cy="134" r="5" fill="#0a0a0a"/>
+  </g>
+  <!-- detektyw w prochowcu -->
+  <g fill="#c8a878"><circle cx="134" cy="94" r="4.4" fill="#2a2420"/><path d="M128 100 H140 L144 130 H124Z"/></g>
+  <path d="M130 100 L136 112 L140 100" fill="#f4f4f4"/>
+  <path d="M140 104 L152 96" stroke="#c8a878" stroke-width="3" stroke-linecap="round"/><path d="M152 96 l6 -2 l-1 -3 l-6 2Z" fill="#14141a"/>
+  <path d="M128 130 V140 M140 130 V140" stroke="#2a2420" stroke-width="3"/>
+</svg>

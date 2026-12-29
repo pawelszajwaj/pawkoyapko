@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Jedna bitwa po drugiej: pustynna droga jak kolejka górska, fale wzgórz w rozgrzanym powietrzu, samochód wyskakuje na grzbiet, za nim w oddali drugi; nad horyzontem blade słońce w mgiełce -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ab0c8"/><stop offset=".55" stop-color="#e8d8c0"/><stop offset="1" stop-color="#f0c890"/></linearGradient>
+    <radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffbe8"/><stop offset="1" stop-color="#fffbe8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8945a"/><stop offset="1" stop-color="#6a4a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <circle cx="140" cy="54" r="26" fill="url(#s)"/>
+  <!-- dalekie góry -->
+  <path d="M0 84 L30 72 L60 80 L96 66 L130 78 L170 68 L200 76 V100 H0Z" fill="#b8a8a0" opacity=".7"/>
+  <!-- falujące wzgórza z drogą -->
+  <path d="M0 112 Q20 96 40 108 Q60 92 80 104 Q100 88 120 100 Q140 86 160 98 Q180 86 200 96 V200 H0Z" fill="url(#h)"/>
+  <path d="M100 94 Q96 100 98 106 Q92 114 100 120 Q88 132 100 146 Q80 166 100 200" stroke="#2a2420" stroke-width="10" fill="none"/>
+  <path d="M100 94 Q96 100 98 106 Q92 114 100 120 Q88 132 100 146 Q80 166 100 200" stroke="#f0d870" stroke-width=".8" fill="none" stroke-dasharray="3 4"/>
+  <!-- dalekie auto -->
+  <rect x="96" y="92" width="6" height="3" rx="1" fill="#2a2420"/>
+  <!-- auto na grzbiecie -->
+  <g transform="rotate(-6 100 118)">
+    <path d="M82 122 V114 L90 112 L96 104 H110 L116 112 L122 114 V122Z" fill="#c82a2a"/>
+    <path d="M98 106 H108 L112 112 H94Z" fill="#3a4a5a"/>
+    <circle cx="90" cy="123" r="4" fill="#140c0a"/><circle cx="114" cy="123" r="4" fill="#140c0a"/>
+  </g>
+  <path d="M78 128 Q70 132 60 130 M80 132 Q66 138 54 136" stroke="#e8d0a8" stroke-width="2" opacity=".6" fill="none"/>
+  <!-- kaktusy i słupy -->
+  <path d="M44 112 V96 M40 104 V100 H44 M48 106 V102 H44" stroke="#3a3020" stroke-width="2" fill="none"/>
+  <path d="M150 108 V86 M146 88 H154" stroke="#3a3020" stroke-width="1.2"/>
+  <!-- drgające powietrze -->
+  <path d="M0 102 Q20 100 40 102 T80 102 T120 102 T160 102 T200 102" stroke="#fff" stroke-width="1" opacity=".3" fill="none"/>
+</svg>

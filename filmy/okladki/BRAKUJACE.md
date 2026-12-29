@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 81 · brakuje: 134**
+**Gotowe: 91 · brakuje: 124**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-10080273.svg` | K-popowe łowczynie demonów (KPop Demon Hunters) | 2025 | Animacja, Musical, Fantasy | obejrzane · ★7 |
-| `film-10059894.svg` | Jedna bitwa po drugiej (One Battle After Another) | 2025 | Dramat, Kryminał, Thriller | obejrzane · ★6 |
-| `film-10078600.svg` | Exit 8 (8-ban deguchi) | 2025 | Psychologiczny, Thriller | obejrzane · ★6 |
-| `film-10044479.svg` | Wielki marsz (The Long Walk) | 2025 | Thriller | obejrzane · ★7 |
-| `film-629795.svg` | Boże, błogosław Amerykę (God Bless America) | 2011 | Dramat, Komedia | obejrzane · ★7 |
-| `film-10021811.svg` | Naga broń (The Naked Gun) | 2025 | Akcja, Komedia | obejrzane · ★6 |
-| `film-603930.svg` | Pod skórą (Under the Skin) | 2013 | Sci-Fi, Thriller | obejrzane · ★4 |
-| `film-10030488.svg` | Superman | 2025 | Akcja, Sci-Fi | obejrzane · ★6 |
-| `film-765124.svg` | Mama i tata (Mom and Dad) | 2017 | Horror | obejrzane · ★7 |
-| `film-629688.svg` | Raid (Serbuan maut) | 2011 | Akcja | obejrzane · ★8 |
 | `film-832339.svg` | Mission: Impossible - The Final Reckoning | 2025 | Sensacyjny | obejrzane · ★6 |
 | `film-10061426.svg` | Grzesznicy (Sinners) | 2025 | Horror | obejrzane · ★7 |
 | `film-10014621.svg` | Thunderbolts* | 2025 | Akcja, Sci-Fi | obejrzane · ★5 |
@@ -149,18 +139,24 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10011435.svg` — Morska bestia
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10019588.svg` — Hipnoza
+- `film-10021811.svg` — Naga broń
 - `film-10029625.svg` — Tron: Ares
+- `film-10030488.svg` — Superman
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
 - `film-10042731.svg` — Iron Lung
+- `film-10044479.svg` — Wielki marsz
 - `film-10047841.svg` — Projekt Hail Mary
 - `film-10048611.svg` — Baw się dobrze i przeżyj
 - `film-10056999.svg` — Wielki Marty
 - `film-10057628.svg` — Lalka
 - `film-10059300.svg` — Wujek Foliarz
+- `film-10059894.svg` — Jedna bitwa po drugiej
 - `film-10075167.svg` — Resident Evil
 - `film-10075493.svg` — Dziki Koń Dziewięć
 - `film-10075964.svg` — Tajny agent
+- `film-10078600.svg` — Exit 8
+- `film-10080273.svg` — K-popowe łowczynie demonów
 - `film-10090550.svg` — Normal
 - `film-10093937.svg` — Super Mario Galaxy Film
 - `film-10099388.svg` — Backrooms. Bez wyjścia
@@ -211,11 +207,15 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
 - `film-596885.svg` — John ginie na końcu
+- `film-603930.svg` — Pod skórą
 - `film-614165.svg` — Operacja Argo
+- `film-629688.svg` — Raid
+- `film-629795.svg` — Boże, błogosław Amerykę
 - `film-658802.svg` — Przełęcz ocalonych
 - `film-736182.svg` — Manchester by the Sea
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
+- `film-765124.svg` — Mama i tata
 - `film-7851.svg` — Mortal Kombat
 - `film-795349.svg` — Shrek 5
 - `film-816343.svg` — Mutafukaz

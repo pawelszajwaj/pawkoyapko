@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Superman: wschód słońca nad wielkim miastem ze szkła, postać w czerwonej pelerynie wzbija się pionowo w górę, zostawiając smugę; za nią pędzi mały biały pies w pelerynie -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a4aa8"/><stop offset=".55" stop-color="#7ab8e8"/><stop offset=".85" stop-color="#ffd8a0"/><stop offset="1" stop-color="#ffb070"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a5a8a"/><stop offset=".5" stop-color="#8ab0d0"/><stop offset="1" stop-color="#2a4a7a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g transform="translate(0 18)">
+  <!-- smuga lotu -->
+  <path d="M96 120 L102 120 L106 50 H98Z" fill="url(#t)"/>
+  <!-- postać lecąca w górę -->
+  <g transform="rotate(8 102 44)">
+    <path d="M98 50 Q92 66 88 82 Q100 74 108 82 Q106 66 106 50Z" fill="#e82a2a"/>
+    <g fill="#1a3a8a"><circle cx="102" cy="34" r="4"/><path d="M98 38 H106 L106 54 H98Z"/><path d="M99 54 L98 66 M105 54 L106 66" stroke="#1a3a8a" stroke-width="2.6" stroke-linecap="round"/></g>
+    <path d="M99 38 L97 26 M105 38 L107 26" stroke="#1a3a8a" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M98 50 H106" stroke="#e82a2a" stroke-width="2"/>
+  </g>
+  </g>
+  <!-- pies w pelerynie -->
+  <g transform="translate(132 70) rotate(-30)">
+    <ellipse cx="0" cy="0" rx="7" ry="3.4" fill="#f4f4f4"/><circle cx="7" cy="-2" r="2.8" fill="#f4f4f4"/><path d="M8 -4 L10 -7 L10 -3Z" fill="#f4f4f4"/>
+    <path d="M-2 -3 Q-10 -8 -16 -2 Q-8 0 -2 1Z" fill="#e82a2a"/>
+    <path d="M-5 3 L-8 6 M4 3 L7 6" stroke="#f4f4f4" stroke-width="1.6"/>
+  </g>
+  <!-- miasto ze szkła -->
+  <g fill="url(#b)">
+    <rect x="30" y="84" width="20" height="40"/><path d="M54 124 V70 L62 60 L70 70 V124Z"/><rect x="74" y="90" width="18" height="34"/>
+    <rect x="112" y="80" width="18" height="44"/><path d="M134 124 V66 H150 V124Z"/><rect x="154" y="88" width="16" height="36"/>
+  </g>
+  <path d="M62 60 V50 M142 66 V54" stroke="#3a5a8a" stroke-width="1"/>
+  <g fill="#ffd8a0" opacity=".7"><rect x="36" y="92" width="2" height="2"/><rect x="60" y="80" width="2" height="2"/><rect x="118" y="90" width="2" height="2"/><rect x="140" y="76" width="2" height="2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a2440"/>
+</svg>

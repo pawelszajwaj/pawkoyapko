@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pod skórą: czarna pustka bez ścian, lustrzana czarna podłoga jak smoła, samotna naga sylwetka powoli zanurza się w odbiciu; jedyne światło to wąski, zimny pas z góry -->
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f0ff" stop-opacity=".35"/><stop offset="1" stop-color="#e8f0ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a80" stop-opacity=".5"/><stop offset="1" stop-color="#5a6a80" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#020204"/>
+  <path d="M88 0 H112 L120 120 H80Z" fill="url(#l)"/>
+  <!-- tafla -->
+  <path d="M0 108 H200" stroke="#2a3040" stroke-width=".6"/>
+  <ellipse cx="100" cy="108" rx="34" ry="3" fill="#3a4a60" opacity=".4"/>
+  <!-- sylwetka zanurzona do kolan -->
+  <g fill="#c8ccd4">
+    <circle cx="100" cy="68" r="4.6"/>
+    <path d="M95 74 H105 L106 92 L104 108 H96 L94 92Z"/>
+    <path d="M95 76 L91 96 M105 76 L109 96" stroke="#c8ccd4" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <!-- odbicie w tafli -->
+  <g fill="url(#r)">
+    <path d="M96 108 H104 L106 124 L105 142 H95 L94 124Z"/>
+    <circle cx="100" cy="148" r="4.6"/>
+  </g>
+  <!-- kręgi na tafli -->
+  <ellipse cx="100" cy="110" rx="20" ry="2" fill="none" stroke="#5a6a80" stroke-width=".5" opacity=".5"/>
+  <ellipse cx="100" cy="112" rx="40" ry="3.6" fill="none" stroke="#5a6a80" stroke-width=".4" opacity=".3"/>
+  <!-- druga, ciemna postać idąca tyłem -->
+  <g fill="#0c0c10"><circle cx="64" cy="82" r="3.4"/><path d="M60 86 H68 L69 108 H59Z"/></g>
+  <path d="M60 108 H68" stroke="#3a4a60" stroke-width=".6" opacity=".5"/>
+</svg>
