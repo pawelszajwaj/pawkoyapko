@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Shrek: ponury zamek na skalistej wyspie pośród jeziora wrzącej lawy pod czerwonym niebem, do bramy prowadzi długi, rozchwiany most linowy z drewnianych desek, wokół walają się zbroje, a na kamieniu na pierwszym planie leży piernikowe ciasteczko z guzikami z żelek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0e0e"/><stop offset="1" stop-color="#a83a1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- zamek -->
+  <g fill="#2a1a1a">
+    <path d="M120 70 L130 40 H170 L180 70Z"/>
+    <rect x="132" y="28" width="10" height="16"/><path d="M130 28 L137 16 L144 28Z"/>
+    <rect x="158" y="24" width="10" height="20"/><path d="M156 24 L163 12 L170 24Z"/>
+  </g>
+  <g fill="#ff8a1a" opacity=".7"><rect x="146" y="48" width="4" height="6"/><rect x="136" y="34" width="2" height="3"/></g>
+  <!-- lawa -->
+  <path d="M0 70 H200 V96 H0Z" fill="#e8501a"/>
+  <g fill="#ffd040" opacity=".7"><ellipse cx="30" cy="80" rx="12" ry="2"/><ellipse cx="90" cy="86" rx="16" ry="2"/><ellipse cx="160" cy="88" rx="12" ry="2"/></g>
+  <!-- most linowy -->
+  <path d="M40 96 Q90 84 124 70" stroke="#5a3a1e" stroke-width="3" fill="none"/>
+  <g stroke="#3a2410" stroke-width=".6"><path d="M48 92 V95 M60 89 V92 M72 86 V89 M84 83 V86 M96 80 V83 M108 76 V79 M118 73 V76"/></g>
+  <path d="M40 90 Q90 78 124 64" stroke="#c8a878" stroke-width=".6" fill="none"/>
+  <!-- brzeg -->
+  <path d="M0 94 H200 V200 H0Z" fill="#3a2a24"/>
+  <g fill="#8a8e96"><path d="M150 104 Q156 98 162 104Z"/><rect x="170" y="100" width="6" height="4"/></g>
+  <!-- ciasteczko -->
+  <g transform="translate(100 108)"><circle cy="-7" r="4" fill="#c8843a"/><path d="M-3 -4 L-9 -2 L-9 1 L-3 0 L-4 8 H-1 L0 3 L1 3 L2 8 H5 L4 0 L9 1 L9 -2 L3 -4Z" fill="#c8843a"/><g fill="#ff3a5a"><circle cy="-1" r="1"/></g><g fill="#3ae86a"><circle cy="2" r="1"/></g><g fill="#f8f8f8"><circle cx="-1.4" cy="-7.6" r=".6"/><circle cx="1.4" cy="-7.6" r=".6"/></g><path d="M-1.4 -5.6 Q0 -4.6 1.4 -5.6" stroke="#f8f8f8" stroke-width=".5" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0604"/>
+</svg>

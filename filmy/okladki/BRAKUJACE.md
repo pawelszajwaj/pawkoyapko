@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 620 · brakuje: 17**
+**Gotowe: 630 · brakuje: 7**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-9509.svg` | Shrek | 2001 | Animacja, Familijny, Komedia | obejrzane · ★8 |
-| `film-137747.svg` | Bękarty wojny (Inglourious Basterds) | 2009 | Wojenny | obejrzane · ★8 |
-| `film-487211.svg` | Kac Vegas (The Hangover) | 2009 | Komedia | obejrzane · ★6 |
-| `film-299113.svg` | Avatar | 2009 | Sci-Fi | obejrzane · ★7 |
-| `film-236351.svg` | Mroczny Rycerz (The Dark Knight) | 2008 | Sci-Fi, Akcja | obejrzane · ★8 |
-| `film-217801.svg` | Jestem legendą (I Am Legend) | 2007 | Sci-Fi, Horror | obejrzane · ★8 |
-| `film-37889.svg` | Bruce Wszechmogący (Bruce Almighty) | 2003 | Fantasy, Komedia | obejrzane · ★6 |
-| `film-37309.svg` | Piraci z Karaibów: Klątwa Czarnej Perły (Pirates of the Caribbean: The Curse of the Black Pearl) | 2003 | Fantasy, Przygodowy | obejrzane · ★9 |
-| `film-32014.svg` | Epoka lodowcowa (Ice Age) | 2002 | Animacja, Komedia, Przygodowy | obejrzane · ★8 |
-| `film-6878.svg` | Król Lew (The Lion King) | 1994 | Animacja, Familijny | obejrzane · ★9 |
 | `film-1065.svg` | Władca Pierścieni: Drużyna Pierścienia (The Lord of the Rings: The Fellowship of the Ring) | 2001 | Przygodowy, Fantasy | obejrzane · ★9 |
 | `film-1048.svg` | Skazani na Shawshank (The Shawshank Redemption) | 1994 | Dramat | obejrzane · ★9 |
 | `film-1039.svg` | Pulp Fiction | 1994 | Gangsterski | obejrzane · ★10 |
@@ -179,6 +169,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-133588.svg` — 13. dzielnica
 - `film-133925.svg` — Shrek Forever
 - `film-136005.svg` — Infiltracja
+- `film-137747.svg` — Bękarty wojny
 - `film-138713.svg` — Spider-Man 3
 - `film-1394.svg` — Przyczajony tygrys, ukryty smok
 - `film-142402.svg` — Harry Potter i Książę Półkrwi
@@ -199,11 +190,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-206047.svg` — Jaja w tropikach
 - `film-207.svg` — Żołnierze kosmosu
 - `film-21.svg` — Buntownik z wyboru
+- `film-217801.svg` — Jestem legendą
 - `film-219794.svg` — Flash
 - `film-219796.svg` — Captain America: Pierwsze starcie
 - `film-219972.svg` — Kot w butach
 - `film-220748.svg` — Scott Pilgrim kontra świat
 - `film-227672.svg` — Hot Fuzz - Ostre psy
+- `film-236351.svg` — Mroczny Rycerz
 - `film-239166.svg` — Aż poleje się krew
 - `film-247603.svg` — Nacho Libre
 - `film-255725.svg` — Madagaskar 2
@@ -215,6 +208,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-282892.svg` — Życie Pi
 - `film-283651.svg` — Opowieści z Ziemiomorza
 - `film-298736.svg` — Rings
+- `film-299113.svg` — Avatar
 - `film-30571.svg` — Harry Potter i Kamień Filozoficzny
 - `film-30588.svg` — Szybcy i wściekli
 - `film-30630.svg` — Mulholland Drive
@@ -233,6 +227,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-31828.svg` — Płatny morderca
 - `film-31831.svg` — K-PAX
 - `film-31864.svg` — Piękny umysł
+- `film-32014.svg` — Epoka lodowcowa
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-32225.svg` — Pianista
@@ -272,9 +267,11 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-35914.svg` — 28 dni później
 - `film-36447.svg` — Ostatni samuraj
 - `film-371515.svg` — Avengers
+- `film-37309.svg` — Piraci z Karaibów: Klątwa Czarnej Perły
 - `film-37511.svg` — Tożsamość
 - `film-375547.svg` — Mamma Mia!
 - `film-375629.svg` — Interstellar
+- `film-37889.svg` — Bruce Wszechmogący
 - `film-390538.svg` — Fehérlófia
 - `film-3933.svg` — Armia ciemności
 - `film-394398.svg` — Wielki Mike. The Blind Side
@@ -318,6 +315,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-4833.svg` — Człowiek z blizną
 - `film-483796.svg` — Merida Waleczna
 - `film-486991.svg` — Zombie SS
+- `film-487211.svg` — Kac Vegas
 - `film-487478.svg` — Tron: Dziedzictwo
 - `film-489066.svg` — Kick-Ass
 - `film-491118.svg` — Piraci z Karaibów: Na nieznanych wodach
@@ -433,6 +431,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-685183.svg` — Wielka Szóstka
 - `film-687215.svg` — Batman v Superman: Świt sprawiedliwości
 - `film-687674.svg` — Wolny strzelec
+- `film-6878.svg` — Król Lew
 - `film-693758.svg` — Avengers: Wojna bez granic
 - `film-6938.svg` — Kłamca, kłamca
 - `film-694378.svg` — Bogowie
@@ -639,6 +638,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls
 - `film-94738.svg` — W 80 dni dookoła świata
+- `film-9509.svg` — Shrek
 - `film-95492.svg` — Ja, robot
 - `film-95746.svg` — Harry Potter i Czara Ognia
 - `film-95747.svg` — Mad Max: Na drodze gniewu

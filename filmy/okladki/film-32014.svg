@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Epoka lodowcowa: wnętrze wielkiej lodowej jaskini w błękitnym świetle, w przezroczystych ścianach lodu zamarzły dziwne przedmioty z innych epok, w tym mały spodek z antenką, ze stropu zwisają sople, a na lodowej podłodze na pierwszym planie leży jeden samotny żołądź -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a4a7a"/><stop offset="1" stop-color="#8ac8e8"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany lodu -->
+  <path d="M0 28 Q40 40 50 96 H0Z" fill="#5a9ac8" opacity=".8"/>
+  <path d="M200 28 Q160 40 150 96 H200Z" fill="#5a9ac8" opacity=".8"/>
+  <!-- sople -->
+  <g fill="#c8ecff"><path d="M60 28 L64 44 L68 28Z"/><path d="M80 28 L83 38 L86 28Z"/><path d="M110 28 L114 48 L118 28Z"/><path d="M134 28 L137 40 L140 28Z"/><path d="M150 28 L152 36 L154 28Z"/></g>
+  <!-- przedmioty w lodzie -->
+  <g opacity=".7">
+    <g transform="translate(24 56)"><ellipse rx="10" ry="3" fill="#8a8e96"/><path d="M-5 -1 Q0 -7 5 -1Z" fill="#a8d8f0"/><path d="M0 -6 V-10" stroke="#8a8e96" stroke-width=".8"/><circle cy="-10" r="1" fill="#ff5a3a"/></g>
+    <g transform="translate(176 60) rotate(30)"><path d="M-8 0 L0 -12 L8 0Z" fill="#6a6a6a"/><rect x="-1" y="0" width="2" height="8" fill="#5a3a1e"/></g>
+    <g transform="translate(32 82)"><ellipse rx="8" ry="3" fill="#6a5a4a"/></g>
+  </g>
+  <!-- prześwit -->
+  <ellipse cx="100" cy="72" rx="40" ry="24" fill="#e8f8ff" opacity=".2"/>
+  <!-- podłoga lodowa -->
+  <path d="M0 92 Q100 86 200 94 V200 H0Z" fill="#c8e8f8"/>
+  <g stroke="#a8d0e8" stroke-width=".6"><path d="M20 104 L60 100 M120 110 L170 104"/></g>
+  <!-- żołądź -->
+  <g transform="translate(100 108) rotate(-14)"><ellipse cy="3" rx="5" ry="6" fill="#a8743a"/><path d="M-6 -1 Q0 -6 6 -1 Q0 1 -6 -1Z" fill="#6a4a2a"/><path d="M0 -4 V-7" stroke="#5a3a1e" stroke-width="1"/><g stroke="#5a3a1e" stroke-width=".4"><path d="M-4 -2 L-2 0 M0 -3 V-1 M4 -2 L2 0"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0a1218"/>
+</svg>

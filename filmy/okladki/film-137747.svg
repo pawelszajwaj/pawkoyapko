@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bękarty wojny: elegancki paryski kinoteatr nocą w 1944 roku, fasadę przesłaniają długie, czerwone płachty, a wokół stoją czarne limuzyny, w ciasnej kabinie projekcyjnej na pierwszym planie piętrzą się metalowe puszki z łatwopalną taśmą filmową, a obok leży otwarte pudełko zapałek -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0a14"/><stop offset="1" stop-color="#2a1a20"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- kino -->
+  <rect x="50" y="36" width="130" height="58" fill="#c8b898"/>
+  <path d="M46 36 H184 L176 28 H54Z" fill="#a8987a"/>
+  <rect x="80" y="44" width="70" height="10" fill="#ffe8a0"/>
+  <g fill="#b81a1a"><rect x="60" y="40" width="12" height="50"/><rect x="158" y="40" width="12" height="50"/></g>
+  <g fill="#8a0e0e"><rect x="60" y="40" width="2" height="50"/><rect x="158" y="40" width="2" height="50"/></g>
+  <g fill="#3a2418"><path d="M88 94 V70 Q100 62 112 70 V94Z"/><path d="M118 94 V70 Q130 62 142 70 V94Z"/></g>
+  <g fill="#ffd890" opacity=".7"><circle cx="84" cy="62" r="1.4"/><circle cx="146" cy="62" r="1.4"/></g>
+  <!-- limuzyny -->
+  <g fill="#0a0a0a"><path d="M10 96 V90 L16 88 L22 84 H38 L44 88 L52 90 V96Z"/><path d="M150 96 V90 L156 88 L162 84 H178 L184 88 L192 90 V96Z"/></g>
+  <!-- kabina projekcyjna -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a1e18"/>
+  <g transform="translate(96 102)">
+    <g fill="#8a8e96"><ellipse cy="6" rx="12" ry="3"/><rect x="-12" y="2" width="24" height="4"/><ellipse cy="2" rx="12" ry="3" fill="#a8acb4"/></g>
+    <g fill="#8a8e96"><rect x="-11" y="-4" width="22" height="4"/><ellipse cy="-4" rx="11" ry="2.8" fill="#a8acb4"/></g>
+    <g fill="#8a8e96"><rect x="-10" y="-10" width="20" height="4"/><ellipse cy="-10" rx="10" ry="2.6" fill="#a8acb4"/></g>
+    <circle cy="-10" r="2" fill="#5a5e66"/>
+  </g>
+  <g transform="translate(128 106)"><rect x="-6" y="-4" width="12" height="7" fill="#e8c040"/><rect x="-6" y="-4" width="12" height="2" fill="#c81a1a"/><g fill="#f8f4e8"><rect x="-4" y="-7" width="1" height="5"/><rect x="-1" y="-8" width="1" height="5"/></g><g fill="#c81a1a"><circle cx="-3.5" cy="-7.4" r=".9"/><circle cx="-.5" cy="-8.4" r=".9"/></g></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060406"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Avatar: nocny las na obcym księżycu świecący bioluminescencją, pośrodku polany rośnie wielkie drzewo o zwisających jak wierzba świecących różowo-fioletowych pnączach, a nad mchem na pierwszym planie unosi się delikatne, świecące nasiono przypominające meduzę -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1a"/><stop offset="1" stop-color="#0a1a2a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- drzewa w tle -->
+  <g fill="#0a1424"><rect x="10" y="30" width="10" height="66"/><rect x="180" y="30" width="12" height="66"/><rect x="40" y="40" width="8" height="56"/></g>
+  <g fill="#3ae8ff" opacity=".5"><circle cx="15" cy="60" r="1.4"/><circle cx="186" cy="50" r="1.4"/><circle cx="44" cy="70" r="1.4"/></g>
+  <!-- drzewo dusz -->
+  <g transform="translate(110 0)">
+    <path d="M-6 96 Q-8 70 -4 56 Q-14 50 -24 52 Q-10 44 0 50 Q10 44 24 52 Q14 50 4 56 Q8 70 6 96Z" fill="#2a1a3a"/>
+    <path d="M-40 54 Q0 30 40 54" fill="none" stroke="#2a1a3a" stroke-width="2"/>
+    <g stroke="#e85aff" stroke-width="1" opacity=".85"><path d="M-36 54 V82 M-30 50 V88 M-22 46 V90 M-14 44 V86 M-6 44 V92 M6 44 V92 M14 44 V86 M22 46 V90 M30 50 V88 M36 54 V82"/></g>
+    <g fill="#ffaaff"><circle cx="-30" cy="88" r=".8"/><circle cx="-14" cy="86" r=".8"/><circle cx="6" cy="92" r=".8"/><circle cx="22" cy="90" r=".8"/></g>
+    <ellipse cx="0" cy="70" rx="44" ry="26" fill="#c85aff" opacity=".12"/>
+  </g>
+  <!-- mech -->
+  <path d="M0 94 H200 V200 H0Z" fill="#0a1a24"/>
+  <g fill="#3ae8c8" opacity=".6"><ellipse cx="30" cy="104" rx="8" ry="1.6"/><ellipse cx="160" cy="108" rx="10" ry="1.6"/><ellipse cx="70" cy="114" rx="6" ry="1.4"/></g>
+  <!-- nasiono -->
+  <g transform="translate(96 100)"><path d="M-5 0 Q0 -6 5 0Z" fill="#f8f8ff"/><g stroke="#f8f8ff" stroke-width=".5" opacity=".8"><path d="M-4 0 Q-5 4 -4 8 M-1 0 Q-2 5 -1 9 M2 0 Q3 5 2 9 M4 0 Q5 4 4 8"/></g><circle r="10" fill="#e8f8ff" opacity=".2"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#02050a"/>
+</svg>

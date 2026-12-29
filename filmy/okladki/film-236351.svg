@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mroczny Rycerz: pusty magazyn w porcie nocą, pośrodku płonie ogromny stos banknotów rzucający pomarańczowe światło na mokry beton, przez otwartą bramę widać rozświetlone miasto, a na posadzce na pierwszym planie leży srebrna moneta z jedną stroną czystą, a drugą osmaloną -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a0e"/><stop offset="1" stop-color="#2a1e1a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- brama z miastem -->
+  <rect x="140" y="40" width="44" height="54" fill="#14203a"/>
+  <g fill="#3a4a6a"><rect x="144" y="56" width="8" height="38"/><rect x="156" y="48" width="10" height="46"/><rect x="170" y="60" width="10" height="34"/></g>
+  <g fill="#ffd890" opacity=".7"><rect x="146" y="62" width="2" height="2"/><rect x="160" y="54" width="2" height="2"/><rect x="174" y="66" width="2" height="2"/></g>
+  <g stroke="#1a1a1e" stroke-width="2"><path d="M140 40 V94 M184 40 V94 M140 40 H184"/></g>
+  <!-- belki dachu -->
+  <g stroke="#1e1a18" stroke-width="2"><path d="M0 34 H200 M40 28 V96 M100 28 V96"/></g>
+  <!-- stos pieniędzy w ogniu -->
+  <g transform="translate(90 92)">
+    <path d="M-30 0 L-18 -14 L0 -20 L18 -14 L30 0Z" fill="#6a8a5a"/>
+    <g fill="#8aaa78"><rect x="-20" y="-10" width="10" height="5"/><rect x="-6" y="-16" width="10" height="5"/><rect x="8" y="-10" width="10" height="5"/></g>
+    <path d="M-20 -10 Q-22 -30 -10 -40 Q-8 -28 0 -48 Q8 -30 12 -40 Q22 -28 20 -10Z" fill="#ff6a1a"/>
+    <path d="M-10 -12 Q-12 -26 -2 -32 Q2 -22 8 -30 Q12 -20 10 -12Z" fill="#ffd040"/>
+    <circle cy="-20" r="36" fill="#ff8a1a" opacity=".15"/>
+  </g>
+  <!-- beton -->
+  <path d="M0 94 H200 V200 H0Z" fill="#2a2420"/>
+  <ellipse cx="90" cy="100" rx="50" ry="4" fill="#ff8a1a" opacity=".2"/>
+  <!-- moneta -->
+  <g transform="translate(120 110)"><ellipse rx="7" ry="3.4" fill="#c8ccd4"/><ellipse rx="5" ry="2.4" fill="none" stroke="#a8acb4" stroke-width=".6"/><path d="M0 -3.4 A7 3.4 0 0 1 0 3.4 A5 2.4 0 0 0 0 -3.4Z" fill="#2a2420" opacity=".8"/><path d="M2 -2 L4 0 L2 2" stroke="#1a1410" stroke-width=".4" fill="none"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#060504"/>
+</svg>

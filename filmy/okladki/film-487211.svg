@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Kac Vegas: dach luksusowego hotelu nad Las Vegas o świcie, w dole gasną neony bulwaru, przy krawędzi dachu leżą przewrócone leżaki i rozsypane konfetti, a na pierwszym planie po dachu spaceruje zdezorientowana kura obok rozsypanych żetonów do pokera -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6ab0"/><stop offset=".6" stop-color="#ff9a8a"/><stop offset="1" stop-color="#ffe0b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- miasto -->
+  <g fill="#4a3a5a"><rect x="50" y="50" width="16" height="42"/><rect x="70" y="40" width="12" height="52"/><path d="M90 92 V48 L96 40 L102 48 V92Z"/><rect x="120" y="54" width="20" height="38"/><rect x="146" y="44" width="14" height="48"/><rect x="166" y="58" width="20" height="34"/></g>
+  <path d="M96 40 V28" stroke="#4a3a5a" stroke-width="1.4"/>
+  <g fill="#ff5ab0" opacity=".8"><rect x="52" y="56" width="12" height="3"/><rect x="122" y="60" width="16" height="3"/></g>
+  <g fill="#5ae8ff" opacity=".8"><rect x="72" y="50" width="8" height="2"/><rect x="168" y="64" width="16" height="2"/></g>
+  <g fill="#ffd23a" opacity=".8"><rect x="148" y="52" width="10" height="2"/></g>
+  <!-- dach -->
+  <path d="M0 90 H200 V200 H0Z" fill="#8a8a94"/>
+  <rect x="0" y="90" width="200" height="3" fill="#6a6a74"/>
+  <!-- leżaki -->
+  <g transform="translate(60 98) rotate(160)" stroke="#f8f8f8" stroke-width="1.4" fill="none"><path d="M-10 0 H6 L12 -6"/><path d="M-8 0 V4 M4 0 V4"/></g>
+  <g transform="translate(160 100)" stroke="#f8f8f8" stroke-width="1.4" fill="none"><path d="M-10 0 H6 L12 -6"/></g>
+  <g fill="#ff5ab0"><rect x="40" y="104" width="2" height="1"/><rect x="150" y="108" width="2" height="1"/></g><g fill="#ffd23a"><rect x="70" y="110" width="2" height="1"/><rect x="140" y="104" width="2" height="1"/></g>
+  <!-- kura -->
+  <g transform="translate(100 104)"><ellipse rx="7" ry="5" fill="#f8f4ec"/><circle cx="6" cy="-5" r="3" fill="#f8f4ec"/><path d="M5 -8 L6 -10 L7 -8 L8 -10 L9 -7Z" fill="#e81a1a"/><path d="M9 -5 L11 -4 L9 -3Z" fill="#e8a020"/><circle cx="7" cy="-5.4" r=".5" fill="#1a1a1a"/><path d="M-7 -2 L-11 -6 L-9 0Z" fill="#e8e4dc"/><path d="M-2 5 V9 M2 5 V9" stroke="#e8a020" stroke-width="1"/></g>
+  <!-- żetony -->
+  <g><ellipse cx="124" cy="112" rx="4" ry="1.6" fill="#c81a1a"/><ellipse cx="130" cy="114" rx="4" ry="1.6" fill="#1a3ab0"/><ellipse cx="120" cy="116" rx="4" ry="1.6" fill="#1a1a1a"/><ellipse cx="80" cy="114" rx="4" ry="1.6" fill="#3a8a3a"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0c10"/>
+</svg>
