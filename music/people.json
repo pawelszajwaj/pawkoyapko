@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Beggin - Original Version",
+     "artists": "Madcon",
+     "image": "https://i.scdn.co/image/ab67616d00004851065650b72a110b1c120f355d",
+     "url": "https://open.spotify.com/track/7eXrGBrl1mBKhxlWX0IoOQ",
+     "played_at": "2026-12-29T10:43:11.802Z"
+    },
+    {
+     "name": "Black Skinhead",
+     "artists": "Kanye West",
+     "image": "https://i.scdn.co/image/ab67616d000048511dacfbc31cc873d132958af9",
+     "url": "https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4",
+     "played_at": "2026-12-29T10:39:32.589Z"
+    },
+    {
+     "name": "BURN IT DOWN",
+     "artists": "Linkin Park",
+     "image": "https://i.scdn.co/image/ab67616d00004851987fb4c5ec8790e9f637a4a4",
+     "url": "https://open.spotify.com/track/7oVEtyuv9NBmnytsCIsY5I",
+     "played_at": "2026-12-29T10:36:24.103Z"
+    },
+    {
+     "name": "Everyday (feat. Rod Stewart, Miguel & Mark Ronson)",
+     "artists": "A$AP Rocky, Rod Stewart, Miguel, Mark Ronson",
+     "image": "https://i.scdn.co/image/ab67616d0000485149efdc44d0733042f8b99d57",
+     "url": "https://open.spotify.com/track/2N3U8uTYhjX2KwGT0pf5x0",
+     "played_at": "2026-12-29T10:32:33.291Z"
+    },
+    {
      "name": "All Caps",
      "artists": "Madvillain, Madlib, MF DOOM",
      "image": "https://i.scdn.co/image/ab67616d000048513e3bb917af94bd82074c5d47",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485155e83ec48590149240b381dd",
      "url": "https://open.spotify.com/track/3rPdFmD6ZWIPBzeYd76FwZ",
      "played_at": "2026-12-28T22:21:56.850Z"
-    },
-    {
-     "name": "Obvious Guy",
-     "artists": "Alfie Templeman",
-     "image": "https://i.scdn.co/image/ab67616d00004851cc3916e33f145d99541c4605",
-     "url": "https://open.spotify.com/track/0LZbOlYdwrFbe0unSOBkVX",
-     "played_at": "2026-12-28T22:18:33.587Z"
-    },
-    {
-     "name": "Seasons (Waiting on You) - BADBADNOTGOOD Reinterpretation",
-     "artists": "Future Islands, BADBADNOTGOOD",
-     "image": "https://i.scdn.co/image/ab67616d000048510b61a0859c9d0775c82cc479",
-     "url": "https://open.spotify.com/track/5hY5OIvR2PSCFjJgxJ6Csh",
-     "played_at": "2026-12-28T22:15:11.034Z"
-    },
-    {
-     "name": "Femme FantoÌ‚me",
-     "artists": "Lockhart, Flora Fishbach",
-     "image": "https://i.scdn.co/image/ab67616d00004851be3d650e029363d73713b39f",
-     "url": "https://open.spotify.com/track/7AxvbiA33YaRmtLVYBMbIP",
-     "played_at": "2026-12-28T22:11:27.481Z"
-    },
-    {
-     "name": "Gold",
-     "artists": "NoMBe",
-     "image": "https://i.scdn.co/image/ab67616d0000485105cefef856e9aebb4fd6f068",
-     "url": "https://open.spotify.com/track/0OmsKQvx2ebnNkf4MQEffh",
-     "played_at": "2026-12-28T22:07:38.778Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T10:31:08+00:00"
+   "updated_at": "2026-12-29T10:45:50+00:00"
   }
  ]
 }
