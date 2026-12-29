@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 71 · brakuje: 144**
+**Gotowe: 81 · brakuje: 134**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-107587.svg` | Sekretne życie Waltera Mitty (The Secret Life of Walter Mitty) | 2013 | Fantasy, Komedia, Dramat | obejrzane · ★7 |
-| `film-877096.svg` | Żywy czy martwy: Film z serii "Na noże" (Wake Up Dead Man: A Knives Out Mystery) | 2025 | Dramat, Komedia, Kryminał | obejrzane · ★7 |
-| `film-34184.svg` | Statek miłości (Boat Trip) | 2002 | Komedia | obejrzane · ★5 |
-| `film-10042731.svg` | Iron Lung | 2026 | Sci-Fi, Horror | obejrzane · ★7 |
-| `film-30840.svg` | Trzynaste piętro (The Thirteenth Floor) | 1999 | Sci-Fi, Thriller | obejrzane · ★7 |
-| `film-31828.svg` | Płatny morderca (Dip huet seung hung) | 1989 | Kryminał | obejrzane · ★7 |
-| `film-10059300.svg` | Wujek Foliarz | 2025 | Komedia | obejrzane · ★5 |
-| `film-124942.svg` | Miejski łowca (Sing si lip yan) | 1993 | Sztuki walki, Komedia rom. | obejrzane · ★7 |
-| `film-502713.svg` | Cztery lwy (Four Lions) | 2010 | Dramat, Komedia, Kryminał | obejrzane · ★7 |
-| `film-10029625.svg` | Tron: Ares | 2025 | Sci-Fi, Akcja | obejrzane · ★7 |
 | `film-10080273.svg` | K-popowe łowczynie demonów (KPop Demon Hunters) | 2025 | Animacja, Musical, Fantasy | obejrzane · ★7 |
 | `film-10059894.svg` | Jedna bitwa po drugiej (One Battle After Another) | 2025 | Dramat, Kryminał, Thriller | obejrzane · ★6 |
 | `film-10078600.svg` | Exit 8 (8-ban deguchi) | 2025 | Psychologiczny, Thriller | obejrzane · ★6 |
@@ -159,12 +149,15 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10011435.svg` — Morska bestia
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10019588.svg` — Hipnoza
+- `film-10029625.svg` — Tron: Ares
 - `film-10033704.svg` — Witajcie w Hope
 - `film-10035859.svg` — Zniknięcia
+- `film-10042731.svg` — Iron Lung
 - `film-10047841.svg` — Projekt Hail Mary
 - `film-10048611.svg` — Baw się dobrze i przeżyj
 - `film-10056999.svg` — Wielki Marty
 - `film-10057628.svg` — Lalka
+- `film-10059300.svg` — Wujek Foliarz
 - `film-10075167.svg` — Resident Evil
 - `film-10075493.svg` — Dziki Koń Dziewięć
 - `film-10075964.svg` — Tajny agent
@@ -180,11 +173,13 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10133825.svg` — Zobaczysz wszystko
 - `film-1041.svg` — Ben Hur
 - `film-106269.svg` — Interstella 5555
+- `film-107587.svg` — Sekretne życie Waltera Mitty
 - `film-114802.svg` — Playtime
 - `film-11815.svg` — Wykidajło
 - `film-12077.svg` — Ściśle tajne
 - `film-12136.svg` — Żyć i umrzeć w Los Angeles
 - `film-124613.svg` — Kod da Vinci
+- `film-124942.svg` — Miejski łowca
 - `film-1262.svg` — Stowarzyszenie Umarłych Poetów
 - `film-1333.svg` — Cela
 - `film-144.svg` — Piąty element
@@ -192,22 +187,26 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-179.svg` — Szeregowiec Ryan
 - `film-187.svg` — Titanic
 - `film-283651.svg` — Opowieści z Ziemiomorza
+- `film-30840.svg` — Trzynaste piętro
 - `film-309678.svg` — Turecki Spiderman
 - `film-31041.svg` — Obłędny rycerz
 - `film-31407.svg` — Pieśni z drugiego piętra
 - `film-31419.svg` — Helikopter w ogniu
 - `film-31686.svg` — Dzień próby
+- `film-31828.svg` — Płatny morderca
 - `film-31831.svg` — K-PAX
 - `film-31864.svg` — Piękny umysł
 - `film-32023.svg` — Taśma
 - `film-32090.svg` — Byle do jutra
 - `film-335872.svg` — Wielkie kino
+- `film-34184.svg` — Statek miłości
 - `film-390538.svg` — Fehérlófia
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
 - `film-4292.svg` — Bohater ostatniej akcji
 - `film-468296.svg` — Slumdog. Milioner z ulicy
+- `film-502713.svg` — Cztery lwy
 - `film-506934.svg` — Wielki Gatsby
 - `film-5355.svg` — Edward Nożycoręki
 - `film-544545.svg` — Jesteś Bogiem
@@ -225,5 +224,6 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-823398.svg` — Łowca potworów
 - `film-825.svg` — Szósty zmysł
 - `film-862867.svg` — Podejrzana
+- `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-9190.svg` — Rocky
 - `film-94702.svg` — Puls

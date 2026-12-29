@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Miejski łowca: nocny wycieczkowiec w neonach widziany od dołu, nad kominem fajerwerki, a na tle fajerwerków sylwetka w wyskoku z kopnięciem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0420"/><stop offset=".7" stop-color="#2a0a4a"/><stop offset="1" stop-color="#0a2a4a"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f0f8"/><stop offset="1" stop-color="#a8a0c0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- fajerwerki -->
+  <g stroke-linecap="round" stroke-width="1.4">
+    <g stroke="#ff5ab0"><path d="M70 40 l0 -12 M70 40 l9 -8 M70 40 l12 0 M70 40 l9 8 M70 40 l0 12 M70 40 l-9 8 M70 40 l-12 0 M70 40 l-9 -8"/></g>
+    <g stroke="#ffd23a"><path d="M140 52 l0 -10 M140 52 l7 -7 M140 52 l10 0 M140 52 l7 7 M140 52 l0 10 M140 52 l-7 7 M140 52 l-10 0 M140 52 l-7 -7"/></g>
+    <g stroke="#3ae8ff"><path d="M108 32 l0 -6 M108 32 l5 -4 M108 32 l6 0 M108 32 l5 4 M108 32 l-5 4 M108 32 l-6 0 M108 32 l-5 -4"/></g>
+  </g>
+  <!-- wyskok z kopnięciem -->
+  <g fill="#05020c">
+    <circle cx="96" cy="58" r="4"/>
+    <path d="M92 62 L100 62 L104 74 L96 76Z"/>
+    <path d="M102 72 L122 64 M96 76 L88 90" stroke="#05020c" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M93 64 L84 56 M100 63 L108 56" stroke="#05020c" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <!-- statek od dołu -->
+  <path d="M10 130 L24 104 H176 L190 130Z" fill="url(#s)"/>
+  <path d="M30 104 V94 H170 V104Z" fill="#d8d0e8"/>
+  <path d="M56 94 V86 H144 V94Z" fill="#c8c0d8"/>
+  <path d="M120 86 V70 H134 V86Z" fill="#e8302a"/><rect x="120" y="70" width="14" height="4" fill="#14081e"/>
+  <g fill="#ffd27a"><rect x="34" y="97" width="3" height="3"/><rect x="42" y="97" width="3" height="3"/><rect x="50" y="97" width="3" height="3"/><rect x="58" y="97" width="3" height="3"/><rect x="66" y="97" width="3" height="3"/><rect x="74" y="97" width="3" height="3"/><rect x="82" y="97" width="3" height="3"/><rect x="118" y="97" width="3" height="3"/><rect x="126" y="97" width="3" height="3"/><rect x="134" y="97" width="3" height="3"/><rect x="142" y="97" width="3" height="3"/><rect x="150" y="97" width="3" height="3"/><rect x="158" y="97" width="3" height="3"/></g>
+  <path d="M24 112 H176" stroke="#ff5ab0" stroke-width="1.4"/><path d="M20 118 H180" stroke="#3ae8ff" stroke-width="1"/>
+  <path d="M30 104 L100 80 L170 104" stroke="#ffd27a" stroke-width=".5" stroke-dasharray="2 3" fill="none"/>
+  <!-- woda -->
+  <path d="M0 130 H200 V200 H0Z" fill="#05081a"/>
+  <path d="M30 136 V160 M60 136 V150 M140 136 V156 M170 136 V148" stroke="#ff5ab0" stroke-width="2" opacity=".35" stroke-dasharray="3 4"/>
+</svg>

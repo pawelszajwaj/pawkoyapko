@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Statek miłości: pokład wycieczkowca w pełnym słońcu, turkusowy basen, koło ratunkowe, tęczowe proporczyki na linach, na horyzoncie wyspa z palmami -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ab0f0"/><stop offset="1" stop-color="#c8f0ff"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7af0f0"/><stop offset="1" stop-color="#1ab0c8"/></linearGradient>
+    <radialGradient id="s" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fffbe0"/><stop offset=".3" stop-color="#fff2a0" stop-opacity=".8"/><stop offset=".6" stop-color="#fff2a0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <rect width="200" height="200" fill="url(#s)"/>
+  <!-- morze i wyspa -->
+  <rect y="78" width="200" height="30" fill="#1a8ac8"/>
+  <path d="M120 80 Q140 70 166 80Z" fill="#3a8a4a"/><path d="M144 76 Q146 66 142 60" stroke="#2a5a2a" stroke-width="1.2" fill="none"/><path d="M142 60 q-6 -1 -9 3 M142 60 q6 -2 9 2 M142 60 q-3 -5 -8 -4" stroke="#2a5a2a" stroke-width="1" fill="none"/>
+  <!-- liny z proporczykami -->
+  <path d="M20 30 Q100 56 180 30" stroke="#fff" stroke-width=".8" fill="none"/>
+  <g>
+    <path d="M40 38 l4 8 l4 -7Z" fill="#e8302a"/><path d="M56 43 l4 8 l4 -7Z" fill="#ff8a1a"/><path d="M72 46 l4 8 l4 -7Z" fill="#ffd21a"/><path d="M88 48 l4 8 l4 -7Z" fill="#3ac83a"/>
+    <path d="M104 48 l4 8 l4 -7Z" fill="#2a6ae8"/><path d="M120 46 l4 8 l4 -7Z" fill="#8a3ac8"/><path d="M136 43 l4 8 l4 -7Z" fill="#e8302a"/><path d="M152 38 l4 8 l4 -7Z" fill="#ff8a1a"/>
+  </g>
+  <!-- reling i pokład -->
+  <path d="M0 108 H200 V200 H0Z" fill="#f4f2ec"/>
+  <path d="M0 104 H200 M0 98 H200" stroke="#fff" stroke-width="1.6"/>
+  <path d="M10 98 V108 M40 98 V108 M70 98 V108 M100 98 V108 M130 98 V108 M160 98 V108 M190 98 V108" stroke="#fff" stroke-width="1.6"/>
+  <!-- basen -->
+  <path d="M46 116 H154 L164 140 H36Z" fill="url(#b)"/>
+  <path d="M60 124 Q70 120 80 124 T100 124 T120 124 T140 124 M50 132 Q60 128 70 132 T90 132 T110 132 T130 132 T150 132" stroke="#fff" stroke-width="1" fill="none" opacity=".7"/>
+  <!-- koło ratunkowe -->
+  <circle cx="160" cy="86" r="10" fill="none" stroke="#e8302a" stroke-width="5"/>
+  <circle cx="160" cy="86" r="10" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="7.85 7.85"/>
+  <!-- leżak -->
+  <path d="M36 114 L46 100 H58 L54 114Z" fill="#ff8a1a"/><path d="M36 114 L40 118 M54 114 L56 118" stroke="#8a5a2a" stroke-width="1.4"/>
+  <path d="M0 150 H200 V200 H0Z" fill="#c8c0b0" opacity=".4"/>
+</svg>

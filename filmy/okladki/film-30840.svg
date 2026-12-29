@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Trzynaste piętro: Los Angeles 1937 w złotym świetle, wieżowiec art déco i stary samochód, a z boku świat zamienia się w zieloną siatkę z linii -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a40"/><stop offset=".6" stop-color="#c8865a"/><stop offset="1" stop-color="#f0c88a"/></linearGradient>
+    <linearGradient id="f" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#020a06"/><stop offset=".6" stop-color="#020a06" stop-opacity=".8"/><stop offset="1" stop-color="#020a06" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wieżowiec art déco -->
+  <path d="M60 120 V60 H68 V48 H74 V36 L80 26 L86 36 V48 H92 V60 H100 V120Z" fill="#4a2e2a"/>
+  <path d="M70 66 V116 M76 66 V116 M84 66 V116 M90 66 V116" stroke="#e8b070" stroke-width=".8" opacity=".6"/>
+  <path d="M30 120 V84 H52 V120Z M106 120 V90 H124 V120Z" fill="#5a3a30"/>
+  <!-- zielona siatka wypierająca świat -->
+  <rect x="110" y="0" width="90" height="200" fill="url(#f)"/>
+  <g stroke="#3aff7a" stroke-width=".7" fill="none" opacity=".85">
+    <path d="M130 0 V200 M142 0 V200 M154 0 V200 M166 0 V200 M178 0 V200 M190 0 V200"/>
+    <path d="M124 20 H200 M126 40 H200 M128 60 H200 M130 80 H200 M128 100 H200 M126 120 H200 M124 140 H200"/>
+    <path d="M130 120 L148 90 H170 L176 120 M148 90 V60 H166 V90" stroke-width="1"/>
+  </g>
+  <path d="M124 0 V200" stroke="#3aff7a" stroke-width="1.4" opacity=".6" stroke-dasharray="4 3"/>
+  <!-- ulica -->
+  <path d="M0 120 H124 V200 H0Z" fill="#2a1a18"/>
+  <path d="M0 126 H124" stroke="#e8b070" stroke-width=".8" opacity=".5"/>
+  <!-- stary samochód -->
+  <g fill="#140c0c">
+    <path d="M38 132 Q40 120 52 118 L60 108 H82 Q90 110 92 118 H104 Q112 120 112 130 V134 H38Z"/>
+    <circle cx="52" cy="134" r="6"/><circle cx="98" cy="134" r="6"/>
+    <path d="M40 126 Q36 132 34 134" stroke="#140c0c" stroke-width="3" fill="none"/>
+  </g>
+  <path d="M64 112 H80 V118 H60Z" fill="#c8a070" opacity=".5"/>
+  <circle cx="110" cy="124" r="2" fill="#ffe0a0"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Cztery lwy: szary świt nad szeregowcami w Sheffield, kominy i anteny, po grzbiecie wzgórza idzie gęsiego czterech nieporadnych facetów, na płocie siedzi wrona -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a7a8a"/><stop offset=".6" stop-color="#c8c4b8"/><stop offset="1" stop-color="#e8d4b0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- wzgórze z czterema postaciami -->
+  <path d="M0 82 Q60 56 120 66 Q160 72 200 64 V120 H0Z" fill="#7a8a6a"/>
+  <g fill="#2a2a2e">
+    <circle cx="70" cy="56" r="2.4"/><path d="M68 59 H72 L73 68 H67Z"/>
+    <circle cx="82" cy="58" r="2.4"/><path d="M80 61 H84 L85 70 H79Z"/>
+    <circle cx="94" cy="58" r="3"/><path d="M91 62 H97 L99 72 H89Z"/>
+    <circle cx="108" cy="60" r="2.2"/><path d="M106 63 H110 L111 72 H105Z"/>
+  </g>
+  <path d="M66 68 L64 72 M73 68 L75 72 M79 70 L77 74 M85 70 L87 74 M90 72 L88 76 M98 72 L100 76 M105 72 L104 76 M111 72 L113 76" stroke="#2a2a2e" stroke-width="1.2"/>
+  <path d="M97 64 L104 56" stroke="#2a2a2e" stroke-width="1"/><path d="M103 54 h4 v3 h-4Z" fill="#e8302a"/>
+  <!-- szeregowce -->
+  <path d="M0 120 V94 L10 88 L20 94 L30 88 L40 94 L50 88 L60 94 L70 88 L80 94 L90 88 L100 94 L110 88 L120 94 L130 88 L140 94 L150 88 L160 94 L170 88 L180 94 L190 88 L200 94 V120Z" fill="#5a3a30"/>
+  <g fill="#3a2a24"><rect x="14" y="80" width="4" height="10"/><rect x="54" y="80" width="4" height="10"/><rect x="94" y="80" width="4" height="10"/><rect x="134" y="80" width="4" height="10"/><rect x="174" y="80" width="4" height="10"/></g>
+  <path d="M36 88 V78 M32 80 H40 M116 88 V76 M112 78 H120" stroke="#3a2a24" stroke-width="1"/>
+  <g fill="#e8e0c8" opacity=".75"><rect x="6" y="100" width="6" height="6"/><rect x="26" y="100" width="6" height="6"/><rect x="66" y="100" width="6" height="6" fill="#ffd890"/><rect x="106" y="100" width="6" height="6"/><rect x="146" y="100" width="6" height="6" fill="#ffd890"/><rect x="186" y="100" width="6" height="6"/></g>
+  <!-- ulica z płotem i wroną -->
+  <path d="M0 120 H200 V200 H0Z" fill="#2a2628"/>
+  <path d="M120 116 H180" stroke="#4a3a34" stroke-width="2"/><path d="M124 116 V126 M136 116 V126 M148 116 V126 M160 116 V126 M172 116 V126" stroke="#4a3a34" stroke-width="2"/>
+  <g fill="#0c0c10"><ellipse cx="150" cy="111" rx="5" ry="3.4"/><circle cx="155" cy="108" r="2.2"/><path d="M157 108 L161 109 L157 110Z"/><path d="M146 112 L140 114 L146 110Z"/></g>
+</svg>

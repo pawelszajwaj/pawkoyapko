@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Żywy czy martwy (Na noże): kamienny kościół w małym miasteczku w burzową noc, świecący witraż, krzyże na cmentarzu, otwarte drzwi krypty z ciepłym światłem -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060610"/><stop offset=".7" stop-color="#20223a"/><stop offset="1" stop-color="#3a3448"/></linearGradient>
+    <radialGradient id="w" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0b0"/><stop offset=".5" stop-color="#e8a040"/><stop offset="1" stop-color="#8a3a6a"/></radialGradient>
+    <radialGradient id="k" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcc70" stop-opacity=".7"/><stop offset="1" stop-color="#ffcc70" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <path d="M150 0 L140 30 L148 32 L132 64" stroke="#e8e8ff" stroke-width="1.6" fill="none"/>
+  <path d="M150 0 L140 30 L148 32 L132 64" stroke="#9a9aff" stroke-width="5" fill="none" opacity=".25"/>
+  <!-- kościół -->
+  <path d="M50 120 V74 L80 52 L110 74 V120Z" fill="#2a2834"/>
+  <path d="M100 120 V54 L114 30 L128 54 V120Z" fill="#24222e"/>
+  <path d="M114 30 V20 M110 24 H118" stroke="#24222e" stroke-width="2"/>
+  <path d="M46 76 L80 50 L114 76" stroke="#14121c" stroke-width="2.4" fill="none"/>
+  <!-- witraż -->
+  <path d="M70 100 V82 Q80 70 90 82 V100Z" fill="url(#w)"/>
+  <path d="M80 74 V100 M70 88 H90 M72 82 L88 98 M88 82 L72 98" stroke="#2a2834" stroke-width="1"/>
+  <path d="M110 70 Q114 64 118 70 V82 H110Z" fill="#ffd890" opacity=".7"/>
+  <!-- otwarte drzwi krypty -->
+  <circle cx="114" cy="112" r="16" fill="url(#k)"/>
+  <rect x="108" y="102" width="12" height="18" fill="#ffcc70"/><path d="M108 102 L102 104 V122 L108 120Z" fill="#14121c"/>
+  <!-- cmentarz -->
+  <path d="M0 118 Q100 110 200 120 V200 H0Z" fill="#0c0c14"/>
+  <g fill="#14141e"><path d="M28 130 V118 H24 V114 H28 V110 H32 V114 H36 V118 H32 V130Z"/><path d="M146 128 V114 a6 6 0 0 1 12 0 V128Z"/><path d="M166 132 V120 H162 V116 H166 V112 H170 V116 H174 V120 H170 V132Z"/><path d="M40 134 V124 a5 5 0 0 1 10 0 V134Z"/></g>
+  <!-- deszcz -->
+  <path d="M40 20 l-3 12 M70 34 l-3 12 M96 14 l-3 12 M160 50 l-3 12 M40 80 l-3 12 M168 90 l-3 12 M60 50 l-3 12" stroke="#c8c8e8" stroke-width=".6" opacity=".5"/>
+</svg>

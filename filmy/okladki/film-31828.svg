@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Płatny morderca: wnętrze kaplicy, setki świec na ołtarzu, wysokie okno z niebieskim światłem, przez kaplicę zrywa się stado białych gołębi -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="1" stop-color="#2a1a20"/></linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ac8ff"/><stop offset="1" stop-color="#2a4a8a"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ff" stop-opacity=".35"/><stop offset="1" stop-color="#bfe0ff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="c" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd890" stop-opacity=".8"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>
+    <g id="d"><path d="M0 0 Q-6 -8 -14 -6 Q-8 -2 -4 2Z M0 0 Q6 -10 14 -10 Q8 -4 4 2Z"/><ellipse cx="0" cy="2" rx="5" ry="2.4"/><circle cx="5" cy="1" r="1.6"/></g>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno -->
+  <path d="M84 96 V44 Q84 30 100 30 Q116 30 116 44 V96Z" fill="url(#o)"/>
+  <path d="M100 30 V96 M84 60 H116 M84 78 H116" stroke="#14141e" stroke-width="2"/>
+  <path d="M84 96 L56 160 H144 L116 96Z" fill="url(#p)"/>
+  <!-- kolumny -->
+  <path d="M30 0 H48 V140 H30Z M152 0 H170 V140 H152Z" fill="#14101a"/>
+  <!-- ołtarz ze świecami -->
+  <ellipse cx="100" cy="116" rx="60" ry="20" fill="url(#c)"/>
+  <rect x="54" y="116" width="92" height="12" fill="#1a1016"/>
+  <g fill="#fff0d0">
+    <rect x="58" y="108" width="2" height="8"/><rect x="64" y="104" width="2" height="12"/><rect x="70" y="110" width="2" height="6"/><rect x="76" y="106" width="2" height="10"/><rect x="82" y="102" width="2" height="14"/><rect x="88" y="108" width="2" height="8"/>
+    <rect x="110" y="108" width="2" height="8"/><rect x="116" y="102" width="2" height="14"/><rect x="122" y="106" width="2" height="10"/><rect x="128" y="110" width="2" height="6"/><rect x="134" y="104" width="2" height="12"/><rect x="140" y="108" width="2" height="8"/>
+  </g>
+  <g fill="#ffcc4a"><circle cx="59" cy="107" r="1.2"/><circle cx="65" cy="103" r="1.2"/><circle cx="71" cy="109" r="1.2"/><circle cx="77" cy="105" r="1.2"/><circle cx="83" cy="101" r="1.2"/><circle cx="89" cy="107" r="1.2"/><circle cx="111" cy="107" r="1.2"/><circle cx="117" cy="101" r="1.2"/><circle cx="123" cy="105" r="1.2"/><circle cx="129" cy="109" r="1.2"/><circle cx="135" cy="103" r="1.2"/><circle cx="141" cy="107" r="1.2"/></g>
+  <!-- gołębie -->
+  <g fill="#f4f4f8">
+    <use href="#d" transform="translate(70 60)"/><use href="#d" transform="translate(128 52) scale(-1.1 1.1)"/><use href="#d" transform="translate(92 80) scale(.8)"/>
+    <use href="#d" transform="translate(140 84) scale(-.9 .9)"/><use href="#d" transform="translate(60 88) scale(.7)"/><use href="#d" transform="translate(112 66) scale(.6)"/>
+  </g>
+  <!-- posadzka -->
+  <path d="M0 128 H200 V200 H0Z" fill="#0c080c"/>
+  <path d="M100 128 L60 200 M100 128 L140 200 M0 150 H200" stroke="#2a1a20" stroke-width="1"/>
+</svg>
