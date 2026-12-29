@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Nie!: pustynna dolina w Kalifornii o zmierzchu, nad wzgórzami wisi jedna nieruchoma, podejrzanie płaska chmura, na ranczu stoi rząd kolorowych dmuchanych ludzików-reklam pochylonych w jedną stronę, a w kurzu leży moneta -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a6a"/><stop offset=".6" stop-color="#c87a5a"/><stop offset="1" stop-color="#ffc88a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- chmura -->
+  <path d="M56 40 Q60 30 76 32 Q84 24 100 28 Q116 22 128 32 Q144 30 146 40 Q146 46 136 46 H64 Q54 46 56 40Z" fill="#8a7a9a"/>
+  <path d="M64 46 H136" stroke="#5a4a6a" stroke-width="1"/>
+  <!-- wzgórza -->
+  <path d="M0 80 Q30 60 60 74 Q90 56 130 70 Q170 54 200 72 V200 H0Z" fill="#6a4a3a"/>
+  <path d="M0 92 Q100 86 200 94 V200 H0Z" fill="#a8784a"/>
+  <!-- ludziki -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M60 110 Q58 96 66 86 M66 92 L74 86 M64 94 L56 90" stroke="#3ab0ff" stroke-width="4"/>
+    <path d="M96 110 Q94 94 102 84 M102 90 L110 84 M100 92 L92 88" stroke="#ff5a3a" stroke-width="4"/>
+    <path d="M132 110 Q130 96 138 86 M138 92 L146 86 M136 94 L128 90" stroke="#ffd23a" stroke-width="4"/>
+  </g>
+  <g fill="#5a3a2a"><rect x="56" y="108" width="8" height="4"/><rect x="92" y="108" width="8" height="4"/><rect x="128" y="108" width="8" height="4"/></g>
+  <!-- moneta -->
+  <ellipse cx="158" cy="116" rx="4" ry="1.6" fill="#e8c870"/>
+  <path d="M0 124 H200 V200 H0Z" fill="#1e140c"/>
+</svg>

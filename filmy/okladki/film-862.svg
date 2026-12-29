@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Zielona mila: długi więzienny korytarz o podłodze z wyblakłego zielonego linoleum, ciągnie się w głąb ku zamkniętym drzwiom, po bokach kraty cel, w smudze ciepłego światła przemyka po podłodze mała myszka, a pod sufitem unoszą się świetliste drobinki -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a24"/><stop offset="1" stop-color="#4a4a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- ściany perspektywa -->
+  <path d="M0 24 L84 60 V90 L0 126Z" fill="#3a3a30"/><path d="M200 24 L116 60 V90 L200 126Z" fill="#3a3a30"/>
+  <!-- drzwi -->
+  <rect x="84" y="60" width="32" height="30" fill="#1a1a14"/><rect x="94" y="64" width="12" height="26" fill="#3a2a1a"/>
+  <!-- kraty -->
+  <g stroke="#1a1a14" stroke-width="1.6"><path d="M10 32 V118 M18 35 V115 M26 38 V112 M34 42 V108 M190 32 V118 M182 35 V115 M174 38 V112 M166 42 V108"/><path d="M50 50 V100 M56 52 V98 M150 50 V100 M144 52 V98"/></g>
+  <!-- zielona mila -->
+  <path d="M84 90 H116 L170 126 H30Z" fill="#5a8a4a"/>
+  <path d="M100 90 V126" stroke="#4a7a3a" stroke-width=".8"/>
+  <path d="M80 90 L90 126 H110 L120 90Z" fill="#ffe8a0" opacity=".15"/>
+  <!-- mysz -->
+  <g transform="translate(104 112)" fill="#8a7a6a"><ellipse cx="0" cy="0" rx="4" ry="2.4"/><circle cx="4" cy="-1" r="1.6"/><circle cx="3.6" cy="-2.6" r="1" fill="#a8988a"/><path d="M-4 0 Q-9 -1 -10 3" stroke="#8a7a6a" stroke-width=".6" fill="none"/></g>
+  <!-- drobinki -->
+  <g fill="#fff4c0"><circle cx="80" cy="40" r="1"/><circle cx="96" cy="34" r="1.2"/><circle cx="110" cy="42" r=".9"/><circle cx="124" cy="36" r="1"/><circle cx="102" cy="48" r=".8"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#14140e"/>
+</svg>

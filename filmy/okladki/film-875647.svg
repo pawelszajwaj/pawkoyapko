@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Menu: ekskluzywna restauracja na wyspie, ciemna sala z panoramicznym oknem na wzburzone morze, na środku białego obrusu stoi wielki czarny talerz z maleńkim wymyślnym daniem w pianie, a obok pojedynczy zapałczany płomyk -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2028"/><stop offset="1" stop-color="#2a3038"/></linearGradient>
+    <radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd890" stop-opacity=".6"/><stop offset="1" stop-color="#ffd890" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- okno na morze -->
+  <rect x="20" y="34" width="160" height="40" fill="#3a4a5a"/>
+  <path d="M20 58 Q50 52 80 58 T140 58 T180 58 V74 H20Z" fill="#1a2a3a"/>
+  <path d="M30 60 Q40 56 48 60 M110 62 Q120 58 130 62" stroke="#c8d8e8" stroke-width="1" fill="none"/>
+  <path d="M60 34 V74 M100 34 V74 M140 34 V74" stroke="#0e1218" stroke-width="2"/>
+  <!-- stół -->
+  <path d="M0 90 H200 V200 H0Z" fill="#f0ece4"/>
+  <circle cx="100" cy="96" r="34" fill="url(#l)"/>
+  <!-- talerz -->
+  <ellipse cx="100" cy="102" rx="32" ry="10" fill="#141414"/>
+  <ellipse cx="100" cy="101" rx="22" ry="6" fill="#1e1e1e"/>
+  <ellipse cx="100" cy="100" rx="6" ry="2.4" fill="#f8f4ec"/>
+  <circle cx="98" cy="98" r="1.6" fill="#c82a2a"/><path d="M101 98 L104 94" stroke="#3a8a3a" stroke-width="1"/>
+  <g fill="#c8a03a"><circle cx="92" cy="102" r=".7"/><circle cx="108" cy="101" r=".7"/><circle cx="104" cy="103" r=".7"/></g>
+  <!-- płomyk -->
+  <path d="M150 96 V86" stroke="#c8a070" stroke-width="1.2"/><path d="M150 86 Q147 82 150 76 Q153 82 150 86Z" fill="#ffb03a"/>
+  <path d="M0 122 H200 V200 H0Z" fill="#14100c"/>
+</svg>

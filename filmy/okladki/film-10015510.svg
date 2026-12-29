@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Apokawixa: bałtycka plaża nocą podczas wielkiej imprezy, nad wydmami błyska różowo-zielony laser i fajerwerki, na piasku stoi wielki głośnik i rozsypane plastikowe kubki, a od strony morza nadciąga zielonkawa toksyczna mgła -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a1e"/><stop offset="1" stop-color="#2a1a3a"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- lasery -->
+  <path d="M100 100 L20 20 M100 100 L60 10 M100 100 L150 12 M100 100 L190 30" stroke="#ff3ab0" stroke-width="1" opacity=".8"/>
+  <path d="M100 100 L40 14 M100 100 L176 20" stroke="#3aff8a" stroke-width="1" opacity=".8"/>
+  <g stroke="#ffd23a" stroke-width="1"><path d="M150 40 V34 M150 40 L155 37 M150 40 L155 43 M150 40 V46 M150 40 L145 43 M150 40 L145 37"/></g>
+  <!-- morze z mgłą -->
+  <path d="M0 76 H200 V92 H0Z" fill="#0a1a2a"/>
+  <path d="M0 80 Q40 68 80 78 T160 74 T200 80 V96 H0Z" fill="#6aff6a" opacity=".25"/>
+  <!-- wydmy i plaża -->
+  <path d="M0 92 Q60 84 120 92 T200 90 V200 H0Z" fill="#8a7a6a"/>
+  <g stroke="#4a5a3a" stroke-width="1"><path d="M20 92 L18 84 M24 92 L26 82 M170 90 L168 82 M176 90 L178 84"/></g>
+  <!-- głośnik -->
+  <g transform="translate(86 86)"><rect x="0" y="0" width="28" height="34" fill="#1a1a1a"/><circle cx="14" cy="11" r="6" fill="#3a3a3a"/><circle cx="14" cy="11" r="2.4" fill="#5a5a5a"/><circle cx="14" cy="25" r="5" fill="#3a3a3a"/></g>
+  <!-- kubki -->
+  <g fill="#e8282a"><path d="M50 112 L52 104 H58 L60 112Z"/><g transform="rotate(80 140 112)"><path d="M136 116 L138 108 H144 L146 116Z"/></g><path d="M156 116 L158 108 H164 L166 116Z"/></g>
+  <path d="M0 124 H200 V200 H0Z" fill="#0e0a14"/>
+</svg>

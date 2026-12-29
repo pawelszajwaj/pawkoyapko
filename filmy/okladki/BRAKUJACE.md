@@ -3,22 +3,12 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 210 · brakuje: 427**
+**Gotowe: 220 · brakuje: 417**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
-| `film-869679.svg` | Nie! (Nope) | 2022 | Horror, Sci-Fi | obejrzane · ★6 |
-| `film-875647.svg` | Menu (The Menu) | 2022 | Thriller | obejrzane · ★7 |
-| `film-824945.svg` | Black Adam | 2022 | Akcja, Sci-Fi | obejrzane · ★4 |
-| `film-399746.svg` | Drive | 2011 | Akcja | obejrzane · ★8 |
-| `film-862.svg` | Zielona mila (The Green Mile) | 1999 | Dramat | obejrzane · ★8 |
-| `film-837929.svg` | Czarna Pantera: Wakanda w moim sercu (Black Panther: Wakanda Forever) | 2022 | Akcja, Sci-Fi | obejrzane · ★4 |
-| `film-751.svg` | Rejs | 1970 | Komedia | obejrzane · ★8 |
-| `film-896.svg` | Miś | 1980 | Komedia | obejrzane · ★7 |
-| `film-10015510.svg` | Apokawixa | 2022 | Horror, Komedia | obejrzane · ★7 |
-| `film-719690.svg` | Hardcore Henry (Hardcore) | 2015 | Sci-Fi, Akcja | obejrzane · ★7 |
 | `film-3933.svg` | Armia ciemności (Army of Darkness) | 1992 | Komedia, Horror | obejrzane · ★6 |
 | `film-30710.svg` | Martwe zło 2 (Evil Dead II) | 1987 | Komedia, Horror | obejrzane · ★8 |
 | `film-856701.svg` | Bullet Train | 2022 | Komedia, Akcja | obejrzane · ★8 |
@@ -453,6 +443,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-10011888.svg` — Dzień Matki
 - `film-10014539.svg` — Joker: Folie à Deux
 - `film-10014621.svg` — Thunderbolts*
+- `film-10015510.svg` — Apokawixa
 - `film-10016660.svg` — Avengers: Doomsday
 - `film-10017592.svg` — Kaskader
 - `film-10017598.svg` — Kung Fu Panda 4
@@ -562,6 +553,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-346814.svg` — Paprika
 - `film-390538.svg` — Fehérlófia
 - `film-3980.svg` — Avalon
+- `film-399746.svg` — Drive
 - `film-40252.svg` — Efekt motyla
 - `film-4181.svg` — Big Bang
 - `film-4185.svg` — Wielka draka w chińskiej dzielnicy
@@ -594,6 +586,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-6938.svg` — Kłamca, kłamca
 - `film-705791.svg` — Le Mans '66
 - `film-714479.svg` — Kot w butach: Ostatnie życzenie
+- `film-719690.svg` — Hardcore Henry
 - `film-720886.svg` — Nice Guys. Równi goście
 - `film-729800.svg` — Minecraft: Film
 - `film-736182.svg` — Manchester by the Sea
@@ -601,6 +594,7 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-748224.svg` — Okja
 - `film-748690.svg` — Oślizgły dusiciel
 - `film-749216.svg` — Borderlands
+- `film-751.svg` — Rejs
 - `film-751495.svg` — Dungeons & Dragons: Złodziejski honor
 - `film-754800.svg` — Barbie
 - `film-763722.svg` — Szybcy i wściekli 10
@@ -619,12 +613,14 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-817418.svg` — Kurier Francuski z Liberty, Kansas Evening Sun
 - `film-822303.svg` — Może pora z tym skończyć
 - `film-823398.svg` — Łowca potworów
+- `film-824945.svg` — Black Adam
 - `film-825.svg` — Szósty zmysł
 - `film-825197.svg` — RRR
 - `film-831520.svg` — John Wick 4
 - `film-832304.svg` — Mission: Impossible - Dead Reckoning - Part One
 - `film-832339.svg` — Mission: Impossible - The Final Reckoning
 - `film-837508.svg` — Gladiator II
+- `film-837929.svg` — Czarna Pantera: Wakanda w moim sercu
 - `film-842792.svg` — Babilon
 - `film-842826.svg` — Spider-Man: Poprzez multiwersum
 - `film-849788.svg` — Furiosa: Saga Mad Max
@@ -632,18 +628,22 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-854369.svg` — Demon Slayer: Mugen Train
 - `film-856901.svg` — Duchy Inisherin
 - `film-857724.svg` — Luca
+- `film-862.svg` — Zielona mila
 - `film-862100.svg` — Uśmiechnięci przyjaciele
 - `film-862867.svg` — Podejrzana
 - `film-866841.svg` — To nie wypanda
 - `film-868478.svg` — Wieloryb
 - `film-868513.svg` — Deadpool & Wolverine
+- `film-869679.svg` — Nie!
 - `film-870175.svg` — Kos
 - `film-874687.svg` — Biedne istoty
+- `film-875647.svg` — Menu
 - `film-876242.svg` — Glass Onion: Film z serii "Na noże"
 - `film-877096.svg` — Żywy czy martwy: Film z serii "Na noże"
 - `film-877674.svg` — Renfield
 - `film-878158.svg` — Asteroid City
 - `film-8866.svg` — Predator
+- `film-896.svg` — Miś
 - `film-9190.svg` — Rocky
 - `film-93473.svg` — Śledząc
 - `film-94702.svg` — Puls

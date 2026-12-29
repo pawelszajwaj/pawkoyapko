@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Black Adam: starożytne miasto na Bliskim Wschodzie w burzy piaskowej, ze szczytu wysokiej kamiennej wieży bije w niebo słup złotej błyskawicy, a na pierwszym planie w ruinach leży pęknięta korona z ciemnego kamienia -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1e14"/><stop offset=".7" stop-color="#8a6a3a"/><stop offset="1" stop-color="#c8a060"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <!-- błyskawica -->
+  <path d="M120 22 L112 40 L122 42 L108 64 L116 66 L104 86" stroke="#ffe86a" stroke-width="3" fill="none"/>
+  <path d="M120 22 L112 40 L122 42 L108 64 L116 66 L104 86" stroke="#fff" stroke-width="1" fill="none"/>
+  <circle cx="106" cy="84" r="10" fill="#ffe86a" opacity=".3"/>
+  <!-- miasto -->
+  <g fill="#3a2a1a"><rect x="96" y="80" width="20" height="40"/><path d="M94 80 L106 72 L118 80Z"/><rect x="30" y="94" width="24" height="26"/><rect x="58" y="100" width="18" height="20"/><rect x="140" y="92" width="22" height="28"/><rect x="166" y="98" width="16" height="22"/><path d="M30 94 Q42 84 54 94Z"/></g>
+  <g fill="#ffb03a" opacity=".6"><rect x="104" y="90" width="3" height="4"/><rect x="38" y="100" width="3" height="3"/><rect x="148" y="100" width="3" height="3"/></g>
+  <!-- piasek w powietrzu -->
+  <path d="M0 70 Q60 60 120 72 T200 64" stroke="#d8b080" stroke-width="6" fill="none" opacity=".3"/>
+  <!-- korona -->
+  <path d="M0 110 H200 V200 H0Z" fill="#4a3420"/>
+  <g transform="translate(150 106)"><path d="M-12 4 V-4 L-8 0 L-4 -8 L0 -2 L4 -8 L8 0 L12 -4 V4Z" fill="#2a2a2a"/><path d="M-1 -2 L2 4" stroke="#c8a060" stroke-width=".8"/><circle cx="0" cy="1" r="1.4" fill="#ffd23a"/></g>
+  <path d="M0 126 H200 V200 H0Z" fill="#140e08"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Rejs: letni rejs po Wiśle, biały statek wycieczkowy z kominem płynie leniwie po szerokiej szarozielonej rzece pod zachmurzonym niebem PRL-u, na górnym pokładzie stoi rząd pustych drewnianych krzeseł jak na zebraniu, a na rufie powiewa biało-czerwona bandera -->
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a9aa8"/><stop offset="1" stop-color="#d8dcd0"/></linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#n)"/>
+  <g fill="#a8b0b8" opacity=".7"><ellipse cx="60" cy="40" rx="36" ry="8"/><ellipse cx="150" cy="50" rx="40" ry="8"/></g>
+  <!-- brzeg -->
+  <path d="M0 78 Q60 72 120 78 T200 76 V84 H0Z" fill="#5a7a4a"/>
+  <g fill="#3a5a3a"><circle cx="20" cy="74" r="5"/><circle cx="34" cy="72" r="6"/><circle cx="170" cy="72" r="6"/></g>
+  <!-- rzeka -->
+  <path d="M0 84 H200 V200 H0Z" fill="#6a8a7a"/>
+  <path d="M10 100 H40 M150 104 H190 M70 116 H100" stroke="#a8c0b0" stroke-width="1"/>
+  <!-- statek -->
+  <g transform="translate(46 70)">
+    <path d="M0 20 H104 L96 32 H8Z" fill="#f4f4f0"/>
+    <path d="M0 26 H104" stroke="#1a3a6a" stroke-width="1.6"/>
+    <rect x="14" y="10" width="72" height="10" fill="#f0f0ea"/>
+    <g fill="#3a5a7a"><rect x="18" y="13" width="6" height="4"/><rect x="28" y="13" width="6" height="4"/><rect x="38" y="13" width="6" height="4"/><rect x="48" y="13" width="6" height="4"/><rect x="58" y="13" width="6" height="4"/><rect x="68" y="13" width="6" height="4"/></g>
+    <rect x="60" y="-4" width="8" height="14" fill="#c8c8c0"/><rect x="60" y="-4" width="8" height="3" fill="#1a1a1a"/>
+    <g stroke="#6a4a2a" stroke-width="1" fill="none"><path d="M20 10 V4 H24 V10 M22 4 V7"/><path d="M30 10 V4 H34 V10"/><path d="M40 10 V4 H44 V10"/><path d="M50 10 V4 H54 V10"/></g>
+    <path d="M2 20 V4" stroke="#5a5a5a" stroke-width="1"/><rect x="2" y="4" width="10" height="3" fill="#fff"/><rect x="2" y="7" width="10" height="3" fill="#dc143c"/>
+  </g>
+  <path d="M0 124 H200 V200 H0Z" fill="#1a2420"/>
+</svg>
