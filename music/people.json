@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Follow The River",
+     "artists": "RIO KOSTA",
+     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
+     "url": "https://open.spotify.com/track/4lqy6A33h6N9Yy1GhLkD93",
+     "played_at": "2026-12-30T16:00:34.990Z"
+    },
+    {
+     "name": "People Everywhere (Still Alive)",
+     "artists": "Khruangbin",
+     "image": "https://i.scdn.co/image/ab67616d00004851e08ee206ad63148105336a19",
+     "url": "https://open.spotify.com/track/0jaFQzTV7zKwuys2YGLpaC",
+     "played_at": "2026-12-30T15:56:35.194Z"
+    },
+    {
      "name": "WHERE IS MY HUSBAND!",
      "artists": "RAYE",
      "image": "https://i.scdn.co/image/ab67616d0000485197c0928704e5a2bd8d4c5b90",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851c6ba98fd3f3b396a6c6f7091",
      "url": "https://open.spotify.com/track/0O45fw2L5vsWpdsOdXwNAR",
      "played_at": "2026-12-29T14:41:49.993Z"
-    },
-    {
-     "name": "Crazy In Love (feat. JAŸ-Z)",
-     "artists": "Beyoncé, JAŸ-Z",
-     "image": "https://i.scdn.co/image/ab67616d00004851a9fd4a0405945cd51e8de130",
-     "url": "https://open.spotify.com/track/0TwBtDAWpkpM3srywFVOV5",
-     "played_at": "2026-12-29T13:51:01.219Z"
-    },
-    {
-     "name": "Lay All Your Love On Me",
-     "artists": "ABBA",
-     "image": "https://i.scdn.co/image/ab67616d000048514d08fc99eff4ed52dfce91fa",
-     "url": "https://open.spotify.com/track/4euAGZTszWPrriggYK0HG9",
-     "played_at": "2026-12-29T13:26:48.221Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T08:31:06+00:00"
+   "updated_at": "2026-12-30T16:01:13+00:00"
   }
  ]
 }
