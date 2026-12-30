@@ -86,12 +86,6 @@
        "url": "https://open.spotify.com/track/2Is0jRpxNR4meGXcE38zNU"
       },
       {
-       "name": "Loverboy",
-       "artists": "A-Wall",
-       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
-       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
-      },
-      {
        "name": "Jak żądło",
        "artists": "T.Love",
        "image": "https://i.scdn.co/image/ab67616d00004851ccde25800282b5c0a0da90a9",
@@ -102,6 +96,12 @@
        "artists": "Masayoshi Takanaka",
        "image": "https://i.scdn.co/image/ab67616d00004851a8fd1d331c811e557db74d27",
        "url": "https://open.spotify.com/track/1tCsI24edBbWnvU7UMeHDZ"
+      },
+      {
+       "name": "Loverboy",
+       "artists": "A-Wall",
+       "image": "https://i.scdn.co/image/ab67616d000048512c025e1e5585b4bdcd0b303f",
+       "url": "https://open.spotify.com/track/6BjDS1tNSBjposp5j9a3g4"
       },
       {
        "name": "THUNDERSTORM",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T16:15:48+00:00"
+   "updated_at": "2026-12-30T17:01:16+00:00"
   }
  ]
 }
