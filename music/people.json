@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Come Over",
+     "artists": "Kowloon",
+     "image": "https://i.scdn.co/image/ab67616d00004851a0f37e60c22f74c3cd6d7a2b",
+     "url": "https://open.spotify.com/track/2YqUrY3x7yrHScLvxdiLpP",
+     "played_at": "2026-12-30T21:11:22.515Z"
+    },
+    {
+     "name": "White Gloves",
+     "artists": "Khruangbin",
+     "image": "https://i.scdn.co/image/ab67616d00004851e08ee206ad63148105336a19",
+     "url": "https://open.spotify.com/track/7g18n5nxV5ep8ugBR3BmHD",
+     "played_at": "2026-12-30T21:07:11.452Z"
+    },
+    {
+     "name": "Idol Eyes",
+     "artists": "Common Saints",
+     "image": "https://i.scdn.co/image/ab67616d00004851abba4782f0dcbdbae9a37326",
+     "url": "https://open.spotify.com/track/1E51dWW1wcmFVe7mEoVx75",
+     "played_at": "2026-12-30T21:03:32.644Z"
+    },
+    {
      "name": "August 10",
      "artists": "Khruangbin",
      "image": "https://i.scdn.co/image/ab67616d00004851f8bfa2a86764fc18a80d382e",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851f94c16116e5e2e850af916d3",
      "url": "https://open.spotify.com/track/0S3BtG3i5tkQmehJhIhHF3",
      "played_at": "2026-12-30T20:34:55.824Z"
-    },
-    {
-     "name": "Low Sun",
-     "artists": "Hermanos Gutiérrez",
-     "image": "https://i.scdn.co/image/ab67616d000048510154dd5d23fb604d43f271cd",
-     "url": "https://open.spotify.com/track/1siRw9E67ouBWsORObDuhZ",
-     "played_at": "2026-12-30T20:29:13.128Z"
-    },
-    {
-     "name": "B-Side",
-     "artists": "Khruangbin, Leon Bridges",
-     "image": "https://i.scdn.co/image/ab67616d0000485128e12bc569f20d9f8ebff84c",
-     "url": "https://open.spotify.com/track/2DccHqTquzubziHAPZRdct",
-     "played_at": "2026-12-30T20:14:23.515Z"
-    },
-    {
-     "name": "Got Caught in Amsterdam",
-     "artists": "Arc De Soleil",
-     "image": "https://i.scdn.co/image/ab67616d00004851aa2052cea0016985d8ef20f1",
-     "url": "https://open.spotify.com/track/72VliVsh3slpViyWTgRtgs",
-     "played_at": "2026-12-30T16:07:39.694Z"
     }
    ],
    "top": {
@@ -167,6 +167,11 @@
        "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
       },
       {
+       "name": "Khruangbin",
+       "image": "https://i.scdn.co/image/ab6761610000f1787c7e48743caf917d5206fb39",
+       "url": "https://open.spotify.com/artist/2mVVjNmdjXZZDvhgQWiakk"
+      },
+      {
        "name": "RIO KOSTA",
        "image": "https://i.scdn.co/image/ab6761610000f178159dde08a83d0cb799f39113",
        "url": "https://open.spotify.com/artist/4xU7M9wEvpnvkNOyPdVi5y"
@@ -180,11 +185,6 @@
        "name": "Lady Gaga",
        "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6",
        "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
-      },
-      {
-       "name": "Britney Spears",
-       "image": "https://i.scdn.co/image/ab6761610000f178a82576e3d9f02b310e15a262",
-       "url": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4"
       }
      ]
     },
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T21:01:30+00:00"
+   "updated_at": "2026-12-30T21:15:45+00:00"
   }
  ]
 }
