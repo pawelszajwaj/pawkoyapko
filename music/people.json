@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "B-Side",
+     "artists": "Khruangbin, Leon Bridges",
+     "image": "https://i.scdn.co/image/ab67616d0000485128e12bc569f20d9f8ebff84c",
+     "url": "https://open.spotify.com/track/2DccHqTquzubziHAPZRdct",
+     "played_at": "2026-12-30T20:14:23.515Z"
+    },
+    {
      "name": "Got Caught in Amsterdam",
      "artists": "Arc De Soleil",
      "image": "https://i.scdn.co/image/ab67616d00004851aa2052cea0016985d8ef20f1",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851c50b7d96737041f4bfd844d6",
      "url": "https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ",
      "played_at": "2026-12-29T18:59:57.225Z"
-    },
-    {
-     "name": "Cry for You",
-     "artists": "September",
-     "image": "https://i.scdn.co/image/ab67616d00004851e1a050d8545416935386e73a",
-     "url": "https://open.spotify.com/track/1mvZErZBp7WZT3HfGBykao",
-     "played_at": "2026-12-29T18:56:16.509Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T17:01:16+00:00"
+   "updated_at": "2026-12-30T20:15:48+00:00"
   }
  ]
 }
