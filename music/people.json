@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "August 10",
+     "artists": "Khruangbin",
+     "image": "https://i.scdn.co/image/ab67616d00004851f8bfa2a86764fc18a80d382e",
+     "url": "https://open.spotify.com/track/2MIavWMdvbYuRoA2Cw6VkN",
+     "played_at": "2026-12-30T20:58:42.857Z"
+    },
+    {
+     "name": "Under The Magnolia Tree",
+     "artists": "Pale Jay",
+     "image": "https://i.scdn.co/image/ab67616d0000485108b49210c5b49f839428d994",
+     "url": "https://open.spotify.com/track/3taMsBBraU23lStSSq3QuH",
+     "played_at": "2026-12-30T20:54:16.907Z"
+    },
+    {
+     "name": "So We Won't Forget",
+     "artists": "Khruangbin",
+     "image": "https://i.scdn.co/image/ab67616d00004851f94c16116e5e2e850af916d3",
+     "url": "https://open.spotify.com/track/4HpFU6eMThgW6Cael5AwYy",
+     "played_at": "2026-12-30T20:51:09.146Z"
+    },
+    {
+     "name": "Show Me the Right",
+     "artists": "NEIL FRANCES",
+     "image": "https://i.scdn.co/image/ab67616d00004851c2253e5184e5812d83fdd694",
+     "url": "https://open.spotify.com/track/7iaTCBWqabZxPhb1HgndsN",
+     "played_at": "2026-12-30T20:46:10.245Z"
+    },
+    {
      "name": "Mariella",
      "artists": "Khruangbin, Leon Bridges",
      "image": "https://i.scdn.co/image/ab67616d0000485128e12bc569f20d9f8ebff84c",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851aa2052cea0016985d8ef20f1",
      "url": "https://open.spotify.com/track/72VliVsh3slpViyWTgRtgs",
      "played_at": "2026-12-30T16:07:39.694Z"
-    },
-    {
-     "name": "Texas Sun",
-     "artists": "Khruangbin, Leon Bridges",
-     "image": "https://i.scdn.co/image/ab67616d00004851ff26bd277274b27f249cc638",
-     "url": "https://open.spotify.com/track/24ntSW3QVJzR79lHAAOTaY",
-     "played_at": "2026-12-30T16:04:48.291Z"
-    },
-    {
-     "name": "Follow The River",
-     "artists": "RIO KOSTA",
-     "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
-     "url": "https://open.spotify.com/track/4lqy6A33h6N9Yy1GhLkD93",
-     "played_at": "2026-12-30T16:00:34.990Z"
-    },
-    {
-     "name": "People Everywhere (Still Alive)",
-     "artists": "Khruangbin",
-     "image": "https://i.scdn.co/image/ab67616d00004851e08ee206ad63148105336a19",
-     "url": "https://open.spotify.com/track/0jaFQzTV7zKwuys2YGLpaC",
-     "played_at": "2026-12-30T15:56:35.194Z"
-    },
-    {
-     "name": "WHERE IS MY HUSBAND!",
-     "artists": "RAYE",
-     "image": "https://i.scdn.co/image/ab67616d0000485197c0928704e5a2bd8d4c5b90",
-     "url": "https://open.spotify.com/track/7eYzn1CuiJK6VvUhf8zA6k",
-     "played_at": "2026-12-29T19:23:38.023Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T20:45:44+00:00"
+   "updated_at": "2026-12-30T21:01:30+00:00"
   }
  ]
 }
