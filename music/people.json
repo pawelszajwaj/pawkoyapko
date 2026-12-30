@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "WHERE IS MY HUSBAND!",
+     "artists": "RAYE",
+     "image": "https://i.scdn.co/image/ab67616d0000485197c0928704e5a2bd8d4c5b90",
+     "url": "https://open.spotify.com/track/7eYzn1CuiJK6VvUhf8zA6k",
+     "played_at": "2026-12-29T19:23:38.023Z"
+    },
+    {
      "name": "Training Season",
      "artists": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab67616d000048512f8790ed72296c2614607575",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d000048514d08fc99eff4ed52dfce91fa",
      "url": "https://open.spotify.com/track/4euAGZTszWPrriggYK0HG9",
      "played_at": "2026-12-29T13:26:48.221Z"
-    },
-    {
-     "name": "Paparazzi",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
-     "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp",
-     "played_at": "2026-12-29T13:22:13.236Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-29T20:45:45+00:00"
+   "updated_at": "2026-12-30T08:31:06+00:00"
   }
  ]
 }
