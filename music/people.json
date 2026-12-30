@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Got Caught in Amsterdam",
+     "artists": "Arc De Soleil",
+     "image": "https://i.scdn.co/image/ab67616d00004851aa2052cea0016985d8ef20f1",
+     "url": "https://open.spotify.com/track/72VliVsh3slpViyWTgRtgs",
+     "played_at": "2026-12-30T16:07:39.694Z"
+    },
+    {
+     "name": "Texas Sun",
+     "artists": "Khruangbin, Leon Bridges",
+     "image": "https://i.scdn.co/image/ab67616d00004851ff26bd277274b27f249cc638",
+     "url": "https://open.spotify.com/track/24ntSW3QVJzR79lHAAOTaY",
+     "played_at": "2026-12-30T16:04:48.291Z"
+    },
+    {
      "name": "Follow The River",
      "artists": "RIO KOSTA",
      "image": "https://i.scdn.co/image/ab67616d0000485137abd64afb6ed5d849b39a21",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851e1a050d8545416935386e73a",
      "url": "https://open.spotify.com/track/1mvZErZBp7WZT3HfGBykao",
      "played_at": "2026-12-29T18:56:16.509Z"
-    },
-    {
-     "name": "Bad Romance",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d000048515c9890c0456a3719eeecd8aa",
-     "url": "https://open.spotify.com/track/0SiywuOBRcynK0uKGWdCnn",
-     "played_at": "2026-12-29T14:47:39.798Z"
-    },
-    {
-     "name": "SexyBack (feat. Timbaland)",
-     "artists": "Justin Timberlake, Timbaland",
-     "image": "https://i.scdn.co/image/ab67616d00004851c6ba98fd3f3b396a6c6f7091",
-     "url": "https://open.spotify.com/track/0O45fw2L5vsWpdsOdXwNAR",
-     "played_at": "2026-12-29T14:41:49.993Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T16:01:13+00:00"
+   "updated_at": "2026-12-30T16:15:48+00:00"
   }
  ]
 }
