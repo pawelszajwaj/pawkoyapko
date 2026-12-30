@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Low Sun",
+     "artists": "Hermanos Gutiérrez",
+     "image": "https://i.scdn.co/image/ab67616d000048510154dd5d23fb604d43f271cd",
+     "url": "https://open.spotify.com/track/1siRw9E67ouBWsORObDuhZ",
+     "played_at": "2026-12-30T20:29:13.128Z"
+    },
+    {
      "name": "B-Side",
      "artists": "Khruangbin, Leon Bridges",
      "image": "https://i.scdn.co/image/ab67616d0000485128e12bc569f20d9f8ebff84c",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485187a7b0bb506cb4416d8f8256",
      "url": "https://open.spotify.com/track/3kMrazSvILsgcwtidZd1Qd",
      "played_at": "2026-12-29T19:03:23.462Z"
-    },
-    {
-     "name": "Oops!...I Did It Again",
-     "artists": "Britney Spears",
-     "image": "https://i.scdn.co/image/ab67616d00004851c50b7d96737041f4bfd844d6",
-     "url": "https://open.spotify.com/track/6naxalmIoLFWR0siv8dnQQ",
-     "played_at": "2026-12-29T18:59:57.225Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T20:15:48+00:00"
+   "updated_at": "2026-12-30T20:31:13+00:00"
   }
  ]
 }
