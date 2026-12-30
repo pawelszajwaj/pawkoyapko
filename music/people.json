@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Mariella",
+     "artists": "Khruangbin, Leon Bridges",
+     "image": "https://i.scdn.co/image/ab67616d0000485128e12bc569f20d9f8ebff84c",
+     "url": "https://open.spotify.com/track/3dvXRk7TZ929m21p49RR5P",
+     "played_at": "2026-12-30T20:42:45.718Z"
+    },
+    {
+     "name": "Charmed",
+     "artists": "Σtella, Redinho",
+     "image": "https://i.scdn.co/image/ab67616d000048515fde798f6842d0ccc57c4bba",
+     "url": "https://open.spotify.com/track/6DYLWAdxEJvwWmT7EkeDkX",
+     "played_at": "2026-12-30T20:37:34.747Z"
+    },
+    {
+     "name": "Time (You and I)",
+     "artists": "Khruangbin",
+     "image": "https://i.scdn.co/image/ab67616d00004851f94c16116e5e2e850af916d3",
+     "url": "https://open.spotify.com/track/0S3BtG3i5tkQmehJhIhHF3",
+     "played_at": "2026-12-30T20:34:55.824Z"
+    },
+    {
      "name": "Low Sun",
      "artists": "Hermanos Gutiérrez",
      "image": "https://i.scdn.co/image/ab67616d000048510154dd5d23fb604d43f271cd",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485197c0928704e5a2bd8d4c5b90",
      "url": "https://open.spotify.com/track/7eYzn1CuiJK6VvUhf8zA6k",
      "played_at": "2026-12-29T19:23:38.023Z"
-    },
-    {
-     "name": "Training Season",
-     "artists": "Dua Lipa",
-     "image": "https://i.scdn.co/image/ab67616d000048512f8790ed72296c2614607575",
-     "url": "https://open.spotify.com/track/5b5cPscqVEMChvDqscVw26",
-     "played_at": "2026-12-29T19:11:50.859Z"
-    },
-    {
-     "name": "Judas",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d00004851a5d31644260279be8d0c46c0",
-     "url": "https://open.spotify.com/track/7F25roCtYi55JouckaayPC",
-     "played_at": "2026-12-29T19:08:20.834Z"
-    },
-    {
-     "name": "Bulletproof",
-     "artists": "La Roux",
-     "image": "https://i.scdn.co/image/ab67616d0000485187a7b0bb506cb4416d8f8256",
-     "url": "https://open.spotify.com/track/3kMrazSvILsgcwtidZd1Qd",
-     "played_at": "2026-12-29T19:03:23.462Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T20:31:13+00:00"
+   "updated_at": "2026-12-30T20:45:44+00:00"
   }
  ]
 }
