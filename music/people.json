@@ -157,6 +157,11 @@
        "url": "https://open.spotify.com/artist/5XGkLMcwitYFdwroktQs7o"
       },
       {
+       "name": "Khruangbin",
+       "image": "https://i.scdn.co/image/ab6761610000f1787c7e48743caf917d5206fb39",
+       "url": "https://open.spotify.com/artist/2mVVjNmdjXZZDvhgQWiakk"
+      },
+      {
        "name": "Lao Che",
        "image": "https://i.scdn.co/image/ab6772690000bac38ec906fc4fbb47f28e5f5f4a",
        "url": "https://open.spotify.com/artist/3mkFxndIYT1SyZg9hGcFkN"
@@ -165,11 +170,6 @@
        "name": "Kanye West",
        "image": "https://i.scdn.co/image/ab6761610000f1786e835a500e791bf9c27a422a",
        "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
-      },
-      {
-       "name": "Khruangbin",
-       "image": "https://i.scdn.co/image/ab6761610000f1787c7e48743caf917d5206fb39",
-       "url": "https://open.spotify.com/artist/2mVVjNmdjXZZDvhgQWiakk"
       },
       {
        "name": "RIO KOSTA",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T21:31:01+00:00"
+   "updated_at": "2026-12-30T22:31:00+00:00"
   }
  ]
 }
