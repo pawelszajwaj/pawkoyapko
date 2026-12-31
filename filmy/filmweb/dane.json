@@ -1,7 +1,14 @@
 {
- "zaktualizowano": "2026-12-30T12:02+00:00",
+ "zaktualizowano": "2026-12-31T12:33+00:00",
  "profil": "https://www.filmweb.pl/user/PaFt",
  "obejrzane": [
+  {
+   "id": 737351,
+   "typ": "film",
+   "ocena": 6,
+   "obejrzano": "2026-12-31",
+   "ts": 1798673406789
+  },
   {
    "id": 31686,
    "typ": "film",
@@ -12712,6 +12719,23 @@
    ],
    "minuty": 103,
    "oryginalny": "Frozen II"
+  },
+  "737351": {
+   "tytul": "Zombie express",
+   "rok": 2016,
+   "typ": "film",
+   "rezyser": [
+    "Sang-ho Yeon"
+   ],
+   "obsada": [
+    "Yoo Gong",
+    "Su-an Kim"
+   ],
+   "gatunki": [
+    "Horror"
+   ],
+   "minuty": 118,
+   "oryginalny": "Boo-san-haeng"
   },
   "739524": {
    "tytul": "Pięć koszmarnych nocy",

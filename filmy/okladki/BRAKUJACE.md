@@ -3,12 +3,13 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 637 · brakuje: 0**
+**Gotowe: 637 · brakuje: 1**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
+| `film-737351.svg` | Zombie express (Boo-san-haeng) | 2016 | Horror | obejrzane · ★6 |
 
 ## Gotowe
 
