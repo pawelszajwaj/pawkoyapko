@@ -147,14 +147,14 @@
        "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
       },
       {
-       "name": "T.Love",
-       "image": "https://i.scdn.co/image/ab6761610000f178502a5fcfb3c554301ffcd147",
-       "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
-      },
-      {
        "name": "Lady Gaga",
        "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6",
        "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
+      },
+      {
+       "name": "T.Love",
+       "image": "https://i.scdn.co/image/ab6761610000f178502a5fcfb3c554301ffcd147",
+       "url": "https://open.spotify.com/artist/2L14uYIQePr3ZEutb6feZz"
       },
       {
        "name": "Vito Bambino",
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-31T16:01:10+00:00"
+   "updated_at": "2026-12-31T16:15:55+00:00"
   }
  ]
 }
