@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Cooler Than Me - Single Mix",
+     "artists": "Mike Posner, Gigamesh",
+     "image": "https://i.scdn.co/image/ab67616d00004851d6165c0d6eba7e5bf3fca16d",
+     "url": "https://open.spotify.com/track/2V4bv1fNWfTcyRJKmej6Sj",
+     "played_at": "2026-12-31T14:14:55.774Z"
+    },
+    {
+     "name": "Paparazzi",
+     "artists": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
+     "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp",
+     "played_at": "2026-12-31T14:11:11.076Z"
+    },
+    {
+     "name": "Paparazzi",
+     "artists": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
+     "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp",
+     "played_at": "2026-12-31T13:04:51.513Z"
+    },
+    {
      "name": "Summer Love",
      "artists": "Justin Timberlake",
      "image": "https://i.scdn.co/image/ab67616d00004851c6ba98fd3f3b396a6c6f7091",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d0000485177619f14cb03e11baf5761d1",
      "url": "https://open.spotify.com/track/19kHhX6f6EfLU7rcO3RqjO",
      "played_at": "2026-12-30T21:26:49.211Z"
-    },
-    {
-     "name": "Two Fish and an Elephant",
-     "artists": "Khruangbin",
-     "image": "https://i.scdn.co/image/ab67616d00004851e08ee206ad63148105336a19",
-     "url": "https://open.spotify.com/track/7c8ISSqmH7CdamWa5iSvxM",
-     "played_at": "2026-12-30T21:23:19.215Z"
-    },
-    {
-     "name": "Live For You",
-     "artists": "Thee Sacred Souls",
-     "image": "https://i.scdn.co/image/ab67616d00004851fb5ec1359ec0df1e284d7eb9",
-     "url": "https://open.spotify.com/track/2cgHekIPyuKxEEcV72tuy4",
-     "played_at": "2026-12-30T21:19:44.948Z"
-    },
-    {
-     "name": "White Gloves ii",
-     "artists": "Khruangbin",
-     "image": "https://i.scdn.co/image/ab67616d000048510ecc9c792f2ccc2afe81d1d9",
-     "url": "https://open.spotify.com/track/4EGilW7VYfTULk4RENDfJp",
-     "played_at": "2026-12-30T21:16:14.152Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-31T12:45:43+00:00"
+   "updated_at": "2026-12-31T14:16:02+00:00"
   }
  ]
 }
