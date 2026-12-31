@@ -6,6 +6,13 @@
    "owner": true,
    "recent": [
     {
+     "name": "Savanne",
+     "artists": "Vieux Farka Touré, Khruangbin",
+     "image": "https://i.scdn.co/image/ab67616d0000485138c09d1b8121ca97828aceb4",
+     "url": "https://open.spotify.com/track/7BeDGBnTV2SqchXGAegMNm",
+     "played_at": "2026-12-30T23:20:31.319Z"
+    },
+    {
      "name": "Pelota",
      "artists": "Khruangbin",
      "image": "https://i.scdn.co/image/ab67616d00004851f94c16116e5e2e850af916d3",
@@ -67,13 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851f8bfa2a86764fc18a80d382e",
      "url": "https://open.spotify.com/track/2MIavWMdvbYuRoA2Cw6VkN",
      "played_at": "2026-12-30T20:58:42.857Z"
-    },
-    {
-     "name": "Under The Magnolia Tree",
-     "artists": "Pale Jay",
-     "image": "https://i.scdn.co/image/ab67616d0000485108b49210c5b49f839428d994",
-     "url": "https://open.spotify.com/track/3taMsBBraU23lStSSq3QuH",
-     "played_at": "2026-12-30T20:54:16.907Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-30T22:31:00+00:00"
+   "updated_at": "2026-12-31T10:15:57+00:00"
   }
  ]
 }
