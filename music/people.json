@@ -6,6 +6,20 @@
    "owner": true,
    "recent": [
     {
+     "name": "Abracadabra",
+     "artists": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab67616d00004851b0860cf0a98e09663c82290c",
+     "url": "https://open.spotify.com/track/2LHNTC9QZxsL3nWpt8iaSR",
+     "played_at": "2026-12-31T14:53:56.782Z"
+    },
+    {
+     "name": "Hung Up",
+     "artists": "Madonna",
+     "image": "https://i.scdn.co/image/ab67616d00004851aaa9d84415623c1e790cd07b",
+     "url": "https://open.spotify.com/track/3850dYVgOFIXJh5U4BFEWH",
+     "played_at": "2026-12-31T14:50:15.385Z"
+    },
+    {
      "name": "Levitating",
      "artists": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab67616d00004851c88bae7846e62a8ba59ee0bd",
@@ -60,20 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851d6165c0d6eba7e5bf3fca16d",
      "url": "https://open.spotify.com/track/2V4bv1fNWfTcyRJKmej6Sj",
      "played_at": "2026-12-31T14:14:55.774Z"
-    },
-    {
-     "name": "Paparazzi",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
-     "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp",
-     "played_at": "2026-12-31T14:11:11.076Z"
-    },
-    {
-     "name": "Paparazzi",
-     "artists": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
-     "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp",
-     "played_at": "2026-12-31T13:04:51.513Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-31T14:45:42+00:00"
+   "updated_at": "2026-12-31T15:01:14+00:00"
   }
  ]
 }
