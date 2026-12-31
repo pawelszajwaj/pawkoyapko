@@ -6,6 +6,27 @@
    "owner": true,
    "recent": [
     {
+     "name": "Te same błędy co starzy",
+     "artists": "Vito Bambino",
+     "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
+     "url": "https://open.spotify.com/track/3GFMxZBduRNHhLPtW3N6Fh",
+     "played_at": "2026-12-31T18:59:41.339Z"
+    },
+    {
+     "name": "Cyber PRL",
+     "artists": "Vito Bambino",
+     "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
+     "url": "https://open.spotify.com/track/6oWXd92C9rOPJt2fSSqnbI",
+     "played_at": "2026-12-31T18:56:34.119Z"
+    },
+    {
+     "name": "In Your Eyes",
+     "artists": "Kylie Minogue",
+     "image": "https://i.scdn.co/image/ab67616d0000485171be9a98b8a5f9d5a8b887bb",
+     "url": "https://open.spotify.com/track/1lI72gIaadTKSa4nzLMNu0",
+     "played_at": "2026-12-31T18:48:25.822Z"
+    },
+    {
      "name": "Love You Like A Love Song",
      "artists": "Selena Gomez & The Scene",
      "image": "https://i.scdn.co/image/ab67616d000048511c8193de8d62b2ffa49a09db",
@@ -53,27 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851b4925de89f93645ef83a666d",
      "url": "https://open.spotify.com/track/1aRDog8y6oOcmZmhOJd3PO",
      "played_at": "2026-12-31T18:24:08.024Z"
-    },
-    {
-     "name": "DARE",
-     "artists": "Gorillaz",
-     "image": "https://i.scdn.co/image/ab67616d000048513b4e7f675db2082e19e84e63",
-     "url": "https://open.spotify.com/track/5KITn310R8bC3aZeErFo6S",
-     "played_at": "2026-12-31T18:20:21.699Z"
-    },
-    {
-     "name": "Rock That Body",
-     "artists": "Black Eyed Peas",
-     "image": "https://i.scdn.co/image/ab67616d000048510bd44f5ff9ecc99f7770acc5",
-     "url": "https://open.spotify.com/track/2WQ09wqQBIOor7Q0VpIDBK",
-     "played_at": "2026-12-31T18:16:47.568Z"
-    },
-    {
-     "name": "Just Dance",
-     "artists": "Lady Gaga, Colby O'Donis",
-     "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
-     "url": "https://open.spotify.com/track/1dzQoRqT5ucxXVaAhTcT0J",
-     "played_at": "2026-12-31T16:06:08.366Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-31T18:46:00+00:00"
+   "updated_at": "2026-12-31T19:01:29+00:00"
   }
  ]
 }
