@@ -6,6 +6,10 @@ Potem:
     python tools/nr_dane.py <editor_data>
 
 Wynik: nightreign/relikwie/dane.json (tylko teksty i parametry gry, żadnych danych z save'a).
+
+Mod Daybreak ma własne tabele, więc ma też własny plik (po aktualizacji moda wystarczy powtórzyć te dwa kroki):
+    python tools/nr_mod.py <folder „mod” z Daybreaka> <folder Game gry> <editor_data> <tabele>
+    python tools/nr_dane.py <tabele> dane-daybreak.json <arkusz.xlsx, patrz nr_arkusz.py> "Daybreak 2.1.9.1"
 """
 import csv
 import html
@@ -21,6 +25,7 @@ HEROES = ["Wylder", "Guardian", "Ironeye", "Duchess", "Raider", "Revenant", "Rec
 
 def main():
     src = pathlib.Path(sys.argv[1])
+    out = OUT.with_name(sys.argv[2]) if len(sys.argv) > 2 else OUT
 
     def fmg(*names):
         m = {}
@@ -101,12 +106,18 @@ def main():
             if (baza, False) in fam_idx:
                 v.extend([fam_idx[(baza, False)], poziom])
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"heroes": HEROES, "relics": relics, "effects": effects, "vessels": vessels,
-                               "fams": fams, "cats": KATEGORIE},
+    dodatki = {}
+    if len(sys.argv) > 3:
+        import nr_arkusz
+        dodatki = {"mod": sys.argv[4], "opisy": nr_arkusz.opisy(sys.argv[3], effects, fams)}
+        print(f"  opisy z arkusza: {len(dodatki['opisy'])} rodzin")
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"heroes": HEROES, "relics": relics, "effects": effects, "vessels": vessels,
+                               "fams": fams, "cats": KATEGORIE, **dodatki},
                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{OUT.name}: {len(relics)} relikwii, {len(effects)} efektów ({len(possible)} możliwych, {len(curses)} klątw), "
-          f"{len(fams)} rodzin, {len(vessels)} naczyń, {OUT.stat().st_size // 1024} KB")
+    print(f"{out.name}: {len(relics)} relikwii, {len(effects)} efektów ({len(possible)} możliwych, {len(curses)} klątw), "
+          f"{len(fams)} rodzin, {len(vessels)} naczyń, {out.stat().st_size // 1024} KB")
     import collections
     print("  kategorie:", dict(collections.Counter(f[1] for f in fams)))
 
@@ -117,6 +128,10 @@ KATEGORIE = ["Statystyki", "Atak", "Obrona", "Odporności", "Statusy", "Umiejęt
              "HP, FP i leczenie", "Przedmioty na start", "Zmiana skilla i zaklęcia broni", "Odkrywanie broni",
              "Runy i łupy", "Inne", "Klątwy"] + HEROES
 REGULY = [
+    # Daybreak
+    ("Statystyki", r"increased for each (great enemy defeated at a great (church or|encampment or)|sorcerer's rise and|great enemy defeated at a fort or)"),
+    ("Atak", r"^melee attack power.*grease items|duration of grease items|thrown consumables|randomly increased|objectives felled"),
+    ("Odkrywanie broni", r"likely to discover"),
     ("Odkrywanie broni", r"dormant power helps discover"),
     ("Zmiana skilla i zaklęcia broni", r"changes compatible armament"),
     ("Przedmioty na start", r"start of expedition|in possession|at start"),

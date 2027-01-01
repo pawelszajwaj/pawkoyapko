@@ -223,6 +223,12 @@ dialog::backdrop{background:rgba(3,3,10,.7)}
 .a-zycz button:hover,.a-zycz select:hover{background:rgba(0,0,0,.14)}
 .pusto-a{color:var(--muted);font-style:italic}
 .a-scroll{max-height:42vh;overflow:auto} /* przewija rodzic: kolumny z max-height uciekają w bok */
+/* wersja gry: oryginał albo mod */
+.wersja{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin:0 0 1rem}
+.wersja small{color:var(--muted);font-size:.9rem}
+.a-opis{display:block;margin:.1rem 0 .2rem 1.35rem;font-size:.85rem;line-height:1.3;color:#a5a0ae}
+.a-opis i{color:#b3a27a;white-space:nowrap}
+.a-opis i::before{content:"· "}
 #auto .fx-cat.kl .fx-cat-h b{color:#ff8a80}
 #auto .fx-cats{max-height:none;overflow:visible}
 .a-zasady{margin-bottom:.6rem;color:#c9c1ad;font-size:.95rem}

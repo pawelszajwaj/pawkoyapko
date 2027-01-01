@@ -4,9 +4,15 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KOLORY = [{n:'czerwona', c:'red'}, {n:'niebieska', c:'blue'}, {n:'żółta', c:'yellow'}, {n:'zielona', c:'green'}];
 const GNIAZDO_DOWOLNE = 4;
-const LS_KOLEKCJA = 'nr-kolekcja', LS_BUILDY = 'nr-buildy';
+// Wersje gry: mod Daybreak ma własne relikwie i efekty (część pod starymi ID), więc ma osobne dane, kolekcję, buildy i życzenia.
+const WERSJE = {
+  gra:{n:'oryginalna gra', plik:'dane.json', ls:''},
+  daybreak:{n:'mod Daybreak', plik:'dane-daybreak.json', ls:'-daybreak'},
+};
+let W = localStorage.getItem('nr-wersja') in WERSJE ? localStorage.getItem('nr-wersja') : 'gra';
+const klucz = k => k + WERSJE[W].ls; // klucz localStorage dla wybranej wersji
 
-let D = null;        // dane.json: heroes, relics, effects, vessels
+let D = null;        // dane wybranej wersji: heroes, relics, effects, vessels (Daybreak ma też opisy efektów)
 let K = null;        // kolekcja: {name, relics:[{h,id,eff,curses}], vessels:[goodsId]}
 let byH = new Map(); // handle → relikwia
 const F = {klatwy:'', sort:'', szukaj:''}; // kolor, typ i rozmiar są w panelu filtrów (EF.S.attr)
@@ -18,6 +24,8 @@ const B = {hero:0, g:null, slots:Array(6).fill(null), aktywne:null}; // build: p
 const relInfo = r => D.relics[r.id];                 // [nazwa, kolor, głęboka]
 const effText = e => D.effects[e]?.[0] ?? `#${e}`;
 const rozmiar = n => ['Grand', 'Polished', 'Delicate'].find(s => n.includes(s)) || 'Unique';
+const opisEf = e => opisFam(D.effects[e]?.[3]);
+const opisFam = f => (D.opisy?.[f] || []).map(o => o[1] + (o[2] ? '\n' + o[2] : '')).join('\n');
 const tekstRel = r => (relInfo(r)[0] + ' ' + r.eff.map(effText).join(' ') + ' ' + r.curses.map(effText).join(' ')).toLowerCase();
 // efekt dotyczy postaci k, jeśli ma ją w masce; maska 0 traktujemy jak „każda”
 const dlaPostaci = (e, k) => { const m = D.effects[e]?.[1] ?? 0; return !m || m === 1023 || (m >> k & 1); };
@@ -30,20 +38,49 @@ function kartaRel(r, opts = {}){
     <span class="gem" aria-hidden="true"></span>
     <div class="r-head"><b>${esc(nazwa)}</b>
       <span class="tags">${opts.wBuildzie ? '<span class="tag w-b">w buildzie</span>' : ''}<span class="tag">${rozmiar(nazwa)}</span>${gleboka ? '<span class="tag deep" title="Deep of Night">Deep</span>' : ''}</span></div>
-    <ul class="effs">${r.eff.map(e => `<li class="${hero != null && !dlaPostaci(e, hero) ? 'nie-dziala' : ''}">${esc(effText(e))}</li>`).join('')}
-      ${r.curses.map(e => `<li class="curse">${esc(effText(e))}</li>`).join('')}</ul>
+    <ul class="effs">${r.eff.map(e => `<li class="${hero != null && !dlaPostaci(e, hero) ? 'nie-dziala' : ''}" title="${esc(opisEf(e))}">${esc(effText(e))}</li>`).join('')}
+      ${r.curses.map(e => `<li class="curse" title="${esc(opisEf(e))}">${esc(effText(e))}</li>`).join('')}</ul>
   </li>`;
 }
+
+// ---------- wersja gry ----------
+const pobrane = {};
+const dane = w => pobrane[w] ??= fetch('/nightreign/relikwie/' + WERSJE[w].plik, {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error('brak danych gry'); return r.json(); })
+  .catch(e => { delete pobrane[w]; throw e; });
+
+function rysujWersje(){
+  $('wersja').innerHTML = Object.entries(WERSJE).map(([w, x]) => `<button data-w="${w}" aria-pressed="${w === W}">${x.n}</button>`).join('');
+  $('wersja-opis').textContent = D.mod ? `Dane: ${D.mod}. Opisy efektów pochodzą z arkusza autorów moda.` : '';
+  $('plik-nazwa').textContent = W === 'daybreak' ? 'NR0000.db2' : 'NR0000.sl2';
+  $('plik-sciezka').textContent = `%APPDATA%\\Nightreign\\<numer Steam>\\${W === 'daybreak' ? 'NR0000.db2' : 'NR0000.sl2'}`;
+}
+// przełącza dane i pokazuje kolekcję tej wersji (podaną albo zapamiętaną), a gdy jej nie ma, pole na plik
+async function ustawWersje(w, kolekcja = null){
+  const nowe = await dane(w);
+  if (w !== W || !D) { B.g = null; B.slots.fill(null); B.aktywne = null; EF.clear(); }
+  AUTO.stop();
+  W = w; D = nowe;
+  try { localStorage.setItem('nr-wersja', w); } catch { /* działa bez pamiętania */ }
+  EF.init(D); WAGI.ustaw(D);
+  rysujWersje();
+  K = kolekcja;
+  if (!K) { try { K = JSON.parse(localStorage.getItem(klucz('nr-kolekcja'))); } catch { localStorage.removeItem(klucz('nr-kolekcja')); } }
+  $('err').hidden = true;
+  if (K) start(); else { $('app').hidden = true; $('drop').hidden = false; }
+}
+// Zapis z Daybreaka poznajemy po rozszerzeniu .db2 albo po relikwiach i efektach, których nie ma w oryginalnej grze
+const zDaybreaka = (k, nazwa, gra) => /\.db2(\.|$)/i.test(nazwa) || k.relics.some(r => !(r.id in gra.relics) || [...r.eff, ...r.curses].some(e => !(e in gra.effects)));
 
 // ---------- wczytywanie ----------
 async function wczytaj(file){
   $('err').hidden = true;
   try {
-    const k = await NRSave.read(await file.arrayBuffer(), D);
+    // dane Daybreaka zawierają wszystkie relikwie i naczynia z oryginalnej gry, więc odczytają każdy zapis
+    const [gra, mod] = await Promise.all([dane('gra'), dane('daybreak')]);
+    const k = await NRSave.read(await file.arrayBuffer(), mod), w = zDaybreaka(k, file.name, gra) ? 'daybreak' : 'gra';
     if (!k.relics.length) throw new Error('W zapisie nie ma żadnych relikwii.');
-    K = k;
-    try { localStorage.setItem(LS_KOLEKCJA, JSON.stringify({...K, at:new Date().toISOString()})); } catch { /* za mało miejsca: trudno, działa bez pamiętania */ }
-    start();
+    try { localStorage.setItem('nr-kolekcja' + WERSJE[w].ls, JSON.stringify({...k, at:new Date().toISOString()})); } catch { /* za mało miejsca: trudno, działa bez pamiętania */ }
+    await ustawWersje(w, k);
   } catch (e) {
     $('err').hidden = false;
     $('err').textContent = 'Nie udało się odczytać pliku: ' + e.message;
@@ -54,6 +91,7 @@ function start(){
   byH = new Map(K.relics.map(r => [r.h, r]));
   $('drop').hidden = true;
   $('app').hidden = false;
+  rysujBuild(); EF.chips($('fx-aktywne'));
   $('profil').innerHTML = `<b>${esc(K.name)}</b> · ${K.relics.length} relikwii · ${K.vessels.length} naczyń`;
   EF.policz(K.relics);
   EF.render($('fx-lista'));
@@ -199,7 +237,7 @@ function wybierzGniazdo(i){
 }
 
 // ---------- zapisane buildy ----------
-const buildy = () => JSON.parse(localStorage.getItem(LS_BUILDY) || '[]');
+const buildy = () => JSON.parse(localStorage.getItem(klucz('nr-buildy')) || '[]');
 function rysujZapisane(){
   const lista = buildy().filter(b => b.profil === K.name);
   $('ile-buildy').textContent = lista.length ? `(${lista.length})` : '';
@@ -211,6 +249,10 @@ function rysujZapisane(){
 }
 
 // ---------- zdarzenia ----------
+$('wersja').addEventListener('click', e => {
+  const b = e.target.closest('button[data-w]');
+  if (b && b.dataset.w !== W) ustawWersje(b.dataset.w).catch(() => podpowiedz('Nie udało się pobrać danych tej wersji gry. Spróbuj jeszcze raz.', true));
+});
 $('plik').addEventListener('change', e => e.target.files[0] && wczytaj(e.target.files[0]));
 $('plik2').addEventListener('change', e => { if (e.target.files[0]) { $('app').hidden = true; $('drop').hidden = false; wczytaj(e.target.files[0]); } e.target.value = ''; });
 ['dragover', 'dragenter'].forEach(t => $('drop').addEventListener(t, e => { e.preventDefault(); $('drop').classList.add('over'); }));
@@ -218,8 +260,8 @@ $('plik2').addEventListener('change', e => { if (e.target.files[0]) { $('app').h
 $('drop').addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) wczytaj(f); });
 
 $('zapomnij').addEventListener('click', () => {
-  if (!confirm('Usunąć wczytaną kolekcję, zapisane buildy i życzenia z tej przeglądarki? Plik gry pozostaje nietknięty.')) return;
-  localStorage.removeItem(LS_KOLEKCJA); localStorage.removeItem(LS_BUILDY); AUTO.zapomnij();
+  if (!confirm(`Usunąć wczytaną kolekcję, zapisane buildy i życzenia (${WERSJE[W].n}) z tej przeglądarki? Plik gry pozostaje nietknięty.`)) return;
+  localStorage.removeItem(klucz('nr-kolekcja')); localStorage.removeItem(klucz('nr-buildy')); AUTO.zapomnij();
   K = null; $('app').hidden = true; $('drop').hidden = false;
 });
 
@@ -315,13 +357,13 @@ $('b-zapisz').addEventListener('click', () => {
   const nazwa = $('b-nazwa').value.trim() || `${D.heroes[B.hero]} · ${naczynie().n}`;
   const lista = buildy();
   lista.push({id:Date.now(), profil:K.name, nazwa, hero:B.hero, g:B.g, slots:[...B.slots]});
-  localStorage.setItem(LS_BUILDY, JSON.stringify(lista));
+  localStorage.setItem(klucz('nr-buildy'), JSON.stringify(lista));
   $('b-nazwa').value = '';
   rysujZapisane();
 });
 $('zapisane').addEventListener('click', e => {
   const w = e.target.closest('[data-wczytaj]'), u = e.target.closest('[data-usun]');
-  if (u) { localStorage.setItem(LS_BUILDY, JSON.stringify(buildy().filter(b => b.id !== +u.dataset.usun))); rysujZapisane(); return; }
+  if (u) { localStorage.setItem(klucz('nr-buildy'), JSON.stringify(buildy().filter(b => b.id !== +u.dataset.usun))); rysujZapisane(); return; }
   if (!w) return;
   const b = buildy().find(x => x.id === +w.dataset.wczytaj);
   if (b) zaladuj(b.hero, b.g, b.slots);
@@ -355,9 +397,4 @@ $('listy').addEventListener('click', e => {
 });
 
 // ---------- start ----------
-(async () => {
-  D = await (await fetch('/nightreign/relikwie/dane.json', {cache:'no-cache'})).json();
-  EF.init(D);
-  const zapisana = localStorage.getItem(LS_KOLEKCJA);
-  if (zapisana) { try { K = JSON.parse(zapisana); start(); } catch { localStorage.removeItem(LS_KOLEKCJA); } }
-})();
+ustawWersje(W);

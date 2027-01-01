@@ -19,6 +19,7 @@ const EF = (() => {
 
   function init(dane){
     D = dane;
+    [famIds, famLv, catFams].forEach(m => m.clear()); // zmiana wersji gry
     for (const [id, v] of Object.entries(D.effects)) {
       if (v.length < 4) continue;
       const f = v[3];
@@ -101,7 +102,7 @@ const EF = (() => {
         <ul>${fams.map(f => {
           const g = S.groups.get('f:' + f), n = famCount.get(f) || 0;
           const lv = famLv.get(f);
-          return `<li class="${n ? '' : 'brak'}"><label><input type="checkbox" data-fam="${f}" ${g || catOn ? 'checked' : ''} ${catOn ? 'disabled' : ''}>
+          return `<li class="${n ? '' : 'brak'}"><label title="${esc(opisFam(f))}"><input type="checkbox" data-fam="${f}" ${g || catOn ? 'checked' : ''} ${catOn ? 'disabled' : ''}>
             ${esc(D.fams[f][0])} <small>${n}</small></label>
             ${lv.length > 1 ? `<span class="lv">${lv.map(([p, l]) => `<button type="button" data-fam="${f}" data-lv="${esc(p)}" aria-pressed="${!!g && g.ids.size < famIds.get(f).length && l.every(e => g.ids.has(e))}">${esc(p || 'bazowy')}</button>`).join('')}</span>` : ''}
           </li>`;

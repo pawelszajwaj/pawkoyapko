@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="/img/jablko-180.png">
 <link rel="stylesheet" href="/css/base.css?v=5ae850be">
 <link rel="stylesheet" href="/nightreign/noc.css?v=afa7eb44">
-<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=3e06ad1e">
+<link rel="stylesheet" href="/nightreign/relikwie/relikwie.css?v=de4757f5">
 </head>
 <body>
 
@@ -23,15 +23,19 @@
     <nav class="subnav" aria-label="Nightreign"><a href="/nightreign/" aria-current="page">relikwie i buildy</a><a href="/nightreign/tier-lista/">tier lista</a></nav>
   </section>
 
+  <!-- wersja gry: każda ma osobną kolekcję, buildy i życzenia -->
+  <div class="wersja"><div class="chips" id="wersja" aria-label="Wersja gry"></div><small id="wersja-opis"></small></div>
+
   <!-- wczytywanie zapisu -->
   <section class="drop" id="drop">
-    <input type="file" id="plik" accept=".sl2,.co2,.CL_SAVE">
+    <input type="file" id="plik" accept=".sl2,.co2,.CL_SAVE,.db2,.bak">
     <div class="drop-inner">
-      <b>Upuść tutaj plik zapisu <code>NR0000.sl2</code></b>
+      <b>Upuść tutaj plik zapisu <code id="plik-nazwa">NR0000.sl2</code></b>
       <span>albo kliknij, żeby go wybrać</span>
     </div>
     <p class="drop-note">Plik jest czytany <b>tylko w Twojej przeglądarce</b>: nic nie jest wysyłane ani zapisywane z powrotem do gry.
-      Najbezpieczniej wczytać <b>kopię</b> zapisu. Oryginał leży w <code>%APPDATA%\Nightreign\&lt;numer Steam&gt;\NR0000.sl2</code>.</p>
+      Najbezpieczniej wczytać <b>kopię</b> zapisu. Oryginał leży w <code id="plik-sciezka">%APPDATA%\Nightreign\&lt;numer Steam&gt;\NR0000.sl2</code>.
+      Zapis z moda Daybreak (<code>.db2</code>) strona rozpozna sama.</p>
     <p class="err" id="err" hidden></p>
   </section>
 
@@ -40,7 +44,7 @@
     <div class="profil">
       <span id="profil"></span>
       <span class="profil-btns">
-        <label class="btn ghost file">wczytaj inny zapis<input type="file" id="plik2" accept=".sl2,.co2,.CL_SAVE"></label>
+        <label class="btn ghost file">wczytaj inny zapis<input type="file" id="plik2" accept=".sl2,.co2,.CL_SAVE,.db2,.bak"></label>
         <button class="btn ghost" id="zapomnij" title="Usuń wczytaną kolekcję i buildy z tej przeglądarki">zapomnij</button>
       </span>
     </div>
@@ -109,6 +113,7 @@
           Jedno życzenie z wyższej kategorii jest ważniejsze niż wszystkie z niższych. Jeśli obowiązkowych nie da się mieć wszystkich naraz, build i tak się pokaże, a braki będą zaznaczone. Dalej liczy się łączna siła życzeń: przy „max” im więcej sztuk i wyższe plusy, tym lepiej, a przy „1 wystarczy” liczy się tylko najmocniejsza sztuka,
           następnie najmniej klątw, a na końcu wartość pozostałych efektów dla wybranej postaci. Na przykład dla Wyldera Strength jest cenne, a Mind prawie nic nie daje.
           Ta sama zasada wybiera 3 najlepsze ogólnie. „Max” nigdy nie odbiera miejsca innemu życzeniu, tylko wypełnia to, co zostanie. Domyślnie jest przy efektach, które się sumują (według eldenring.wiki.gg i relics.pages.dev), a „1 wystarczy” tam, gdzie nie ma pewnych danych. Napis „nie sumuje się” (np. evergaol i efekty postaci) znaczy, że druga sztuka nic nie daje, więc nie ma czego wybierać.
+          W modzie Daybreak o tym, co się sumuje, decyduje arkusz autorów moda, a gdy efektu w nim nie ma, te same źródła co dla oryginalnej gry.
           Plus przy efekcie na górze buildu to zwykła suma plusów ze wszystkich relikwii (+4 i +4 = +8). Oceny pozostałych efektów są przybliżone i dobrane ręcznie.
           Złoty efekt = życzenie, przekreślony = nie działa na tę postać. Klątwę (☠) też możesz dodać do życzeń: wtedy build jej szuka i nie liczy jej jako wady. Dopiero sztuki ponad wybraną liczbę są traktowane jak każda inna klątwa. Kostka przy relikwii podmienia ją na kolejną podobną, z tymi samymi życzeniami. Liczba przy efekcie mówi, ile Twoich relikwii go ma.</p>
       </details>
@@ -153,10 +158,10 @@
 
 
 <script src="/nightreign/relikwie/sl2.js?v=11cfb510"></script>
-<script src="/nightreign/relikwie/filtry.js?v=b867550b"></script>
-<script src="/nightreign/relikwie/wagi.js?v=f58c2698"></script>
+<script src="/nightreign/relikwie/filtry.js?v=547a016e"></script>
+<script src="/nightreign/relikwie/wagi.js?v=170ca9f5"></script>
 <script src="/nightreign/relikwie/uklad.js?v=cefeef09"></script>
-<script src="/nightreign/relikwie/auto.js?v=35ad824f"></script>
-<script src="/nightreign/relikwie/relikwie.js?v=3f51422e"></script>
+<script src="/nightreign/relikwie/auto.js?v=a4633323"></script>
+<script src="/nightreign/relikwie/relikwie.js?v=1f4c6bbf"></script>
 </body>
 </html>

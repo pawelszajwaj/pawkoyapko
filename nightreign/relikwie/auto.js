@@ -1,10 +1,11 @@
 // Automatyczne buildy: wybór postaci i życzeń (rodzin efektów) + wyniki dla każdego naczynia.
 // Samo szukanie robi uklad.js w Web Workerze. Korzysta z globalnych D, K, byH i funkcji z relikwie.js (ładowanego później).
 const AUTO = (() => {
-  const LS = 'nr-zyczenia', MAX = 12;
+  const LS = () => klucz('nr-zyczenia'), MAX = 12; // każda wersja gry ma własne życzenia
   const el = id => document.getElementById(id);
   // zycz: postać → [[rodzina, ile sztuk (0 = max), kategoria 0-2]…], tor: kategoria dla nowych życzeń; każda postać ma własną listę
-  const S = {ver:2, hero:0, tor:0, zycz:{}, deep:true, bezKlatw:false, wszystkie:false, q:''};
+  const PUSTE = () => ({hero:0, tor:0, zycz:{}, deep:true, bezKlatw:false, wszystkie:false});
+  const S = {...PUSTE(), q:''};
   const wyniki = new Map(); // id naczynia → [{slots, p}]
   const otwarte = new Map(); // id naczynia → czy rozwinięte (gdy użytkownik sam kliknął)
   let ocenione = new Map(); // handle → relikwia przygotowana dla uklad.js (potrzebna też przy kostce)
@@ -15,9 +16,15 @@ const AUTO = (() => {
   const poziom = e => parseInt(D.effects[e]?.[4]) || 0;
   const powtarzalny = f => WAGI.sumuje(...D.fams[f]); // czy kolejne sztuki też coś dają
   const klatwa = f => D.fams[f]?.[1] === 'Klątwy';   // klątwę też można sobie życzyć
-  const domyslnie = f => powtarzalny(f) ? 0 : 1;     // 0 = max, 1 = jedna wystarczy
+  const domyslnie = f => powtarzalny(f) && !klatwa(f) ? 0 : 1;     // 0 = max, 1 = jedna wystarczy
   const wartosc = e => WAGI.efekt(...D.fams[fam(e)], D.heroes[S.hero]) * WAGI.poziom(D.fams[fam(e)][0], poziom(e));
-  const zapisz = () => { try { const {q, ...x} = S; localStorage.setItem(LS, JSON.stringify(x)); } catch { /* działa bez pamiętania */ } };
+  const zapisz = () => { 
+    // zapisujemy nazwy rodzin, a nie numery, bo numery zmieniają się po aktualizacji danych
+    try {
+      const {q, ...x} = S;
+      x.ver = 3; x.zycz = Object.fromEntries(Object.entries(S.zycz).map(([h, l]) => [h, l.map(([f, n, t]) => [D.fams[f].join('|'), n, t])]));
+      localStorage.setItem(LS(), JSON.stringify(x));
+    } catch { /* działa bez pamiętania */ } };
   const ma = v => K.vessels.includes(v.g) || v.start === 1;
   const naczynia = () => D.vessels.filter(v => (v.h === S.hero + 1 || v.h === 11) && (S.wszystkie || ma(v)));
   // relikwie, które w ogóle wolno brać przy obecnych opcjach
@@ -60,7 +67,7 @@ const AUTO = (() => {
           <span>${klatwa(f) ? '<span title="Klątwa">☠</span> ' : ''}${esc(D.fams[f][0])}</span>
           ${t > 0 ? `<button type="button" data-kat="${f}" data-do="${t - 1}" title="Przenieś do: ${KATEGORIE[t - 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t - 1][0]}">▲</button>` : ''}
           ${t < 2 ? `<button type="button" data-kat="${f}" data-do="${t + 1}" title="Przenieś do: ${KATEGORIE[t + 1][0]}" aria-label="Przenieś do: ${KATEGORIE[t + 1][0]}">▼</button>` : ''}
-          ${WAGI.nieSumuje(...D.fams[f]) ? '<em title="Druga sztuka tego efektu nic nie daje, więc liczy się jedna">nie sumuje się</em>' : `<select data-ile="${f}" aria-label="Ile sztuk" title="${powtarzalny(f) ? 'Ten efekt się sumuje' : 'Nie ma pewnych danych, czy ten efekt się sumuje'}">${
+          ${WAGI.nieSumuje(...D.fams[f]) ? '<em title="Druga sztuka tego efektu nic nie daje, więc liczy się jedna">nie sumuje się</em>' : `<select data-ile="${f}" aria-label="Ile sztuk" title="${powtarzalny(f) ? 'Ten efekt się sumuje' : WAGI.arkusz(...D.fams[f]) === 'poziomy' ? 'Sumują się tylko różne poziomy tego efektu' : 'Nie ma pewnych danych, czy ten efekt się sumuje'}">${
             [1, 2, 3, 4, 5, 6, 0].map(x => `<option value="${x}" ${x === n ? 'selected' : ''}>${x === 1 ? '1 wystarczy' : x ? '×' + x : 'max'}</option>`).join('')}</select>`}
           <button type="button" data-usun="${f}" title="Usuń życzenie" aria-label="Usuń życzenie">✕</button></span>`).join('') || `<span class="pusto-a">${l.length ? 'pusto' : t ? '' : 'Zaznacz poniżej efekty, które chcesz mieć.'}</span>`}</div></div>`;
     }).join('');
@@ -74,6 +81,9 @@ const AUTO = (() => {
     rysujZyczenia(); zmiana();
   }
 
+  // opis z arkusza autorów moda (tylko Daybreak)
+  const SUM = {tak:'sumuje się', nie:'nie sumuje się', poziomy:'sumują się tylko różne poziomy'};
+  const opis = f => (D.opisy?.[f] || []).map(([s, t, u]) => `<span class="a-opis">${esc(t)}${u ? `<br>${esc(u).replace(/\n/g, '<br>')}` : ''}${s ? ` <i>${SUM[s]}</i>` : ''}</span>`).join('');
   function rysujEfekty(){
     const q = S.q.trim().toLowerCase(), dobre = rodziny(), wybrane = new Set(lista().map(x => x[0]));
     const licz = new Map();
@@ -83,13 +93,13 @@ const AUTO = (() => {
     const moja = D.heroes[S.hero], pelno = wybrane.size >= MAX;
     const kat = [moja, 'Klątwy', ...D.cats.filter(c => c !== moja && c !== 'Klątwy')];
     el('a-efekty').innerHTML = kat.map(c => {
-      const fs = [...dobre].filter(f => D.fams[f][1] === c && (!q || D.fams[f][0].toLowerCase().includes(q) || c.toLowerCase().includes(q)))
+      const fs = [...dobre].filter(f => D.fams[f][1] === c && (!q || D.fams[f][0].toLowerCase().includes(q) || opisFam(f).toLowerCase().includes(q) || c.toLowerCase().includes(q)))
         .sort((a, b) => D.fams[a][0].localeCompare(D.fams[b][0]));
       if (!fs.length) return '';
       return `<section class="fx-cat${c === 'Klątwy' ? ' kl' : ''}"><div class="fx-cat-h"><b>${c === 'Klątwy' ? '☠ ' : ''}${esc(c)}</b></div><ul>${fs.map(f => {
         const n = licz.get(f) || 0, on = wybrane.has(f);
         return `<li class="${n || on ? '' : 'brak'}"><label><input type="checkbox" data-f="${f}" ${on ? 'checked' : ''} ${pelno && !on ? 'disabled' : ''}>
-          ${esc(D.fams[f][0])} <small>${n}</small></label></li>`;
+          ${esc(D.fams[f][0])} <small>${n}</small>${opis(f)}</label></li>`;
       }).join('')}</ul></section>`;
     }).join('') || '<p class="pusto-a">Nie ma takiego efektu dla tej postaci.</p>';
   }
@@ -351,25 +361,28 @@ const AUTO = (() => {
     });
   }
 
-  let podpiete = false;
+  let podpiete = false, wczytana = null; // wczytana: wersja gry, której życzenia są w S
   function start(){
-    if (!podpiete) {
-      podpiete = true;
+    if (wczytana !== W) {
+      wczytana = W;
+      Object.assign(S, PUSTE()); otwarte.clear();
       try {
-        const z = JSON.parse(localStorage.getItem(LS) || '{}');
+        const z = JSON.parse(localStorage.getItem(LS()) || '{}');
         for (const k of ['hero', 'tor', 'zycz', 'deep', 'bezKlatw', 'wszystkie']) if (z[k] != null) S[k] = z[k];
-        for (const k in S.zycz) S.zycz[k] = S.zycz[k].filter(([f]) => D.fams[f]).map(([f, n, t]) =>
-          [f, WAGI.nieSumuje(...D.fams[f]) ? 1 : z.ver !== 2 && n === 1 ? domyslnie(f) : n, t ?? 0]); // dane gry mogły się zmienić; starsze zapisy nie mają kategorii ani „max”
+        const nr = new Map(D.fams.map((x, f) => [x.join('|'), f]));
+        for (const k in S.zycz) S.zycz[k] = S.zycz[k].map(([f, ...x]) => [z.ver === 3 ? nr.get(f) : f, ...x]).filter(([f]) => D.fams[f]).map(([f, n, t]) =>
+          [f, WAGI.nieSumuje(...D.fams[f]) ? 1 : (z.ver || 1) < 2 && n === 1 ? domyslnie(f) : n, t ?? 0]); // dane gry mogły się zmienić; starsze zapisy nie mają kategorii ani „max”
       } catch { /* uszkodzony zapis: zaczynamy od zera */ }
-      bind();
     }
+    if (!podpiete) { podpiete = true; bind(); }
     rysujWybor();
     zmiana();
   }
+  function stop(){ clearTimeout(timer); worker?.terminate(); worker = null; liczy = false; wyniki.clear(); }
   function zapomnij(){
-    clearTimeout(timer); worker?.terminate(); worker = null; liczy = false;
-    S.zycz = {}; wyniki.clear();
-    localStorage.removeItem(LS);
+    stop();
+    S.zycz = {};
+    localStorage.removeItem(LS());
   }
-  return {start, zapomnij};
+  return {start, stop, zapomnij};
 })();
