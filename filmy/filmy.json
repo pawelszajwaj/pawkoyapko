@@ -61,7 +61,7 @@
    "opis": "Rambo dostaje szansę wyjścia z więzienia: ma wrócić do Wietnamu i sfotografować obóz, w którym podobno wciąż siedzą amerykańscy jeńcy. Na miejscu okazuje się, że ci, którzy go wysłali, wcale nie chcieli, żeby ich znalazł.",
    "motyw": "dzungla",
    "kolor": "#ff8a1e",
-   "status": "do-obejrzenia",
+   "status": "obejrzane",
    "dodano": "2026-12-29"
   },
   {
@@ -82,8 +82,10 @@
    "opis": "Kierowca ciężarówki Jack Burton pomaga kumplowi odbić porwaną narzeczoną i ląduje w podziemiach chińskiej dzielnicy San Francisco. Tam czekają na nich duchy, mistrzowie sztuk walki i dwutysiącletni czarownik, który szuka sposobu, żeby znów mieć ciało.",
    "motyw": "chinatown",
    "kolor": "#36e0ff",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
+   "status": "obejrzane",
+   "dodano": "2026-12-29",
+   "obejrzano": "2026-12-23",
+   "ocena": 9
   },
   {
    "id": "mortal-kombat",
@@ -102,8 +104,10 @@
    "opis": "Mistrz sztuk walki, gwiazdor filmów akcji i policjantka trafiają na tajemniczą wyspę, na turniej, od którego zależą losy Ziemi. Jeśli przegrają, Ziemię przejmie władca innego wymiaru, a całości pilnuje bóg piorunów, który dużo wie, ale niewiele mówi.",
    "motyw": "turniej",
    "kolor": "#ffb21e",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
+   "status": "obejrzane",
+   "dodano": "2026-12-29",
+   "obejrzano": "2026-12-23",
+   "ocena": 7
   },
   {
    "id": "the-kick",
@@ -120,8 +124,10 @@
    "opis": "Koreańska rodzina zakochana w taekwondo prowadzi w Bangkoku szkołę walki, a syn wolałby tańczyć K-pop. Kiedy przypadkiem udaremniają kradzież bezcennego tajskiego zabytku, zostają bohaterami, a gang, któremu popsuli plany, przychodzi po zemstę.",
    "motyw": "ogien",
    "kolor": "#ff7a1a",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
+   "status": "obejrzane",
+   "dodano": "2026-12-29",
+   "obejrzano": "2022-01-19",
+   "ocena": 9
   },
   {
    "id": "evil-dead-2",
@@ -139,8 +145,10 @@
    "opis": "Ash zabiera dziewczynę do chaty w lesie, gdzie z taśmy magnetofonowej odczytane zostają zaklęcia budzące coś, co lepiej byłoby zostawić w spokoju. Noc, która następuje, jest równie straszna, co absurdalnie zabawna.",
    "motyw": "chata",
    "kolor": "#7dff6a",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
+   "status": "obejrzane",
+   "dodano": "2026-12-29",
+   "obejrzano": "2022-08-23",
+   "ocena": 8
   },
   {
    "id": "clerks",
@@ -158,7 +166,7 @@
    "opis": "Dante miał mieć wolne, ale szef prosi go o zastępstwo w sklepiku „tylko do południa”. Mija cały dzień przy ladzie: klienci-dziwacy, kumpel z wypożyczalni wideo obok, który nie ma zamiaru pracować, i rozmowy o wszystkim, od dziewczyn po Gwiezdne wojny.",
    "motyw": "sklep",
    "kolor": "#e8e8e8",
-   "status": "do-obejrzenia",
+   "status": "obejrzane",
    "dodano": "2026-12-29"
   },
   {
@@ -177,8 +185,10 @@
    "opis": "Inspektor z Hongkongu, który gra jazz w wolnych chwilach, poluje na gang przemytników broni, odpowiedzialny za śmierć jego partnera. Po drodze trafia na tajniaka po drugiej stronie, a wszystko kończy się jedną z najdłuższych strzelanin w historii kina.",
    "motyw": "golebie",
    "kolor": "#ff4a3a",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
+   "status": "obejrzane",
+   "dodano": "2026-12-29",
+   "obejrzano": "2022-07-23",
+   "ocena": 8
   },
   {
    "id": "army-of-darkness",
@@ -312,8 +322,10 @@
    "opis": "Agent FBI od lat poluje na terrorystę, który zabił mu syna. Kiedy wreszcie go łapie, okazuje się, że gdzieś w mieście tyka bomba, a jedyny sposób, żeby się dowiedzieć gdzie, to dosłownie przyjąć twarz wroga i pójść za niego do więzienia. Wszystko gra, dopóki wróg się nie obudzi.",
    "motyw": "lustro",
    "kolor": "#4ab8ff",
-   "status": "do-obejrzenia",
-   "dodano": "2026-12-29"
+   "status": "obejrzane",
+   "dodano": "2026-12-29",
+   "obejrzano": "2021-02-15",
+   "ocena": 7
   },
   {
    "id": "barry-lyndon",
