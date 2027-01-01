@@ -34,7 +34,8 @@ def main():
             if p.exists():
                 for i, t in re.findall(r'<text id="(\d+)">(.*?)</text>', p.read_text(encoding="utf-8-sig"), re.S):
                     if t not in ("%null%", ""):
-                        m[int(i)] = html.unescape(t).replace("\n", " ").strip()
+                        # mod wstawia w nazwy znaczniki (rozmiar czcionki, ikona Deep of Night): zostaje sam tekst
+                        m[int(i)] = re.sub(r" {2,}", " ", re.sub(r"</?(?:p|font|img|br)\b[^>]*>", " ", html.unescape(t).replace("\n", " "))).strip()
         return m
 
     def rows(n):
