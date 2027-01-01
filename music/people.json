@@ -6,6 +6,34 @@
    "owner": true,
    "recent": [
     {
+     "name": "Love Missive",
+     "artists": "Courrier Sud",
+     "image": "https://i.scdn.co/image/ab67616d00004851d3a7ad993111ee2ace940e58",
+     "url": "https://open.spotify.com/track/2qhAq7irp9z3d5bC52qFJN",
+     "played_at": "2027-01-01T00:55:49.297Z"
+    },
+    {
+     "name": "enjoy the ride",
+     "artists": "almost monday",
+     "image": "https://i.scdn.co/image/ab67616d000048510a95e94bd739f160ad761a88",
+     "url": "https://open.spotify.com/track/3tRXS9zvWk36lKEVx80uQi",
+     "played_at": "2027-01-01T00:52:13.203Z"
+    },
+    {
+     "name": "Instant Crush",
+     "artists": "Pomplamoose",
+     "image": "https://i.scdn.co/image/ab67616d00004851e96a0ca1d1096d26722a25ad",
+     "url": "https://open.spotify.com/track/76TQTrlvHyo48zEtLzyjt7",
+     "played_at": "2027-01-01T00:49:21.387Z"
+    },
+    {
+     "name": "Rampage (BEZ BITU)",
+     "artists": "Vito Bambino, BEZ BITU, Moo Latte",
+     "image": "https://i.scdn.co/image/ab67616d00004851551ccad7eb4cbcb0097f338b",
+     "url": "https://open.spotify.com/track/6MlLFfaODzfUcegQdUwHZ2",
+     "played_at": "2026-12-31T21:02:25.485Z"
+    },
+    {
      "name": "Te same błędy co starzy",
      "artists": "Vito Bambino",
      "image": "https://i.scdn.co/image/ab67616d00004851cfa49e9c1fee57fb69ea3233",
@@ -46,34 +74,6 @@
      "image": "https://i.scdn.co/image/ab67616d00004851e691217483df8798445c82e2",
      "url": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg",
      "played_at": "2026-12-31T18:38:44.110Z"
-    },
-    {
-     "name": "Bright Lights Bigger City",
-     "artists": "CeeLo Green",
-     "image": "https://i.scdn.co/image/ab67616d00004851745ed32da5e64120925ce7b0",
-     "url": "https://open.spotify.com/track/3lOMPxZipoRwnO0IUvk6WX",
-     "played_at": "2026-12-31T18:34:46.379Z"
-    },
-    {
-     "name": "I Kissed A Girl",
-     "artists": "Katy Perry",
-     "image": "https://i.scdn.co/image/ab67616d000048513f97d4244eff5852477d9ee0",
-     "url": "https://open.spotify.com/track/14iN3o8ptQ8cFVZTEmyQRV",
-     "played_at": "2026-12-31T18:31:07.626Z"
-    },
-    {
-     "name": "SOS",
-     "artists": "Rihanna",
-     "image": "https://i.scdn.co/image/ab67616d00004851d744a51e193d52170070062b",
-     "url": "https://open.spotify.com/track/30cSNer6TV8x2utjULVeQ5",
-     "played_at": "2026-12-31T18:28:07.531Z"
-    },
-    {
-     "name": "Relax, Take It Easy",
-     "artists": "MIKA",
-     "image": "https://i.scdn.co/image/ab67616d00004851b4925de89f93645ef83a666d",
-     "url": "https://open.spotify.com/track/1aRDog8y6oOcmZmhOJd3PO",
-     "played_at": "2026-12-31T18:24:08.024Z"
     }
    ],
    "top": {
@@ -411,7 +411,7 @@
      ]
     }
    },
-   "updated_at": "2026-12-31T19:01:29+00:00"
+   "updated_at": "2027-01-01T02:46:54+00:00"
   }
  ]
 }
