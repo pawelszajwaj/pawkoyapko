@@ -3,6 +3,9 @@
 main{padding:calc(var(--bar-h) + 2rem) clamp(1rem,5vw,5rem) 4rem}
 [hidden]{display:none !important}
 
+/* baner: promocja zakończona */
+.ended{margin:0 0 1.75rem;padding:.9rem 1.2rem;border-radius:16px;background:var(--ink);color:#ffe066;line-height:1.5}
+
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:1.5rem}
 h1{margin:0 0 .75rem;font-size:clamp(2.4rem,7vw,6rem);line-height:.92;letter-spacing:-.045em;font-weight:900}
 .sub{margin:0;max-width:46ch;font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.5}
