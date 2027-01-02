@@ -3,13 +3,19 @@
 Plik generuje `python tools/okladki_spis.py` (także codzienny workflow). Nie edytuj ręcznie.
 Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/filmy/okladki/podglad.html`.
 
-**Gotowe: 637 · brakuje: 1**
+**Gotowe: 636 · brakuje: 1 · nieużywane pliki: 1**
 
 ## Brakuje (w kolejności robienia)
 
 | plik | tytuł | rok | gatunki | dział |
 |---|---|---|---|---|
 | `film-737351.svg` | Zombie express (Boo-san-haeng) | 2016 | Horror | obejrzane · ★6 |
+
+## Nieużywane pliki
+
+Okładki, których filmu nie ma już w danych z Filmwebu (np. usunięta ocena).
+
+- `film-335872.svg`
 
 ## Gotowe
 
@@ -245,7 +251,6 @@ Jak rysować: [INSTRUKCJA.md](INSTRUKCJA.md). Podgląd wszystkich okładek: `/fi
 - `film-33288.svg` — Spirited Away: W krainie Bogów
 - `film-33392.svg` — Indiana Jones i Królestwo Kryształowej Czaszki
 - `film-33404.svg` — Shrek 2
-- `film-335872.svg` — Wielkie kino
 - `film-33996.svg` — Matrix Rewolucje
 - `film-34111.svg` — The Wash. Hiphopowa myjnia
 - `film-34184.svg` — Statek miłości

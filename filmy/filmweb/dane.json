@@ -1,7 +1,15 @@
 {
- "zaktualizowano": "2026-12-31T12:33+00:00",
+ "zaktualizowano": "2027-01-02T11:38+00:00",
  "profil": "https://www.filmweb.pl/user/PaFt",
  "obejrzane": [
+  {
+   "id": 10115422,
+   "typ": "film",
+   "ocena": 6,
+   "obejrzano": "2027-01-01",
+   "ts": 1798843086209,
+   "komentarz": "pizza time!"
+  },
   {
    "id": 737351,
    "typ": "film",
@@ -4550,11 +4558,6 @@
    "ts": 1778874530833
   },
   {
-   "id": 10115422,
-   "typ": "film",
-   "ts": 1775922869783
-  },
-  {
    "id": 390538,
    "typ": "film",
    "ts": 1775725552111
@@ -4583,11 +4586,6 @@
    "id": 4292,
    "typ": "film",
    "ts": 1766044592406
-  },
-  {
-   "id": 335872,
-   "typ": "film",
-   "ts": 1759994267180
   },
   {
    "id": 31407,
@@ -9477,25 +9475,6 @@
    ],
    "minuty": 98,
    "oryginalny": "How to Train Your Dragon"
-  },
-  "335872": {
-   "tytul": "Wielkie kino",
-   "rok": 2007,
-   "typ": "film",
-   "rezyser": [
-    "Jason Friedberg",
-    "Aaron Seltzer"
-   ],
-   "obsada": [
-    "Kal Penn",
-    "Adam Campbell"
-   ],
-   "gatunki": [
-    "Komedia",
-    "Przygodowy"
-   ],
-   "minuty": 86,
-   "oryginalny": "Epic Movie"
   },
   "343217": {
    "tytul": "Hobbit: Niezwykła podróż",
